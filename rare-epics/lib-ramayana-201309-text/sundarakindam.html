@@ -1,0 +1,911 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-ramayana-201309-text/sundarakindam.html">
+<link rel="prev" href="section-4.html">
+<link rel="next" href="section-5.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ec8afd9609"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>13. SUNDARAKINDAM - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#131-sundarakindam" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+13. SUNDARAKINDAM
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Ramayana (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ramayana-aranya-kandam-manmatha-nath-dutt-m-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE RAMAYANA. ARANYA KANDAM. MANMATHA NATH DUTT, M. A.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aranya-kandam.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ARANYA KANDAM.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SECTION V.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aranyakindam.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ARANYAKINDAM.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xxviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. SECTION XXVIII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. SECTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. SECTION (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. SECTION (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kishkindha-kajstd-m.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. KISHKINDHA KAJSTD^M.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. SECTION XIX.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xx.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. SECTION XX.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xxxi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. SECTION XXXI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. SECTION (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+13. SUNDARAKINDAM
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="sundarakindam.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+13. SUNDARAKINDAM
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#131-sundarakindam" class="md-nav__link">
+<span class="md-ellipsis">
+13.1 SUNDARAKINDAM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="section-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. SECTION (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. SECTION (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. SECTION (7)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. SECTION (8)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. SECTION (9)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#131-sundarakindam" class="md-nav__link">
+<span class="md-ellipsis">
+13.1 SUNDARAKINDAM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-13-sundarakindam">Chapter 13: SUNDARAKINDAM<a class="headerlink" href="#chapter-13-sundarakindam" title="Permanent link">&para;</a></h1>
+<h2 id="131-sundarakindam">13.1 SUNDARAKINDAM<a class="headerlink" href="#131-sundarakindam" title="Permanent link">&para;</a></h2>
+<p>PARTS XV!-XX VOL. V.</p>
+<p>THE</p>
+<p>R AMAYANA. Transl7Kt&gt; into English PRcrr. from the ciu(.»ai</p>
+<p>Sanskrit of Valmiki. STTiNDAiRA. KAN'DAM</p>
+<p>EDITED AND PUBLISHED BY</p>
+<p>MANMATHA NATH DUTT, M. A.</p>
+<p>Rector, Ktshub Academy.</p>
+<p>PRINTED BY</p>
+<p>Girish Chandra Chackravarti,</p>
+<p>Deva Press, 65</p>
+<p>2, Beadon Street</p>
+<p>CALCUTTA.</p>
+<ol>
+<li>[All rights reservedA FOR THE COMPLETE</li>
+</ol>
+<p>IS ADVANCE rImXyaNa. heart upon his journey. Then having,with his face to the East, joined his palms to his Sire, that blessed one began to attain journeying towards proportions</p>
+<p>South.</p>
+<p>for the sure sea increases on the occasion of a Parva, (Hanumln)</p>
+<p>the determined on his leap, experiencing exhilaration, began, the midst of the foremost monkeys, to increase for the behoof of Rama.</p>
+<p>Attaining measureless magnitude, he desirous the ocean, pressed the mountain with bis arms crossing over</p>
+<p>And roughly handled by the monkey, the mountain and legs.</p>
+<p>; and all the blossoms showered down anon shook for a while</p>
+<p>And covered all over with heaps from the tops of the trees.</p>
+<p>thrown'</p>
+<p>from the entire fragrant flowers the off trees,</p>
+<p>And afflicted by that one mountain wore one floral look. first-rate prowess, that mountain shed water, like an elephant</p>
+<p>And hard beset by that powerful one, mountain the in rut. Mahendra and collyrium put out the golden, silvern sheea mountain appertained the began thereto). (that huge and crags containing red arsenic;</p>
+<p>cast forth its smoke embosoming a sparkling resembled middle flame.</p>
+<p>by the monkey engaged tormented in harassing sore them, all creatures dwelling the caverns the cried mighty tones.</p>
+<p>that chorus* of the creatures frightful agony consequent mountain's the the entire filled</p>
+<p>And snakes points, and the groves.</p>
+<p>the cardinal earth, all bringing out their spacious hoods marked with blue streaks, began vomitting bite at the rocks with their fierce fire,</p>
+<p>And those gigantic fangs.</p>
+<p>crags, those enraged bit virulent venom, flamed with fire and were (snakes) shivered unto a thousand fragments.</p>
+<p>those medicinal albeit endowed grew herbs with that there, the virtue of tame neutralizing poison, could not the fierceness the</p>
+<p>Rama.</p>
+<p>as meaning</p>
+<p>This the epithet is reading into the author m interpret sense which the passage does not plainly yeild.—T.</p>
+<p>sa mahdsaiwasantuUla—The clans cf M#f* mtigkfy</p>
+<p>Another reading creatures.—T</p>
+<p>SUNDARAKINDAM,</p>
+<p>875 venom of those serpents.</p>
+<p>Then, conceiving that the mountain was being riven by Brahma RSkshasas, the becomascetics, as well as the Vidyldharas together with their tag agitated, females, began golden away.</p>
+<p>forsaking their flee and cans on the drinking grounds, and costly vessels, •eats and water-pots plated with gold, and diverse suckable viands and meats of various kinds, and bucklers of bull hides, goldhafted swords,—beings with wreathes on their necks, inebriate, bearing red garlands and unguents, having red eyes resembl-</p>
+<p>And fair ones decked ing flew into the firmament.</p>
+<p>lotuses, in chains and bangles and</p>
+<p>Keyuras and bracelets,* struck with amaze, with smile in the sky along with their rose mighty phenomenon, pafamours.</p>
+<p>witnessing this Vidy&amp;dharas and Maharshis, mounted into the sky, gazing they heard the words of spirit-pervaded the mountain. ascetics, and Ch£ranas, and Siddhas, stationed in the azure</p>
+<p>\: "This mountain-like Hanum&amp;n, son</p>
+<p>Wind, sky the deued exceeding vehemence, is anxious to cross over with the main—abode of Varuna.</p>
+<p>undertaking arduous interests of RAma and monkeys, this one wishes task the to go shore the sea hard the other reach/'</p>
+<p>Vidy&amp;dharas saw Hearing this speech the the ascetics, of monkeys the mountain that foremost immeasur-</p>
+<p>And that one resembling fire shook and bristled able might. bis down</p>
+<p>; and he set up tremendous roar resembling mighty</p>
+<p>(rumbling)</p>
+<p>springing up, he lashed his cloud. tail furnished all over with hair and the king folds, like</p>
+<p>And the tail of that one endued handling birds serpent. with exceeding impetus, and seemed like bent brandished,</p>
+<p>And the monkey carried off by Garura.</p>
+<p>serpent gigantic planted his arms resembling mighty clubs, fast (on the mountand waist became and legs were slender; ain);</p>
+<p>bis his<sup id="fnref:p381-1"><a class="footnote-ref" href="#fn:p381-1">1</a></sup></p>
+<p>RAM A rANA.</p>
+<p>his arms* and contracted.</p>
+<p>contracting neck, thai graceful and powerful one summoned and energy, strength, physical and mental. And looking at his way from a distance, Hanuman, and eyes raising fixing bis gaze at the his sky, suspended his breath in his breast.</p>
+<p>planting his feet firmly, that one endowed with mighty strength, Hanum&amp;n, foremost of monkeys, contracting his ears up, sprang forward; and that best of monkeys spoke unto the monkeys, saying,— shaft shot by Raghava, courses like the wind, so will I course to Lanka ruled by</p>
+<p>Ravana.</p>
+<p>fail find Janaka's daughter in LankS,</p>
+<p>I shall with the self-same speed if I do not find the regions of the repair celestials.</p>
+<p>so much Sita in Lanka, after taking trouble, shall bring the Rakshasa king bound.</p>
+<p>Either attaining complete success, I shall come hither (back)</p>
+<p>or uprooting</p>
+<p>Lanka, with Rlvana</p>
+<p>Having observed shall carry hither."</p>
+<p>this, the monkey</p>
+<p>HanumSn, endowed foremost monkeys, with pausing speed, without thought, suddenly for sprang And that powerful monkey deemed himself like unto Suparnau And as he flew up, the trees situated that mountain, consequence of his violent rush, shrinking their boughs, rolled</p>
+<p>And drawing over on blossoming all sides.</p>
+<p>trees filled maddened lapwings, by the vehemence with his flight, he coursed on in the clear those sky.</p>
+<p>trees borne up the monkey for vehemence followed the his flight, a while, like friends following a friend that hath set out for</p>
+<p>And pulled up by the impetus of his (rushing) a far country.</p>
+<p>mighty</p>
+<p>Stilus and other trees followed</p>
+<p>Hanurain, thighs, its monarch. And surrounded by innumeras an army follows</p>
+<p>Hanumin able trees having their tops crested with flowers, was mountain-like appearance, wonderful wearing</p>
+<p>And those trees that were more ponderous, plunged behold.</p>
+<p>plunged the mountains into Varuna's the sea, into salt<sup id="fnref:p382-1"><a class="footnote-ref" href="#fn:p382-1">2</a></sup></p>
+<p>SUNDARAK&amp;NDAM.</p>
+<p>Mahendra.* ode, afflicted with strewn the fear blossoms, the monkey and buds and sprouts various sembling a mass of clouds, looked lovely like hill filled</p>
+<p>And uprooted by the force ith glow-worms.</p>
+<p>his rush, plunged ose flowers trees, their into the sea, fallen off, ce friends returning to their homes (after having accompaed their friend some way).</p>
+<p>And blown by the wind caused f the monkey, the various variegated flowers the trees showered down consequence their lightness, heaps covered with fragrant flowers lie sea.</p>
+<p>monkey mass resembled hues, the clouds iverse waters mbellished lines lightning.</p>
+<p>the off by he ocean) strewn with blossoms motion, carried his ppeared like the sky garnished with charming stars (cresting</p>
+<p>And his arms stretched in the seemed be same).</p>
+<p>sky, like from mountain.</p>
+<p>he apve-hooded snakes issuing if he was drinking mighty deep with eared as the its if that redoubtable monkey was waves, itdtitudes esirous of sucking up the sky coursed itself.</p>
+<p>eyes flashing like lightning, resembled orbit his air, #o craters t aglow on a mountain.</p>
+<p>the eyes that )remost of tawny-hued ones resembled the sun and the moon</p>
+<p>And beside coppery tationed in a vast yellow aureola.</p>
+<p>his disc on ose, his face looked coppery, as looks the solar the of the Wind-god's pproach eve.</p>
+<p>the uplifted tail ffspring engaged bounding, appeared the beautiful</p>
+<p>And the exceedingly like the raised standard of Sakra.</p>
+<p>HanumSn, ise son of the Wind, having with white teeth,<sup id="fnref:p383-1"><a class="footnote-ref" href="#fn:p383-1">3</a></sup></p>
+<p>hAmArANA.</p>
+<p>handsome tail coiled up, looked sun the his like with hit account waist being deeply coppery, disc.</p>
+<p>his that mighty monkey appeared mountain running like mighty mixed with minerals and red torrent chalk. the wind that had got into the armpits of that leonine monkey who was crossing over the main, roareth clouds.</p>
+<p>like of many smaller ones, darting from meteor consisting falleth down (to the earth), above rushed that foremost stalwart monkey resembling monkeys.</p>
+<p>then that a mad the careering sun, resembled elephant fettered whose the middle, bulk has immensely.</p>
+<p>increased as he coursed above, on account the reflection cast by the monkey* his body</p>
+<p>(on the bosom of the deep), looked like a bark swayed by the breeze. And wherever that mighty monkey went about the sea, the state of things appeared violent convulsion owing to impetus imparted by undergo</p>
+<p>And that mighty monkey possessed of his body.</p>
+<p>exceeding speed, rushed on, raising multitudes surges the sea</p>
+<p>And the wind begot of the breast resembling his rock. monkey as well as that of the clouds, out, made the issuing dread-sounding ocean pushing violently.</p>
+<p>roll of high-heaving billows from the salt waters, that multitudes tiger-like monkey rushed on, and separating earth heaven.</p>
+<p>one endeued vehement speed passed over with that surges in the mighty main resembling Mandara or Meru; H</p>
+<p>And the waters lashed up to the cloodl counting themf.</p>
+<p>like autumnal by the looked speed), force his cloodl</p>
+<p>And then whales and alligators and overspreading the sky. fishes and tortoises appeared plainly visible, like the peisosi of individuals, when the cloth hath been taken off them. Aid tiger-like monkey seeing that proceeding sea-serpents, the sky, took him for Suparna himself. And the shadow of tfcl leonine monkey, measuring ten yojanas in and width thiitf<sup id="fnref:p384-1"><a class="footnote-ref" href="#fn:p384-1">4</a></sup></p>
+<p>SUNDA RAKINDAM.</p>
+<p>879 seemed the more handsome in consequence of his length,</p>
+<p>And that shadow resembling masses of white clouds, eed. ling on salt waters and following the wind-god's son, the 5med exceedingly beautiful. And that exceedingly energetic gtaty monkey possessed appeared gigantic body, in the unsupported aerial way, like a winged mountlendid deep was beside course being the the that hemently pursued by that elephantine monkey,was suddenly rned into a water-course.* And coursing through the regions</p>
+<p>Hanuman, fowls like the monarch of the feathered race, shing away masses of clouds, resembled the wind himself, id collossal clouds scattered by the monkey, pale and crimand blue and mangistha-huzd, looked exceedingly lovely, id now entering into the clouds, and now emerging from 5m, he looked like the moon, sometimes hid and sometimes</p>
+<p>And beholding that monkey engaged bounding iible. celerity, gods, Gandharbas and Danavas began to strew &gt;ssoms (on him). And as he was leaping,the Sun did not burn the Wind ministered unto him, and for the success of</p>
+<p>And the saints hymned his praises, as he was Una's work.</p>
+<p>And applauding the ranger of forests, ping on in the sky.</p>
+<p>And nagas and Yakshas, and ty raised the voice of song. rious (races of) Rakshasas, eulogized beholding</p>
+<p>(him),</p>
+<p>Hanuman, tiger-like monkey, in the bounding, act of monkeys, being engaged in the</p>
+<p>Hanum2,n, that lord the Ocean, wishing glory t of bounding, unto the race of</p>
+<p>"Truly shall</p>
+<p>I be thought within IkshwSLkus, himself,</p>
+<p>I do not assist this lord of monkeyslined of all persons inum&amp;n. Reared</p>
+<p>I have been by Sagara, the foremost of the \:e of the Ikshwakus—and this monkey their counsellor, therefore doth not behove me to tire him out.</p>
+<p>It becometh t to do that by which the monkey may take rest in me and, ieved, may happily traverse the remaining way.</p>
+<p>Having The sense is hard to hit. The commentator says,that agitated by Hanuman's ocean.—T. sd, the clouds began to pour down showers on the 88o arrived at this wholesome resolution, the Ocean spake unto of mountains, Mainaka, hued in gold and situate best that ifi the waters, saying, "O lord, thou hast been placed here by the king of celestials as an outer gate against the Asuras inhabit*</p>
+<p>Thou ing the region under the earth.</p>
+<p>from too, then, bait been waiting the Asum, unapproachable this gate, rising up again and again and whose prowess is well-known</p>
+<p>O mountain, (unto the Lord of celestials).</p>
+<p>thou art capable of expanding thyself upwards, downwards and thy side* I do command thee therefore, O best of mountains, to rise up. That best of monkeys, the energetic Hanuman, the performer of mighty engaged in Rama's service, worn out with deeds, above</p>
+<p>Beholding waiteth thee.</p>
+<p>the exhaustion fatigue, that leader of monkeys, it behoveth thee to rise up."</p>
+<p>Hearing</p>
+<p>Ocean, mountain speech the the golden the</p>
+<p>Mainaka, covered with tall trees and creepers, rose instantly from</p>
+<p>Like unto the Sun of bright rays rising out watery bed. his from of the watery expanse, he uplifted himself the</p>
+<p>Ocean.</p>
+<p>thus commanded Being the Ocean, the great mountain, covered on all sides with immediately brought water, forth</p>
+<p>The sky was as if cleft by these golden summits peaks. his by Kinnaras and like unto the rising of the Sun, inhabited</p>
+<p>The golden summits of that mountain beinf large Serpents.</p>
+<p>sky assumed dark-blue the golden hoc. thus lifted up, the resplendent golden peaks that best of those highly mountains assumed the brilliance of a thousand suns. Beholding before him that up-heaved mountain in the midst the salt Ocean, Hanuman regarded as a barrier for ayr«</p>
+<p>Like onto Wind dispersing clouds, that mighty monkey with great Telocity crushed down those up-lifted peaks with his breast. Beiaf the best of mountain^ m crushed down by that monkey, thus being began apprized prowess, shout with JOJ. fi his Thereupon, with assuming the semblance of a glad heart man his own and himself upon stationing summit, thrift</p>
+<p>Hanuman, best of I mountain-chief addressed saying,</p>
+<p>SVNDA RA KINDA AL</p>
+<p>881 monkeys, forsooth hast thou been engaged arduous this on my</p>
+<p>Coming down peak do thou take rest.</p>
+<p>This task. •cean was reared by one born in the family of Raghus.</p>
+<p>thee engaged on Rama's behoof he beholding is worshipping</p>
+<p>The best and everlasting virtue returning thee.</p>
+<p>consists benefits unto one who hath benefitted us.</p>
+<p>Bent on returning benefits unto Raghu's race, deserveth respect from thee.</p>
+<p>1 have been despatched by welcome thee properly the message—'Traversing over a hundred yoyanas him with this monkey hath been worn out with fatigue</p>
+<p>; let him voyage to the remaining way after resting for a while on thy summit.</p>
+<p>therefore, O best of monkeys, remain here and take thou feasting on these many fragrant and sweet fruits rest. and roots, O foremost of monkeys, thou thyself relieve</p>
+<p>O leader of monkeys, my of the toil and proceed.</p>
+<p>relation with many virtues and known all over with thee replete</p>
+<p>O Son of Maruta, O best monkeys, the three worlds. know thee to be the foremost of</p>
+<p>Even an ordiall monkeys. nary guest should be adored by him who abideth virtue, what of thee great as thou art ? O thou lion among monkeys, thou art the son foremost and</p>
+<p>Maruta, the celestials</p>
+<p>Thou that art conversant with virtue, art his equal in speed.</p>
+<p>Maruta himself receiveth offerings. Thou being worshipped, worthy of my adoration.</p>
+<p>Hearken, therefore art there another reason worshipful one, olden for times, mountains, gifted with wings, began to range all quarters the</p>
+<p>They moving thus, the celeswith velocity like unto Garuda.</p>
+<p>creatures became almost faint with tials! the ascetics, and all down.</p>
+<p>Highly enraged fear of their falling the therefore, thousand.eyed of hundred</p>
+<p>Deity, the performer sacrifices, sundered with his thunderbolt, wings hundreds and the</p>
+<p>When with his thousands them.</p>
+<p>the Lord thunderbolt, of celestials, wroth, approached me, was sudden all</p>
+<p>O best thrown down by the high-souled Wind.</p>
+<p>monkeys I was thus cast down in this salt ocean and preserved unhurt rAmIyana.</p>
+<p>having my by thy wings ancestors hid.</p>
+<p>I shall therefore object of my worship O MlruU!</p>
+<p>and adore thee thou art thee, O foremost of monkeys, is And this my with relation pregnant with many</p>
+<p>The time for returning benefits virtues. having arrived, O high-souled one, it behoveth thee to afford me and the ocean, satisfaction with a blessed heart.</p>
+<p>best monkeys, and accept my relieve thyself the fatigue who worthy thy affectionate respect* offerings, Happy am</p>
+<p>I to see thee." Being thus accosted by Mainikarthe best of mountains, Hanum&amp;n, the foremost of monkeys</p>
+<p>\:—"Pleased am said,</p>
+<p>I and thou hast shown me enough of saying</p>
+<p>Do thou</p>
+<p>Business wants give thy wrath.t hospitality.</p>
+<p>soon and the time is well-nigh spent.</p>
+<p>Besides I have promised any not that shall halt intermediate</p>
+<p>Thereupon hand touching with place."</p>
+<p>the his hill that energetic monkey wended, highly smiling, his aerial way.</p>
+<p>ocean and Thereat the mountain respectfully looked tothe wards him and and welcomed him adored with blessing!</p>
+<p>Leaving mountain and worthy the occasion.</p>
+<p>the the ocean and rising high proceeded in the clear welkii</p>
+<p>Rising high up and casting hii traversing the way. J serial look down on the hill, that foremost of monkeys proceeded unsupported</p>
+<p>Beholding this singularly the track.</p>
+<p>serial arduous work of Hanum&amp;n, the celestials,the Siddhas and the</p>
+<p>All the celestials and others liriof him.</p>
+<p>praised ascetics all its summit, were highly pleased with the mountain arrayed</p>
+<p>And the thousand-eyed and having beautiful sides.</p>
+<p>gold Vasava was also pleased.</p>
+<p>greatly pleased thathigUy</p>
+<p>Sachi's lord, himself, addressed that best of mounintelligent saying :—''Greatly tains having picturesque sides, delighted</p>
+<p>I, O lord of mountains, O thou having golden peaks.</p>
+<p>For his relationship with Wind whose son was Hanuman.—T.</p>
+<p>f Wrath in consequence of his inability to accept his offerings.—-T.</p>
+<p>% pitupanthanam—the text means "his father's path'*—Wind beiDf Hlflfr man's father the passage means—"atrial way."—T.</p>
+<p>SVNDARAKINDAM.</p>
+<p>S83 declare unto thee.</p>
+<p>Proceedest thou therefore, at fear* tky case, O gentle one</p>
+<p>Greatly hast thou helped HanumSn, crossing fearlessly and unceasingly, over hundred yoyanas monkey, to that he migh* not fall</p>
+<p>This is going danger.</p>
+<p>Da9aratha's son—and of RSma, in the interests thou hast</p>
+<p>I am welcomed bin the best thy might.</p>
+<p>Therefore greatly pleased with</p>
+<p>Beholding that lord of celestials thee." the performer or an hundred sacrifices, highly gratified, that</p>
+<p>And having best of mountains attained to an excess of joy.</p>
+<p>the Mountain boons</p>
+<p>(from occupied again received</p>
+<p>Indra)</p>
+<p>Hanuman short time crossed its pristine place.</p>
+<p>Thereupon celestials along with Ganmain. over the the dharvas, Siddhas and the spake unto</p>
+<p>SurasS ascetics, the</p>
+<p>\:—"The mother resembling serpents, the</p>
+<p>Sun, saying highly effulgent son of Wind named Hanuman crossing</p>
+<p>Thou art required to throw obstacles in his main.</p>
+<p>the over</p>
+<p>Assuming way for a while.</p>
+<p>therefore semblance the terrible, grim-visaged Rakshasa, resembling a huge mountain and having terrible teeth and a face with coppery eyes,do thou</p>
+<p>We are anxious to learn touch the welkin.</p>
+<p>defeateth thee by some means or cometh by grief." Thus addressed the been honored having by the Worshipful SurasS, celestials, deformed and horrible and capable of exciting the fear of all obstructing Hanuman he was beings, and coursing on, l*sd,—"O of monkeys, thou hast been ordained as foremost</p>
+<p>I will eat thee up,—do thou my fare by the gods themselves. enter my mouth. Even this is the boon that was conferred on</p>
+<p>Having delivered herself thus speedily, He by the</p>
+<p>Deity." the opening her mouth wide, stood before the son the</p>
+<p>Thus</p>
+<p>(Hanuman)</p>
+<p>said,—"Rama, accosted</p>
+<p>Surasa, Irind-gpd."</p>
+<p>with a {lad countenance, son unto</p>
+<p>Da9aratha, had</p>
+<p>Dandaka company with his brother, entered the forest *akshmana, and</p>
+<p>Vaidehi.</p>
+<p>having his wife, created ostility with the R&amp;kshasas, his illustrious wife, while</p>
+<p>Sita, e was engrossed in some work, was carried away by Ravana.</p>
+<p>RlMlVANA. 884</p>
+<p>Rama's command,</p>
+<p>I go to her as his envoy.</p>
+<p>It behovetb thee, living in (Rama's)</p>
+<p>dominions, lend him thy help.</p>
+<p>having seen daughter,</p>
+<p>Mithila's</p>
+<p>Rftma well will enter thy mouth. untiring deeds,</p>
+<p>This</p>
+<p>I promise thee</p>
+<p>Thus</p>
+<p>Hanuman, addressed truly."</p>
+<p>SurasS, capable</p>
+<p>,4None pass me wearing forms at will, said, shall without me,—even devoured by being is the boon that I have this</p>
+<p>Then him seeing away, mother of the received."</p>
+<p>the N&amp;gas, Surasa, derious of essaying the strength of Hanuman, monkeys, thou shalt have to go f to-day, spoke.</p>
+<p>best entering my</p>
+<p>Even mouth.</p>
+<p>boon that was is the after this conferred on me by the</p>
+<p>Having</p>
+<p>Deity."</p>
+<p>said this swiftly, mouth wide, stood in front of she extending her capacious</p>
+<p>Thus addressed the wind-god's son.</p>
+<p>Surasa that most of monkeys, waxing wroth, said,—''Extend thy mouth so, fore*</p>
+<p>Having said this unto that thou mayst contain me."</p>
+<p>Surasa, having her mouth measuring ten yoyanas^ Hanuman enlarged himself as many yoyanas</p>
+<p>Thereat-Surasa enlarged her month</p>
+<p>And beholding her* extended mouth with* twenty yoyanas. long tongue, wondrous dreadful, like unto hill itself, and sembling clouds, measuring twenty yoyanas, the intelligent</p>
+<p>Hanuman, enlarged, made wind-god, son the himself measure thirty yoyanas.</p>
+<p>Threat,</p>
+<p>Surasa, extended her and mouth forty yoyanas, thereupon the heroic Hanumln</p>
+<p>And Surasa attained the altitude of fifty yoyanas.</p>
+<p>enlarged heroic Hanumln aixm mouth sixty yoyanas and her the</p>
+<p>And Surasi widened heightened himself seventy yoyanas.</p>
+<p>Hanuman mouth eighty yoyanas and her unto Fire like ninety yoyanas.</p>
+<p>Surasi enlarged her himself raised mouth an hundred yoyanas.</p>
+<p>Thereat diminishing his person unto the wind-god's son that moment cloud, like</p>
+<p>Then entering thumb measured one her month and only.</p>
+<p>powerful and graceful coming exceedingly out that dristwd—Seeing"</p>
+<p>occurs</p>
+<p>Tat twice this, this passage,</p>
+<p>I reader it *»ce only.—T.</p>
+<p>SUHDARAKlNDAM.</p>
+<p>885 sky spoke himself des-' One, stationing the thus. cendant</p>
+<p>Daksha, have entered thy mouth.</p>
+<p>into ' bow down unto thee.</p>
+<p>Thy</p>
+<p>I will repair to where Vaidehi</p>
+<p>Seeing him out mouth boon hath proved true.</p>
+<p>her like the Moon the mouth of Rahu, the venerable Surasd out her native form, saying,—"For monkey spoke unto the go, O monkeys, O compassing thy end, foremost mild bringing unto</p>
+<p>Vaidehi one, thine tidings ease.</p>
+<p>RSghava meet touching high-souled thou her."</p>
+<p>the of HanumaVs hard to perform, Witnessing act* that third monkey beings extolled the exclaming,</p>
+<p>''Excellent all</p>
+<p>Then he, resembling the wind in Excellent !"</p>
+<p>rush, arrived at the irrepressible ocean—abode of Varuna—went on, envevisited by showers, way, loping the welkin, the aerial ranged by fowls and Gandharbas, graced by the iris</p>
+<p>; embellished by drawn shining vehicles rolling lions, over by elephants, bird-serpents;</p>
+<p>presided tigers, persons who have won and eminently pious righteous heaven and the regions appearing therefore adorned by the (five) Fires; of the touch of Agani or Vayra (ever) served by Fire bearing sacrificial oblations; garnished and and and the Sun planets luminaries, stars astral and the Moon</p>
+<p>; thronged and</p>
+<p>Gandharbas with</p>
+<p>Maharshis,</p>
+<p>;—the and</p>
+<p>Yakhas and and and pure, speckless</p>
+<p>Nftgas, universe—inhabited</p>
+<p>Vi^wavasu support the</p>
+<p>; lorded over king the elephants the the the celestials</p>
+<p>Sun and</p>
+<p>Moon, endowed with orbit of the auspiciousness canopy this live world ; blameless</p>
+<p>; and constituting the made crowded</p>
+<p>Brahma"</p>
+<p>with and countless heroes,</p>
+<p>And the wind-god's son</p>
+<p>Hanum&amp;n, scattering VidySdharas. clouds like the very Wind himself, coursed the aerial</p>
+<p>And mighty clouds, hued like Kdldguruf way like Garuda.<sup id="fnref:p391-1"><a class="footnote-ref" href="#fn:p391-1">5</a></sup></p>
+<p>RlMlVANA. 886 red, and yellow and sable, on being dispersed by the monkey, and burst into again again entering brilliance.</p>
+<p>into the clouds and emerging out of them, he resembled the Moon during the rains now entering (into clouds) and now issuing</p>
+<p>And everywhere HanumSn, out of them.</p>
+<p>son unto the wind-god through unsupported looked coursing the sky, like monarch mountains furnished with wings. the came him in the act of bounding, a pass beholding that Kakshasi named Sinhika, of great age, and capable weathought within herself,—"Today after a forms ring will,</p>
+<p>I shall have my fare. This mighty creature long lapse of time within my power."</p>
+<p>time come</p>
+<p>Having hath long after</p>
+<p>(Hanum&amp;Vs) shadow.* thought thus in her mind, she seized secured, the monkey reflected,—"As shadow being his sea by mighty bark course the retarded its</p>
+<p>I, my prowess paralysed, been suddenly adverse wind, have obstructed in my career."</p>
+<p>Then looking above and below the monkey and saw mighty sideways, creature arisen</p>
+<p>And seeing that one of a from the waters.</p>
+<p>thought,—"This distorted salt one countenace, wind-god's son the without doubt, the creature of wonderful possessed form, prowess,—given its prey by means exceeding securing of its shadow,—which had been described by the monkey-king. And concluding her to be SinhikS, from her act,t the intelligent monkey gigantic body, increased himself, attaining mass during seeing the clouds the like rains.</p>
+<p>body mighty monkey, extended enlarged she the her</p>
+<p>And roarmouth measuring the sky and the nether regions. ing like unto a mass of clouds,she rushed against the monkey.</p>
+<p>monkey and mighty marked Thereat, that her intelligent deformed and huge mouth, her body and its asticulated mem-</p>
+<p>And the redoubtable monkey hard as the bers.</p>
+<p>thunderbolt,<sup id="fnref:p392-1"><a class="footnote-ref" href="#fn:p392-1">6</a></sup></p>
+<p>sundarakAndam.</p>
+<p>887 moment, threw himself into her contracting himself</p>
+<p>And the Siddhas and Charanas saw him sink her mouth.</p>
+<p>full Moon is taken by Rahu during a Parva. mouth, as the Then means his sharp claws, the her tearing limits monkey, endowed with the vehemently thought, celerity</p>
+<p>Then sprang her acuteness forward.</p>
+<p>slaying his sight, endurance and skill, that heroic, self-controlled monkey</p>
+<p>Her heart having been again began to swell himself amain.</p>
+<p>Hanuman, crushed out rendered she, fell into lifeless,</p>
+<p>The self-create had created him compassing the water.</p>
+<p>for</p>
+<p>And seeing Sinhika speedily her destruction.</p>
+<p>slain the monkey, and ranging sky addressed creatures the saying,—"Terrible fallen, the deed that foremost monkeys, performed to day.</p>
+<p>Mighty was the creature thou that hast</p>
+<p>Compass that hath been thou slaughtered thine thee.</p>
+<p>let, O foremost of monkeys.</p>
+<p>He, O wished-for end without is endowed with endurance, chief of monkeys, that, like thee, sharp sightedness, sense, and ability, doth not feel depressed</p>
+<p>Honored by these and wished in action/ well his monkey, worthy being purpose, that honored, set out, him enveloping the sky, like that subsisteth serpents.* it came as he had almost arrived at the pass that other shore (of the ocean), he looking about sides all end of an hundred yoyanas saw a range of woods. the as he went on. that best of monkeys saw decked island</p>
+<p>And he and groves pertaining Malaya. with diverse trees, surveyed the sea, and and lands bordering thereon, trees growing and countenances the the sea shore, the</p>
+<p>And surveying his own resemspouses of the Sea, person mighty mass of clouds, and as if closing up the sky, bling one that self-possessed ascertained course action/'.</p>
+<p>his</p>
+<p>Rakshasas shall behold my enlarged body and Soon the of my the vehemence motion, they with seized shall</p>
+<p>Thus thought curiosity concerning me."</p>
+<p>magnanimous that</p>
+<p>* Garuda.</p>
+<p>RAMA TANA. 838 one.</p>
+<p>Thereat person of his resembling a diminishing that mountain, that self-possessed one, purged of ignorance, resum-</p>
+<p>And diminishing ed his natural shape.</p>
+<p>form that into the compass, Hanuman remained smallest his native form,</p>
+<p>Hari, after he had placed like that depriver of Vaii's prowess,</p>
+<p>And thus wearing various graceful his three steps.</p>
+<p>forms, having come to the other that one, acting after reflection, shore of the ocean incapable of being reached others,— his (immensely magnified person), reduced looking over body former high-souled one that his size).</p>
+<p>its resembling cloudy the alighted</p>
+<p>(foremost)</p>
+<p>pavilion,</p>
+<p>Samva summit splendid mountain, crested with the</p>
+<p>; and abounding in ketakas, udddlakas and picturesque peaks cocoanuts. And reaching the shore of the sea, and beholding Lanka on the top of that foremost of mountains, the monkey, renouncing his native form, fell on mountain, agitating that having by main force bounded over and birds beasts.</p>
+<p>D&amp;navas the ocean heaving with surges, and and with rife Panagas, the shore of the mighty main! bealighting held Lanka like unto Amaravati. SVNDA RAKlNDAM.</p>
+<p>SECTION Having ocean crossed over the being incapable</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0379.jpg" alt="Page 379 of the scan: a picture, a plate or a page with little text." loading="lazy" width="635" height="1036">
+<figcaption><strong>Scan page 379.</strong> Page 379 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 378–394 of the <a href="https://archive.org/details/Ramayana_201309">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p381-1">
+<p>Parikdra,</p>
+<p>Tirtha says it meant according to Kataka, implies excellence. I follow him.—T. bracelet*.&#160;<a class="footnote-backref" href="#fnref:p381-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p382-1">
+<p>Above his shoulders.—T.&#160;<a class="footnote-backref" href="#fnref:p382-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p383-1">
+<p>The legend is that Indra or Mahendra—i. e. Indra the Great—once</p>
+<p>took</p>
+<p>Hence</p>
+<p>head into</p>
+<p>the</p>
+<p>pinnions</p>
+<p>the</p>
+<p>mountains.</p>
+<p>the</p>
+<p>his</p>
+<p>clip</p>
+<p>all jht—T. t ParoatastJidvivanalam—like two fires on a mountain.</p>
+<p>It evidently means &gt; active craters in a</p>
+<p>mountain.</p>
+<p>rendering,</p>
+<p>without</p>
+<p>missing</p>
+<p>least</p>
+<p>this sense,</p>
+<p>imparts</p>
+<p>material</p>
+<p>sublimity</p>
+<p>the</p>
+<p>passage rarely paralleled in</p>
+<p>The commentator, however, takes</p>
+<p>to mean</p>
+<p>word srature.</p>
+<p>the</p>
+<p>forest-con- ^ration. —T.&#160;<a class="footnote-backref" href="#fnref:p383-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p384-1">
+<p>Under water.—T.</p>
+<p>t by his progress.— T.&#160;<a class="footnote-backref" href="#fnref:p384-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p391-1">
+<p>The third feat,</p>
+<p>remarks Ramanuya, is Hanuman's issuing oat of Surasl's</p>
+<p>The preceding two are not mentioned.—T. mouth. f A kind of alco or agallochum.</p>
+<p>Wilson.—T.&#160;<a class="footnote-backref" href="#fnref:p391-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p392-1">
+<p>Brahma had conferred on her a boon that she should secure her</p>
+<p>prey by</p>
+<p>it by means</p>
+<p>its shadow.—T. pulling at i. e. of securing his shadow.—T.&#160;<a class="footnote-backref" href="#fnref:p392-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="section-4.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 12. SECTION (4)">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+12. SECTION (4)
+</div>
+</div>
+</a>
+<a href="section-5.html" class="md-footer__link md-footer__link--next" aria-label="Next: 14. SECTION (5)">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+14. SECTION (5)
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
