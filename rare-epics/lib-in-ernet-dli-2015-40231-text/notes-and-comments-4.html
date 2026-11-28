@@ -1,0 +1,808 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-in-ernet-dli-2015-40231-text/notes-and-comments-4.html">
+<link rel="prev" href="news-and-reports-3.html">
+<link rel="next" href="review-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ec8afd9609"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>NOTES AND COMMENTS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#notes-and-comments_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+NOTES AND COMMENTS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Prabuddha Bharata (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prabuddha-bharata-or-awakened-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+PRABUDDHA BHARATA / OR AWAKENED INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-and-comments.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES AND COMMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="review.html" class="md-nav__link">
+<span class="md-ellipsis">
+REVIEW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="news-and-reports.html" class="md-nav__link">
+<span class="md-ellipsis">
+NEWS AND REPORTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-and-comments-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES AND COMMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="news-and-reports-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+NEWS AND REPORTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-and-comments-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES AND COMMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="news-and-reports-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+NEWS AND REPORTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+NOTES AND COMMENTS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="notes-and-comments-4.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+NOTES AND COMMENTS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes-and-comments_1" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES AND COMMENTS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="review-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+REVIEW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="news-and-reports-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+NEWS AND REPORTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-and-comments-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES AND COMMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-and-comments-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES AND COMMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="review-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+REVIEW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="news-and-reports-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+NEWS AND REPORTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-and-comments-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES AND COMMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="review-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+REVIEW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="news-and-reports-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+NEWS AND REPORTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-and-comments-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES AND COMMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="review-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+REVIEW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="news-and-reports-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+NEWS AND REPORTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-and-comments-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES AND COMMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-and-comments-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES AND COMMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="review-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+REVIEW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="news-and-reports-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+NEWS AND REPORTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-and-comments-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES AND COMMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="review-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+REVIEW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="news-and-reports-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+NEWS AND REPORTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-and-comments-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES AND COMMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-and-comments-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES AND COMMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="review-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+REVIEW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="news-and-reports-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+NEWS AND REPORTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-and-comments-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES AND COMMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="review-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+REVIEW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="news-and-reports-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+NEWS AND REPORTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-and-comments-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES AND COMMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="text.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes-and-comments_1" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES AND COMMENTS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="notes-and-comments">NOTES AND COMMENTS<a class="headerlink" href="#notes-and-comments" title="Permanent link">&para;</a></h1>
+<h2 id="notes-and-comments_1">NOTES AND COMMENTS<a class="headerlink" href="#notes-and-comments_1" title="Permanent link">&para;</a></h2>
+<p>INDIAN TEACHERS IN DEMAND</p>
+<p>IN THIS NUMBER</p>
+<p>FROM ABROAD In the first article of this issue will be</p>
+<p>Recent political events in India have how disciples found training drawn the attention of the whole world Swami Vivekananda always appealed to</p>
+<p>The other day press reporter</p>
+<p>Swami</p>
+<p>Vivekastrength.</p>
+<p>inner their far away that even place said if not an awakener nanda was nothing</p>
+<p>Jugo-Slavia, a person was enquiring him</p>
+<p>The article also shows how of strength.</p>
+<p>Mahatma</p>
+<p>Gandhi and about the Swami was high above all conven-</p>
+<p>Mahatma movement.</p>
+<p>credit how and well indicates tionalities,</p>
+<p>Gandhi even the that fact lies his heart and how broad large w ras the stormy activities politics</p>
+<p>66Hinduism invudes sympathy.</p>
+<p>arc pitched high standard actions America” we have to show with tried the broader sense religion, of the copious extracts from the book referred is not separate from term.</p>
+<p>Ilis polities is the propaganda that to how insidious in other words, even through religion is being made by a section of people his political activities he wants to attain America to belittle India and the value</p>
+<p>That personal salvation.</p>
+<p>Many of the quotaof Indian culture. tions—and they only show the trend of wonderful thing in the eye of the world.</p>
+<p>religion has not been kept</p>
+<p>India, the book—embody views, thoughts day only apart certain the for which are so very absurd and ridiculous week, but covers phases on the face of them that they require no hours within twenty-four activities</p>
+<p>Swami Ashokananda reputation</p>
+<p>Here one has to transform the day.</p>
+<p>to redeem the next the article writes</p>
+<p>God.</p>
+<p>into offering activities made the</p>
+<p>Editor promise lie</p>
+<p>Mahatma</p>
+<p>Gandhi greatly typifies this will Prabuddha</p>
+<p>Bharata.</p>
+<p>article aspect of the Indian itself .... Dr.</p>
+<p>Mahendralife. speak for</p>
+<p>With regard to present Indian affairs, is concluded nath Sircar’s article, which</p>
+<p>The Ilibbert Journal in one of its issues in this issue has been received with aphowever, would, writes the scholarly circle. preciation mistake regard these disastrous We have no doubt that the Divine Profrom events exclusively the political feelings the religious mise will stir view,</p>
+<p>India religion point since is astonishing that the writer many.</p>
+<p>and political interests are intimately and though belonging to another faith could</p>
+<p>In truth, in indeed inseparably united. so well catch the deeper spirit of Hindu deeply land has other religion</p>
+<p>This very fact clearly points scriptures.</p>
+<p>and enveloped, firmly penetrated all persons have got at bottom out that held and profoundly influenced,</p>
+<p>Mr. M. H.</p>
+<p>life spiritual nature. a kindred</p>
+<p>Its subtle atmosphere spreads a whole. Syed belongs to the staff of the Oriental everywhere and pervades all things.</p>
+<p>Univer-</p>
+<p>Allahabad Department the</p>
+<p>In India religion has never been departis quot-</p>
+<p>. The Destiny of India sity.</p>
+<p>And she here assuredly mentalised. ed from an article published in a recent</p>
+<p>For secular the entirely right.</p>
+<p>Monthly</p>
+<p>Atlantic issue prove end, would, the state America.</p>
+<p>The interests and of Hindu and impossibility.</p>
+<p>ledge</p>
+<p>Faith</p>
+<p>Philosophy activiwould purely for the most part on such interpretations secular ties state necessarily lack that as have been forthcoming from the pens spiritual without which would,</p>
+<p>European</p>
+<p>But principle, scholars.</p>
+<p>religion, nothing than indeed, better especially philosophical and religion having galvanised corpse, only the such certainly philosophy religious semblance, not the reality as that of India, needs to be interpreted life. And i.r., who know its judgment, from within by those, our the essential pantheism of her religion value and profess it as their own.</p>
+<p>that</p>
+<p>For, how in the end, India will be found can anyone able after adequately save herself from the disintegration that however interpret another’s religion, sympathetic he may be ? at present appears to threaten her; and,</p>
+<p>Anyhow, after respect we only</p>
+<p>Western scholars and thinkers had done further, this shall we, prepared to learn of her, still remained the need, their best, there too, as an empire , be spared the like disaster.</p>
+<p>and was very urgent one, that</p>
+<p>And</p>
+<p>India should speak ours).</p>
+<p>religious (Italics for herself.</p>
+<p>let us remark, we mean only pantheism, length of India found genuine the soul pantheism which expression in the English tongue through higher discerns that the Atman or the Swami all things and</p>
+<p>Vivekananda the voice in the divine Atman or Self.”</p>
+<p>, a wandering monk, who addressthings lesson which the Yes, a great with the Parliament this startling effect world has to learn from India and India</p>
+<p>The addresses of of Religions</p>
+<p>1893.</p>
+<p>the Swami on that and other occasions, to teach the world;</p>
+<p>namely, that has God pervades all, and and such all our together with the able beautiful actions should be attuned to that idea.</p>
+<p>writings her convert, saintly</p>
+<p>Sister Unfortunately, due perhaps to the dark</p>
+<p>Nivcdita</p>
+<p>Margaret</p>
+<p>Noble),</p>
+<p>(Miss prohistory through which duced a profound and effect on</p>
+<p>India period lasting of the W the mind</p>
+<p>Yet something had to pass, all India is not fully consest.</p>
+<p>some of her something cious of this noble mission rather further, different,</p>
+<p>T hat we children are even prepared to reconstruct needed now.</p>
+<p>asking</p>
+<p>India at the present time is, not so much</p>
+<p>Western the entire national life are many</p>
+<p>Indians who model.</p>
+<p>There the missionary convert, the would</p>
+<p>Teacher proud and philoinstruct feci their religion sophy, but their pride proceeds not from both rather say necessary.</p>
+<p>of people who any deep knowledge of them, but</p>
+<p>There should be is fed class some</p>
+<p>Indian</p>
+<p>Western interpreting culture the praise scholars rightly have for Indian religion and philosophy.</p>
+<p>and can influence the civilisation What</p>
+<p>Western mind and draw attention necessary that great its in them attempt should be made by every Indian lying hidden to the beauties to ransack every little gem of truth that another and should there class people who embodiment and being the found the religion religion and will be philosophy able country,</p>
+<p>Indian ideal, the realise to transform the very life of the persons that in life and spread that all over the</p>
+<p>One they come world for the good of the humanity contact with.</p>
+<p>class will appeal to the intellect and the other large.</p>
+<p>author</p>
+<p>Hibbert</p>
+<p>Journal last writer the heart.</p>
+<p>‘ ‘Hitherto, however, we under further says remark perhaps labouring word have been obliged, to rely for our knowwhen the using misconception,</p>
+<p>Hindu “missionary.”</p>
+<p>same culture and outlook, and are often missionaries they do out preach, not very ideas from different their one much</p>
+<p>And so great is the divergence with motive recruiting another.</p>
+<p>the the people that, to quote the words of the writer, stimulate faith their own</p>
+<p>For not one</p>
+<p>“not merely one missionary body religion.</p>
+<p>will of Hinduism that of the fundamentals base itself on quite different ideas from being but two essence true, another, religions stations sections simply different paths to realise the same of one and the same Missionary Society may God?</p>
+<p>chalk from different cheese—one may be dominated by old- CHRISTIAN MISSIONS AND THE and fashioned narrow, ideas bigoted</p>
+<p>CONVERSION OF THE the other by the most humane minds,</p>
+<p>“HEATHENS”</p>
+<p>and modernist temper.”</p>
+<p>Thus the preached</p>
+<p>Christianity that</p>
+<p>Christian missionaries have been the into a number</p>
+<p>“natives”</p>
+<p>is divided and</p>
+<p>Occidental learning pioneers separate sects, “each assuring the black medical parts the different relief man that it alone holds the secret of his they have world.</p>
+<p>India, too, salvation—and implying, eternal the spread played great role openly damnation longer Western education, and have been assorting, resthe rest.”</p>
+<p>various ponsible carrying acts for</p>
+<p>But spite of charity, bringing succour to the poor their differences in many naturally bewildering to the native, and parts</p>
+<p>I he the distressed white have</p>
+<p>They have rendered to the missionaries got the country.</p>
+<p>common point</p>
+<p>Their ideal services which view.</p>
+<p>Indians people of India rule dominated by</p>
+<p>, service themselves have not cared to do for their the thought of conversion.</p>
+<p>This</p>
+<p>But if the good done by is true not countrymen.</p>
+<p>only in the field of medical service but</p>
+<p>Missionary has</p>
+<p>Christian</p>
+<p>Societies the harm also in that of education.</p>
+<p>Prof. Huxley done been the considerable, thus exposes the them been</p>
+<p>Christian missionary’s</p>
+<p>Indians has the less which</p>
+<p>And what underlying motive has already is true of India true been detected by the “heathens” whose of other “heathen” lands as well.</p>
+<p>save,—“With anxious</p>
+<p>Christian missionary souls Speaking of the few but notable exceptions, activities in Africa, Prof. Julian Huxley missionary endeavour</p>
+<p>London, put above</p>
+<p>Royal has conversion far the</p>
+<p>Institute, much made many a thought-provoking obsereducation, concentrates possible on religious teaching, and often vation impartial article</p>
+<p>—though decreasing “Missions and the Life attitude of Africa” conthis</p>
+<p>Monthly in secular knowledge merely a bait</p>
+<p>Harper’s sees the tributed</p>
+<p>Professor Huxley very rightwhich with angle</p>
+<p>(Thai: Magazine.</p>
+<p>for souls.</p>
+<p>one can hardly blame those being</p>
+<p>Missions the</p>
+<p>“credit praises the for among who being astute balance,” and the natives of the quite justly side enough to see this manage to secure the them blames</p>
+<p>“debit the also for</p>
+<p>And what he says in connection bait without swallowing the hook.)” side.” with Africa holds good more or</p>
+<p>. Actuated by an desire inordinate less impress subscribers at home by scoring and the</p>
+<p>India other non-case as many the conversions possible, Christian lands.</p>
+<p>destroy well-known the missionary fact that</p>
+<p>Christian tries culture, missionary bodies do not represent the native ruthlessly the convert’s and own.</p>
+<p>supplant</p>
+<p>This often the proselytising zealots thoughtless method more advanced baffles the purpose thoughts and their and ideas than the people of the “backward”</p>
+<p>true education goes against races whom they are eager to enlighten the principles evolution.</p>
+<p>first</p>
+<p>Very pointedly does the writer remark, and very denationalises the proselyte,</p>
+<p>“We attempt often makes him a cultural hybrid who to wean the negro from nor magic and represents neither the native the addiction yet allow him to be preached at and converted by foreign culture.</p>
+<p>the writer points</p>
+<p>“Where people who solemnly conversion prime out, the in prayers believe that many is almost aim, inevitable the the for rain, translation literal valuable native customs bible, the truth</p>
+<p>Genesis* will lost historical come</p>
+<p>Converts account of creation, and process.</p>
+<p>often all the the rest of own</p>
+<p>They</p>
+<p>I wonder customs. despise their people this</p>
+<p>7 the baby out with the bath and stamp seem throw that their ideas realise crude, and wrong abandon and exactly respect barbaric, for tribal elders</p>
+<p>Yet they almost to a considerable and influential section traditions. tribal imbibe</p>
+<p>Western as do to them our people the invariably civilized fail among traditions properly (how could they ideas the primitive tribes whom months?)</p>
+<p>and working?”</p>
+<p>Thus few l hey the short usually between two missionary wants one form stools.”</p>
+<p>replace fall</p>
+<p>And where of superstition by another.</p>
+<p>the the Christianity religion he succeeds he manages to bring about dominating white race possessing abnormally developed superiority “comin most eases a social and cultural chaos</p>
+<p>And coming in contact with the which as dangerous plex.”</p>
+<p>is as deplorable havoc.</p>
+<p>According</p>
+<p>‘'superior”</p>
+<p>the writer, missionaries this race, its Cue convert, who very often accepts the what needed better type new religion not for any religious motive missionaries thoroughly trained in their mere work, and acquainted with worldly considerations, the but fully for learns to look down upon his own people, spirit of the culture and tradition of the further, he contracts a new mental disrace which they propose to serve.</p>
+<p>Huxley in the form of religious intolerance slow ease</p>
+<p>Prof.</p>
+<p>pleads the for from which he was</p>
+<p>“anthropological process missionizfree before.</p>
+<p>Prof.</p>
+<p>to “the more Huxley diagnoses the malady correctly ing”</p>
+<p>as opposed spectawhen he observes. “Intolerance is only cular business quantitative converamong</p>
+<p>Hut expected half-educated sion.”</p>
+<p>missionizing necessary converts who</p>
+<p>Should not a better method be have been assured that people may be adopted by which one each Christianity rather particular ormeh its own law it) means salvation, while helped of evolufollow other religions mean damnation.”</p>
+<p>and both religious tion, social matters, and its individual the narrow-mindedness the to attain</p>
+<p>Such and self-realisation? intolerant missionary breeds collective that scheme certainly narrow-mindedness evolution will the converts, ^nd there better than anthropological or any other is no doubt that spite</p>
+<p>But will be change form missionizing.</p>
+<p>this the missionary for better, possible only when the missionary frees groups in non-Christian lands are more narrow-minded than the religious circles his mind from the thoughtless desire for his mind</p>
+<p>Western formal conversion, that from which taints t ^lc countries th*y drawn.</p>
+<p>to no small extent.</p>
+<p>irony that</p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="news-and-reports-3.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: NEWS AND REPORTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+NEWS AND REPORTS
+</div>
+</div>
+</a>
+<a href="review-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: REVIEW">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+REVIEW
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
