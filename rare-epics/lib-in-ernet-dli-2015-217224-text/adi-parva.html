@@ -1,0 +1,657 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-in-ernet-dli-2015-217224-text/adi-parva.html">
+<link rel="prev" href="x.html">
+<link rel="next" href="section-xviii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ec8afd9609"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. ADI PARVA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-adi-parva" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. ADI PARVA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Mahabharata (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="x.html" class="md-nav__link">
+<span class="md-ellipsis">
+X
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. ADI PARVA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="adi-parva.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. ADI PARVA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-adi-parva" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 ADI PARVA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="section-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Section XVIII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xxiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Section XXIV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xxvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Section XXVI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xxvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. SECTION XXVII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xxxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Section XXXII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xxxiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Section XXXIII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xxxiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Section XXXIV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xxxv.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Section XXXV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xxxix.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Section XXXIX.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xliv.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Section XLIV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xlvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Section XLVII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-li.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Section LI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-lii.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Section LII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="opinions-of-the-press.html" class="md-nav__link">
+<span class="md-ellipsis">
+OPINIONS OF THE PRESS.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-adi-parva" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 ADI PARVA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-adi-parva">Chapter 1: ADI PARVA<a class="headerlink" href="#chapter-1-adi-parva" title="Permanent link">&para;</a></h1>
+<h2 id="11-adi-parva">1.1 ADI PARVA<a class="headerlink" href="#11-adi-parva" title="Permanent link">&para;</a></h2>
+<p>Astika you will learn from the lips of the Brahmanas*.</p>
+<p>Saying this, he vanished.</p>
+<p>Ruru rushed out in search of the disappearing</p>
+<p>Riahi, and fell down i}pon having failed to find him in all the wood, the</p>
+<p>And revolving in his mind the wends of the Rishi, he ground.</p>
+<p>On regaining his he went home and swooned away.</p>
+<p>senses,</p>
+<p>Thus asked his father to relate the history in question.</p>
+<p>asked, his father related all about the story.”</p>
+<p>And the Pauloma of the ends the twelfth</p>
+<p>Section Adi Pai va.</p>
+<p>Section XIII.</p>
+<p>( Astilca Parva</p>
+<p>Saunaka asked,</p>
+<p>“For what was it that the mighty monarch Janamejaya determined to take the lives of the snakes by means of his sacrifice ? O Sauti, pray tell us in the true stoiy.</p>
+<p>full Tell us also why that best of Dwijas and foremost of those that have controlled their passions (Astika), rescued the snakes from</p>
+<p>Pray, whose son was that monarch who celebrathe flaming fire.</p>
+<p>? And whose also that best of Dwijas ted the shake sacrifice said, “ O</p>
+<p>Sauti the story of</p>
+<p>Astika to best of speakers, which you have alluded long, will relate full, O listen</p>
+<p>“ I am</p>
+<p>Saunaka said, length the desirous hearing that Rishi of old, the illustrious Brahmana, charming story Astika. ”</p>
+<p>“ This first recited by Krishna-Dwai-</p>
+<p>Sauti began, history payana is called a Parana by the Brahmanas.</p>
+<p>It was formerly narrated by my wise father, Suta Lomaharshana, the disciple of the Naimisha Vyasa, before the at their dwellers forest, request. I was present at the recital, and, 0 Saunaka, since thou of Astika exactly as I askest me, I the narrate history will heard it. O listen as I recite in full that sin-destroying story</p>
+<p>“ The</p>
+<p>And was powerful like Frajapati.</p>
+<p>of Astika father he was a Brahmachari, and was engaged always austere devotions. And he ate sparingly, was a mighty ascetic, and had</p>
+<p>And he was known lust under complete control.</p>
+<p>the,</p>
+<p>And</p>
+<p>Taydvaras au^ lAame of the</p>
+<p>Jaratkarn.</p>
+<p>that best</p>
+<p>Brahmana undertook r and vow-observing once virtuous</p>
+<p>And over the world, equipped with spiritual energy. journey he visite^ divers holy spots, and rested where night overtook</p>
+<p>And him.</p>
+<p>hard practised religious austerities</p>
+<p>And the sage practised by men of undeveloped minds.</p>
+<p>lived</p>
+<p>Thus going about air and renounced sleep *upon for ever.</p>
+<p>day he happened to see his ancestors, fire, one flaming like hanging head foremost in a great hole, their feet pointing seeing them, Jaratkaru addressed them thus the sky. * Who are ye thus hanging head foremost in this hole virana is again secretly eaten into on all that rope fibres sides by rats living here</p>
+<p>* We are vow-observing Rishis of the</p>
+<p>The ancestors said,</p>
+<p>We have come by Yayavara low this state consesect.</p>
+<p>We have a son named Jaratquence of want of descendants. karu. Woe is us! that wretch hath entered upon a life of austerioffspring by ties and the fool doth not think of raising mar* that reason that we have met with this fate. riage.</p>
+<p>for Having means, we fare like wretches as if we bad none.</p>
+<p>Pray, excellent one, who art thou that thus sorrowest as a friend our account ? We learn who thou are desirous art standing by us, and why thou sorrowest for us,'</p>
+<p>even my ancestors.</p>
+<p>“ Jaratkaru</p>
+<p>I am that are said,</p>
+<p>O tell me how I may serve ye Jaratkaru.</p>
+<p>‘ Try thy best, O child, to be-</p>
+<p>The fiithers then answered, extend our</p>
+<p>Thereby get a son thou line.</p>
+<p>wilt achieve, and meritorious excellent one, act both for thyself</p>
+<p>Not by doing not ourselves one's duties, practising one one penances, acquiretdi the merit doth being</p>
+<p>Therefore, O child, at our command, thou make father.</p>
+<p>thy mind marry and produce</p>
+<p>Herein offspring.</p>
+<p>And consisteth our chief good/</p>
+<p>Jaratkaru replied, shall for my not marry nor earn wealth for enjoyment, but sake 1 shall do so for your welfare alone.</p>
+<p>In proper time, and Gording to the ordinance, I shall take a wife so that I may attain</p>
+<p>If a bride may be had of the</p>
+<p>I shall not do otherwise. the end.</p>
+<p>name with me, whose friendl would besides willingly giv^ bar to me in marriage as a gift, in charity, I shall take her hiind,</p>
+<p>But who will give away hie daughter to* a according to rites. poor man shall accept,, however, any daughter like myself ?</p>
+<p>I shidl endeavoui^ O sires, to Q^pass given to me in alms.</p>
+<p>I will abide by my wordi union,</p>
+<p>I will raise offspring for your redemption^ so that. O' fathers^ ascending to^the celestial regions ye may joy as ye like.* ”</p>
+<p>thirteenths Section in the Astika of the Adi ends the Facva.</p>
+<p>SlCCTION XIT.</p>
+<p>( Aatika Parvd contin^iedl</p>
+<p>That Brahmana of rigid</p>
+<p>^ vows then began to</p>
+<p>Sauti said, search for a wife, but found he none. One day he went into the fbrest, and recollecting the words of his ancestors, in^a faint voioe</p>
+<p>Thereupon rose before the Brahmana, thrice begged for a bride.</p>
+<p>sister and offered for the former’s acceptance Vasuki' with his</p>
+<p>But the Dwija the hand of the fair one.</p>
+<p>hesitated to accept her, thinking her not of the self&gt;same name with himself.</p>
+<p>The</p>
+<p>* I will take none save great Jaratkanr thought within himself, is my who</p>
+<p>Then one namesake.* the</p>
+<p>Jaratkaru wise austere devotions asked ^e Snake,</p>
+<p>' toll me truly, what the name of this thy sister ?’</p>
+<p>** Vasuki replied, 'O Jaratkaru/the name of this my younger sister is Jaratkaru. Pray, accept this elender-waistedone for thy was</p>
+<p>O" best of Dwijas, unite her with thee spouse. that I have brought her</p>
+<p>Therefore do^ thou take her</p>
+<p>&lt; Jujpatkaru'^ who ^Skying this he offered his beautiful sister then espoused her with ordained rites.</p>
+<p>fourteenth Section in the Astika of the Adi ^ ends the Parva.</p>
+<p>Section XV;</p>
+<p>( Aetiha Parva continued. )</p>
+<p>Sauti said, "O foremost of the Brahm-(truth) knowingj^ptis, cursed them serpeute^ had • the mother of the of old, sayieg^ ^ Agni shall burn ye all in the sacrifice of Janamejaya</p>
+<p>It was to neutralise that curse that the chief of the serpents married that high-souled and vow-observing Bishi.</p>
+<p>Tl»e sister Ilia Rishi haying formally wedded her, begat in her the great Astika, who became an ascetic, profound in the Vedas and illustrious Vedangas, who regarded all with an even eye, and who removed the fears of his parents.<sup id="fnref:p7-1"><a class="footnote-ref" href="#fn:p7-1">1</a></sup></p>
+<p>Highly gratified vritb his virtuous wives^ the wiires of Kasyapa. Kasyapa, resembling Prajapati himself, was desirous of conferring on each of them a boon.</p>
+<p>The ladies were all joy because confer on them their lord was willihg choice</p>
+<p>^blessings.</p>
+<p>' I would be mother of a thousand snakes of equal Kadru said,</p>
+<p>And Vinata wished to bring forth two sons surpassing vigor/ the thousand o&amp;pring of Kadru in strength, energy, size of body, and bravery. And Kasyapa said,</p>
+<p>^ be it so,’ to Vinata extremely</p>
+<p>And having obtained her prayer, desirous of having offspring. she rejoiced greatly. And having obtained two sons of slpendid</p>
+<p>And Kadru boon she regarded her prowess, fulfilled.</p>
+<p>also</p>
+<p>‘ Bear her thousand equal your obtained sons vigor.</p>
+<p>Kasyapa and went children said the carefully’</p>
+<p>forest, leaving his two wives gratified with his blessings. ”</p>
+<p>O best after a long time, ICadru of Dwijas,</p>
+<p>Sauti said, brought forth a thousand eggs, and Vinata</p>
+<p>Their two.</p>
+<p>rnaid^ the eggs separately in warm vessels. servants deposited</p>
+<p>Five hundred years passed away, and the thousand eggs produced by Kadru burst and out came the progeny.</p>
+<p>But the twins of Vinata did not appear. And Vinata was jealous, and she brokO of the eggs and it an embryo with the upper one found in</p>
+<p>At this, the ohilci part developed but the lower undeveloped.</p>
+<p>became angiy and thus cursed his mother the egg thou hast prematurely broken thou mother, since this egg,</p>
+<p>And shouldst thou wait five thousand shalt even serve as a slave. years, and not destroy, other egg through breaking the within it, or render it half-impatience, the child illustaioQs developed, he will deliver thee from slavery. And if thou wouldst have the ddid strong, thou must take tender care of the egg lor</p>
+<p>And thus cursing his mother the child rose all this time.’</p>
+<p>O Brahmana, even he is the charioteer of the Sua&gt; the sky.</p>
+<p>seen in the hour of morning. a}wa3rs</p>
+<p>" Then at the expiration of the five hundred years, hjhnitiiig open the other egg, out came</p>
+<p>Gadura, the serpent-eat^. tiger of the Bhrigu race, immediately on se^ng the Kght, the left his mother, and of Vinata the son lord of birds feeling Inmgry mounted wings seek for the food assigned his to him by the great ordainer of ail.</p>
+<p>And^so ends the sixteenth Section in the Astika of the Adi Parva.</p>
+<p>Skction XVII.</p>
+<p>( AatUca Parva continued. )</p>
+<p>O ascetic,</p>
+<p>Sauti about this time the two sisters saw said, near,—that Uchchaisrava tJchchaisrava approaching of complacent appearance who was worshipped by the gods, that best steeds, who</p>
+<p>Ocean churning the the nectar for arose, divine, graceful, perpetually young, creation’s masterpiece, of irrisistible vigor, and blest with every auspicious mark. ”</p>
+<p>^ Why gods chum</p>
+<p>Saunaka asked, did the the ocean for nectar and under what which circumstances occasion, you say, sprang that best of steeds so powerful and resplendent) was it undertaken ¥*</p>
+<p>There is a mountain named Meru of blazing ap-</p>
+<p>Sauti said,</p>
+<p>The rays pearance, and looking like a huge heap of effulgence. of the sun falling on its peaks of golden lustre are dispersed by</p>
+<p>Abounding gold and them.</p>
+<p>with variegated that tints, mountmn is the haunt of the gods and the Qandharvas. immeasurable, and unapproachable by men of manifold sins. Dreadful beasts of prey inhabit its lH*ea3t, and it is illuminated with divine herbs of healing</p>
+<p>It standeth kissing the virtue. heavens by its height and is the of mountains.</p>
+<p>Ordinary first cannot so much as think of ascending it. people</p>
+<p>It is graced with trees and streams and resoundeth with the charming melody of winged choirs*</p>
+<p>Standing high for infinite ages, upon it once sat them down and all the mighty celestials held a conclave. They came in quest of amirita, they who had practiced penances and observed the rules according the ordinance.</p>
+<p>Seeing</p>
+<p>Narayana said the celestial assembly in anxious consultation,</p>
+<p>‘ Do thou churn the Ocean with the</p>
+<p>Suras ( gods ) to Brahma, dmriia and doing obtained the</p>
+<p>Asuras.</p>
+<p>shall</p>
+<p>O ye gods, chum ye the together with all drugs and all gems. Ocean, and ye shall discover d/mriiaJ ”</p>
+<p>And the seventeenth Section in the Astika of the so ends</p>
+<p><em>Scan pages 4–9 of the <a href="https://archive.org/details/in.ernet.dli.2015.217224">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p7-1">
+<p>Then</p>
+<p>after a long space of time, the king of the Pandava</p>
+<p>celebrated a sacrifice known as the Snake sacrifice.</p>
+<p>After line commenced, the powerful Astika delivered the reptiles,— that sacrifice intended for the extermination of the serpents had</p>
+<p>^his bro-</p>
+<p>He delivered his fathers also by thers and uncles.</p>
+<p>raising</p>
+<p>off-</p>
+<p>And by his austerities, O Brahmana, and by spring to himself.</p>
+<p>vows and the study of the Vedas, he became freed from various</p>
+<p>sacrifices he propitiated the gods</p>
+<p>; and by the tiis debts. adoption of the Brahmacharya mode of</p>
+<p>life he</p>
+<p>conciliated the Bishis; and by begetting offspring he gratified his ancestors.</p>
+<p>'‘Thus discharging his great debts, and having acquired great</p>
+<p>went</p>
+<p>to heaven with merit, Jaratkaru</p>
+<p>his</p>
+<p>ancestors, leaving</p>
+<p>of Astika, which</p>
+<p>This</p>
+<p>the Astika</p>
+<p>behind.</p>
+<p>story</p>
+<p>I have</p>
+<p>me, O</p>
+<p>it. Now, related as I heard</p>
+<p>powerful</p>
+<p>one of the</p>
+<p>tell Bhrigu race, what more I am to narrate.”</p>
+<p>ends</p>
+<p>the</p>
+<p>fifteenth</p>
+<p>Section</p>
+<p>in the</p>
+<p>Astika of the Adi Parva.</p>
+<p>SEcnoN XVI.</p>
+<p>( Astika Farm continued. )</p>
+<p>said, " O Sauti, relate in dekiM the histoty</p>
+<p>Saunaka</p>
+<p>of [Skt.] virtuous and learned</p>
+<p>Astika.</p>
+<p>are</p>
+<p>extremely</p>
+<p>curious hear it O thou amiable cme, thou speaJkest sweetly^ and we are well pleased with thy speech. Thou speakest even as thy fiathor.</p>
+<p>Now tell us the story as Thy</p>
+<p>was ever ready to please us. thy father told it. ”</p>
+<p>Sauti</p>
+<p>thou</p>
+<p>with</p>
+<p>length</p>
+<p>said,</p>
+<p>blest</p>
+<p>days,</p>
+<p>I will</p>
+<p>father. O narrate the history of Astika as I beard it from my Skahxnana, in the Krita (golden) age Praji4&gt;aii had two &amp;ir and Wtuous daughters named E^adru and Vinata.</p>
+<p>The sisters we^o&#160;<a class="footnote-backref" href="#fnref:p7-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="x.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: X">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+X
+</div>
+</div>
+</a>
+<a href="section-xviii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. Section XVIII.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. Section XVIII.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
