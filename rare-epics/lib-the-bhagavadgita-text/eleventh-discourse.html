@@ -1,0 +1,944 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-the-bhagavadgita-text/eleventh-discourse.html">
+<link rel="prev" href="tenth-discourse.html">
+<link rel="next" href="twelfth-discourse.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ec8afd9609"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>11. ELEVENTH DISCOURSE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#111-eleventh-discourse" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+11. ELEVENTH DISCOURSE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Bhagavad Gita (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-bhagavad-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE BHAGAVAD-GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-first-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE FIRST EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-bhagavad-gita-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE BHAGAVAD-GITA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-discourse.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FIRST DISCOURSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-discourse.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SECOND DISCOURSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-discourse.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THIRD DISCOURSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-discourse.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. FOURTH DISCOURSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifth-discourse.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. FIFTH DISCOURSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sixth-discourse.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. SIXTH DISCOURSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seventh-discourse.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. SEVENTH DISCOURSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eighth-discourse.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. EIGHTH DISCOURSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ninth-discourse.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. NINTH DISCOURSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tenth-discourse.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. TENTH DISCOURSE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+11. ELEVENTH DISCOURSE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="eleventh-discourse.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+11. ELEVENTH DISCOURSE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-eleventh-discourse" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 ELEVENTH DISCOURSE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="twelfth-discourse.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. TWELFTH DISCOURSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thirteenth-discourse.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THIRTEENTH DISCOURSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourteenth-discourse.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. FOURTEENTH DISCOURSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifteenth-discourse.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. FIFTEENTH DISCOURSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sixteenth-discourse.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. SIXTEENTH DISCOURSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seventeenth-discourse.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. SEVENTEENTH DISCOURSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eighteenth-discourse.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. EIGHTEENTH DISCOURSE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-eleventh-discourse" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 ELEVENTH DISCOURSE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-11-eleventh-discourse">Chapter 11: ELEVENTH DISCOURSE<a class="headerlink" href="#chapter-11-eleventh-discourse" title="Permanent link">&para;</a></h1>
+<h2 id="111-eleventh-discourse">11.1 ELEVENTH DISCOURSE<a class="headerlink" href="#111-eleventh-discourse" title="Permanent link">&para;</a></h2>
+<p>THE UNIVERSAL FORM.</p>
+<p>Arjuna's prayer for a vision of the</p>
+<p>Universal Form.</p>
+<p>Now, The Glories of the Lord have been described.</p>
+<p>stand supporting the hearing the Lord's statement that whole world by one part of Myself,' Arjuna was desirous to see with his ow^n eyes that Primal Form of the Lord which is manifested as the universe, and accordingly said</p>
+<p>Arjuna said</p>
+<p>By that speech which has been delivered by benefit,—that Thee for my which highest secret is called Adhyatma,—this, my delusion, gone.</p>
+<p>distinction between Adhydtma</p>
+<p>\: that which treats the the Self and the non-Self.</p>
+<p>non-discrimination.</p>
+<p>Delusion:</p>
+<p>Moreover,</p>
+<p>The origin and the dissolution of beings, veriin detail from Thee, O ly, have been heard by me</p>
+<p>Lotus-eyed, as also Thy inexhaustible greatness.</p>
+<p>\: having not eyes brevity.</p>
+<p>Lotus-eyed like detail lotus-leaves.</p>
+<p>Thou, O Supreme</p>
+<p>Lord, hast is, as see Thy declared Thyself to be.</p>
+<p>I desire</p>
+<p>(Still) form as Isvara, O Purusha Supreme. Form &amp;c. that of Vish;m, as possessed of (infinite) wisdom, and power, prowess splendour. sovereignty, strength, to see it, do Thou, then, O Lord of Yogins, show me</p>
+<p>Thy Eternal Self.</p>
+<p>I am very anxious to see.</p>
+<p>Then</p>
+<p>\: because</p>
+<p>Arjuna endowed with heavenly sight where = with to see the Universal Form. Thus implored by Arjuna, the Lord said:</p>
+<p>The</p>
+<p>Blessed Lord said</p>
+<p>See, O son of P;'itha, My heavenly forms, by hundreds and thousands, of different sorts, and various colours and shapes.</p>
+<p>By hundreds and</p>
+<p>Supernatural. Heavenly:</p>
+<p>thousands: numerable. Colours: such as blue, green and the like. Shapes arrangements of parts.</p>
+<p>Behold the Adityas, the Vasus, the Rudras, behold many</p>
+<p>Asvins, and</p>
+<p>Maruts;</p>
+<p>the the also marvels never seen before, O Bharata.</p>
+<p>eight Vasus, Behold the twelve</p>
+<p>Adityas, the the eleven Rudras, the two Asvins, the seven heptads of Maruts. Behold also many other marvels never seen before by you or anybody else in this world of man. Not this alone</p>
+<p>Now behold here in My body, O Gu^/akesa, the whole world established in one,—including the the unmoving—and whatever moving and else thou desirest to see.</p>
+<p>\: Your defeat, about which you Whatever else success have entertained a doubt But,</p>
+<p>Thou art not indeed able to see Me with this</p>
+<p>; behold thy eye alone thee a divine eye give My lordly Yoga.</p>
+<p>putting on the Universal Form.</p>
+<p>Praknta,</p>
+<p>This</p>
+<p>I give thee a divine natural,</p>
+<p>(fleshy, of the earth). prak^'iti, eye, by which you able to see Me.</p>
+<p>will be that eye, behold My miraculous power of Yoga, which great that belongs to Me as Isvara.</p>
+<p>The Lord's manifestation of the Universal Form.</p>
+<p>Sawjaya said spoken, O King, then,</p>
+<p>Having thus</p>
+<p>Hari, the great Lord of Yogins, showed son of the Pntha the Supreme Form as Isvara. King</p>
+<p>\: Dhntarash^ra. Hari</p>
+<p>Form the Uni-</p>
+<p>Naraya;fa. versal Form.</p>
+<p>Containing many mouths and eyes, possessof many of many heavenly wondrous sights, of many heavenly weapons held up ornaments, Such a form He showed. Moreover,</p>
+<p>Wearing garlands and heavenly vestures, with anointed heavenly unguents, all-wonderful, with faces on all sides.</p>
+<p>boundless, resplendent, as He is With faces the</p>
+<p>Self beings.</p>
+<p>all sides all Such a form He showed; or, such a form did</p>
+<p>Arjuna see. Here follows example, the illustration, splendour of the Lord's Universal Form splendour of a thousand suns were</p>
+<p>If the ever to present itself at once in the sky, that would be like the splendour of that Mighty Being.</p>
+<p>middle loka antariksha the in the In the shy which forms the third (from</p>
+<p>The heavenly region, here).</p>
+<p>Universal Form.— If no such Mighty Being thing can the ever exist, then the splendour of the Universal Form excels all else. Moreover,</p>
+<p>There, in the body of the God of Gods, the son of Pa«du then beheld the whole world establishinto many groups. ed in one, and separated</p>
+<p>Many groups:</p>
+<p>Fitns, men in that Form.</p>
+<p>Devas, There;</p>
+<p>The son of Pdndu</p>
+<p>God and other sorts of beings.</p>
+<p>\: Arjuna. of Gods:</p>
+<p>Hari.</p>
+<p>Then</p>
+<p>Dhana»jaya, filled with amazestanding on end, bowed down ment, with his hair with his head, and, with joined palms, thus addressed the God. Then: having seen Him.</p>
+<p>The God:</p>
+<p>putting on the Uniin order to bow down. versal Form.</p>
+<p>With joined palms How ?—Arjuna his own declares experience, that viz., he sees the Universal Form shewn by the Lord</p>
+<p>Arjuna said</p>
+<p>Gods, O God,</p>
+<p>Thy body, all the</p>
+<p>I see as also hosts of various classes of beings</p>
+<p>\: Brahma, on the lotus-seat, and all ivishis the Lord, seated and heavenly serpents.</p>
+<p>both animate and inanimate, and</p>
+<p>Variotis classes of beings</p>
+<p>\: the Four-faced, the Lord of creaof various forms.</p>
+<p>Brahiiid</p>
+<p>He is seated of the Earth-Lotus, on the centre tures. the Meru which forms the cup were seed-vessel as of the Earth-Lotus.</p>
+<p>\: such as</p>
+<p>Rishis</p>
+<p>Vasishfha.</p>
+<p>Serpents: such as Vasuki.</p>
+<p>I see Thee of boundless form on every side stomachs, mouths and with multitudinous arms, eyes ; neither Thy end nor the middle nor the begin-</p>
+<p>I see, O Lord of the Universe, O Universal ning do Form.</p>
+<p>\: what lies between two extremities. Middle Moreover,</p>
+<p>I see Thee with diadem, and discus;</p>
+<p>club, a mass of splendour shining everywhere, very hard to look at, all around blazing like burning fire and sun, and immeasurable.</p>
+<p>\: whose limits cannot be fixed. Immeasurable</p>
+<p>Vishnu is one with the Unconditioned. From this vision of Thy power of Yoga</p>
+<p>( wonder-working I infer,</p>
+<p>Thou art the Supreme</p>
+<p>Imperishable, the</p>
+<p>Thou Being worthy to be known.</p>
+<p>art the great</p>
+<p>; Thou Abode of undying</p>
+<p>Universe the art this</p>
+<p>Thou</p>
+<p>Eternal Dharma, Guardian of the the art ancient Purusha,</p>
+<p>I deem. To be known: by seekers of liberation.</p>
+<p>The Universal Form (continued.) Moreover,</p>
+<p>I sec Thcc without middle beginninj:^, end, infinite in power, of manifold arms;</p>
+<p>sun the and the moon being Thy burning the eyes, fire</p>
+<p>Thy face with Thy</p>
+<p>; heating the whole</p>
+<p>Universe radiance.</p>
+<p>This space betwixt heaven and earth and filled by Thee alone.</p>
+<p>Having all the quarters are seen this. Thy and marvellous awful form, the three worlds are trembling, O High-souled</p>
+<p>Being.</p>
+<p>in Thy Universal Form. Thcc Now, in order to remove the doubt entertained by Arjuna (ii. 6) as to his success, the Lord proceeds to show that vic-</p>
+<p>Seeing Him, Arjuna goes on tory for Pa«rfavas is certain.</p>
+<p>Into Thee, indeed, enter these hosts</p>
+<p>; some extol Thee in fear with joined palms</p>
+<p>Suras</p>
+<p>" May it be well! "</p>
+<p>saying, bands thus of great ivishis and Siddhas praise Thee with hymns complete.</p>
+<p>these warriors now fighting, of Suras These hosts all them Devas,—the Vasus and others,—who have incarnated as human beings lightening themselves the for earth's</p>
+<p>Some of them</p>
+<p>They are seen entering into Thee. burden. only call out to Thee, unable even to flee. Having discoverwar and other forebodings the portents evil</p>
+<p>' May the great i?ishis and Siddhas say approached, and offer their prayers to Thee well for the world in full hymns.</p>
+<p>The wonderfulness</p>
+<p>Universal Form.</p>
+<p>of the Moreover,</p>
+<p>The Rudras, Adit5'as, Vasus, and Sadhyas,</p>
+<p>Maruts and Ushmapas, Visvas and Asvins, hosts</p>
+<p>Asuras, and of Gandharvas, Yakshas,</p>
+<p>Siddhas, they are all looking at Thee, all quite astonished.</p>
+<p>such</p>
+<p>HS,ha Ushmapas</p>
+<p>Gandharvas</p>
+<p>\: a class of Pitns.</p>
+<p>Huhu.</p>
+<p>Kubera.</p>
+<p>such as and</p>
+<p>; such</p>
+<p>Asuras</p>
+<p>Yakshas</p>
+<p>\: such as Kapila. Virochana.</p>
+<p>Siddhas</p>
+<p>The terribleness of the Universal Form. For,</p>
+<p>Thy immeasurable</p>
+<p>Form,</p>
+<p>Having seen possessed, O of many mouths and</p>
+<p>Mighty-armed, of many arms and thighs and feet, and eyes, many stomachs, and fearful with many the tusks, worlds are terrified, and</p>
+<p>I also.</p>
+<p>all living creatures in the world. The zDorlds Here follows the cause (of my terror)</p>
+<p>On seeing Thee (Thy Form) touching the sky, blazing in many colours, mouths with wide</p>
+<p>I am terrified heart open, with large fiery eyes, and find no courage nor peace, O Vish»u. Many colours fearful, putting on different shapes. Wherefore ?</p>
+<p>Having seen Thy mouths which are fearful</p>
+<p>I know not with tusks and resemble Time's Fires,</p>
+<p>; be Thou the four quarters, nor do find peace eraciousl O</p>
+<p>Abode of GDds and</p>
+<p>Lord the Universe the fires which consume the worlds the Tim's Fins time of dissolution (pralaya).</p>
+<p>the fonv qiiartevs'. I cannot distinguish the East and the West, cannot discriminate the different quarters.</p>
+<p>of the defeat of the enemy. Arjuna's vision My fear, too, of defeat at the hands of others is gone</p>
+<p>; for,</p>
+<p>26—27.</p>
+<p>And of Dhntarashira, these sons all with hosts of princes, Bhishma,</p>
+<p>Dro»a and that son (Karnal of a charioteer, with the warrior chiefs of ours, enter hurrying into Thy mouth, terrible</p>
+<p>Some are found with tusks and fearful to behold. sticking in the gaps betwixt the with teeth their heads crushed to powder.</p>
+<p>Duryodhana.</p>
+<p>Dhnsh^a-</p>
+<p>\: such such Sons</p>
+<p>Ouvs dyumna.</p>
+<p>like a piece of flesh.</p>
+<p>Sticking into Thy mouth ? — Arjuna says How they enter</p>
+<p>As many torrents of rivers flow direct wards the sea, so do these heroes in the world of men enter Thy flaming mouths.</p>
+<p>\: such as Bhishma. These</p>
+<p>?— /rjuna says Why and how do they enter</p>
+<p>As moths hurriedly rush a blazing into lire for destruction, just so do these creatures also hurriedly rush into Thy mouths for destruction.</p>
+<p>The splendour of the Universal Form. But,</p>
+<p>Thou lickest up all worlds on devouring with Thy mouths, every side flaming filling the whole world with flames. Thy fierce rays are blazing forth, O Vishwu. Vishnu</p>
+<p>'. all-pervading. Because Thou art so fierce, wherefore,</p>
+<p>Tell me who thou art, so fierce in form. bow to Thee, O God Supreme</p>
+<p>; have mercy.</p>
+<p>I desire to know Thee,</p>
+<p>I know the Original Being. not indeed Thy doing.</p>
+<p>The Lord's advent for destruction of worlds.</p>
+<p>The Blessed Lord said</p>
+<p>I am the mighty world-destroying</p>
+<p>Time, now engaged in destroying the worlds. Even without none of warriors arrayed in hostile thee, the armies shall live.</p>
+<p>; Bhishma, Dro«a, Kar»a and others. Warriors Such being the case,</p>
+<p>Therefore do thou arise and obtain fame. Conquer the enemies and enjoy the unrivalled do-</p>
+<p>By Myself have they been already slain minion. be thou a mere instrument, O Savyasachin.</p>
+<p>\: that Bhishma and other atirathas (great warriors Fame hostile army, unconquerable even to Devas, arrayed in the have been defeated by</p>
+<p>Such a fame is the</p>
+<p>Arjuna.</p>
+<p>result of good karma.</p>
+<p>Duryodhana. only</p>
+<p>Enemies such</p>
+<p>\: Arjuna who could shoot arrows even with the Savyasachin left hand.</p>
+<p>Dro;/a and Bhishma, Jayadratha, Kama and warriors, —these, killed by brave other conquer fight^ thou shalt thou kill;</p>
+<p>the fear not, enemies. any reason to fear—as killed by Himself. Now it is evident why there should be any hesitation (on the part of</p>
+<p>Arjuna) concerning Dro;/a and Bhishma.</p>
+<p>Dro/za was his teacher in the science of archery, was possessed weapons celestial and was especially his (Arjuna's) own dear greatest Guru.</p>
+<p>his own command Bhishma had and was death his possessed of celestial weapons. He, once entered into a single combat with Para5u-Rama and was not defeated. Jayadratha, his father was engaged in austerity, firmly solved that " whoever causes my son's head to drop down</p>
+<p>Kar7/a, too, was furnishon earth, his head too shall fall." ed with an unerring Sakti (missile) given him by Indra. He was a son of the sun, born of a maiden.</p>
+<p>Wherefore also mentioned by name.</p>
+<p>\: such as Duryodhana.</p>
+<p>Enemies</p>
+<p>Universal Form.</p>
+<p>Arjuna's adoration of the</p>
+<p>Sa»jaya said</p>
+<p>Having heard that speech</p>
+<p>Kesava, the crowned one 'Arjuna), with joined palms, trembling, again addressed prostrating himself,</p>
+<p>Krishna, stammering, bowing down, overwhelmed with fear. When a man is overpowered with fear or with love, his eyes become tears, owing to the attack of pain or full owing to the rise of joy:</p>
+<p>then his throat is choked up with phlegm, and this again causes indistinctness and dulness in</p>
+<p>Thus did Arjuna speak in a stammering speech.</p>
+<p>tone.</p>
+<p>speech occasion is very Sa/ijaya's this significant. How ?—Sa;;jaya hoped that on seeing</p>
+<p>(Dhntathat his rash^ra's) son would certainly be killed for want of support if the unconquerable four, including Drowa, should be killed might and</p>
+<p>Dhntarash^ra despair success</p>
+<p>Arjuna, bring about peace. Thus he hoped there would be happiness</p>
+<p>Even to this,</p>
+<p>Dhntarash/ra did not Usten, owing to both. to mighty Destiny.</p>
+<p>Arjuna said meet, O Hrishikesa, the world that is delighted and rejoices by Thy praise</p>
+<p>; Rakshasas quarters, and all hosts of Siddhas fly in fear to all bow to Thee.</p>
+<p>\: description of Thy glory. This verse may be also Praise</p>
+<p>\: The Lord is to mean rendered so as the proper object of delight and love, for the Lord is the Self of all and the Friend</p>
+<p>\: such as Kapila.</p>
+<p>is meet that such of all beings. Siddhas should be the case so far as Thou art concerned. For</p>
+<p>Lord is the reason also the the following object of delight, etc.</p>
+<p>And how should they not, O Mighty Being, bow to Thee, Greater (than</p>
+<p>Primal the all else),</p>
+<p>Cause even of Brahma, O Infinite Being, O Lord of</p>
+<p>Gods, O Abode</p>
+<p>Thou</p>
+<p>Universe of the the art the Being and the non-Being, That</p>
+<p>Imperishable, is the Supreme.</p>
+<p>which</p>
+<p>(Because Thou</p>
+<p>Hira/jyagarbha.</p>
+<p>the Bi'ahma the art Mighty Being), therefore Thou art the proper object of de-</p>
+<p>Thou</p>
+<p>Supreme and worship.</p>
+<p>the art</p>
+<p>Being, light</p>
+<p>Thou the Vedantas</p>
+<p>( Upanishads revealed art the Sat and the A-sat. The existent, as well as the non-existent — i. e., that with reference to which arises our consciousness of non-existence,—form upadhis the</p>
+<p>(conditions)</p>
+<p>of the of which He Akshara, on account is spoken of the 5^^ or the the</p>
+<p>A-sat, existent or the non-existent.</p>
+<p>reality, whom</p>
+<p>(Akshara)</p>
+<p>Veda-knowers</p>
+<p>Imperishable the the</p>
+<p>A-sat, and He is Thythe Sat and the speak of transcends self and none else. He again extols the Lord thus</p>
+<p>Thon</p>
+<p>God,</p>
+<p>Ancient</p>
+<p>Primal the the art Piiriisha; Then art the Supreme Abode of all this. Thou art the</p>
+<p>Knower and the</p>
+<p>Knowable and the Supreme Abode. By Thee is all pervaded, O Being of infinite forms. Piiiual God: because Thou art thecreator of the Universe.</p>
+<p>called because He the body.</p>
+<p>Abode: Piinisha:</p>
+<p>lies which the Universe rests during the Great Pralaya that in and such</p>
+<p>Knowey:</p>
+<p>knowable other periods.</p>
+<p>all the</p>
+<p>Supreme Abode things.</p>
+<p>of Vish/ai. Moreover,</p>
+<p>Thou art Va3'u, Yama,</p>
+<p>Agni, the</p>
+<p>Varu;/a, Moon,</p>
+<p>Prajapati, and</p>
+<p>Great the</p>
+<p>Grand-Father.</p>
+<p>Hail to Thee a thousand times, and again Hail hail to Thee and again hail such</p>
+<p>Kasyapa.</p>
+<p>Great</p>
+<p>Grand-Father: Prajapati:</p>
+<p>the father even of Brahma.</p>
+<p>Again</p>
+<p>\: This shows Arjuna's dissatisfaction due to his extreme faith and devotion. And, to Thee before and behind</p>
+<p>Hail</p>
+<p>Hail to Thee on every side! O All! Thou, infinite in power and pervadcst wherefore daring, infinite all; Thou art W.</p>
+<p>On every side as thou art present in in the East. Before all quarters. A man may be powerful, but he may not dare lo slay the enemies, or he may be slow in daring</p>
+<p>; but Thou</p>
+<p>\: by Thy art infinite both in power and in daring.</p>
+<p>Pervadest One Self.</p>
+<p>without Thee nothing exists.</p>
+<p>All</p>
+<p>Arjuna's prayer for the Lord's forgiveness.</p>
+<p>for want of knowledge of Because</p>
+<p>I have been a sinner Thy greatness, therefore, said by me from</p>
+<p>Whatever was rashh'</p>
+<p>41-42.</p>
+<p>addressing Thee carelessness love,</p>
+<p>Krishna, O Yadava, O friend," looking on Thee this Thy merely as ignorant great-friend, ness,—in whatever way</p>
+<p>I may have insulted Thee at play, on bed, in an while assembly, for fun at meals, when alone, O Achyuta, or in company</p>
+<p>I implore Thee, Immeasureable, that to forgive.</p>
+<p>\: owing to misconception. Looking on Thee merely as a friend</p>
+<p>Universal Form</p>
+<p>The Greatness:</p>
+<p>Isvara.</p>
+<p>Carelessness: the mind being attracted elsewhere.</p>
+<p>Love</p>
+<p>\: confidence born</p>
+<p>That:</p>
+<p>all those offences. of affection. For,</p>
+<p>Thou art the Father of this world, moving</p>
+<p>Thou and unmoving.</p>
+<p>be adored this art</p>
+<p>(for) Thy equal</p>
+<p>(world). Thou the Greatest Guru</p>
+<p>; whence another,</p>
+<p>Thee, exists not superior to the three worlds, O Being of unequalled greatness ? Thy equal exists not there cannot be two</p>
+<p>Isvaras for if there were more than one Isvara, the world could Lords</p>
+<p>When even Thy it now does.''= not get on as equal exists not, how can there exist a being superior to Thee Because it is so, prostrating my bowing down,</p>
+<p>Therefore,</p>
+<p>I implore Thee, adorable body,</p>
+<p>Lord, forgive.</p>
+<p>is meet Thou shouldst bear with me as the father with the son, as with the lover friend friend, with the beloved. As the father, etc.</p>
+<p>As a father forgives his son's offences.</p>
+<p>Arjuna's prayer for the Lord's resumption of His usual form.</p>
+<p>I am delighted, having seen what was</p>
+<p>(yet) my mind</p>
+<p>; and confounded seen before</p>
+<p>Show me that form only, O God</p>
+<p>; have with fear. mercy, O God of Gods, O Abode of the</p>
+<p>Universe.</p>
+<p>the Universal Form never before What was unseen before: seen by me or anybody else.</p>
+<p>Therefore show me only that form (which Thou wearest) as my friend.</p>
+<p>see Thee wish before, crowned, with the discus in the hand, possessed of the club, arms, O in Thy form only, having former four Thousand-armed, O Universal Form. Thy former form as the son ofVasudeva.</p>
+<p>Thousand-armed:</p>
+<p>Form the Universal manifested referring present.<sup id="fnref:p283-1"><a class="footnote-ref" href="#fn:p283-1">1</a></sup> Withdrawing Thy Universal Form," do Thou put on Thy former one.</p>
+<p>The Lord resumes His usual form. Seeing Arjuna afraid, the Lord withdrew</p>
+<p>Universal the</p>
+<p>; and consoling Arjuna with sweet words, He Form said</p>
+<p>The Blessed Lord said thee, O</p>
+<p>Ry Me, gracious</p>
+<p>Arjuna, this</p>
+<p>Supreme Form has been shown,—by my sovereign power—full of splendour, the the</p>
+<p>Boundless,</p>
+<p>All, the Original Form of Mine, never before seen by any other than thyself.</p>
+<p>' Thou The Lord praises that Form on the ground that to have (Arjuna) shouldst be considered thy attained all ends by this vision of My Form.'</p>
+<p>Not by study of the Vedas and of the sacrirituals, nor by nor by nor by severe fices, gifts, austerities, can I be seen in this Form in the world of man by any other than thyself, O hero of the Kurus. Though</p>
+<p>Vedas study regular the four includes the study the that of the sacrifices also, sacrifices seperately mentioned in order to imply that a knowledge</p>
+<p>\: such</p>
+<p>Agnihotra. the sacrifices necessary."-</p>
+<p>Rituals Austeyiiy: such as Chandrayaz/a.f</p>
+<p>Be not afraid nor bewildered on seeing such<sup id="fnref:p284-1"><a class="footnote-ref" href="#fn:p284-1">2</a></sup><sup id="fnref:p284-2"><a class="footnote-ref" href="#fn:p284-2">3</a></sup></p>
+<p>; free from fear and a terrible form of Mine as this cheerful at heart, do thou again see this My former form. Formeyform: which issodear to you,—four-arnied, wearing a conch, a discus and a club.</p>
+<p>Sanjaya said</p>
+<p>Vasudeva thus spoken to Arjuna,</p>
+<p>Having: again showed His own form</p>
+<p>; and the Mighty Being, form, consoled him who was becoming gentle terrified. His own in Vasudeva's family.</p>
+<p>as born</p>
+<p>Arjuna said this Thy gentle human</p>
+<p>Having seen form, O Janardana, now have grown serene, and turned to my nature. Devotion as the sole means to the realization of the Universal form.</p>
+<p>The Blessed Lord said</p>
+<p>52. Very hard to see is this Form of Mine which</p>
+<p>; even the Devas thou ever long to behast seen hold this form. Long to seethe Form, to behold: though they long yet they have as you have not they seen done, nor shall ever see Why ?</p>
+<p>Not nor by</p>
+<p>Vedas, nor austerity, seen in this Form gifts, nor by sacrifice, can</p>
+<p>I be hast seen Me. as thou</p>
+<p>?—Listen How canst Thou be seen</p>
+<p>But by undistracted devotion can</p>
+<p>I, of this Form, be known and seen in reality, and entered into, O harasser of thy foes.</p>
+<p>that devotion which never Undistvaded devotion (Bhakti) seeks any other except the Lord, and object virtue which no object other than Vasudeva is cognized by any of</p>
+<p>By this</p>
+<p>Of this Form:</p>
+<p>of the Universal Form. the senses.</p>
+<p>only to know Me of devotion not possible sort it is but also to intuitively realise Me as declared in the sastras, I am, and to enter into Me, i.e., to obtain liberation. The essence of the whole teaching of the Qita. Now whole teaching the the essential</p>
+<p>Gita-5astra will be summed up here, which conduces to Highest Bliss the teaching being such as every one should follow</p>
+<p>He who does works for Me, who looks on Me as the Supreme, who is devoted to Me, who is free from attachment, who is without hatred for any being, he comes to Me, O Pan^ava. A servant works he does not master, but look his for upon that master as the highest goal for him to reach after but My devotee works for Me and also looks on Me death</p>
+<p>I am his Supreme the Supreme</p>
+<p>Goal</p>
+<p>Goal.</p>
+<p>; he serves Me devoted to me alone in all manner of ways,</p>
+<p>He is not with his heart and soul.</p>
+<p>attached to wealth, to kinsmen, pleasures progeny, friends, to wife,</p>
+<p>He cherishes no for them he has no attachment or love. feeling of enmity for any of the creatures, even though these</p>
+<p>Such a man latter may have done him.</p>
+<p>great injury to</p>
+<p>I am his highest Goal, and he seeks nothing comes to Me. else. This is the teaching I have to offer to thee, O Pa;;iava.</p>
+<p><em>Scan pages 270–286 of the <a href="https://archive.org/details/the-bhagavadgita">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p283-1">
+<p>When one /svara</p>
+<p>of one</p>
+<p>desires</p>
+<p>create,</p>
+<p>/svara</p>
+<p>one</p>
+<p>eflbrt</p>
+<p>direction another may desire to destroy.</p>
+<p>There is</p>
+<p>would be neutralised by that of another no guarantee that all the different /svaras</p>
+<p>The</p>
+<p>the</p>
+<p>opposite</p>
+<p>world</p>
+<p>direction.</p>
+<p>it exists now.— (A.) would be of one mind</p>
+<p>\: and as they would</p>
+<p>could not exist as</p>
+<p>be independent</p>
+<p>each</p>
+<p>other,</p>
+<p>the all&#160;<a class="footnote-backref" href="#fnref:p283-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p284-1">
+<p>Some believe that</p>
+<p>of food by</p>
+<p>mouthful</p>
+<p>consumption</p>
+<p>one</p>
+<p>study</p>
+<p>of the</p>
+<p>the</p>
+<p>every day for the dark half of the month</p>
+<p>texts by Vedas consists in</p>
+<p>learning the</p>
+<p>beginning with 15th at the full moon until rote without understanding the meaning.</p>
+<p>is reduced</p>
+<p>zero</p>
+<p>the</p>
+<p>necessary</p>
+<p>to separately</p>
+<p>the quantity</p>
+<p>is therefore</p>
+<p>new moon and then</p>
+<p>meaning</p>
+<p>Vedas,</p>
+<p>increasing it in</p>
+<p>the</p>
+<p>of the</p>
+<p>like enjoin that t. e., of the nature of the sacrifices treated</p>
+<p>manner during the fortnight of the moon's of in them, should also be learnt.— (A.)</p>
+<p>increase,'&#160;<a class="footnote-backref" href="#fnref:p284-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p284-2">
+<p>diminishing the</p>
+<p>daily</p>
+<p>It consists in&#160;<a class="footnote-backref" href="#fnref:p284-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="tenth-discourse.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 10. TENTH DISCOURSE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+10. TENTH DISCOURSE
+</div>
+</div>
+</a>
+<a href="twelfth-discourse.html" class="md-footer__link md-footer__link--next" aria-label="Next: 12. TWELFTH DISCOURSE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+12. TWELFTH DISCOURSE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
