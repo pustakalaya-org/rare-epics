@@ -1,0 +1,1159 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-yaksas02coom-text/yaksas-part-2.html">
+<link rel="prev" href="yaksas-part.html">
+<link rel="next" href="2-the-water-cosmology.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ec8afd9609"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>YAKSAS, PART (2) - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#yaksas-part-2_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+YAKSAS, PART (2)
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Yaksas (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="yaksas-part.html" class="md-nav__link">
+<span class="md-ellipsis">
+YAKSAS, PART
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+YAKSAS, PART (2)
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="yaksas-part-2.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+YAKSAS, PART (2)
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#yaksas-part-2_1" class="md-nav__link">
+<span class="md-ellipsis">
+YAKSAS, PART (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="2-the-water-cosmology.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. 2. THE WATER COSMOLOGY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#yaksas-part-2_1" class="md-nav__link">
+<span class="md-ellipsis">
+YAKSAS, PART (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="yaksas-part-2">YAKSAS, PART (2)<a class="headerlink" href="#yaksas-part-2" title="Permanent link">&para;</a></h1>
+<h2 id="yaksas-part-2_1">YAKSAS, PART (2)<a class="headerlink" href="#yaksas-part-2_1" title="Permanent link">&para;</a></h2>
+<p>E., Riidra, Upsala,</p>
+<p>2, note</p>
+<p>1922.</p>
+<p>Peri E. O., XVII, p. 46) has remarked in connection with</p>
+<p>(bhutaball offerings</p>
+<p>" present which kinds they family yajfia)</p>
+<p>that likeness leads all suppose that they are all, whether Buddhist or Brahmanical, derived from ancient rites."</p>
+<p>Walhouse, J. M., On the belief in bhutas, devil and ghost Page 4, note 3, add worship in Western India, Journ. Anthrop. Soc,</p>
+<p>1876, pp. 411, 412; and Wickremasinghe, Don M. de</p>
+<p>British Museum,</p>
+<p>Sinhalese Mss.</p>
+<p>Cat.</p>
+<p>the</p>
+<p>1900, pp. 44-54. Page first and second paragraphs</p>
+<p>5, substitute for the in the Rg Veda, Athari'a Veda, Brah- The word Yaksa occurs several times it has generally been thought to mean manas, and Upanisads; in the earlier texts " something wonderful not the most terrible,"</p>
+<p>clearly definable.</p>
+<p>recent discussion, Hillebrandt ^ finds as the earliest meaning " magician, uncouth being,</p>
+<p>" supernatural enemy, unseen then simply being spiritual etc.,"</p>
+<p>exalted</p>
+<p>" Yaksa "</p>
+<p>The and ordinary etymology character,"</p>
+<p>the finally sense. " Yaksa "</p>
+<p>; Professor A. B. Keith writes to me that he regards is very uncertain it as obviously connected with the root yaj, to worship; Hillebrandt suggests a</p>
+<p>There may be a connection connection with Vedic yaks in pra-yaks, to honor. with the mysterious fever called yaksma</p>
+<p>Or the word, the Atharva</p>
+<p>Veda. as well as the source of the concept, may be non-Aryan. In any case the ideas of- the wonderful, mysterious, supernatural, unknown, all more or magical power, invisibility, and spirit-hood are less involved in the</p>
+<p>; but these ideas are hardly to be distinguished from those conearly references nected with the Yaksa concept when later on the cult of Yaksas comes clearly into view, and difficult to distinguish between is often, especially at that time, Deva, Devata, and Yaksa, especially in the Buddhist literature, where alike all are regarded as rebirths of human beings, and subject in due course to further human incarnation.</p>
+<p>In one place or another every Indian deity without excepis spoken of as a Yaksa, and in all these cases the sense is honorific. tion, is recognizable, one of fear and In the earliest texts a dual attitude dislike, first seems to me to the other of respect. The reflect merely an Aryan dislike</p>
+<p>For this attitude we have the texts RV., IV, and distrust of aboriginal deities. * My Yaksas, Washington, 1928, is now out of print. The Addenda here made for two paragraphs on page (amongst which those to be<sup id="fnref:p5-1"><a class="footnote-ref" href="#fn:p5-1">1</a></sup> 13 "Do not (O Agni)</p>
+<p>the Yaksa consort with</p>
+<p>(? famiHar of any spirit)</p>
+<p>; RV., V, 70, 4 " Let us not, O ye gods smooth swindler, intriguing neighbour, etc." of great power, encounter a Yaksa"; RV., VII,</p>
+<p>56, 16 yaksadrso "espying the Yaksa"</p>
+<p>invisible enemy to what</p>
+<p>(regarded as an is being undertaken)</p>
+<p>15 where yaksa</p>
+<p>"invisible" seems VII, in the sense contrasted with</p>
+<p>" visible " and Kausika</p>
+<p>3, where Yaksas the sense</p>
+<p>Sutra, are citra classed with other adbhutani as creatures of ill-omen.</p>
+<p>Charpentier, in J. R. A. 1930, pp. 325-345, argues that the word ndicasakha in RV.,</p>
+<p>14, means</p>
+<p>Ill, " worshippers of the banyan tree " and that the cult was hateful to Aryans because of human sacrifices performed in connection with</p>
+<p>(for a contrary view see ib., p. 894). Before discussing the second of high that attitude, respect, characteristically</p>
+<p>Veda be made the Atharva and</p>
+<p>Upanisads, must exhibited reference</p>
+<p>7, "In the Unsupported</p>
+<p>(sky) King Varuna, he of purified</p>
+<p>I, 24, intelli-</p>
+<p>Downward are they sets up the top of the</p>
+<p>(the branches), above gence, tree. their base. May the rays reside in us "</p>
+<p>" Prior to the sky,</p>
+<p>; and RV., X, that Germ what which prior gods, prior this earth, the living the and in which</p>
+<p>The waters the gods waters held existed?</p>
+<p>held that first all same Germ in which the Unborn stood the gods navel existed the all in which all beings</p>
+<p>This prototype</p>
+<p>(Mbh. that stood."</p>
+<p>the later</p>
+<p>Ill,</p>
+<p>272, 44 and reclining Narayana, resting upon the</p>
+<p>XII, conception the</p>
+<p>207, to Brahma by way waters, and giving birth</p>
+<p>(demiurge)</p>
+<p>of which of a lotus, rises from the stem</p>
+<p>(Narayana's)</p>
+<p>developed his navel, follows, the</p>
+<p>Brahman Atharva to Varuna,</p>
+<p>Veda, with reference</p>
+<p>Prajapati</p>
+<p>\: "A great Yaksa in the midst of the as the supreme and ultimate source of life on the back in concentrated-energy</p>
+<p>(tapas)</p>
+<p>waters, universe, reclining of the set whatever gods branches therein are there the about like tree trunk."</p>
+<p>is to be attached to this concept of the tree of life springing from Significance a navel.^ For Yaksas are primarily vegetation spirits, guardians of the vegetative</p>
+<p>(rasa = sap in trees =: soma = amrta), and thus closely connected source of life with the waters.^ These ideas of the origin of in the waters are set forth in life ^ See my Tree of Jesse, and Indian parallels or sources, Art</p>
+<p>Bulletin, XI, 1929. The creative significance of the navel appears also in Avestan mythology in connection with Apam Napat = Vedic Apam Napat, the " son of the waters," who is also Agni, the word napat meaning both " offspring of " and</p>
+<p>" navel of,"</p>
+<p>" navel." On the sexual cf. Zend ndfyo,</p>
+<p>" offspring," from ndfa, significance the navel (ndbhi) and vedi as both representing the womb of the Earth Goddess</p>
+<p>51-55. A see Johannsen, Ueber die altindische Got tin Dhisand, relation or identity of Apam Napat with Varuna is suggested by RV.,</p>
+<p>II, 35, 8 and V,</p>
+<p>2, 8 all creatures and plants are described as shooting out from Apam Napat where and multiplying in progeny.</p>
+<p>Cf. below, p. 24, note. *Cf. RV., VII,</p>
+<p>6, also Dlgha Nikaya,</p>
+<p>II, 204, where Varuna</p>
+<p>65, 2 and 88,</p>
+<p>2, 24 "Thine, O called a Yaksa; AV., XI, the Yaksa within</p>
+<p>" decorative "</p>
+<p>art of the water-cosmology by the constantly recurring the later formula of a lotus rhizome bearing leaves and flowers {lata-kamma, mala-kamma, cf. lata-yatthi, kiisuma-yatthi, Mhv. XI, 10-13), often supporting Vin.</p>
+<p>117,</p>
+<p>152, or framing birds and animals</p>
+<p>(cf. sakuna-yatthi, Mhv., cit.), and typically loc.</p>
+<p>the more springing from the mouth or of a Yaksa, obvious water navel symbols, the brimming vessel (punna-ghata) or open jaws of a makara or a fish-tailed elephant. A fuller treatment of this subject. will be found below; here we need only remark a connecting link between the Yaksa, who is Brahman and the later Yaksas who are Lords</p>
+<p>That Yaksas accepted sense are in the</p>
+<p>Life. familiar to the Atharva Veda is more definitely established in VIII,</p>
+<p>10, 28 where</p>
+<p>10, 24), "good Kubera and his son are already called punyajana ib. XI,</p>
+<p>(also</p>
+<p>(itarajana, "other folk" in the Kashmir text), and what they are said folk" " milk " from Viraj is the power of concealment.</p>
+<p>In A.V., as their subsistence</p>
+<p>10 Yaksas are invoked with the other gods mentioned the same all section. To speak then of Brahman or Prajapati as a great Yaksa is effectively to say of him, great divinity, great power. Nor is this the only Vedic passage (though it may which</p>
+<p>Yaksa.</p>
+<p>Gopatha the earliest)</p>
+<p>thus called the i Brahman speaking says "by Brahmana, i and</p>
+<p>TCiitt. Brahmana,</p>
+<p>I became the primal Yaksa"; in the Brhadaranyaka concentrated energy (tapas)</p>
+<p>" He who knows that great Yaksa as the primal-born,</p>
+<p>5, 4 we have Upanisad, that is, that Brahma is the Real, he conquers these worlds "</p>
+<p>; in Kena Upanisad, 3,</p>
+<p>20, where Brahman shows him- (15), and Jainiiniya Upanisad Brahmana, IV, they ask "What Yaksa the gods, who know him this?," and self not, last to know through " Uma " come is Brahman.</p>
+<p>that all these cases, but we come* much no doubt the implication "wonderful being"</p>
+<p>involved;</p>
+<p>if we nearer to understanding the native plexus the original ideas retain " Yaksa,"</p>
+<p>than we designed translation expressly avoid suplater Yaksa posedly mistaken the Vedic and the identification of concept.</p>
+<p>" later "</p>
+<p>fact, as we have already shown, the Yaksa concept a matter of its sense was certainly known to the Atharva Veda, and therefore and so much the more was it certainly well-known in the time of the Upanisads.</p>
+<p>reality the</p>
+<p>" Brahman-Yaksa " represents a concept that goes back to the Kg Aupanisadic Veda, where it is originally applicable to Varuna. An intermediate stage is represented in a passage of the Atharva Veda (X,</p>
+<p>3, 43) where the indwelling spirit or self of man is called atmanvat Yaksa—" The lotus flower of nine gates, veiled by the three qualities (gunas), what self-like Yaksa dwells therein, that</p>
+<p>(only) the Brahman-knowers know." For Yakkha as individual soul see also Pali Text Soc, Pali Dictionary,</p>
+<p>7. As atmanvat and as arakkha devatd, Yakkha, cf. Persian Fravashi. In the Grhya Sutras (Gobhila, 3, 4, 28; Asvalayana, 3, 4,</p>
+<p>; Sankhayana, 4, 93) Yaksas are invoked hhutani; Kubera with the husband</p>
+<p>Isana, for the marriage</p>
+<p>8, 2; Sankhayana,</p>
+<p>(Paraskara, ritual li, 7). Bharhut inscriptions make all four of the Maharajas or Regents, and not only Kubera, into Yakkhas.</p>
+<p>The word Bhuta might be rendered " those who (were Page</p>
+<p>5, note 2, read originally men, and)</p>
+<p>(now)</p>
+<p>become</p>
+<p>Add:</p>
+<p>Cf. Arbman, have</p>
+<p>(spirits)." Rudra,</p>
+<p>165 ff., where the word</p>
+<p>Upsala, discussed</p>
+<p>1922, the use length.</p>
+<p>called Bhadra, "Lucky" Page</p>
+<p>21, add:</p>
+<p>Kubera's wife in Maltaline</p>
+<p>199, 6, and Rddhi, " Success," ih., XIII, 146, 4, bharata, is also said to be united to Laksmi</p>
+<p>13, etc.) but she is here to be regarded mainly in a</p>
+<p>{ib.. Ill, 168, of Fortune, who associates general sense as the goddess herself with great all about Kubera</p>
+<p>Buddhist</p>
+<p>Pancika,</p>
+<p>(Nanda, kings.</p>
+<p>the legends wife his Abhirati, Hariti) has a much more definite character.</p>
+<p>In the later art the form of Hariti is closely assimilated to that of §ri-Laksmi.</p>
+<p>I have mislaid a reference to Kubera as goddess of a garden.</p>
+<p>Jataka No. 281 tells of the great mango tree of Page 6, paragraph 3, continue Vessavana Maharaja, which grows on the Golden Mountain in the Himalayas, is guarded by Kumbhanda-rakkhasas</p>
+<p>; and in Jataka No.</p>
+<p>489, where and the<sup id="fnref:p8-1"><a class="footnote-ref" href="#fn:p8-1">2</a></sup><sup id="fnref:p8-2"><a class="footnote-ref" href="#fn:p8-2">3</a></sup></p>
+<p>in Dhanavala's Bhavisatta Kaha tion Manihhadra.</p>
+<p>Yaksas play important parts</p>
+<p>1916), where Manibhadra is mentioned and</p>
+<p>Hari-</p>
+<p>Jacobi, bhadra's Sanatkumaracarita</p>
+<p>(ed. Jacobi, 1921). Page 7, last paragraph, add footnote</p>
+<p>In the Rdmayana, Tadaka, originally a YaksinI, becomes a RaksasT, and this is a great fall.</p>
+<p>In the Petavatthu Attakatha, no the devatta bhava of Yakkhas is contrasted with the pctatta bhava of Petas. Page 8, note</p>
+<p>\: For the cult of Kubera in Java, see Krom, Archaeological i, add of Bdrdbudur, and for Yaksas generally description</p>
+<p>Java, see</p>
+<p>Djawa, Stutterheim's review</p>
+<p>Yaksas,</p>
+<p>Jaargang,</p>
+<p>1929, pp. 283, 284. Page 9, for the whole of the last paragraph, substitute The case of HaritI or Harltl is too well known to need a long discussion. The best and fullest account occurs in the Samyuktavastii, Ch. XXXI</p>
+<p>(see Peri, N.,</p>
+<p>1917). We Harm,</p>
+<p>O., XVII, la Mcre-dc-Demons, get the iii, following genealogy</p>
+<p>Paficala</p>
+<p>Sata</p>
+<p>Yaksa</p>
+<p>(Yaksa king</p>
+<p>Gandhara)</p>
+<p>Rajagrha)</p>
+<p>(Tutelary</p>
+<p>Paficika</p>
+<p>Abhirati</p>
+<p>Satagiri</p>
+<p>(= Kubera)</p>
+<p>(rriHariti)</p>
+<p>500 Yaksa children</p>
+<p>(succeeds Sata as guardian deity</p>
+<p>(including Priyahkara or Pihgala, of Rajagrha)</p>
+<p>the youngest) Before her birth as a YaksT, Abhirati had been a herdsman's wife in Rajagrha, Because she had been required to dance at a festival while pregnant, she conceives the desire to avenge herself</p>
+<p>; and now, despite the protests of Satagiri, she</p>
+<p>The people make devours</p>
+<p>Rajagrha. constantly the children offerings flowers, cleansing and decorating appease her; these consist of food, perfumes,</p>
+<p>Then the guardian the town, and making music, but matters are not improved.</p>
+<p>it generally known by sending dreams that the only help of Rajagrha makes to be had from the Buddha. The latter hides Abhirati's youngest child under his</p>
+<p>The Buddha begging bowl is distracted by the loss, and searches in vain.</p>
+<p>; she child, and promises that points out to her the moral, converts her, restores the shall be regularly made of which of food to her in the monasteries, offerings she becomes the protectress. I Tsing mentions that Hariti's image used to be painted in Indian monasteries door, though not seem to have near the refectory does been this rigeur. The Samyuktavastu mentions only paintings of Yaksas to be thus made.</p>
+<p>Hariti is said to have given her children to the Samgha</p>
+<p>; but they had to receive food at other than the regular hours, and even unclean food. As a popular divinity the converted Hariti was extensively worshipped as a giver of children; we may say, that having had her complex cured by the great</p>
+<p>Examples are master of psychology, she reverts to the normal.</p>
+<p>cited by</p>
+<p>Peri, cit., pp. 65, 66; and according to M. Foucher's observations (B. £. F. E. O., loc.</p>
+<p>and Sur</p>
+<p>Indo-Afghanc, jronticrc her</p>
+<p>194-197)</p>
+<p>cult this</p>
+<p>342, still survives amongst the Muhammadans of the North-West. sense The monastic to have been made offerings seem originally on an altar set of HaritI and Atavaka</p>
+<p>(Alavaka)</p>
+<p>within the before painted icons placed later upon an altar out of doors. fectory;</p>
+<p>is particularly interesting to find, though only from a</p>
+<p>Chinese source</p>
+<p>(Peri, that late loc.</p>
+<p>this cit., external altar was made of stone in the form of a lotus flower, expanded towards the sky, and with its smooth round center serving as a table</p>
+<p>; because precisely in Ceylon (Colombo Museum Guide, such altars have been found</p>
+<p>PI. Ill; here PL VI, 2). It will be observed that in the case of Abhirati, an evil wish conceived when a human being is fulfilled in the person of a malevolent YakkhinI</p>
+<p>; exactly parallel is the case of the cannibal YakkhinI of the Ayoghara Jataka, No. this</p>
+<p>510, where the barren co-wife of the king of Benares, jealous of her fertile sister, prays to be able to devour the latter's children, and when reborn as a Yakkhini is able to fulfil this desire. Page</p>
+<p>(Leumann,</p>
+<p>Die Avasyakai, add:</p>
+<p>Haribhadra, note tells a story in which a Yaksa bestows on a human Erzdhhingen, Leipzig, 1897) artist the ability to depict the whole of a figure, though only the smallest part of the body may have been actually seen {ex pede Hercidem!). Cf. also the story of the production of a simulacrum of the Buddha by Mara at the request of Upagupta, Divyavadana, LXXVII and Asokavaddna, VII</p>
+<p>(see my Origin of the Buddha image,</p>
+<p>J., Agokavaddna,</p>
+<p>42, and</p>
+<p>Pryzluski,</p>
+<p>1923, p. 361). Page</p>
+<p>Another Assamukhi is represented amongst</p>
+<p>10, second paragraph, add:</p>
+<p>lintel, B 208 of the Inda-sala guha on the Mathura in the Lucknow the rocks Aluseum, here obviously only as a " part of the scenery."</p>
+<p>of Saranyu and Vac</p>
+<p>Rel. and Cf. the old legends of the mare forms</p>
+<p>(Keith, Phil, of the Veda, pp.</p>
+<p>198, 199). Page</p>
+<p>10, note 3: in Bana's Kadamharl, 240, 241, Kinnaras haunting the forest</p>
+<p>Generally speaking, however, both in literature and are described as horse-faced. art, Kinnaras are of the siren type. Page ii, line 4, add fresh paragraph: The Milindapahha (191) has a list of cults, mentioning followers</p>
+<p>(gaiias) Manibhadda,</p>
+<p>Punnabhadda,</p>
+<p>Candima,</p>
+<p>Kali-devata</p>
+<p>Surya,</p>
+<p>Siri-devata, Kali), Siva, and Vasudeva</p>
+<p>1, Vasudeva), adding that "the secrets of each of itself, and kept hidden from these sects are handed on others."</p>
+<p>in the sect all The</p>
+<p>Sirhhalese commentary calls the followers of these bhaktas.</p>
+<p>divinities cults, Manibhaddathe Niddesa</p>
+<p>{Culla-Niddesa, theistic</p>
+<p>174)</p>
+<p>173, list generally, and Maharajas is mentioned with Punnabhadda-deva, Yakkhas deva</p>
+<p>Yaksas are mentioned all four of the latter are Yaksas at Bharhut. (Regents)</p>
+<p>4, and vii, 6 and</p>
+<p>In the Kdutillya in lists of deities in the Maitri Upanisad, to be</p>
+<p>(kosthaka)</p>
+<p>for various Arthasastra, there are shrines deities, is unparalleled including Vaisravana, within the city (but kosthaka in this sense of grain from temple and perhaps really granaries for the storage villages meant). Page</p>
+<p>There</p>
+<p>12, note 2, after Agni, add is also a goat-faced form of</p>
+<p>\: as Siva. Skanda, connected with the procreation of children (Hopkins, Epic Mythology,</p>
+<p>For Skanda as a cf. Meyer,</p>
+<p>J., Sexual 229, 230).</p>
+<p>phallic deity, life ancient India, pp. 560, 561. Page</p>
+<p>17, add new paragraph</p>
+<p>13, Inie In the Jatakas, the Bodhisattva is very often born as a tree-spirit, who displays</p>
+<p>; but the tree-spirit in such cases is always called a Devata, characteristic virtues restrict the designation Yakkha to demons, the Buddhist tendency being to though there are many places where Devata and Yakkha are synonymous,</p>
+<p>Dcva and Yakkha are distinguished but Sakka Jat. No. 347.</p>
+<p>Jat. IV,</p>
+<p>107:</p>
+<p>takes the form of a Yakkha and appearing to his former wife (the Bodhisattva)</p>
+<p>In S. N.</p>
+<p>54, yakkha =^ dcvaput ta. teaches her the law.</p>
+<p>sec my Page i, add:</p>
+<p>In the Sutasoma Jdfaka</p>
+<p>(for an note illustration Mediaeval Sinhalese</p>
+<p>4), and corresponding</p>
+<p>152, here art, figs,</p>
+<p>151, fig.</p>
+<p>f., = Book V, story i) passage of the Dhammapada Atthakatha the non-</p>
+<p>(2, 14 is very strongly emphasized; for when a king cannibal character of a tree-spirit offer human mistakenly attempts the rukkha-dcvatd the sacrifices tree, exerts himself to the utmost to avert the catastrophe.</p>
+<p>Similarly in Jataka No.</p>
+<p>Sata's objection to Abhirati's behavior, supra, is also to be observed that the Bodhisattva, whose births are always favorable, is frequently represented in the Jatakas as having been born as a tree-spirit, and then often as behaving with great magnanimity. Page 15, transfer paragraph following line 28 (" In the</p>
+<p>.... exhausted ") to</p>
+<p>17, adding: We have in Jataka No. 473, and page in the case of</p>
+<p>14, after line Trikotti-Boyu just cited, specific examples of Yaksas reborn as men.</p>
+<p>In fact, the birth—the of sainsdrd—seems idea of alternate human and spirit idea, fact, to be inseparably bound up with the Yaksa theology. Insert new paragraphs of the one transferred:</p>
+<p>place In Hsiian Tsang's translation of the Mahd-vibhdsa-sastra</p>
+<p>(cited by</p>
+<p>Peri, iii, p. 32) the Yaksa Madhusugandha says, " In my former B. E. F. E. O., XVII, life I was always your friend. Now</p>
+<p>I am born amongst the divine company of the Four Maharajas.</p>
+<p>I live on the gate Jivaka and protect the people." In the Vidhurapandita Jataka, No.</p>
+<p>545, the king's mother at the time of his last birth but one previous to the present had been his guardian angel (drakkhadevata) and now again aids him in the same capacity.</p>
+<p>Sata, who The the Yaksa the</p>
+<p>HaritI legend the case related</p>
+<p>Ch. XXXI Samyuktavastu, protected the people</p>
+<p>(Peri, loc.</p>
+<p>cit., his death was succeeded by in the same Rajagrha, and after son</p>
+<p>Satagiri his significant, because the functions involved benevolent especially capacity, protection are given in unusual detail (they are similar to those which might be fulfilled by Indra himself, or which result from the virtue of a expected to be</p>
+<p>Sata protected Bimbisara and all his house, and is by Sata's grace that king). rain fell in due season, plants flourished, lakes were full, and there was no famine</p>
+<p>; he protected, too, the ascetics, Brahmans, the poor, the orphans and in the land the merchants who flocked to the prosperous land of Magadha. Page after -mentary, add: also Jataka, VI, 411; and</p>
+<p>15, note i, fourth line, Uvasaga Dasao, where</p>
+<p>VII, deva sa-khinkiniyaim, the explained</p>
+<p>187,</p>
+<p>" wearing a girdle set with small Hemacandra as meaning bells." Page</p>
+<p>16, after the last line, fresh paragraph We have cited above two particular instances of Yaksa dvdrapalas or guardians oi gates. And as we know, Yaksas are constantly represented this capacity,</p>
+<p>It may be assumed that on either side of the entrance to a shrine.'</p>
+<p>practically every building had to be protected by a spirit guardian.</p>
+<p>But accident could not on, and always evident providing such relied that the necessity for guardians underlies an old form of human sacrifice which has survived, at least into modern</p>
+<p>That human beings have been sacrificed and times. tradition, is well known.</p>
+<p>It was popularly believed that laid in the foundations of buildings such sacrifices were made when the Hooghly Bridge was built</p>
+<p>; and a reviewer of my Yaksas (Modern Review, Nov., remarks that in Bengali legends</p>
+<p>1928) misers are said to entomb little boys alive, and " the boy is presumed to take the a Yaksa—known</p>
+<p>Bengal—and a Yaksa form guard stand over the</p>
+<p>Crooke, W., Popular religion and folk-lore northern treasure."</p>
+<p>India, jak. An</p>
+<p>23yf{., and Index; and</p>
+<p>Bates, Hindi Dictionary, instructive</p>
+<p>"A great gate early example is found in Jataka IV, 246 (No. 481)</p>
+<p>(dvara)</p>
+<p>Brahman .... must possessed and guarded by great</p>
+<p>(devatd).</p>
+<p>spirits be killed, his flesh and blood must be offered as a bali, and his body laid beneath, and the gate raised upon the Yakkha Angulimala, Page first paragraph, add:</p>
+<p>In Jataka No. 398 is interesting to observe that the shadow originally a tree-dwelling cannibal is the limit of his power), when converted and reformed, is "given a of the tree at the city gate; this most likely implies the establishment of seat" (nisldipctva) a shrine and statue, and perhaps a daily cult, but might only mean the planting of of an</p>
+<p>169, where tree and setting up</p>
+<p>Cf. Jataka the devatd altar. banyan receives bloody tree at the gate village offerings. Page</p>
+<p>15, add:</p>
+<p>Quintus Curtius</p>
+<p>(VIII, 9), speaks capital punish-</p>
+<p>17, line ment inflicted for injury done to a sacred tree. Page</p>
+<p>Patafijali, commenting on</p>
+<p>Panini after add:</p>
+<p>line sounding musical instruments gatherings temples refers the the</p>
+<p>(Bala-) Rama, and Kesava of Dhanapati</p>
+<p>(Kubera),</p>
+<p>(cited, Bhan- (prasdda)</p>
+<p>G., Vaisnavism</p>
+<p>It would seem evident that the darkar,</p>
+<p>Sir R, Besnagar kalpa-vrksa</p>
+<p>I), a banyan tree with pots and bags of money,</p>
+<p>(here and a lotus and conch exuding roots, must have been the coins, capital its of the dhvaja-statnbha of a temple of Kubera. Page</p>
+<p>18, line 2 from bottom, for pediments read: tympanums. Page 19, note 4, add</p>
+<p>\: The Aupapdtika or Ovavdiya Sutra, may be dated about</p>
+<p>(Barnett, Hindu gods and heroes, the second century B. C.</p>
+<p>p. 91). Page 19, note 5</p>
+<p>\: for court read caurl.</p>
+<p>See also my Picture showmen, Page</p>
+<p>3, add note in Indian Hist.</p>
+<p>Qtly. 1929. Page 22, last paragraph ("Another story .... Mahabrahma "), transfer to top of page 26. Page 23, Hne 22i, delete (uttaraslsakam) Page</p>
+<p>The in Magadha of Yaksa add:</p>
+<p>prevalence after line cults where further</p>
+<p>Jataka</p>
+<p>Bodhisattva being born indicated the</p>
+<p>307, is remarked<sup id="fnref:p13-1"><a class="footnote-ref" href="#fn:p13-1">4</a></sup><sup id="fnref:p13-2"><a class="footnote-ref" href="#fn:p13-2">5</a></sup><sup id="fnref:p13-3"><a class="footnote-ref" href="#fn:p13-3">6</a></sup></p>
+<p>in Manu, All Beings</p>
+<p>All</p>
+<p>Souls</p>
+<p>(sarvatmabhuti)</p>
+<p>especially</p>
+<p>III,</p>
+<p>In Mahavamsa, XXXVI, f., the cannibal Yakkha intended for the Yaksas.</p>
+<p>is converted, and bali offerings are allotted to him at the entrances to Ratakkhi</p>
+<p>Bhntayajna w^ould appear to be the same thing as villages.</p>
+<p>halt. Page 24, note 2, add</p>
+<p>Barua's identification of Yaksa shrines with hero mounds is similarly mistaken;</p>
+<p>p. 22)</p>
+<p>so too de la Vallee Poussin,</p>
+<p>1926, in L'Indc mix temps dcs Mauryas, pp.</p>
+<p>149, 150. On Yaksa</p>
+<p>Chanda, Mem.</p>
+<p>caityas see also</p>
+<p>3 ff.</p>
+<p>also i, the word cay. Atharva Veda, IX, Page 25, line 10, after Pisacas, read in Jataka No. 353 the Yakkha of a banyan tree receives bloody offerings. Page</p>
+<p>* See Goloubew, Ars</p>
+<p>13, add to Ajanta:</p>
+<p>footnote line</p>
+<p>Asiatica, X, pp.</p>
+<p>19-20. Page</p>
+<p>30, add</p>
+<p>In Haribhadra's Avasyaka-hka,</p>
+<p>8, 2 ff. the after line at Ayodhya;</p>
+<p>the image must Jakkha Surappia</p>
+<p>(Surapriya)</p>
+<p>has a temple repainted annually, and is neglected, he inflicts a pestilence on the people.</p>
+<p>if this</p>
+<p>Cf. Manimekhalai, Bk. XXII Page 26, story of Buddhi and Siddhi, add note</p>
+<p>S. K. Aiyangar, p. 169). (transl. by<sup id="fnref:p14-1"><a class="footnote-ref" href="#fn:p14-1">7</a></sup><sup id="fnref:p14-2"><a class="footnote-ref" href="#fn:p14-2">8</a></sup><sup id="fnref:p14-3"><a class="footnote-ref" href="#fn:p14-3">9</a></sup><sup id="fnref:p14-4"><a class="footnote-ref" href="#fn:p14-4">10</a></sup></p>
+<p>of Vajrapani attendant on Page i, add:</p>
+<p>Excellent representations note Buddha will be found on the large slab from Nagarjunikonda, here plate</p>
+<p>3, and of the same Amaravati illustrating the Marriage of Nanda, schools, on a slab both now in the Metropolitan Museum of Art, New York.</p>
+<p>2, add: A more nearly complete Kusana statue Page 31, note of Vajrapani from Mathura is illustrated in Cunningham, Archaeological Survey Reports, III, pi. XI,</p>
+<p>I use the designation Vrksaka (= Vrddhika, Varksi), of epic Page 32, line 6.</p>
+<p>(Hopkins, Epic Mythology, as most descriptive, and origin literally</p>
+<p>^ has recently shown</p>
+<p>But Dr. Vogel the same time exactly equivalent to dryad.</p>
+<p>" she who plucks flowers " that the word was, sala least salabhailjika, became, a technical term denoting representations of female types standing under trees, and was also the name of a ia/a-plucking festival in which women climbed and plucked does not follow that the the trees the flowers.</p>
+<p>course, or even often stands for a human</p>
+<p>There salabhanjikd in art always figure.</p>
+<p>is usually a Yakkhini; but Mahabevery reason to suppose, that the Vrksaka i-3a, "Who that, bending down the branch art thou the harata,</p>
+<p>III,</p>
+<p>265, kadamba tree, shinest lonely in the hermitage, sparkling like a flame of fire night, shaken by the breeze, oh thou of fair brows ?</p>
+<p>Exceeding fair art thou, yet</p>
+<p>Art thou a Danavi, an fearest naught here</p>
+<p>Devata, a YaksT, in the forest. Apsaras, or a fair Daitya girl, or a lovely maiden of the Naga king, or a Nightthe wood " shows wanderer</p>
+<p>(RaksasI)</p>
+<p>that the type could be identified many ways.</p>
+<p>6, previously identified only as a scene from the Evidently Yaksas, PI. 21, fig. Buddha's life illustrates the story of the Salabhanjika festival at Sravastl, Story</p>
+<p>; and my Notes No. 53 of the Avadana Sataka (Peer, p. 207, also cited by Vogel sur la sculpture bouddhique, Rev. des Arts Asiatiques, V,</p>
+<p>1928).</p>
+<p>after "charm" add: Page</p>
+<p>"the girdle</p>
+<p>Aditi,"</p>
+<p>line Page</p>
+<p>16, add fish-tailed elephants or horses the significance line these riverine vehicles will be discussed below, p. 47 f.</p>
+<p>\: A story Page 32, after line 22, add is told in the Mahdbharata of a mother and daughter who embrace two trees, and thus become the mothers of Visvamitra and Jamadagni (Hopkins, Epic Mythology, p. 183). On trees granting offspring to women see also Bloch, Th., Notes on Bodhgaya, A. S.</p>
+<p>I., A. R., 1908-09, p. 142 Meyer,</p>
+<p>J., Sexual life in ancient India, pp. 156-8; and p. 12 below.</p>
+<p>509, a poor woman has seven sons, and asked In the Hatthipdla Jdtaka, No. by whom she had them, she replies, pointing to the banyan tree by the city gate,<sup id="fnref:p15-1"><a class="footnote-ref" href="#fn:p15-1">11</a></sup> In the Kathasaritsagara, Ch. CV, offerings of wine, flesh, and other dainties are to be made to the Yaksas on the wedding day.</p>
+<p>The bride here says to her husband, " Before</p>
+<p>I prayed to the Yaksas to enable me to obtain</p>
+<p>I married you, you Page z^, Hne 2^, after "embrace," add:</p>
+<p>Atharva Veda, V,</p>
+<p>5, 3 "Tree after</p>
+<p>; and Jataka, V. 215, " When will Tarita's tree thou cHmbest, Hke a lustful girl "</p>
+<p>cling to me, e'en as a forest-creeper to some forest-tree? " daughter .... Page i, third paragraph, add:</p>
+<p>33, note</p>
+<p>Cf. iipaddha sar'iram, describing the manifestation of a devatCi living in a royal umbrella</p>
+<p>{Jataka, VI, 376).</p>
+<p>Brown, W. Page</p>
+<p>N., The i, add:</p>
+<p>Indian and</p>
+<p>"ote</p>
+<p>Christian miracles of U'alking on the zvatcr, Chicago, 1928.</p>
+<p>" Manasa Devi":</p>
+<p>Mr. Cauda Page</p>
+<p>8, image line</p>
+<p>Yaks! Layava as "(This image reads the inscription of the) 1922-23,</p>
+<p>165)</p>
+<p>to be made</p>
+<p>Sii, and made by Naka, has been caused for the sons pupil Kunika "</p>
+<p>this case Kunika becomes the name of a sculptor, not of a Yaksa. Page 41, description of plate 16, 2: more probably Agni, cf. similar figure with ram vehicle on a pilaster of the Raj Rani temple, Bhuvanesvara.</p>
+<p>3. Now Page 42, in the University Museum,</p>
+<p>Pennsylvania.</p>
+<p>plate fig.</p>
+<p>The Salabhanjika Page read:</p>
+<p>Sravasti,</p>
+<p>42, plate festival illusfig. trating the Avadana Sataka, Story No. 53;</p>
+<p>L., Avadanagalaka, p. 207, see Peer, and my Notes snr la sculpture bouddhiquc. Rev. des Arts Asiatiques, V, 1928. Pancasikha's song in the Sakka-pauha Suttanta</p>
+<p>II, 267 ^= Dialogues</p>
+<p>II, 302) we have an allusion to the worship of the sal tree in full the Buddha,<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">12</a></sup><sup id="fnref:p16-2"><a class="footnote-ref" href="#fn:p16-2">13</a></sup></p>
+<p>2. THE WATER COSMOLOGY</p>
+<p>INTRODUCTION</p>
+<p>I, and the addenda prefixed In Yaksas, to the present discussion, there has been accumulated a mass of material sufficient to show the antiquity and popularity of the Yaksa cults in India, and to establish the general character of the Yaksa type, which includes universal dei-</p>
+<p><em>Scan pages 5–16 of the <a href="https://archive.org/details/yaksas02coom">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p5-1">
+<p>of the</p>
+<p>substituted original text are by far the most important) will be incorporated in a new edition in the meantime they are made available to those who possess the</p>
+<p>first. ^Hillebrandt, A., Vedisch Yaksa, in Festgabe Richard Garbe, Erlangen,</p>
+<ol>
+<li>Pasupati, the waters, for thine increase flow the waters of heaven"; Vessavana's (Kubera's) sea Dharani "whence arise the clouds, whence the rain falls" {Dlgha Nikaya, II, 201) ; the powers exercised by the tutelary Yaksa Sata ; and the 3, infra) connection of the Yaksas and Yaksis with makaras and other riverine monsters as " vehicles."</li>
+</ol>
+<p><a class="footnote-backref" href="#fnref:p5-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p8-1">
+<p>Vessavana's</p>
+<p>magically</p>
+<p>produced rope</p>
+<p>trick</p>
+<p>described,</p>
+<p>the</p>
+<p>tree</p>
+<p>called</p>
+<p>The Indian rope trick mango."</p>
+<p>is described</p>
+<p>in early Celtic literature,</p>
+<p>in detail</p>
+<p>is attributed to Manannan Mac</p>
+<p>(Standish Hayes where</p>
+<p>Lir, god of the sea</p>
+<p>Celtic "good folk" and O'Grady, Silva</p>
+<p>Gadclica, London,</p>
+<p>p. 321)</p>
+<p>1892,&#160;<a class="footnote-backref" href="#fnref:p8-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p8-2">
+<p>hidden people " with Indian punyajana and giihyaka designating Yaksas. Page</p>
+<p>of Kubera arc</p>
+<p>2, add</p>
+<p>set up</p>
+<p>note</p>
+<p>Statues</p>
+<p>to be</p>
+<p>the crypt</p>
+<p>of a treasury, Kautilya, Arthasdsfra, II, 4, see Meyer,</p>
+<p>p. 75. Page</p>
+<p>The jewel-bearing lotus rhizome of the Bharhut coping</p>
+<p>6, note</p>
+<p>3, add:</p>
+<p>its source in the mouth of a kneeling elephant, not relief has</p>
+<p>in this case a</p>
+<p>fish-tailed elephant</p>
+<p>; the idea expressed</p>
+<p>is very clearly conveyed by a passage in the, of course much later, Dasakiimaracnnta of Dandin, Ch. X, where a girl</p>
+<p>is compared to a "jeweled vine (ratana-manjartkd) from the wishing-tree in Paradise {nandana-kaJpa-in-ksa)</p>
+<p>plucked</p>
+<p>sky</p>
+<p>(Atrdvafa)</p>
+<p>and</p>
+<p>the</p>
+<p>elephant</p>
+<p>tossed</p>
+<p>Nandana, of course,</p>
+<p>is equally the paradise of Indra and</p>
+<p>of Kubera to earth." (Hopkins, Epic mylhology,</p>
+<p>p. 84), though Airavata</p>
+<p>(a rain-cloud)</p>
+<p>is primarily Indra's elephant steed (perhaps once Varuna's).</p>
+<p>See</p>
+<p>pi. 77,</p>
+<p>figs. Page</p>
+<p>Vidhura Pandila Jataka Punnaka</p>
+<p>19, add:</p>
+<p>Senapati</p>
+<p>the</p>
+<p>line (General) and nephew of Vessavana. Page</p>
+<p>of Ganesa</p>
+<p>add:</p>
+<p>after</p>
+<p>addition,</p>
+<p>but</p>
+<p>the</p>
+<p>conception</p>
+<p>his</p>
+<p>line</p>
+<p>causer</p>
+<p>hindrances</p>
+<p>(piijd-vighnakartrnam) original</p>
+<p>capacity</p>
+<p>Vv^orship occurs frequently.</p>
+<p>Eliott informs me that Page</p>
+<p>7, end</p>
+<p>of third paragraph, add:</p>
+<p>Sir Charles</p>
+<p>offerings made</p>
+<p>Ganesa Japanese</p>
+<p>Buddhist</p>
+<p>temples</p>
+<p>where</p>
+<p>worshipped</p>
+<p>the</p>
+<p>in such include</p>
+<p>(sake), although</p>
+<p>as a</p>
+<p>forbidden</p>
+<p>spirits</p>
+<p>rule alcohol</p>
+<p>strictly places, and this affords further evidence of Ganesa's Yaksa connections.</p>
+<p>the goddess</p>
+<p>several</p>
+<p>connection</p>
+<p>Sri</p>
+<p>places</p>
+<p>there</p>
+<p>are</p>
+<p>indications (Laksmi) with Yaksas,</p>
+<p>g., as wife of Dharma in the Epic, she</p>
+<p>is the mother of Kamadeva, and her hand bears the mark of a makara,</p>
+<p>in some</p>
+<p>his symbol; Chinese Buddhist texts (Peri, loc.</p>
+<p>is the daughter of Manibhadra.</p>
+<p>ctt., p. 39) she</p>
+<p>Dhatarattha, who</p>
+<p>a Yaksa</p>
+<p>Jataka</p>
+<p>the daughter</p>
+<p>392 she</p>
+<p>See my Early Indian iconography,</p>
+<p>in Eastern Bharhut.</p>
+<p>II. Srl-Laksmt,</p>
+<p>Art, Part 3, 1929. Page 7, note 2, add:</p>
+<p>According to Burgess and Indraji, Inscriptions from the cave temples of Western India, 1881, p. 87, there was originally at the end of the verandah of Cave XVII at Ajanta a painting of a royal figure, with the inscrip-&#160;<a class="footnote-backref" href="#fnref:p8-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-1">
+<p>palasa-rukkha-devatd,</p>
+<p>of a</p>
+<p>that time</p>
+<p>deity</p>
+<p>palasa-tree,</p>
+<p>all</p>
+<p>of Benares were devoted</p>
+<p>to the worship</p>
+<p>of such the inhabitants</p>
+<p>(inangalikd) devatas, and constantly engaged</p>
+<p>religious offerings and the</p>
+<p>(balikaran-</p>
+<p>like adisu)." A similar statement</p>
+<p>is made in the Dummcdha Jataka, No. 50, and here the Bodhisattva seeing a crowd of worshippers with bloody offerings at a Banyan tree, " praying to the dcvata who had been reborn in that tree to grant them sons and daughters, honor and wealth, according to their hearts desire," himself draws near and behaves</p>
+<p>a worshipper</p>
+<p>offering perfumes and</p>
+<p>(piljctvd),</p>
+<p>flowers, lustration (abhiscka), circumambulates {padakkhhmm katvd) and so honors the devata, though actually only with a view to the ultimate substitution of a higher faith for that of the popular tree-cult.</p>
+<p>past, we Again,</p>
+<p>Jataka</p>
+<p>with</p>
+<p>reference</p>
+<p>the</p>
+<p>find</p>
+<p>that</p>
+<p>347, time men made</p>
+<p>The</p>
+<p>Devatas.</p>
+<p>Bodhisattva</p>
+<p>forbade</p>
+<p>hali</p>
+<p>offerings</p>
+<p>the</p>
+<p>the killing of animals for these offerings; then the Yakkhas, losing their halikamma,</p>
+<p>cases, so here Dcvata = Yakkha.</p>
+<p>in so many other were enraged."</p>
+<p>The problem Page 24,</p>
+<p>first paragraph</p>
+<p>of a</p>
+<p>after</p>
+<p>of the</p>
+<p>relation</p>
+<p>tree-spirit</p>
+<p>With very</p>
+<p>of some</p>
+<p>rare exceptions</p>
+<p>in the to a</p>
+<p>tree</p>
+<p>interest.</p>
+<p>spirit</p>
+<p>and</p>
+<p>Milindapanha,</p>
+<p>not</p>
+<p>explained</p>
+<p>the</p>
+<p>tree</p>
+<p>that</p>
+<p>wills</p>
+<p>acts, tree,</p>
+<p>itself</p>
+<p>3, 20: "'the aspen tree conversed with Bharadvaja.'</p>
+<p>But that</p>
+<p>last</p>
+<p>said, king, by a common form</p>
+<p>For though</p>
+<p>being unconscious,</p>
+<p>speech.</p>
+<p>tree,</p>
+<p>the dryad who</p>
+<p>the word&#160;<a class="footnote-backref" href="#fnref:p13-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-2">
+<p>tree cannot</p>
+<p>yet</p>
+<p>used</p>
+<p>designation</p>
+<p>talk,&#160;<a class="footnote-backref" href="#fnref:p13-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-3">
+<p>the dwells therein, and</p>
+<p>a well-known expression."</p>
+<p>in that sense</p>
+<p>tree</p>
+<p>talks</p>
+<p>Nothing In general, the</p>
+<p>is independent of that of the</p>
+<p>life of the tree-spirit</p>
+<p>tree. is commoner, when</p>
+<p>to be cut down, than a request to the</p>
+<p>trees are</p>
+<p>tree-spirit</p>
+<p>move</p>
+<p>being</p>
+<p>accompanied</p>
+<p>elsewhere,</p>
+<p>the</p>
+<p>request</p>
+<p>offerings.</p>
+<p>the Mayamataya</p>
+<p>said that a branch of the tree should be broken</p>
+<p>laid on</p>
+<p>off, the ground, dragged away and placed under another tree;</p>
+<p>evidently to provide</p>
+<p>with</p>
+<p>Tree</p>
+<p>necessary</p>
+<p>connecting</p>
+<p>however,</p>
+<p>the the</p>
+<p>spirit</p>
+<p>link.</p>
+<p>spirits, Jatakas and elsewhere</p>
+<p>often spoken</p>
+<p>are</p>
+<p>leaving</p>
+<p>trees</p>
+<p>temporarily</p>
+<p>their and appearing elsewhere on various occasions, so that they cannot be regarded as inseparably attached to their homes. On the other hand,</p>
+<p>in Jataka</p>
+<p>398, the domain of a tree-spirit seems to be limited to the area covered by the shadow of</p>
+<p>Gifts are placed on</p>
+<p>trees, or on the the</p>
+<p>at the foot</p>
+<p>of a</p>
+<p>tree.</p>
+<p>altar</p>
+<p>tree. consecrating trees or groves, the adhibasa</p>
+<p>(invocation) ceremony</p>
+<p>is performed on stone platforms below them (Agni Purana LXX). To find a Naga, instead of a Yaksa, as a rukkha-devata, as in the Mahdvanija Jdtaka, No. 493,</p>
+<p>is altogether exceptional. Page 24, after second paragraph, add</p>
+<p>Offerings to Yaksas are generally called bali, and although this term is used equally of offerings made to all the gods, and</p>
+<p>is to be understood, when specially also to the Manes,</p>
+<p>called an offering to&#160;<a class="footnote-backref" href="#fnref:p13-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-1">
+<p>Mayana," read: (=Kamadeva). Page 2y,</p>
+<p>2, after</p>
+<p>line Page 27, after line 3, fresh paragraph In the same book, in the Story of Bambhadatta</p>
+<p>12, Meyer,</p>
+<p>(Jacobi,</p>
+<p>p. 41)</p>
+<p>(bhatti = bhakli)</p>
+<p>gratified by a woman's devotion a Yaksa,</p>
+<p>brings about her marriage with king Bambhadatta. Page 27, after second paragraph, add</p>
+<p>In Dandin's Dasakumaracarita Prince Arthapala becomes the husband of TaravalT, daughter of Manibhadra. Page 27, line 29, for " is Vasudeva," read&#160;<a class="footnote-backref" href="#fnref:p14-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-2">
+<p>are Siva and Vasudeva." Page 27, last line, add footnote to Kings&#160;<a class="footnote-backref" href="#fnref:p14-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-3">
+<p>All four are called Yakkhas in the Bharhut inscriptions. Page 28, line 3, insert</p>
+<p>Mahavira is called Bhagavat, in the Aiipapatika Sutra, passim.</p>
+<p>i, add: On Vajrapani see also Spooner, E. C, The Fravashi of Page 30, note Gautama, J. R. A.</p>
+<p>But Mrs. Spooner</p>
+<p>is quite wrong in thinking that</p>
+<ol>
+<li>"the</li>
+</ol>
+<p>Not</p>
+<p>conception</p>
+<p>of the guardian</p>
+<p>angel</p>
+<p>un-Indian."</p>
+<p>to mention</p>
+<p>other examples we have the very word, arakkha-devata in Jataka, V, 429 and VI, 281 in the former case a father, in the latter a mother, reborn in the spirit world,</p>
+<p>still living. An identification of Vajrapani as a Yaksa or YaksT, protects a child with the Buddha's " external soul "</p>
+<p>is quite impossible.</p>
+<p>numbered "4"&#160;<a class="footnote-backref" href="#fnref:p14-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-4">
+<p>Waddell " Page</p>
+<p>the</p>
+<p>note</p>
+<p>beginning</p>
+<p>should</p>
+<p>with reference to " Lag-na-rdo-rje."&#160;<a class="footnote-backref" href="#fnref:p14-4" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-1">
+<p>I offered prayer to the deity who inhabits</p>
+<p>tree, and he answered me by</p>
+<p>this giving these boys." The translations err in making the Rukkhadevata feminine. In the Dummedha Jdtaka, No. 50, people worship the Devata of a banyan tree ( ? Kubera) for " sons and daughters, honor and wealth." In Bana's Kddambari,</p>
+<p>134, Queen</p>
+<p>performs</p>
+<p>Vilasavati,</p>
+<p>desiring</p>
+<p>child, variety of ceremonies, amongst others " with a sunwise turn, she worshipped the pippala and other trees to which honour was wont to be shown." ^ The woman and</p>
+<p>literature and</p>
+<p>art, Acta</p>
+<p>or salabhanjikd,</p>
+<p>in Indian</p>
+<p>tree, Orientalia, VII, 1928.&#160;<a class="footnote-backref" href="#fnref:p15-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-1">
+<p>for</p>
+<p>For</p>
+<p>significance and pre-Buddhist blossom</p>
+<p>char-</p>
+<p>offspring."</p>
+<p>the</p>
+<p>fertility</p>
+<p>Vogel (The Woman and</p>
+<p>S., XIV, p. 69. acter of this festival see also J. B. O. R. Tree or salabhaujikCi in Indian literature and art, Acta Orientalia, VII, 1929) has&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-2">
+<p>woman and tree " shown that the architectural term salabhanjika, applicable to</p>
+<p>is derived from the name of this festival.</p>
+<p>(e. gt. Yaksas, figures</p>
+<p>PI. 20, Page 42, plate 22,</p>
+<p>i, for vrksaka read vrksaka.</p>
+<p>fig. Page</p>
+<p>Height</p>
+<p>add</p>
+<p>Vogel,</p>
+<p>Catalogue</p>
+<p>description of the Archaeological Museum, Mathura, p. 90. Page 43, Appendix, V, add</p>
+<p>\: In Haribhadra's Sanaikiimaracarita, 514, Mayana's dyayana</p>
+<p>is likewise in a grove.</p>
+<p>In the Dasakumaracarita, Qi. V, the maidens of</p>
+<p>(arcayanti) Manobhava (= Mayana, Kamadeva), laying their Avanti worship</p>
+<p>perfumes,</p>
+<p>and</p>
+<p>Chinese</p>
+<p>silk on</p>
+<p>sand offerings</p>
+<p>flowers,</p>
+<p>turmeric,</p>
+<p>the</p>
+<p>level</p>
+<p>in the cool shade of a mango-tree. (saikata-iale)&#160;<a class="footnote-backref" href="#fnref:p16-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="yaksas-part.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: YAKSAS, PART">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+YAKSAS, PART
+</div>
+</div>
+</a>
+<a href="2-the-water-cosmology.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. 2. THE WATER COSMOLOGY">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. 2. THE WATER COSMOLOGY
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
