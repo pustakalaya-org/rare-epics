@@ -1,0 +1,615 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-in-ernet-dli-2015-30960-text/how-to-read-the-gita.html">
+<link rel="prev" href="foreword.html">
+<link rel="next" href="the-content-and-the-form-of-the-gita.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ec8afd9609"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>HOW TO READ THE GITA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#how-to-read-the-gita_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+HOW TO READ THE GITA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Lectures On The Bhagavad Gita (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lectures-on-the-bhagavad-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+LECTURES ON THE BHAGAVAD GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="foreword.html" class="md-nav__link">
+<span class="md-ellipsis">
+FOREWORD
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+HOW TO READ THE GITA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="how-to-read-the-gita.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+HOW TO READ THE GITA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#how-to-read-the-gita_1" class="md-nav__link">
+<span class="md-ellipsis">
+HOW TO READ THE GITA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-content-and-the-form-of-the-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE CONTENT AND THE FORM OF THE GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-gita-and-spiritual-life.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE GITA AND SPIRITUAL LIFE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-gita-and-contemporary-thought.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE GITA AND CONTEMPORARY THOUGHT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-gita-and-svadharma.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE GITA AND SVADHARMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-gita-and-progress.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE GITA AND PROGRESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-bhagavad-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE BHAGAVAD GITA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#how-to-read-the-gita_1" class="md-nav__link">
+<span class="md-ellipsis">
+HOW TO READ THE GITA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="how-to-read-the-gita">HOW TO READ THE GITA<a class="headerlink" href="#how-to-read-the-gita" title="Permanent link">&para;</a></h1>
+<h2 id="how-to-read-the-gita_1">HOW TO READ THE GITA<a class="headerlink" href="#how-to-read-the-gita_1" title="Permanent link">&para;</a></h2>
+<p>and induce our young men, especially students, to make it the staff of their lives early in their my aim is thus a very career, practical one, I do not like to be drawn into any controversy regarding the interpretation this</p>
+<p>I have not got the qualifications that passage. necessary taking part for theological dis-</p>
+<p>I am not a great cussions.</p>
+<p>Sanskrit scholar and I have not made any systematic study of schools of Hindu Philosophy. the various all of you kno-sv, my subject is English language and only</p>
+<p>LiteraGire.</p>
+<p>for qualification undertaking to speak on</p>
+<p>Gita that intensely love that scripture which has transformed my life.</p>
+<p>I want that others also should the same benefit from reading derive it as have done. There are various ways of reading the Gita. There is first of all the ritualistic way of reading it as part of daily ceremonial. How mechanical this sometimes becomes will be seen when we remember that many of the readers of this class do not know Sanskrit and look upon the verses as sacred mantras which purify men by the meaning their very utterance, whether it is not in this way understood or not.</p>
+<p>Well, that I want our young men to read the Gita.</p>
+<p>theologian’s way Secondly, there is the</p>
+<p>Every reading sectarian gospel.. professed student of Hindu theology is expectthe Prasthanatraya—the</p>
+<p>Upanito read shads, the Brahma Sutras and</p>
+<p>Bliagavad, Gita—with the Acharya the commentaries</p>
+<p>The Gita is thus made of his particular sect. part of a theological course, and the aim of the to understand scripture hov' student system lends support philosophical</p>
+<p>I do not say that this teacher.</p>
+<p>particular way of studying the Gita is entirely wrong, or</p>
+<p>But that is not the way suitable for profitless. .a young man who wants to make the scripture his spiritual guide.</p>
+<p>Thirdly, there is the European scholar’s way all the critical appaof reading the Gita Avith ratus available to him because the scripture is one of the notable books literature curiosity more intellectual</p>
+<p>Avorld.</p>
+<p>that prompts foreigner anything than else</p>
+<p>We ourselves to know what the Gita teaches. are actuated by this spirit to read the Christian</p>
+<p>But</p>
+<p>Koran.</p>
+<p>is not in gospels or the this way that a Hindu student should appro^ich the countrymen which thousands Gita hie regard as a sacred book and which has shaped ideals and their their spiritual satisfied religious needs.</p>
+<p>old-time</p>
+<p>Christian</p>
+<p>Lastly, there Missionary’s way of reading the Gita,;only for the purpose of finding fault with it and of provpassages how ing isolated qiioting inconsistent, unsatisfactory and, above all, far inferior to his own gospels.</p>
+<p>I admit that the to Hinduism of the missionaries attitude somewhat</p>
+<p>But I very changed now.</p>
+<p>doubt much whether the change amounts to anything</p>
+<p>The old Adam more than a change of tactics. who believed that Christianity was the crown</p>
+<p>Only he has grown of Hinduism is still there.</p>
+<p>x^olite* H little more is not in super-this spirit that the Gita should be read by cilious</p>
+<p>Even when they come across our young men.</p>
+<p>may of what which speak terms verses to be an or an appear obsolete science anti-quated social order, they should pause and try the message and to understand spirit to distinguish the kernel from the husk learn of the living seed.</p>
+<p>But probably some of my young friends may should we read</p>
+<p>‘‘Why</p>
+<p>Gita? say, have so many books to read.</p>
+<p>The demands on our are already too many.’’</p>
+<p>True, tiipe</p>
+<p>But demands many.</p>
+<p>imperious are this demand and give unity direcwill all the other demands when once you tion</p>
+<p>Your admit into your programme.</p>
+<p>life shreds and thing patches religion till comes into it and makes it a seamless garment. For, remember, true religion is not a separate of your but activity only soul, the* spirit which you carry on all your activitie^B. something which introduces order and singleness of aim into your manifold activities which otherwise would remain chaotic and aimless. The life of a truly religious man is like a statue rock, whereas carved out of a single life of a man who has not come under the influence of a great religious ideal is like a scarecrow a thing of shreds and patches.</p>
+<p>Moreover our is cast in a world full of sorrow, pain and lot</p>
+<p>The that we have disappointment.</p>
+<p>pleasures</p>
+<p>The^^ seem to exist only to make are fleeting. our sorrows more poignant.</p>
+<p>Especially so our country, which has been called “the land tears and sorrow.”</p>
+<p>this welter all poverty, unemployment, ignorance, disease and death, our mainstay for ages has been religion.^ Without the consolations of religion the lot of our masses would have been much more miser-</p>
+<p>But it is not merely as a dope able than it is. that I am recommending the study of the Gita to our young men.</p>
+<p>is not to forget their</p>
+<p>I am asking them to cares and sorrows that to look them read but this scripture, full in the face and set in opposition to them their own unconquerable souls fortified by self-knowledge and faith in God.</p>
+<p>are some prophets among</p>
+<p>There false esi3ecially*among University teachers, who say that literature could serve the purpose of reliand that the gion study of poetry could substituted for the study of the scripture.</p>
+<p>have elsewhere discussed this question length, T will only state my conclusion here by of my essays quoting from one</p>
+<p>^‘The centre of religion is nothing less than beyond expansion consciousness limits of the individual mind so as to embrace and bliss which that universal consciousness we call Deity.</p>
+<p>It will be observed at once that is in a way the very anti-the core of religion</p>
+<p>For thesis the core poetry. complete surrender of a separate self, the repu-</p>
+<p>And diation of the human standpoint.</p>
+<p>act thus is obviously to move away from the human and joy jand position of laughter tears, sorrow, of love and hate.</p>
+<p>It is an attempt to reach a state in which man ceases to be man, and therefore poetry cannot follow him there</p>
+<p>For without poetry ceasing poetry. revels in the antinomies of emotion, while reli-</p>
+<p>Poetry gion transcend them.</p>
+<p>contries while serves individual values, religion all surrenders them</p>
+<p>Poetry loves rainall. bow colours creation, while religion the pure white radiance seeks eternity. Poetry lives and moves and has its b^ing amid the many, while religion ascends tjie One. Therefore, as an English mystic poet has said, ‘^Poeti-y cannot soul, but makes save worth saving.’’</p>
+<p>Poetry enriches the treasures of the heart of man, and religion offers them at the feet of God.”</p>
+<p>Moreover, poetry has not got the driving power which religion has.</p>
+<p>only points it cannot make you lead the good life, but Therefore, young men, do not be carried away by the heresy that poetry could be a substitute</p>
+<p>Each has its own part to play in for religion.</p>
+<p>Prom my own of man. the progress experience as a student of literature and of religion I say that the functions of the two are sepabegins where and that in fact religion rate, poetry leaves off.</p>
+<p>This does not mean that .yon should wait till your old age for a serious study of religion. There is a misconception that religion is only it is only after a man makes for the old, that money and retires from his active that life lie should begin to read the Bhagavad Gita and</p>
+<p>But if 'religion is to be a force similar books. that transforms our lives, if it is to be a spirit that gives a unity and a singleness of aim to all activities and not simply a knowledge our doctrines or .dogmas, what is the use of going it when^all our activities are over and when our lives have almost come 'to an end? What frethat when a man ignores quently happens in his early life the imperious need of his heart religion, he speedily becomes a prey to for a why many</p>
+<p>That</p>
+<p>'our superstition. graduates who were sceptics in their University days become as bigoted and superstitious their old age as any ignorant peasant.</p>
+<p>If it is mere mechanical not ritualism that satisfies them, it is often nothing more than a self-satisfied knowledge of the doctrines of a particular</p>
+<p>In any case of mediaeval theology. school to do with conduct which has three-little fourths of religion. How far the Gita is from it is partly the aim of such types of religion, to show.</p>
+<p>I, therefore, implore these talks all students to begin reading the Gita from to-day and try to mould tiieir lives according its</p>
+<p>It is the best scripture for a Hindu teaching. who wants to know the essence of his religion and is in need of a spiritual guide.</p>
+<p>For Gita is*simple and easy on the whole;</p>
+<p>it is unabove sectarian;</p>
+<p>and, practical all,</p>
+<p>What vistas of gospel.</p>
+<p>it opens sj)iritual life up for the young student who allows it to influence his thought and conduct! No wonder that those who feel grateful to this scripture for the solace and guidance it gives call it their mother. Mahatma</p>
+<p>Gandhi once said in an jiddress to his mother earlj in students that he lost life, but</p>
+<p>That that the Gita took her place.* really the feeling of every Hindu who has gone it in moments of doubt, despair or sorrow.</p>
+<p>Hindus necessit}^ of the Gita for</p>
+<p>If the all who want to lead a good life with a worthy purright method established, what pose all, are we of approaching</p>
+<p>First read the Gita in the original or in translations? The answer is simple.</p>
+<p>If you cannot read and understand it in the original, read it at least in</p>
+<p>I am</p>
+<p>Let me say once that translations. not one of those who believe that a knowledge of Sanskrit is essential to our salvation. Please remember that the whole of Christendom reads</p>
+<p>Appendix the message of its Master not in the Aramaic in which Christ is said to have delivered it, nor in the popular Greek in which is recorded, but in the various vernaculars of Europe. average he should</p>
+<p>Christian ever that feels</p>
+<p>Greek he can understand before learn</p>
+<p>Similarly, no average Hindu should gospels.</p>
+<p>cannot understand ever think that message of the Gita without a knowledge it is an immense</p>
+<p>I do not deny that Sanskrit.</p>
+<p>a Hindu advantage student possess knowledg# of Sanskrit. I myself am profoundly grateful' to my father who made me take Sanskrit as my optional language in my High School classes. With the little knowledge of Sanskrit I in my picked up schoof and college classes, have been able to read the Gita and also explore</p>
+<p>But at the same its sources, the Upanishads.</p>
+<p>T say emphatically that a lack time knowledge of Sanskrit is no excuse on the part of a Hindu student for being ignorant of the</p>
+<p>There are now available, contents of the Gita. and too, innumerable transin cheap editions</p>
+<p>There are translations lations of the scripture. in our vernaculars, and there are translations</p>
+<p>I should like to recommend both. in English. For in the vernacular translations, at any rate the same Sanskrit expressions our</p>
+<p>Telugu, are used as are found in the original, and they will form an easy transition to the sacred verses themselves. But I am afraid many of these expressions have now become hackneyed and technical and have lost all their original freshness and so often fail to interpret the Gita in</p>
+<p>And of modern unless we underterms life. stand the Gita in terms of our own lives, we cannot derive any benefit from it. For I cannot too often repeat that our students should read the Gita not as a piece of theology or philosophy, but practical guide spiritual life. venture to submit, therefore, that joi^^bably an English translation would serve their purpose</p>
+<p>Most of better than a vernacular translation. our and students in schools colleges present day think in English and, therefore, an expression disinterested like life activity’^ has a greater appeal to their minds than the familiar expression— ^ ^ Karma-Yoga, ” wonder, that within the therefore, thirty last was</p>
+<p>Gita years, after translated into English and made available to all at a nominal price, this scripture entered upon a new career</p>
+<p>We must frankly admit that wc of conquest. owe immense debt gratitude</p>
+<p>Natesan Mrs. Besant and to Messrs. G. and having popularised</p>
+<p>Gita for through a cheap English translation. After the question whether the Gita should be read in the original or in translations, comes</p>
+<p>Are we to the question of the commentaries. read the bare text or the text with the commen-</p>
+<p>I unhesitatingly say that in the early taries? stages you should confine yourselves to the bare</p>
+<p>I know this is quite contrary to the traditext.</p>
+<p>To some of our countrymen, tional procedure.</p>
+<p>the commentary reading</p>
+<p>Gita without some Acharya or other is simply anathema. have the greatest respect for our Acharyas. We moderns are .pigmies before these great giants. We are n»t fit to untie their shoes either in the region</p>
+<p>G&gt;f scholarship or purity of life or single-</p>
+<p>But must remember ness of aim.</p>
+<p>that they interpreted the Gita and the Upanishads</p>
+<p>They needs according age.</p>
+<p>their to Hinduism rendered invaluable service it which emphasising those aspects time were in danger of being ignored. If we are to be loyal to the spirit and not merely the letter of their great commentaries, we should try in our own humble way to interpret the Gita according to the needs of our own age and in terms of our own lives.</p>
+<p>In doing so w^e cannot^ ignore course, traditional interpretations. In fact many a difficult verse would remain a dark mystery to us but for light it by a Sankara or a Ramanuja. thrown upon But what I submit is that there are hundreds of in the Gita which present no verses difficulty and upon the whatsoever interpretation which all are agreed.</p>
+<p>These are quite enough</p>
+<p>We can go direct to them, for our purposes. translate them into of our day and the idiom</p>
+<p>Therefore my assimilate advice their spirit.</p>
+<p>youngstudent has always been this.</p>
+<p>Read the bare Plunge into the Gita unaided.</p>
+<p>original or translation text either</p>
+<p>Mark all those passages over and over again.</p>
+<p>Meditate on them and which to you.</p>
+<p>ax)peal</p>
+<p>You act on try them.</p>
+<p>will find»that light will come to you strange and unexpected</p>
+<p>You might ways.</p>
+<p>the commentaries refer later on and find out the meaning of the diffi-</p>
+<p>But is not impossible nowacult verses.’’ days</p>
+<p>Gita editions either find give you English or our vernaculars which on the notes interpretations given different by the Acharyas of the difficult passages in in a handy form.</p>
+<p>Such editions considerably simplify the task of even an advanced student of the</p>
+<p>Gita.</p>
+<p>The next question is whether is necessary to read the Gita every day as some people do, it is enough to make a study of or whether its message and leave understand that.</p>
+<p>depends with Well, object all which YOU read</p>
+<p>If it is only to understand the contents of a famous book, a more or less it for a month or two would detailed study of</p>
+<p>But if the Gita is to be used as a be enough. spiritual guide in every detail of your CJ^nduct, if the Yogin that it describes in several places to be your it is necessary that you ideal,</p>
+<p>The should go scripture every this day.</p>
+<p>could be read through in two or Gita three</p>
+<p>But to understand and hours.</p>
+<p>assimilate all w'ould probably a whole that teaches, take life-time. Therefore best procedure for young student seems to be this.</p>
+<p>In the begini should read ning he it through several times marking all the passages that appeal to him. Then he should take it chapter by chapter and carefully and read understand try</p>
+<p>And finally he logical sequence of the verses. should make it a habit to read a chapter or a of a chapter every morning and carry section two and make his mind a verse his thoughts dwell on it in the course of the day, whenever he has</p>
+<p>Thus gradually the leisure. sacred words and exxoressions should soak into him and enter into the very fibres of his heart. From my own experience I tell you that you may read the Gita a thousand times and think you have exhausted its meaning, but the next it you will get a new light which time you go to you never dreamt of before.</p>
+<p>The suggestivethis wonderful book ness is really infinite, when once you approach it in the right spirit.</p>
+<p>And what is the right spirit!</p>
+<p>Briefly, I think</p>
+<p>You should not look upon the Gita th?s. as simply a dialogue between two historical or quasidiistorical characters in the remote past. You should look upon it as a living dialogue that goes on every day in the recesses of every</p>
+<p>God speaks to us as He spoke striving soul. to Arjuna on the field of battle, if only we tune our ears to hear His voice.</p>
+<p>His is a continuous men.</p>
+<p>unto</p>
+<p>His revelation children witnesses do not belong to the past oMy.</p>
+<p>His</p>
+<p>The this you are not dead. oracles truth if only you look upon every will understand, verse in the Gita as addressed to you personal-</p>
+<p>Say yourself whenever you read myself am Arjuna.</p>
+<p>It is me that scripture, is reprimanding when He says: the Teacher</p>
+<p>‘Whence feeling come has loathsome this upon thee ignoble, this crisis!</p>
+<p>thee from heaven.</p>
+<p>it debars disgraceful,</p>
+<p>It does not become not yield to this weakness.</p>
+<p>Shake this base of heart faintness thee.</p>
+<p>off and stand up.’</p>
+<p>2 and 3.)</p>
+<p>that He is addressing when He is me says doest, whatsoever</p>
+<p>‘Whatsoever thou thou whatsoever thou whatsoever offerest, eatest, givest away and whatsoever thou austerities thou dost practise—do that as an offering unto me.’</p>
+<p>(IX. 27.)</p>
+<p>it is me that He ‘‘And finally is takkig into His loving arms when He says ‘Surrendering all duties, come unto me alone</p>
+<p>Do not grieve, for I will release for shelter. thee from all sins.’ (XVIII. 66)”</p>
+<p>spirit, my friends, that I want this ill you to approach the Gita.</p>
+<p>Unless you learn to sacred words in terms of your interpret ,the own lives, you cannot wring the secret out of them.</p>
+<p>One word</p>
+<p>Nothing you more.</p>
+<p>helps understand the suggestiveness of the Gita of prayer contemplation. well habit Knock and it shall be opened, ask and it shall</p>
+<p>Sometimes we given”.</p>
+<p>our ignorance and foolishness ask for stone, and bread is given the early stages of a life of prayer we ask for the fleeting things of this wwld, but in a very short time we learn to overcome this say, “Not weakness and are a position</p>
+<p>A man who will, but Thy will be done”.</p>
+<p>lesson of surrendering his will has learnt this of God, who has understood the will</p>
+<p>“Nimitta matram meaning injunction bhava Savyasachin” (Be thou only the outward cause, O Arjuna) has come very near the core</p>
+<p>Thus the habit of of the teaching of the Gita. daily prayer and the habit of the daily reading supplement the, Gita should each other. They should be like the two wings of a to us</p>
+<p>The wisdom of the ages and individual bird. effort should both co-operate in achieving spiri-</p>
+<p>Without individual effort there tual progress. can be no progress; and without the guidance of the scripture there is no guarantee that the progress would be truly spiritual. Grentlemen, to-day I have tried to confine myself to the subject ‘^How to read the Gita.’’ You should excuse my temerity in assuming that I am addressing those who have not yet read</p>
+<p>I know a matter that fact</p>
+<p>Gita. there are many here who have read that book more often perhaps</p>
+<p>But than</p>
+<p>I have done.</p>
+<p>is intended primarily for talks this series of young students who have not benefit made their acquaintance with yet</p>
+<p>Gita. That is why I have included in the series this and preliminary rather talk superficial ‘^How to read the Gita.” To-morrow I will go to the subject proper and speak about the content and the form of the Gita.</p>
+<p>OF THE GITA have always considered that content and the form</p>
+<p>Gita cannot be better</p>
+<p><em>Scan pages 18–33 of the <a href="https://archive.org/details/in.ernet.dli.2015.30960">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="foreword.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: FOREWORD">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+FOREWORD
+</div>
+</div>
+</a>
+<a href="the-content-and-the-form-of-the-gita.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. THE CONTENT AND THE FORM OF THE GITA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. THE CONTENT AND THE FORM OF THE GITA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
