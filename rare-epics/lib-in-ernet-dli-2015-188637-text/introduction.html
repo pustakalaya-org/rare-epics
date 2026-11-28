@@ -1,0 +1,2735 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-in-ernet-dli-2015-188637-text/introduction.html">
+<link rel="prev" href="preface.html">
+<link rel="next" href="the-meaning-of-the-mahabharata.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ec8afd9609"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Mystery Of The Mahabharata (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mystery-of-the-mahabharata.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE MYSTERY OF THE MAHABHARATA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-meaning-of-the-mahabharata.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE MEANING OF THE MAHABHARATA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-new-language.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. A NEW LANGUAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-systems-of-hindu-thought.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE SYSTEMS OF HINDU THOUGHT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-golden-egg-and-the-universe.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE GOLDEN EGG AND THE UNIVERSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="theories-and-their-application.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THEORIES AND THEIR APPLICATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-origin-and-character-of-sanskrit.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE ORIGIN AND CHARACTER OF SANSKRIT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-method-of-interpretation.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE METHOD OF INTERPRETATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hymns-of-the-vedas.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE HYMNS OF THE VEDAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-gods-of-the-vedas.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE GODS OF THE VEDAS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>idea of the Mahabharata, as a great picture great Philosophy of Life, occurred to me almost like a dream.</p>
+<p>of my have pursued eight years; and it for nearly the result is contained in this volume; and study, relating to the Vedas, that, relating to the Mah«bh&lt;a;rata, will follow in the next- My study of the Mah«bh«rata led me to the Vedas,</p>
+<p>Upanishads, ^atapatha Br«hma«a, and the Systems of Hindu Philosophy;</p>
+<p>is, even the “story”</p>
+<p>it claims picture of all for to be, sacred philosophy and literature and is in this light that have explained and interpreted</p>
+<p>It was my intention to publish the work as a whole, from the Vedas to the Mahabh^^rata, in order that my interpretation</p>
+<p>But the work was vaster than might be properly understood.</p>
+<p>; and, as a number of persons with whom</p>
+<p>I had I had imagined as complete a occasion to discuss the subject, desired to see possible without waiting for the end of the statement of it as</p>
+<p>I prepared the present volume ending with the Vedas, whole, to be followed by another, relating to my interpretation of the “ story ” of the Mahabhairata, as soon as possible. The present volume was accordingly written more than two years ago, and.</p>
+<p>But</p>
+<p>I felt that the character of the subject printed last year. was hardly be such could that significance realised its full interpretation of the “story” of the Mahabharata without an</p>
+<p>Though a the second volume itself ; and so in hand.</p>
+<p>I took number of points, first volume have been dealt with the amplified and explaiired in greater detail in the second,</p>
+<p>I have of the first part, and had little reason to alter the conclusions</p>
+<p>The second part, relating to it is issued without any change. the “story” of the Mahabhitrata, will appear at an early date.</p>
+<p>The main present work is of the the sacred idea that from the Vedas books</p>
+<p>Hindus, the</p>
+<p>Mahabhairata, of the</p>
+<p>THE MYSTERY OP THE MAHABHARATA described as the fifth and last Veda, the one the with deal problem of all problems,—the Truth of life conceived in various life,— its</p>
+<p>The Vedas examine the different ways.</p>
+<p>theories of and end—in the form of Hymns;</p>
+<p>the manifestation, origin, represent the supreme creative energy conceived Br^hmawas the Upanishads and the Systems of as Action</p>
+<p>Sacrifice Hindu same with with</p>
+<p>Philosophy deal the subject less symbolism and more directly</p>
+<p>; while the Purawas and the great</p>
+<p>Mahabharata Epics of RatnayaMa. and describe</p>
+<p>Story-</p>
+<p>And all demonstrated by means of the can form.</p>
+<p>this ancient method based on the of interpretation, analysis words and names into their component syllables and letters, sacred works which has the sanction of all the of the Hindus. I have dealt with only the Vedas and the Mahabharata in this manner but a method that applies to the first and last of the sacred works, must apply equally to all.</p>
+<p>I am conscious of the character of the present work and its new point of view, when judged the light of modern theories and modern criticism, that come from specially those</p>
+<p>But</p>
+<p>West.</p>
+<p>works the student the original the Hindus can, lightly dismiss this</p>
+<p>I believe, interpretation;</p>
+<p>for the heart of Hinduism has always held that is a deep there philosophy of life, now lost, behind the “ hymns ” of the Vedas, of the Br«hma«as, and the the “ sacrifices ”</p>
+<p>“stories”</p>
+<p>of the</p>
+<p>; and this is also the old traditional Pura^as and the great Epics</p>
+<p>And in the light of this method of letter-analysis, the belief. sacred works of the Hindus are to admit of this easily found</p>
+<p>But if this be correct, the principal Sanskrit works will view. all require a new interpretation, not only in the mass, but in the power of a single</p>
+<p>; and this is beyond detail individual, however devoted therefore hope that some his task. others also may feel interested in the work and assist.</p>
+<p>to Sacred Works</p>
+<p>I^ey</p>
+<p>The Law of Life : Brahmanda.</p>
+<p>The reader will find little difficulty in grasping the main idea of the</p>
+<p>The subject.</p>
+<p>understood by whole conception the Hindus,</p>
+<p>Life, based on the organic Cell or Ovum, the first and final form of of which has been evolved all manifest out the great life,</p>
+<p>Hira«ya-garbha</p>
+<p>Golden ancient idea the</p>
+<p>Foetus, the Ovum Brahmanda.</p>
+<p>Brahma?, the</p>
+<p>Creator of the said “As universe the for</p>
+<p>Cell,</p>
+<p>All manifestations of life, the meanest and the Brahma«nfa.” ‘ are conceived as created out of this one pervading, mightiest,</p>
+<p>; and together by one omnipotent energy held fundamental, universal Law. Nor will there be any difficulty in understanding the method of interpretation, of which the light the sacred works of the Hindus are seen to relate to but different ways of expressing as arising out of theories of different life, of the universal Ovum or</p>
+<p>According to the conception</p>
+<p>Cell. this idea the Sansknt language itself is conceived as a picture of Brahmmda,^ by means its vowels and reproducing, rules and grammatical</p>
+<p>Sandhi consonants, general structure.</p>
+<p>centrosomes and cytoplasm, the idea of the nucleus, forms,</p>
+<p>; and the form, action and inter-action chromosomes of the Cell of its constituent parts; so that each expression, word or letter might be the mirror of a great science, a great philosophy, and a great religion, all united together in one Truth. This theory of the origin of the Sansknt language will be found to be in tradition that the Lord Mahadeva harmony with the ancient played on his “drum”, 'and the notes that arose constituted</p>
+<p>Sansknt form alphabet;</p>
+<p>the the of the the letters for “drum”</p>
+<p>the</p>
+<p>Universe that action identical explains why each letter (Fig. 27, p. 181); and is this that of the alphabet has so many meanings in Sanskrit.</p>
+<p>This single, great, and universal Law is found to apply not but also to Physics, Mathematics, Astronomy only to Biology,</p>
+<p>;—indeed, the ancients imagined or and Medicine to all that knew</p>
+<p>; and furnishes a key to a proper understanding of their ideas of science, philosophy, and religion as expressed in their first sight, appear to be almost</p>
+<p>This might, sacred works.</p>
+<p>life may not be rejected merely stupendous; but a theory of</p>
+<p>Indeed, no new interpretabecause of its comprehensiveness. tion of the sacred works can be<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">1</a></sup></p>
+<p>THE MrSTERt OP' THE MAtHABHARATA it is complete and comprehensive for these books are unless divine and to be believed great store-house universal knowledge revealed to Man</p>
+<p>; and the Mah«bh&lt;3!rata, regarded as the fifth Veda or the most perfect work of wisdom, is said lighting up properly and completely the whole to be “a lamp, womb of Nature;</p>
+<p>Brahm&lt;2, dealing with the eternal the existent and existent-non-existent universe together with the principles of philosophy, medicine, reproduction, progression,</p>
+<p>Space, Sun, Moon, re-birth, Time,</p>
+<p>Planets and birth, death, Stars —indeed, the human mind can imagine that</p>
+<p>;—and all understand the described great source</p>
+<p>Hence no new interpretation of knowledge in the universe.^ the sacred works of the Hindus can be unless satisfactory, manner, how scientific and can show, systematic the Vedas the Mah^bharata as a can be accepted divine, of universal knowledge</p>
+<p>; and so great source other works, all each in its degree.</p>
+<p>That the task is difficult, cannot be denied</p>
+<p>; but it cannot be beyond human capacity</p>
+<p>; for that which has been conceived,</p>
+<p>But, when we come can equally well be interpreted by man. to examine the ideas of the as understood by the universe, appear they remarkable, ancients, not their for so much and complexity, their simplicity;</p>
+<p>its simplicity that we have the one and only great test of Truth.</p>
+<p>Fundamental Ideas.</p>
+<p>Leaving aside details, which have been dealt with in the following pages, the fundamental ideas of the ancients may be summed up as follows®;</p>
+<p>The whole universe of Purusha and is created out the male and but whether female Praknti, energies of life;</p>
+<p>first and original source, or the two Purusha or</p>
+<p>Prakriti is its from very are united together the beginning, is difficult, if not impossible, to know.</p>
+<p>The most elementary form</p>
+<p>; and of life the Cell such is also Btahmanda.</p>
+<p>Each or the</p>
+<p>Cell of the</p>
+<p>Universe.</p>
+<p>it and created out formed image, object of life its energies and containing all the characteristics the parent</p>
+<p>See Chapter</p>
+<p>See Chapter CelL Aud so it is said “ As it is in the organic Cell, so is it in Brahmauda"</p>
+<p>The and universe manifest partly partly</p>
+<p>The unmanifest is the Heart, and out of unmanifest.</p>
+<p>it are</p>
+<p>;—Buddhi, •created the seven manifest energies of life</p>
+<p>Mind, and the five elements, Ether, Air, Fire, Water and the element</p>
+<p>These, ahd Earth.</p>
+<p>with properties, their characteristics; modifications, constitute all manifest life.</p>
+<p>Method op Interpretation^ These are the simple and is by examining theni in</p>
+<p>; and basic ideas of the ancients different combinations and from different points of view, that their systems of thought and religion, they have constructed</p>
+<p>And it is each to be a picture of a great idea of the universe.</p>
+<p>in my opinion, In the same light that they have, constructed a new moving language, form</p>
+<p>Sanskrit, living, relate how I is unnecessary to imperishable</p>
+<p>Brahmaiwab.®.</p>
+<p>it is enough to point to its significance •came to this conclusion its test is the interpretation of the sacred works themselves. and</p>
+<p>But the reader not obliged to accept this theory as a new creation of the genius of man, to the able "Sanskrit, to accept the interpretation of the sacred works.</p>
+<p>This theory of Brahmanda. or the as a picture of the origin of Sanskrit, only organic serves explain the peculiarities</p>
+<p>Cell, its rules, and the different meanstructure, grammatical general which have each ings attaching alphabet, letter its apparently little connection with one another.</p>
+<p>But so long as we accept the dictionary meanings of letters, the actual method</p>
+<p>Vedas and applied both the the letter-analysis,</p>
+<p>; and the authority for its application Mahabharata, will stand is to be found in every sacred work of the Hindus.</p>
+<p>Problem of the Maha-</p>
+<p>Result of Interpretation. BHARATA. That this system of interpretation should lead to some extraordinary results in lighting up hidden recesses of ancient or explaining ideas never fully understood thought, before,</p>
+<p>Indeed, it depends for its very acceptance only to be expected. not only on its general all the ancient sacred application works of the Hindus, but also on its ability to harmonise them explain what has,</p>
+<p>; and into one whole at least for many. all</p>
+<p>See Chapter VI,</p>
+<p>. See Chapter VII.</p>
+<p>THE MYSTERY OE THE MAHABHARATA</p>
+<p>And perhaps there years, never been properly understood. nothing in the world more wonderful than the ancient works or more amazing than the</p>
+<p>Vutandis or the of the</p>
+<p>Hindus, “ story ” of the Mahabharata.</p>
+<p>It is impossible to conceive of a more difficult, and yet a more fascinating problem than that</p>
+<p>The presented by this “ story ” of the</p>
+<p>Bharata race.</p>
+<p>field is so varied and vast, and the subjects it treats of so-covers the mind easily dazed by the diverse and that conflicting, splendour, mystery, and confusion of it all.</p>
+<p>It claims to be the itself;—the fifth Veda and essence of the four Vedas, the source of all knowledge and wisdom, dealing with all that has</p>
+<p>“That known be known.</p>
+<p>which been ever can which does not occur here, occurs elsewhere:</p>
+<p>that this,</p>
+<p>Yet how far does the actual nowhere else:”* thus it is said. Story bear this out ? Beyond the Celestial Song of the Bhagavad Gita, repeated in the Anu-g/ta, and the discourses of Bh»hma</p>
+<p>S'dtntl and Anu^asana and few</p>
+<p>Parvas, the scattered philosophy, and religion, references to morality, there is little in the story itself that can inspire the mind or elevate the soul.</p>
+<p>as the story is ordinarily understood, there is much to Indeed, repel and in the life-history of the Kauravas attract little of their adventures and deeds. and or the account</p>
+<p>Pflwflfavas, Right up from the story of Ganga: and Sasntanu and the birth of the battle of Kuru-kshetra, strange of Vyassa, to the close and extraordinary eveiits take place which can only .shock the moral sense, and dull and deaden the higher sensibility of man. And a vague, undefined whole only feeling that the is somehow divine, and that somewhere there is a conception missing link now lost, and a mysterious meaning at present that has prevented the work from tainting the ununderstood,</p>
+<p>The problem springs of Hindu indeed, a most very life.</p>
+<p>From the very beginning we get strange extraordinary one. accounts of the birth of the principal characters of the Epic:</p>
+<p>; a i?ishi practising Niyoga</p>
+<p>; and even sages losing self-control great Sun himself compelling a young, innocent virgin the</p>
+<p>Then is the story of mother Gang® drowning there his will.</p>
+<p>and her seven separating from her sons soon born, husband when</p>
+<p>The last he remonstrates.</p>
+<p>great hero.</p>
+<p>MBL Svarg. P. XVIII, v, 46.</p>
+<p>carries away by force the Bh/shma, three daughters of the- King of K&lt;wi</p>
+<p>; and Arjuna, going out to practise Brahmacharya,</p>
+<p>; carrying away by force the sister marries three wives instead •of Krishna himself, and that too at Krishna’s own suggestion. Then there is the Gambling Match, played openly with deceit and</p>
+<p>Yudhish^hira, knowing it was so, stakes away that his wealth, kingdom, brothers, himself, and Draupadf,— all.</p>
+<p>And then spectacle of the insult and exposure of Draupad/, in the the very presence of heroes, kings, elders and preceptors</p>
+<p>; and not a voice, not a word is uttert^d by the great ones in protest to more prevent the deed.</p>
+<p>unnecessary refer incidents of this character; and we might pass on to the great</p>
+<p>Apart from question, whether</p>
+<p>Kurukshetra. battle the Knsh«a, the Supreme Purusha himself, was justified in asking for a whole or half of a kingdom, the</p>
+<p>Paua^avas not fight, but for the sake of getting which they villages alone, five peace,—with the demanded to spend their in order lives millions of men were slain and millions of homes that result desolate,—one might ask whether the rendered conduct Knsh«a itself was proper or just.</p>
+<p>the course of the battle Not a law of honour but was broken, not a rule of chivalry and all at the instance but was transgressed by the Pa/ti/avas the Supreme Creator himself. Drowa is killed by of Knsh;«a, means of a lie, uttered by YudhishAira at his suggestion is he who leads Arjuna to shoot Bhfshma when the latter has is he who clouds the last rays of the laid down his arms to enable Arjuna setting sun to deceive Jayadratha, to slay is he who presses him sunset as he had vowed;</p>
+<p>before strike Kama when his chariot has got stuck In the Arjuna for some respite to extricate it; and it ground and he asks at whose suggestion contrary</p>
+<p>Bhz'ma, rules of theall hits Duryodhana on the thigh, and strikes him dead. -combat, this were And, not enough, strange irony, all K«sh«a as Supreme</p>
+<p>Purusha and Creator of the hailed universe by the very people he has helped to slay.</p>
+<p>Judged by the standards of civilized people, the actions, to Knshm and and heroes gods are so other attributed many who are hold that reprehensible, that there the- Mahzzbhzzrata gives an account of a semi-barbarous age, wheix</p>
+<p>THE MYSTERY OF THE MAHABHARATA viii of God was copied from the low standards the very idea human conduct and life of the day</p>
+<p>; and they believe that there is nothing surprising in Knsh^a, a powerful prince, a popular hero, and a shrewd and practical man.of affairs, being deified into the Supreme Creator of the universe,’ in course of time.</p>
+<p>is a common This, according to them, characteristic of all the</p>
+<p>; and they would explain away great ancient epics of the world the Bhagavad Gka and the magnificent episode other and moral discourses scattered philosophical, spiritual throughout work, the interpolations later times, introduced to partake of the of the popularity original story, and so pass current among the people.</p>
+<p>Real Character of the Mahauharata.</p>
+<p>But the real character of the Mah«bharata is what is described in the book itself (Chapter I ), as a wonderful picture of the universe ;and the whole “ story ”</p>
+<p>is written in a peculiar form of Sanskrit, which, while it appears to be a narrative, is really a picture of great ideas and systems of thought, when interpreted in the light of the ancient method of letter-analysis. And then all the strange and extraordinary events and disgraceful and dishonourable of great and deeds, are found to be but a beautiful exposition and all the error is due to a misunderstanding sublime ideas</p>
+<p>This is the significance and the result of the original context. of this method of interpretation.</p>
+<p>But the interest- of the reader is not limited textual</p>
+<p>The sacred books of the Hindus claim to be exposition alone. a store-house of universal knowledge</p>
+<p>; and so the student Biology will see in the idea of Brahnw^afa and the structure of the Sansk^-it language, the different constituents of the organic</p>
+<p>The student Cell, and the action and inter-action of its parts. of Physics will come across ideas relating to Heat,</p>
+<p>Electricity</p>
+<p>; Time and</p>
+<p>Magnetism</p>
+<p>Sound,</p>
+<p>Light,</p>
+<p>Space, and the properties of Matter; and see, with the student of Philosophy and Religion, how three great energies of life.</p>
+<p>the</p>
+<p>Heat, Electricity and</p>
+<p>Magnetism, have become the of the basis three thought,—Vedanta, of Hindu systems principal</p>
+<p>Yoga, and Sankhya—on which have been reared the three corresponding systems which had religion their birth</p>
+<p>India, names of</p>
+<p>Buddha associated with the and</p>
+<p>Vishwu,</p>
+<p>S'iva,</p>
+<p>The student see how of Astronomy respectively.</p>
+<p>the will Solar system is reproduced the days of the week, from yet why Sunday to Saturday, and the order of the days in the sky</p>
+<p>; and he will to that of the different planets find same that our planet Earth not the the element</p>
+<p>Moon name</p>
+<p>; and that the higher energy that than our with</p>
+<p>Earth, together the</p>
+<p>Sun, directing, its</p>
+<p>Then there is the theory of Astrology, relating course of life.</p>
+<p>human system on the bearing of the planetary life; Medicine and the cause and cure of disease</p>
+<p>; of Arithmetic and of numbers followed by what relates to the the significance life,—the born from forms of organic</p>
+<p>Viviparous, four the womb the Oviparous, born from eggs the Vegetable kingand Germs;—together four Ages dom, of Time, with the incarnations of God, and the the the four castes, sacrifices, relio-ious forms and ceremonies of the Hindus,</p>
+<p>But above all this knowledge, born of the exercise of the senses, the inquiry of the Mind, the flight of the Imagination, or</p>
+<p>(Buddhi),—is deliberate judgment of Reason the calm, the its own the inmost Heart, recess of the</p>
+<p>Soul, conscious existence and kindred with the Eternal</p>
+<p>; and is the problem of the AtmaLii or the Soul that is the chief subject of the sacred works above everything else.</p>
+<p>This is but a bare outline of a great and mighty civilizaand to which the ancients were witness the past tion modern Archaeological research, in India as well as Asia, has</p>
+<p>How in unearthing a few fragments of it today. succeeded wonderful it was may yet be seen from what has been preserved, though now worn and out decayed, the laws, religion, institutions, monuments, customs, traditions, and the literature</p>
+<p>But life of the people of India even at the present day. and how far</p>
+<p>I have succeeded in giving a correct interpretation of sacred works directions, the reader must judge these the</p>
+<p>I am conscious that this view of mine must give rise for himself.</p>
+<p>; but the conclusions have appeared to me to be to a controversy irresistible, and they must be taken for what they are worth.</p>
+<p>The Plan of the Sacred Works</p>
+<p>The of the Vedas is a very</p>
+<p>Plan of the Vedas.</p>
+<p>plan of Hymns</p>
+<p>They are composed addressed simple one.</p>
+<p>THE MYSTERY OP THE MAHABHARTA gods,—Agni,</p>
+<p>Soma,</p>
+<p>Heaven</p>
+<p>Rudra,</p>
+<p>Indra, and! different and</p>
+<p>Vlsh«u and Vaja, two</p>
+<p>Alvins, Varu«a, Earth, number ofother gods and goddesses,—all of whom represent but the different ways in which the universe may be conceived to have</p>
+<p>Out the union of Purusha and PrakHti. been created out of of these have bean formed the great systems of Hindu</p>
+<p>Philosophy and Religion</p>
+<p>; and so the Vedic gods has the idea</p>
+<p>; and been extended to all post-Vedic sacred literature is for that the Vedas are as the last word of regarded this reason authority in connection with all systems of Hindu thought.</p>
+<p>Mahabharata:</p>
+<p>Hindu</p>
+<p>Plan the</p>
+<p>Systems</p>
+<p>The plan of the Mahabhnsrata Philosophy.</p>
+<p>is equally simple, though more elaborately wrought.</p>
+<p>described as the fifth</p>
+<p>It is Veda; and so is conceived as an all-inclusive work, containing philosophical and the religious speculations of the scientific, Vedas as well as all post-Vedic literature. We have seen that is created by Purusha and the ancients believed that all life the male and female PrakntI, energies of life and, logically,</p>
+<p>Prak^-iti may question of Purusha and be considered in the</p>
+<p>We may hold three ways.</p>
+<p>the universe created by that</p>
+<p>Purusha alone</p>
+<p>Purusha and</p>
+<p>Praknti combined, together from beginning;</p>
+<p>Praknti united the very</p>
+<p>; and these three give us the three principal philosophical alone systems of the Hindus,-Veda!nta, Yoga and Smikhya-corresponding to which we have the three great systems of religion which had their birth in India,— of Vish«u,</p>
+<p>Siva, and Brahma,—the the name of Buddha, associated with in after years, the last,</p>
+<p>Of these the first and Prince of Kapila-vastu</p>
+<p>61-62). third are simple and unambiguous, and each excludes the other but the second may again be examined completely three ways'</p>
+<p>If Purusha and PrakHti are two joint creators of life, have more</p>
+<p>Purusha than creation iiiiffht its of Purusha and equal share jPrakriti</p>
+<p>Prakriti</p>
+<p>Thus we get five different (3) more of Prakriti than Purusha. ways of examining the problem of the creation of life.</p>
+<p>In the</p>
+<p>Purusha the creator;</p>
+<p>the second, the chief sole first creator is Purusha, but is associated with him in a</p>
+<p>Prakriti minor capacity;</p>
+<p>Purusha and have an in the third</p>
+<p>Praks^iti equal share in the creation of the fourth the chief life;</p>
+<p>Praknti, and Purusha to a associated with creator</p>
+<p>; and in the is regarded as the sole small extent fifth Prakriti five ways we have</p>
+<p>; and corresponding to these creator of life philosophy,—Vedanta,</p>
+<p>Hindu</p>
+<p>Yoga, systems the five</p>
+<p>Of these Vedanta Vai^eshika, Nyaya and SankHya.</p>
+<p>is usually</p>
+<p>Vurva. Mzmansa and Uttara Mz'mansa; divided into two parts, and we shall presently see the significance of this division.</p>
+<p>The</p>
+<p>Three Aspects of each System of Philosophy. relation of Purusha and PrakHti in the creation of life may be</p>
+<p>We have seen in another way.</p>
+<p>that the universe expressed may be</p>
+<p>Purusha have been alone;</p>
+<p>created said</p>
+<p>; or (3) PrakHti alone</p>
+<p>; and (2) Purusha and PrakHti together of Hindu chief systems philosophy, gives the three this</p>
+<p>Further we have observed that Vedanta, Yoga, and Sankhya.</p>
+<p>one</p>
+<p>Hindus unmanifest believed that there energy, the Heart, and seven manifest,—Buddhi, Mind, and the the ancient</p>
+<p>Of the elements Ether first and most is the five elements.</p>
+<p>which important; and has twofold character, this and corresponding volume</p>
+<p>Purushic</p>
+<p>Prak^-iiic;</p>
+<p>called senses of knowledge and which there five of action are five and two kinds of motion, elliptical and in the linked together,</p>
+<p>Of the five elements Ether alone form of a wave respectively.</p>
+<p>Thus is characterised by magnetic energy.</p>
+<p>and is creative, we get</p>
+<p>(1) Heart, five creative forms of energy</p>
+<p>Buddhi, (3) Mind, (4) Purushic Ether, and (5) Prakntic Ether</p>
+<p>; and these of the corresponding systems of constitute the basic energies</p>
+<p>; Yoga to Buddhi</p>
+<p>Vedanta relates to Heart-energy thought.</p>
+<p>; and Sankhya Vaweshika to Mind</p>
+<p>; Nyaya to Purushic Ether to Prakritic Ether,</p>
+<p>Each of the three principal systems of thought,—Vedanta, Yoga, and Sankhya—has a range of application, and may be</p>
+<p>Thus Vedanta, holding points of view. looked at from three even for the that Purusha alone is the Creator of life, cannot, or is a mere that he does not exist, agree sake of argument, it may</p>
+<p>But regard the creation of consideration,—being spectator the life.</p>
+<p>worthy positions as following three</p>
+<p>\:—(1) that Purusha is the sole Creator associated with its own is Prakriti, it is associated with Purusha in a (2) but if there if the share of PrakHti very minor capacity ; and (3) that even</p>
+<p>THE MYSTERY OP' THE MAHABHARATA Xll is more still smaller than that of Purusha substantial, these are the three points of view of Ved'inta, which we and may centre, and lower its higher limit,</p>
+<p>Similarly call limit. the principal Yoga has three points of view.</p>
+<p>Its primary idea is that Purusha and</p>
+<p>Prakriti are joint creators of life but this idea of joint creation may be looked at from three points of explained:—(1) view, as we have already that the share of Purusha is greater than that of Praknti the two are that is more than</p>
+<p>; and (3) that the share of Prak?'iti equal that of the same manner the principal Sahkhya system Purusha.</p>
+<p>Holding that has a threefold bearing.</p>
+<p>Prakriti the</p>
+<p>.sole it cannot, even for the sake of argument, admit creator of life, that Purusha the sole creator, or that he has a larger share in the creation of life than Praknti.</p>
+<p>But it may, for the sake of clarifying position, consider the following three points its of views-—(1) that Prakriti is the sole creator of life;</p>
+<p>(2) but is a mere spectator, and the whole is a Purusha, he if there work of creation is done by if the .share of</p>
+<p>Prak^'iti Purusha is more substantial, is still less than that of Prak^-iti. Thus each system of thought principal has three points if we now consider them in terms of energies of view and principal Vedanta, based on the energy the</p>
+<p>Heart, life, extends also to Buddhi and Mind principal Yoga, extends to Buddhi, Mind, and Purushic Ether</p>
+<p>; and principal Sankhya to</p>
+<p>The whole idea Mind,</p>
+<p>Purushic Ether and Prak^itic Ether. may be represented as follows: Creative Heart</p>
+<p>Mind</p>
+<p>Buddhi</p>
+<p>Prakritic</p>
+<p>Puru.shic</p>
+<p>Ether</p>
+<p>Ether Energie.s Principal Systems and their Range</p>
+<p>Buddhi</p>
+<p>Mind Vedanta</p>
+<p>Heart</p>
+<p>Mind Yoga</p>
+<p>Buddhi</p>
+<p>Purushic Ether</p>
+<p>Mind Sankhya</p>
+<p>Purushic</p>
+<p>Prakrritic</p>
+<p>Ether</p>
+<p>Ether Result-</p>
+<p>Yoga</p>
+<p>Vedanta</p>
+<p>Vaiseshika</p>
+<p>Alyaya</p>
+<p>Sankhya ant Systems</p>
+<p>Vedanta-</p>
+<p>Vedanta- Sahkhya-</p>
+<p>Yoga</p>
+<p>Yoga</p>
+<p>Yoga- Other</p>
+<p>Sankhya</p>
+<p>Maya Names</p>
+<p>Yoga</p>
+<p>Dharma</p>
+<p>Mahat</p>
+<p>Nyaya Numbers</p>
+<p>Different Aspects of Yoga, Vaiseshika and Nyaya. From this we see how from systems the three principal thought we get ones resultant five resultant</p>
+<p>Ved&lt;?rita, viz., resultant Yoga on based on idea of the Heart the that of of the Mind resultant Vaueshika on that Buddhi resultant Nyaya on that of resultant Sankhya on</p>
+<p>Purushic Ether</p>
+<p>; and</p>
+<p>Out of these first and that of Prakritic Ether.</p>
+<p>the are last remaining have of each while the exclusive other;</p>
+<p>three different common grounds and Vaiseshika, based on the idea</p>
+<p>Further, as we have noticed, is common to alll. •of the Mind, based on the pure resultant Vedanta, energy of the Heart, resultant Yoga two points of view</p>
+<p>; while has unequivocal (!) As Buddhi is the first manifest form of Heart-energy, it is and form of Vedanta; the manifest practical for first and with holds that purposes, identified itself, Praknti is linked with Purusha in the creation of life, but in a</p>
+<p>In the same manner Vaiseshika, based on very minor capacity.</p>
+<p>\: (1) As the lower the idea of the Mind, has three points of view it may hold that both Purusha and limit of principal Vedanta, Praknti are joint creators of life, but Purusha is greater than it may hold that as the centre of principal Yoga, Prak;'iti of them and the higher both are equal limit it may regard Praknti as having principal Sankhya, a larger</p>
+<p>Similarly Ny«ya,</p>
+<p>Purusha in the share than creation of life.</p>
+<p>(1) As the based on Purushic Ether, has a twofold character:</p>
+<p>it may hold that Praknti has a lower limit of principal Yoga, and (2) as the centre than Purusha of principal larger share it may mere</p>
+<p>Purusha regard spectator Sflinkhya, Praknti, which does all the work ofcreation. Resultant S«nkhya, it is based on Prakntic like resultant Vedanta, is unequivocal Ether for its energy of life, and holds that</p>
+<p>Praknti is the sole creator of the universe.</p>
+<p>Further we notice that, while each</p>
+<p>Pairs of Systems. system has its own energy at the base, we get pairs of^systems the centre of principal Sankhya with an equal range.</p>
+<p>Thus, resultant Nyaya the centre coincides with (Purushic Ether) of principal Yoga (Mind) coincides with resultant Vaiseshika and so these may be said of associated systems to form pairs as we shall</p>
+<p>Vedanta stands apart by itself and, of thought.</p>
+<p>THE MYSTBEY OB THE MAHABHARATA Xiv</p>
+<p>(Buddhi)</p>
+<p>with centre coincides with see, pairs itself.</p>
+<p>Its as we have resultant Yoga, indeed;</p>
+<p>and, this respect,</p>
+<p>Yoga form the remarked, the manifest resultant unmanifest energy of the Heart.</p>
+<p>in the Vedas.</p>
+<p>Systems of Philosophy the first to the Vedas, wo have dealt with only the volume, three principal systems of Hindu philosophy,—Vedanta, Yoga, relating</p>
+<p>; but the plan of the Mahabharata and Sfltikhya (Chapter III)</p>
+<p>this Introduction we is a much more elaborate one</p>
+<p>; and shall deal with all the resultant systems of thought.</p>
+<p>Different Points of View of Each Sy.STEM:</p>
+<p>Ether.</p>
+<p>remember necessary connection that this these systems of thought are but inter-related parts of one all</p>
+<p>; yet each has its own point of view, corresponding great whole to Knowledge or Action its basic energy, and its attitude</p>
+<p>The chief questions refer to Heartas the goal of final life. energy, Buddhi, Mind, and twofold character of Ether, the to the senses of knowledge and related action respectively.</p>
+<p>is made manifest in Ether, corresponding to whose all life two aspects we have the senses of knowledge and action, a question may be asked, in which half of Ether is life made manifest ? If it is made manifest in the Purushic half, the end of life must correspond to the senses of knowledge, and so Knowledge be if it is made manifest in the</p>
+<p>But regarded as the final goal.</p>
+<p>half, must Action to be end ? PrakHtic taken the final its own each system has idea with regard to the Similarly, life, Mind, Buddhi, and</p>
+<p>But other energies of</p>
+<p>Heart.</p>
+<p>the is really made manifest</p>
+<p>Prakritic Ether</p>
+<p>(Fig. 21, all life p. 135); and yet each system has its own point of view.</p>
+<p>Thus is made Sankhya, based on Prakritic Ether, holds that all life manifest in Prakritic Ether, and so there is nothing but action and misery</p>
+<p>; and can be no escape from sorrow there life till we and escape from manifestation, unhappine.ss</p>
+<p>Prakriti, Prakritic Ether or action</p>
+<p>Nyaya, based on</p>
+<p>Purushic itself.</p>
+<p>holds that the end of life relates to Purushic Ether, Ether, the senses of knowledge is,' Knowledge itself.</p>
+<p>As Mind</p>
+<p>; that is the common factor of each system, it believes that the Mind is concerned with the senses of knowledge alone</p>
+<p>; and so, once</p>
+<p>Knowledge end and again, the not</p>
+<p>Action.</p>
+<p>life Vaijeshika, based on a proper appreciation of Mind energy, the Mind is associated with both realises that the senses of knowledge and action</p>
+<p>; and so regards action and inaction the same; and yet its idea must vary according as it is the lower limit of principal Vedixnta, the centre of principal Yoga, or the higher limit of principal S^znkhya.</p>
+<p>Yoga, based on the idea of that Knowledge Buddhi, root of Action holds the</p>
+<p>; while Vedanta takes the view that Knowledge leads to Action, and Action to Knowledge.</p>
+<p>Mxnd in each System.</p>
+<p>As the Sankhya is based on it takes all energies of life in the light of this Prakritic Ether, it regards the Mind as associated with aspect of Ether; and so</p>
+<p>Similarly, Nyaya, based on Purushic the senses of action alone.</p>
+<p>refers the Mind only to the senses of knowledge.</p>
+<p>But Ether,</p>
+<p>Mind, Vabeshika, based on has proper the idea its as associated with both the senses of knowledge and energy,</p>
+<p>; and Yoga and Vedi^nta, being higher than Vai^eshika, action take an equally correct view,</p>
+<p>Buddhi in each</p>
+<p>Similarly each system has its</p>
+<p>Sy.stem. own idea of Buddhi. The Sankhya speaks of it as Mahat, the</p>
+<p>; and, as Buddhi is characterized highest energy in this system it regards Knowledge as by knowledge, the highest end, and</p>
+<p>The accepts it as^ a means of escape from the bondage of life. idea of Ny«ya is the same, and Buddhi to as both is referred is Dharma, regarded Mahat and Dharma.</p>
+<p>In Vai^eshika too as the highest end and the means to attain to perfect felicity.</p>
+<p>based But systems energies lower than these are all</p>
+<p>Yoga, Buddhi, and so have an imperfect idea of its character.</p>
+<p>and</p>
+<p>Buddhi, understands proper based light;</p>
+<p>its energy</p>
+<p>Sun,</p>
+<p>Tapas, the the like conceives characterised by Knowledge but leading, by its intensity,</p>
+<p>Vedanta goes a step further and regards it as a Actjon.</p>
+<p>still, of self-conscious Pra«a, the energy of the Heart modification and so as an instrument of both Knowledge and Action.</p>
+<p>in Each System.</p>
+<p>Again</p>
+<p>Heart-Energy each systemi own</p>
+<p>Prana,</p>
+<p>Heart-energy,</p>
+<p>Breath. has idea its is characterised by Tamas the Heart to Sankhya, According</p>
+<p>; and is the Gu«a of this system (p. 81) or darkness, for that</p>
+<p>THE MYSTERY OF THE MAHABHARATA XVI it holds '?mm it conceives of it as a dark substance</p>
+<p>; while or breath to be identical with physical Air. The idea of Ny«ya for Tamas system</p>
+<p>Gu;«a the this too. similar, in terms of Mind and its Vabeshika thinks of Heart-energy corresponding Gu«a, Rajas (p. 81); and regards its energy as of the Mind, and its character as a fluid analogous that n. 3). Yoga, intermediate between Vedanta substance^</p>
+<p>(p. 22. and Vai^eshika, inclines to the views of both, but accepts the idea of Vedanta in the end, and for reasons we shall presently</p>
+<p>Vedanta alone, based on the energy of the Heart, has a see. proper perception of Heart-energy and Pra/2a, and identifies the</p>
+<p>.Air and Heart-</p>
+<p>Pra«a, according to this system, is both two. energy, the source of "Action, the centre of self-consciousness,</p>
+<p>Thus we and the of the individual see the seat that soul.</p>
+<p>as a Heart is looked from three main points of view: Dark characterised by Mind- or as a substance</p>
+<p>Fluid, as Pr««a characterised by electric energy®; and</p>
+<p>Air, Action and self-consciousness.</p>
+<p>This corresponds exactly to the actual Heart</p>
+<p>Its colour is dark it contains blood (fluid)</p>
+<p>; and energy is charged with super-electric)</p>
+<p>electric associated with breathing and action®.</p>
+<p>We have observed that Yoga refers to Heart-energy also</p>
+<p>; and the explanation of in the light of Vedanta is a simple</p>
+<p>The Heart, as has been and one.</p>
+<p>observed, is unmanifest, is Buddhi, -the basis of Yoga; hence the its first manifest form in Vedanta is referred to in terms of the manifest unmanifest so Yoga understands Vedanta more than any in Yoga</p>
+<p>; and</p>
+<p>Indeed, Yoga is the manifest form of Vedanta other system.</p>
+<p>also means the menstrual discharge of a woman ; and water.</p>
+<p>Rajas</p>
+<p>Cf. Nyo^ya Dar. HI, i, 16.</p>
+<p>Mind characterised by electric energy</p>
+<p>(p. 42, n. 3).</p>
+<p>The Sointi and Anusa:sana</p>
+<p>Parvas of the<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">2</a></sup><sup id="fnref:p29-2"><a class="footnote-ref" href="#fn:p29-2">3</a></sup></p>
+<p>xvii and it may be called Vedanta-Yoga and, as we shall see, the Mahabharata of human is the utmost range holds that this when Man thought the realm</p>
+<p>But the</p>
+<p>Manifest transcends</p>
+<p>Manifest and realises the Unmanifest the in the Manifest, he realises Vedanta.</p>
+<p>Interconnected Cycles of Thought.</p>
+<p>have seen how all these systems are connected with one another, and how we can pass from one to the other almost imperceptibly, Sankhya leads to Nyaya, and thence we pass into Vai^eshika and then the path to Yoga is easy;</p>
+<p>and from Yoga we enter cycle can move down</p>
+<p>But of Vedanta. the portals the easily too. Pure Vedanta is unmanifest, and has its manifestation in Yoga; Yoga has the same range as Vabeshika; the with Nyaya</p>
+<p>; and Nyaya is connected is only one step latter removed from Saflkhya as the cycle moves up or down, and, of the sacred “story”</p>
+<p>is correspondingly changed. the centre</p>
+<p>Names and Numbers of Systems.</p>
+<p>These systems are the Mahabharata by certain numbers and names, called</p>
+<p>For of the idea each. characteristic principal instance, Vedanta is described</p>
+<p>Antar, referring to the unmanifest energy of the Heart, and to be Maya, its character is said is commonly is a creative energy and which not</p>
+<p>Illusion, believed®. YogaisTapas, referring to Sun- or Buddhi-energy but it is sometimes described also as Skill. Vaueshika is called Dharma, identified with Buddhi, because supreme happiness to be attained by means of Dharma this system. is said Nyaya called Sankhya-Yoga and described as Bala or also and Saflkhya as Mahat, Strength referred identified principal manifest energy of with Buddhi, because that is the</p>
+<p>But for convenience and clarity life according to this system. of thought, these systems may also be described as Vedanta,</p>
+<p>It 18 for this reason that Atman or seated in the Heart, the soul, basic energy of Vedanta, is. for practical purposes, identified with Buddhi, the</p>
+<p>MBh. Santi P, XII, ccxlviii, 3, basic energy of Yoga,</p>
+<p>How Maya came has been explained signify</p>
+<p>Illusion Chapter HI (pp. 86-91).</p>
+<p>THE MYSTERY OF THE MAHABHARATA xviii and</p>
+<p>Ved«nta-Yoga-S&lt;?nkhya,</p>
+<p>Sankliya-Yoga, Vedd:nta-Yoga, Sankhya respectively, to indicate the threefold amplification of Yoga, the most intricate of all.</p>
+<p>These systems also described by means are of certain numbers, and has been explained their significance this</p>
+<p>We have volume each system seen</p>
+<p>(pp, 196-203).</p>
+<p>that thought is based on one principal energy of life, and associated with two more</p>
+<p>; and the principal energy of Vedanta is the of Yoga</p>
+<p>Mind of Nyaya Heart</p>
+<p>Buddhi of Vai^eshika</p>
+<p>Further, we Purushic Ether and of Sankhya Praki^itic Ether. have observed that there are eight principal energies of life, and</p>
+<p>Mind, Heart,</p>
+<p>Buddhi,</p>
+<p>Hence, the elements.</p>
+<p>five each energy is believed to be a modification of the next higher the Heart may be represented by one in order</p>
+<p>(pp. 42-43), the number 8, Buddhi by 7, Mind by 6, and each of the two aspects of Ether by 5</p>
+<p>; and these are the creative energies of</p>
+<p>Hence been has explained.</p>
+<p>corresponding their life, systems of thought are represented by these numbers.</p>
+<p>Again, is made each of these energies manifest</p>
+<p>Prakntic Ether, even as modern science holds that Heat, Light and Electricity are all characterised by magnetic energy, which is a property</p>
+<p>As Prakntic Ether is represented by the number 5, of Ether. each of the principal creative energies of life might have a further addition of this number, and be represented by 13, 12,</p>
+<p>11, 10, and 5 respectively.</p>
+<p>Prakntic Ether cannot have any addition, because it is itself the place of manifestation</p>
+<p>(Fig. 21, p. 135).</p>
+<p>We see</p>
+<p>Two Aspects of Vedanta.</p>
+<p>Vedanta that based on idea of the energy of the the</p>
+<p>Heart.</p>
+<p>It conceives as Pra«a, which may be understood in two ways:</p>
+<p>associated with Hands as physical Air, the element of Action, and (2) as self-consciousness, its instruments the for</p>
+<p>(p. 70) abode as well as the vehicle of ^tman or the individual Soul. Hence Vedanta has a twofold character, one relating to Action, and the other to Aima.n</p>
+<p>; and corresponding to the Soul this we have two system</p>
+<p>P«rva parts of the</p>
+<p>, Vedanta, Mfmansa, with and</p>
+<p>Uttara</p>
+<p>Mzmansa, associated</p>
+<p>Action, of Atm&amp;n or the Soul.</p>
+<p>The associated with the knowledge two are supplementary, implying that the Soul manifests its</p>
+<p>XIX</p>
+<p>In this connection we have self-consdousriess- through Action. observed that, according to Ved&lt;a!nta, Purusha is conceived aS'</p>
+<p>it is said in the ^ig Veda (X, xc)</p>
+<p>; and the sole creator of life that he creates by means</p>
+<p>; and the same idea is</p>
+<p>Sacrifice repeated in the Bhagavad Gftai (III, 10), and appears throughout the sacred yvorks of the Hindus. Hence Vedanta conceives of Action as a Sacrifice, performed for purposes of creation by</p>
+<p>Supreme</p>
+<p>Purusha himself;</p>
+<p>and, the conversely, the individual, soul is said to be of the same nature as the Supreme</p>
+<p>Action .performed as a Purusha, is regarded as sacrifice, all that which appears to be Purushic transforming character, PrakHtic into a Purushic</p>
+<p>This the idea energy.</p>
+<p>of the, same Vedas, and</p>
+<p>Mahabh^rata repeated the the (P. 400, n. 1).</p>
+<p>We have seen</p>
+<p>Mini* as a Meeting Place.</p>
+<p>that the meeting place of all systems of thought is the Mind, the basis of the Vaueshika system</p>
+<p>; and here is the centre of conflict of</p>
+<p>Mahabharata. the the with</p>
+<p>“story’’</p>
+<p>associated Vedanta-Yoga and Vedanta on the one hand, and Nyaya and</p>
+<p>; and so the Mahabharata Safikhya on the other refers to all the systems of Hindu philosophy, comprehending that all contained in Vedic and post-Vedic sacred literature.</p>
+<p>Thus the</p>
+<p>Conflict of Systems of Thought.</p>
+<p>Mahameeting bharata all systems of thought, conflict</p>
+<p>On one side we have in the region of the Mind. Vaweshika, Vedanta and</p>
+<p>Vedanta-Yoga and</p>
+<p>(Yoga);</p>
+<p>the other Sankhya-Yoga (Nyaya) and Sanknya ; and all meet in they the Vai^eshika as a common ground.</p>
+<p>But Vaijeshika has a</p>
+<p>; and so long as this common factor threefold character (p. xiii)</p>
+<p>the result must remain undecided</p>
+<p>; and is not eliminated, it is only when issue between Vedanta and is a straight there the one hand, and the remaining systems Vedanta-Yc^a on that we can at a definite conclusion the other, arrive This, as we shall see, took place at the battle of Kurukshetra.</p>
+<p>Place of Sankhya.</p>
+<p>mention here necessary that the ancient Hindus did not believe that it could seriously' be held that all life is created by Prak^-iti alone and that the</p>
+<p>In other words, they gave only Purusha did not exist at all.</p>
+<p>THE MrSTBRY OP THE MAHABHARATA to the purely Sankhya or atheistic system a passing thought and the Sankhya of Kapila really agnostic and of thought not atheistic in character.</p>
+<p>Place of Nyaya.</p>
+<p>But point of view of Nyttya or the Sankhya-Yoga is something very</p>
+<p>It is opposed to different.</p>
+<p>.something more than atheistic creed, and the agnostic. holds that the Supreme Purusha exists</p>
+<p>; but as a mere witness the work of creation. and spectator of Pralcriti, which does all is akin to the Supreme Creator, Hence, as the individual .soul the Creator himself;— to become the goal before like mere</p>
+<p>; abandon witness and spectator of life actions, asid all whereby alone devote it can achieve</p>
+<p>Itself to self-knowledge, its end.</p>
+<p>From the point of view of pure</p>
+<p>Place of Vaiseshika.</p>
+<p>position of Vabeshika is more Vedanta, the formidable still.</p>
+<p>aspects, two of which It has three are opposed to Vedatnta</p>
+<p>; and so, except where it is the lower limit of Vedanta, (p, xiii)</p>
+<p>of life is Knowledge and it adheres to the view that the end not Action.</p>
+<p>Place of Yoga.</p>
+<p>have</p>
+<p>Vaiseshika and seen that Yoga have an equal range, though their points of view and</p>
+<p>We have observed that methods of approach are different. Yoga has two points of view (p. xiii); and in one It is the manifest form of unmanifest Vedasnta, and identified with</p>
+<p>But, that the Supremo Purusha when considered in itself, it holds but he chief Creator with is the also associated life it has Buddhi</p>
+<p>Further, to a small extent. Prak^'iti for its and</p>
+<p>Buddhi energy with basic usually associated</p>
+<p>Hence Yoga to both Knowledge and Knowledge.</p>
+<p>related of Vedanta, Action.</p>
+<p>the manifest form accepts the to Knowledge as necessity of Action</p>
+<p>; but in inclines itself,</p>
+<p>Hence, except when Yoga is regarded as the the final goal. manifest form of Vedanta, the question of Action is not finally settled by this system. But Tapas, the energy of Buddhi (Sun) or Yoga, does not at all imply a negation of Action.</p>
+<p>It rather means a deep concentration of energy stored up for purposes of Action, and not as an end in itself</p>
+<p>Place of Vedanta.</p>
+<p>Accorditig to Vedanta the Supreme of life, and Praknti too is made Purusha is the sole Creator</p>
+<p>XXI "by him</p>
+<p>; and then, it, he creates the universe.</p>
+<p>union with is unambiguous</p>
+<p>S^ainkhya at one end in its conception of Prakriti as the sole creator, even so is Vedanta at the other and this system</p>
+<p>Action the well light all all Knowledge belongs to Purusha alone.</p>
+<p>Actions, performed as a sacrifice, lead to Knowledge ; and Knowledge is a means to</p>
+<p>The between performance of Action.</p>
+<p>connecting the link them is Pra«a or Breath, which is the energy of Action as well as self-consciousness; and self-consciousness identified with the Soul, and both are seated in the Heart.</p>
+<p>The</p>
+<p>Purusha and Action.</p>
+<p>the relation different</p>
+<p>Action may systems of thought expressed terms</p>
+<p>Each</p>
+<p>Purusha.</p>
+<p>system their relation believes proportion to its belief in the Supreme Action in</p>
+<p>Purusha as</p>
+<p>; and in Knowledge as the final goal in proportion to its creator the supreme</p>
+<p>Prakriti belief creator the universe. Thus pure S&lt;znkhya, holding that Praknti is the sole creator, the Supreme and</p>
+<p>Purusha does not that desires exist, believes Knowledge eliminate all Action, and to be the final end each enable individual soul, set itself free from the bondage</p>
+<p>Nyaya, giving a of Praknti.</p>
+<p>nominal to the Supreme</p>
+<p>Purusha as a spectator, that the place holds individual soul should act in the same manner as the Supreme if any and, Soul, spectator;</p>
+<p>actions are viz., they should be characterised by the control of the performed,</p>
+<p>Hence not that the soul affected senses, all. Knowledge and not goal also of Nyaya.</p>
+<p>Action the final almost an equal to both Purusha and Vaiieshika gives place</p>
+<p>; and so regards Action and Inaction (Knowledge) to be Praknti to Knowledge the same as the supreme end.</p>
+<p>it inclines still</p>
+<p>Supreme</p>
+<p>Purusha Yoga, holding that the the principal creator of life, though associated with PrakHti to a small extent, •emphasises the necessity of the performance of all actions</p>
+<p>; but idea of Knowledge does not altogether eliminate the the</p>
+<p>Purusha</p>
+<p>Vedanta alone, believing that is the sole final goal, creator, and that Praknti is created by him, regards itself</p>
+<p>Knowledge and end; and Action the ultimate takes</p>
+<p>Heart to be but two energy Action of the the aspects or Pra^a.</p>
+<p>THE MYS'rBRY OF THE MAHABHAEATA xxii</p>
+<p>Construction of the Story of the MahabkaftUa of Hindu have seen systems thought are that all and &lt;onnected out of this together inter-connection, agreement and opposition that the ancients have constructed</p>
+<p>We have seen stories of Purawas and the Epics. their sacred that they conceived of eight energies of principal the life;</p>
+<p>; and Buddhi, Mind and the five elements Heart as unmanifest as manifest. They also divided organic life into four kinds,—the Viviparous, Oviparous, Trees, and Germs. And in constructing their philosophical and sacred they stories, personified each life into a Man or Woman, well as form of energy, idea,</p>
+<p>Purusha according represented</p>
+<p>Praknti, corresponding system of thought.</p>
+<p>This has the authority of the</p>
+<p>Upanishads and method the usual</p>
+<p>155, with them.</p>
+<p>Lunar</p>
+<p>Line</p>
+<p>Kings.</p>
+<p>have seen that the Mahabharata is a conflict of different systems of thought, which all meet as the Moon is region of the Mind.</p>
+<p>Hence, in the the presiding deity of the MindL both the</p>
+<p>Kauravas and the principal combatants in the Epic, are described P&lt;2i«(2avas, as belonging to the Lunar race</p>
+<p>; and even Krishna., the Supreme Purusha of VediKnta, is said to be of the same line.</p>
+<p>Solar Line of Kings,</p>
+<p>In the Ramayana, on the other hand, we have the Solar line of Kings, to which the prince of and here Ayodhyfl! himself belongs;</p>
+<p>the problem assumes a</p>
+<p>As the Moon slightly different form.</p>
+<p>is the presiding deity of is the Sun of Buddhi (p. 47 the Mind, even p. 48, n. 1) and so the Solar Line refers to the system of thought based on</p>
+<p>As Yoga is really Vedanta-Yoga Buddhi, and is Yoga.</p>
+<p>that or half of Vedanta, Rama, hero of Ramayana, the is spoken half an incarnation of Vishnu</p>
+<p>; while K^ish«a, who of as but represents complete Vedanta, to be is said his perfect form. Thus, in the Ramayana we have Yoga, and its ally, Vai^eshika, on the one hand ; and Nyaya and Sankhya on the other</p>
+<p>; and Nyaya, based common ground</p>
+<p>Purushic</p>
+<p>Ether, the</p>
+<p>The battle-ground between them.</p>
+<p>of the fight with Rava«a iii, 16 ; SBE. Vol. XV, pT 8L</p>
+<p>Brih. Dp. I, xxiii is Lanka, which is significant of this idea ; and the ten days of battle between Rama and Rava«a to the ten senses of refer knowledge and associated with of Purushic action the idea Ether*; and it is for this reason that this system is represented by this number (p. xii). The question for decision is, Is the Mind the ten senses of knowledge and action or associated with all with the senses of knowledge only ? The former is the position •of Vai^eshika and Yoga, and the latter of Nyaya; and Rama has identified himself with the one, and Rava»a with the other. Hence the fight between them. In the Mahabharata the problem is rendered more intricate by the introduction of Vedanta</p>
+<p>; and Yoga, is considered only as its first manifest form.</p>
+<p>ally, its Hence, while the apparent fight is between Yoga on the one hand, and Vai^eshika and Nyaya combined on other, and the the common</p>
+<p>Yoga Vaweshika ground between them. •conceived but as the outward form of Vedanta, which, the of Knsh«a, living and moving</p>
+<p>Hence, person force.</p>
+<p>its is between</p>
+<p>Vedanta the one and hand, the real fight Vaweshika and Nyaya combined on</p>
+<p>; and between the other them too Vaweshika is the common ground</p>
+<p>(p. xii).</p>
+<p>And</p>
+<p>Battle</p>
+<p>Kurukshetra.</p>
+<p>the battle Kurukslietra in fought on this common ground of Vaweshika, described as Dharma (p. xii)</p>
+<p>; and it is for this reason that the of the Bhagavad Gfta commence with a very opening lines reference to Dharma, which represents the Vai^eshika system. The subject-matter of the discussion is “ Kuru ”, the imperative</p>
+<p>“ to act ”—signifying the imperative form of “ Kri,” meaning</p>
+<p>; and so Dharma-kshetra (field of Dharma) necessity of Action is coupled with Kurukshetra</p>
+<p>(field of Action) in the very first</p>
+<p>The question to be debated</p>
+<p>Action line of the</p>
+<p>Gita. necessary in the light of all systems of thought which meet on of Vai^eshika,—Vedanta and Yoga on the common ground the one hand, and Vai^eshika and Nyaya and Sankhya on the other? The “ battle lasts for 18 days, because the question is to be decided by means of the knowledge of manifest life, which Vedanta, based on the unmanifest energy of the Heart, is the fight is apparently between represepted by Yoga; and so Yoga pn the one hand, and Vai^eshika and Nyaya on the other,</p>
+<p>THE MYSTERY OF THE MAHABHARATA XXIV though Yoga may take such assistance from Vedanta, and Nyaya</p>
+<p>As Yoga, based on from Sankhya as they legitimately can.</p>
+<p>is represented by the number 7, and Vai^eshika and Buddhi, Nyaya, based on Mind and Purushic</p>
+<p>Ether respectively, by 6 and 5, this makes a total of 18, corresponding to the 18 days of the battle of Kurukshetra (p. 99).</p>
+<p>and</p>
+<p>Thus we</p>
+<p>Kauravas</p>
+<p>Pandavas.</p>
+<p>see that the</p>
+<p>Mahabharata whole</p>
+<p>“Story”</p>
+<p>the turns proper understanding of the character of the Mind</p>
+<p>; and in this story</p>
+<p>Kauravas</p>
+<p>Nyaya, while the the represent</p>
+<p>Pa^wfavas</p>
+<p>; and the common ground between them is Nyaya; Vaiieshika</p>
+<p>Gambling and</p>
+<p>Match.</p>
+<p>Then, as the conflict of the this Vaueshika is the lower limit of Vedanta, the Pawa^avas slowly</p>
+<p>On the rise from Vai^eshika to Yoga and thence to Vedanta.</p>
+<p>as Nyaya completes other hand,</p>
+<p>Vai^eshika, the itself rise from Nyaya to Vaj^eshika. Kauravas</p>
+<p>Thus, the also second contest the Vanda.vas identify themselves with Vedanta and the Kauravas with Vaueshika and Vai.seshika is the common ground between</p>
+<p>This them.</p>
+<p>the of the conflict second trial of strength, the battle of Kurukshetra.</p>
+<p>Characters in the Story.</p>
+<p>is how the whole story of the Mahabharata moves,</p>
+<p>This the idea of each name and each and gathers strength and means situation can grasped ancient the easily method of letter-analysis.</p>
+<p>the subject is of great importit would be of interest to give here a brief idea ance, of the w'ork as a whole.</p>
+<p>The Court of Brahma.</p>
+<p>The</p>
+<p>Maha-</p>
+<p>“story”</p>
+<p>the bharata opens in the Court of Brahma, the Supreme</p>
+<p>Purusha</p>
+<p>; and there comes Mahabhisha, who believes of Nyaya the truth of the Vaiseshika system. There comes the river Ganga</p>
+<p>Sankhya</p>
+<p>Praknti the system, with range the too, its</p>
+<p>; and Mahabhisha thinks extending to Vaijeshika that he can demonstrate his idea of Action, in connection with Vai^e.shika,</p>
+<p>Brahma who, in union with her in the light of Nyaya, holds</p>
+<p>The Wind, the element of Action, disturbs the garments of Ganga, and Mahabhisha gazes</p>
+<p>Thus Mahabhisha thinks of Action, which at her. is not approved by Brahma.</p>
+<p>XXV all actions must be abandoned, takes this as a challenge, that and calls upon him to prove his point of view*.</p>
+<p>The scene then shifts from</p>
+<p>Brahma’s court to this world, is called the field of Action 2; for is most necessary that' which</p>
+<p>; and so all the characters the question should be debated there</p>
+<p>Mahabhisha, now</p>
+<p>5antanu, represents are born</p>
+<p>Earth.</p>
+<p>Sankhya extending from whole range thought, the and of him are born with Nyaya at the centre Vaijeshika,</p>
+<p>As we have these systems.</p>
+<p>relating different ideas all</p>
+<p>Sankhya as the pure the ancients did not consider observed,</p>
+<p>; and so characters worthy the principal attention of serious are, for the most part, limited to Nyaya and Vai^eshika. As the VandsLvas and Kauravas are the chief combatants in this great “ war,” we might limit ourselves to them in this brief survey.</p>
+<p>Different</p>
+<p>Parts of</p>
+<p>Pandava</p>
+<p>Brothers are</p>
+<p>Five ONE Man,</p>
+<p>The five Pa;«dava brothers in the story constitute different parts that go to the making of Man, representing the</p>
+<p>We have observed that the Pa?«^avas whole viviparous class.</p>
+<p>Mind-</p>
+<p>Vaiieshika system, referring to represent the at first idea of Purusha and'PrakHti as based on the joint energy, whatever might be life; and point three remaining forms of life,—the Oviparous, the that, creators said about the the Vegetable kingdom, and Germs,—the Viviparous at least, born from the womb, are undoubtedly created out of the union is, What</p>
+<p>And male and question the the female.</p>
+<p>the shall Man, born of Purusha system of thought and religion not and accept,</p>
+<p>Praknti creators joint life, a matter of faith or article of belief, but in the light of Reason, guided by the Mind, and the evidence of his senses?</p>
+<p>or Vedanta-Yoga, which to accept Vedanta for him possible that the universe is created by the Purusha alone hold hers is but an insignificant part in the crea-</p>
+<p>Praknti, there rather, agree with Nyaya, tion of life ? Must he not, that all</p>
+<p>Purusha is but a and created by the</p>
+<p>Praknti, that life first two its work ?</p>
+<p>Thus, as the spectator and witness systems lay stress on Action as a sacrifice, and Nyaya believes the whole problem may expressed in terms of in its negation,<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">4</a></sup></p>
+<p>THE MYSTERY OP THE MAHABHABATA XXVI</p>
+<p>Is the end of life Action, performed as a sacrifice ? or Action is the annihilation of all Action the goal ?</p>
+<p>Of the the Vai^eshika born brothers, five</p>
+<p>; Bh/ma Mind system, Yudhishi^hira represents Buddhi</p>
+<p>; Arjuna moving through the organs of the senses,</p>
+<p>Breath,</p>
+<p>; and the twins, rectal organ of excretion from the ears to the Nakula and Sahadeva, Arms and Legs respectively</p>
+<p>; and this</p>
+<p>They are completes the whole Man.</p>
+<p>born one after another, like the child from the womb, head-foremost.</p>
+<p>First the upper part of the head appears, and place of Buddhi or that is the or Bhzma</p>
+<p>; then the brow, the place of the Mind, Yudhish^hira</p>
+<p>; then the organs of the senses from the ears downwards (p. 155 )</p>
+<p>as through</p>
+<p>(Arjuna) through which Breath can holes pass,</p>
+<p>Then we have and this completes the principal part of Man. Arms, followed by Legs, which are alike in every part and lie together in the womb represented by</p>
+<p>; and so they are twins,</p>
+<p>As Man can continue live, even Nakula and Sahadeva.</p>
+<p>of Man though deprived of his Arms and Legs, the -first part</p>
+<p>; and so the first to be different from the second is conceived three brothers are the sons of one mother, Kunti, and the last two of another,</p>
+<p>M&lt;a!dr?.</p>
+<p>and she</p>
+<p>Kunti.</p>
+<p>Kunti is the mother of the</p>
+<p>Vandscv^s, and Man, planet Earth ‘ our representing the represents as Man her Viviparous,</p>
+<p>Further, said child.</p>
+<p>the Vai^eshika system, based on the energy born of the the meeting place of all.—the idea is that the Earth is Mind, all systems of thought and religion, and a meeting place each finds support in the forms of life made manifest below.</p>
+<p>The</p>
+<p>Karna.</p>
+<p>of Kunti and he is Kar«a, son first presents Seed or the Vegetable kingdom®; and so the Vegetable animal kingdom kingdom than our is born the earlier planet Earth of the same both born are brothers, parent,</p>
+<p>And they know conflict between but Earth, the not. Kar«a and</p>
+<p>Vandaxo. brothers is the conflict between the five</p>
+<p>Kingdom Food and the Eater of Food, or the Vegetable</p>
+<p>See p 253, notes 4-7.</p>
+<p>xxvii and the Animal kingdom;</p>
+<p>Vegetable kingfor ultimately the dom constitutes the food of even the carnivorous, who live on the herbivorous, who, in their turn, live on the Vegetable world.</p>
+<p>We have observed that Man is born in</p>
+<p>Draupaoi.</p>
+<p>the the Mind</p>
+<p>; and the problem of Vai5eshika system, based on is, How can he to Vedanta-Yoga and the Mahabbarata rise the Nyaya and Sankhya and combat systems Vedanta, thought? Now we have seen that Vedanta has two parts, one relating to Action as a sacrifice, and the other to self-knowledge</p>
+<p>; both of which are woven together into one. And of the Soul</p>
+<p>Draupadf, born of sacrifice, represents the this connection</p>
+<p>; and Krhhm, the Supreme Purusha of of Action ‘ Sacrifice and</p>
+<p>Draupad?</p>
+<p>the knowledge of the</p>
+<p>Soul; Vedanta, called KHsh«a too.</p>
+<p>Thus the marriage of the five</p>
+<p>'Panda.va, is the union of Man with Action as a brothers with Draupadz, his understanding the</p>
+<p>; and the step sacrifice this first of Vedanta;</p>
+<p>and so is here for the first time, idea that, KHshwa comes to meet all the five Pawafava brothers, is won by Arjuna alone, but is united with all</p>
+<p>Draupadz'</p>
+<p>as Arjuna represents Breath or Prazza,</p>
+<p>; and, -the five brothers this signifies that, while the principal energy in the performance of Action is Prazza or the energy of the Heart as Breath, each</p>
+<p>Mind of Man,</p>
+<p>Buddhi</p>
+<p>(Yudhish^hira), other parts the (Bhzma) and Arms and Legs (Nakula and Sahadeva), can</p>
+<p>And so are</p>
+<p>Action the take equally part well.</p>
+<p>all five Pazzzjfava brothers married to one Draupadz, Action conceived and performed as a sacrifice.</p>
+<p>the main</p>
+<p>Knshzza</p>
+<p>Krishna.</p>
+<p>the central figure the Supreme</p>
+<p>Purusha of Vedzznta', story of the Epic.</p>
+<p>as having according to which the whole universe is conceived created by Purusha alone, and Praknti itself is created been in the Lunar race of Yadu is born out of him.</p>
+<p>princes;</p>
+<p>is possible for Man, born of the union of the to prove that</p>
+<p>Yajzza-sent; and Tajzza means sacrifice.</p>
+<p>Taj«a-</p>
+<p>She is also called creatiye body of sent literally means “(sem, acts of fem.</p>
+<p>of sena)</p>
+<p>(Tajna) sacrifice."</p>
+<p>THE MYSTERY OF THE MAHABHABA.TA XXVIU male and the Vaweshika based on female, system, the energy</p>
+<p>Mind, supreme of the hold that the ultimate, of life is Purusha alone, and not the union of Purusha energy</p>
+<p>And so he is the teacher, guide, friend, and Prakriti together.</p>
+<p>He has two principal and kinsman of the VandsLVSs or Man.</p>
+<p>Action conceived as sacrifice, and Soulplaces for his abode, consciousness the</p>
+<p>Heart;</p>
+<p>and former the</p>
+<p>Dvotrka’, situated on the western coast of India, the region of Air, the in the Golden Egg or Brahmanda. (Fig. 20, element of Action,</p>
+<p>; and the latter is the Heart of Man p. 121</p>
+<p>Fig.</p>
+<p>p. 332)</p>
+<p>And so he is to be found either with the Pandavas himself.</p>
+<p>of Dvarka.</p>
+<p>There victory wherever he is the city</p>
+<p>,* but when he is, when he present is denied, that is present neither in Dvarka nor in the bosom of Man (P«Wavas), Man</p>
+<p>And so Yudhish/hira lost the “ Gambling Match ” must fail. because Knsh«a was midst and absent from not their</p>
+<p>And Dvarka too®.</p>
+<p>is only when Man, convinced of the truth places himself under his complete direction of Veddsnta, and control, can of Kuruthat succeed</p>
+<p>“battle the kshetra”</p>
+<p>or the Field of Action.</p>
+<p>literally means</p>
+<p>Dvarka:</p>
+<p>(Dvar, ka)</p>
+<p>the body<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">5</a></sup><sup id="fnref:p41-2"><a class="footnote-ref" href="#fn:p41-2">6</a></sup><sup id="fnref:p41-3"><a class="footnote-ref" href="#fn:p41-3">7</a></sup></p>
+<p>XXIX</p>
+<p>KAURAVas:</p>
+<p>have</p>
+<p>Bhishma.</p>
+<p>referred the-</p>
+<p>Nyaya Kauravas system representing the thought.</p>
+<p>Purusha ofNyaya; and as Bhaishma or Dyu is the Supreme Purusha in this system is not a creator but a mere spectator of the work of Pral«'iti, he must remain unmarried through life, and is only a spectator of the work of others,</p>
+<p>Dhritarashtra and others,</p>
+<p>Dhntarash^fra is one who, the Vaweshika system</p>
+<p>(Man), blindly and though born instead, and so he is born deliberately accepts</p>
+<p>Ny^Jiya blind. As a represents some aspect son in sacred of his literature father’s energy or idea, his hundred^ sons are but innumerable forms and this system of thought, each ramifications personified as a Man. Vidura refers to Vai^eshika, associated with Yoga on the one hand and Nyaya on the other and so he is a friend of both '?anda.vss and Kauravas, and remains neutral in the battle of Kurukshetra.</p>
+<p>Dro;«a represents Heart-energy according to Nyaya and</p>
+<p>Vai^eshika, conceived as Water or a Fluid substance®, and analogous to the Mind®; and so he have been</p>
+<p>Water-pot.</p>
+<p>His born out said son, is Mind in the Vaijeshika system; and so he Awatthasman, of knowledge and action, and associated with both the senses</p>
+<p>K^ipa must accept to Action the necessity of Action.</p>
+<p>refers must</p>
+<p>Sankbya, which according pure too accept the as a means necessity of Action of purification of the body, so to be long as a person but regards renunciation lives;</p>
+<p>its the finaH and highest end.</p>
+<p>These are the principal characters •on the side of the Kauravas; Sakuni represents Ny«ya inclined</p>
+<p>; and the idea of Kama as Vegetable kingdom or to Saftkhya Food, has already been explained.</p>
+<p>The number or Lac signifies an hundred, thousand, indefinitely</p>
+<p>MBh. 4di P. I, ooxix, 8. large number.</p>
+<p>See p, xTi, n. 8.</p>
+<p>See pp. 42-43.</p>
+<p>Cf. Nyorya Dar. Ill, i, 16.<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">8</a></sup></p>
+<p>THE MYSTERY OP THE MAHABHARATA XXX</p>
+<p>The Story of the Mahabharata</p>
+<p>The Drama of Life.</p>
+<p>The stage has now been set for the drama and two action great the sets this life starting from Vai^eshika or the character of the combatants, a common Mind, meeting proceed place, different directions,—one towards Ny^sya and S^nkhya, and the other towards Yoga and Vedanta.</p>
+<p>For a long time the issue hangs in the end the</p>
+<p>Then, in the balance but latter succeeds.</p>
+<p>is won and Man (Pawflfavas) after some time, when the victory</p>
+<p>The in Vedanta, a new reigns happily cycle of life begins. idea of God, as the sole creator of the universe, is forgotten</p>
+<p>; and so K^^ish^a passes away, and with him the Man and lost who believed</p>
+<p>Vedanta comes and the to an end, him, thought</p>
+<p>; but other systems reign place its will great Truth is the one yet once. more, for that restored of LifeL</p>
+<p>This it would idea of this great Epic</p>
+<p>; but is the central</p>
+<p>The it in some little detail here. be helpful to examine chief will be explained the Second events of this great story Volume</p>
+<p>; and here a bare outline will suffice.</p>
+<p>Number in the Mahabharata.</p>
+<p>Eighteen have seen that the Mahabharata is a conflict of Vedanta and Vedanta- Yoga on the one hand, and VaLeshika and Nyaya and Sankhya on the other, with Vai^eshika as the common ground for both. But, as we have seen, Vedanta, based on the unmanifest energy is made manifest as Yoga (Vedanta-Yoga), based of the Heart, on Buddhi</p>
+<p>; and it is for this reason that, for practical purposes, Buddhi and .^tman</p>
+<p>(referring to Heart-energy) are or Soul, identified®. Thus, as the contest is to be carried on In the light of the evidence of the senses, and is limited to the world of the manifest. Yoga or Vedanta-Yoga takes the place of Vedanta, with such assistance from the latter as it properly can</p>
+<p>; and .so is between the system of Buddhi (Yoga) on the one the fight hand, and the systems of Mind and Purushic Ether combined (VaLeshika and Nyaya)</p>
+<p>the systems other.</p>
+<p>these the numbers 7, 6, and 5 respectively, we represented by are</p>
+<p>MBh. Santi P. XII, ccxlviii, 3.</p>
+<p>Cf. BhG. IV, 5-8.</p>
+<p>XXXI corresponding to the 18 days of the get a total of 18, battle*. This also explains why the Vanaa.vas had only 7 Akshouhi«2s or</p>
+<p>; whereas the Kauravas had</p>
+<p>; for the former refers &lt;3ivisions the number of Buddhi, and the latter to that of Mind and Purushic Ether combined</p>
+<p>; and the word</p>
+<p>Akshouhi«z, derived really refers to the senses, which is also a meanfrom Aksha,</p>
+<p>The</p>
+<p>Aksha word word. ing occurs the also this Gambling Match, where it is interpreted as Dice</p>
+<p>; but there too it refers to the senses, by means or in the light of which the contest is to be carried on®.</p>
+<p>This is the significance of the number 18 in the Mahabharata; and the, idea of its 18 Parvas</p>
+<p>Sections, and of the 18 Chapters of the Bhagavad Gita is the same.</p>
+<p>We have seen how</p>
+<p>Personification.</p>
+<p>the Upanishads refer to energies and ideas having the form of a Man®; and this is the basis of the system of personification adopted the Vtwanas and the great Epics.</p>
+<p>It requires only a little imagination to extend the same idea</p>
+<p>; and in constructing their sacred</p>
+<p>Hindus the ancient systems thought stories personified institutions,— of structures and terms of different kinds cities and kingdoms</p>
+<p>; and transformed houses, palaces, forts, the whole country, into a picture of Brahmazzafa or the</p>
+<p>India,</p>
+<p>34 and manifest universe</p>
+<p>(Figs.</p>
+<p>332).</p>
+<p>331, philosophical relating single ideas, religious discussion assumed the form of a combat between individuals</p>
+<p>; and that relating to systems of thought, of a battle between contending,</p>
+<p>Ana armies, when kingdoms of thought were lost and won.</p>
+<p>of war,—swords, javelins, bow and arrow, .so their weapons mace and discus and shield</p>
+<p>; together with horses, chariots and arrays, combinations, elephants as well as divisions force, men—foot-soldiers, and and horsemen, generals, leaders, riding on elephants and cars;—are all to be interpreted those of life, and systems of thought, terms of ideas, energies where “killing” .signifies not merely defeat, but being assigned'</p>
+<p>distinguished from a</p>
+<p>Purushic,</p>
+<p>Praknti or a Prakritic,</p>
+<p>Sometimes again a contest system of thought (pp. 260-261). would assume the form of a “ Game ”, as between Yudhish^hira<sup id="fnref:p44-1"><a class="footnote-ref" href="#fn:p44-1">9</a></sup></p>
+<p>THE MYSTEBT OF THE MAHABHARATA XXXll and Sakuni;</p>
+<p>ideal “games”, their like their ideal for cities and kingdoms, were of systems of thought</p>
+<p>; and the pictures Game played by</p>
+<p>Yudhish^hira and of Dice,</p>
+<p>,Sakuni, the Game contest between Vaiieshika and Nyasya while is a contest between Ved^^nta Cards, also invented</p>
+<p>India, and the other systems*.</p>
+<p>This might appear to be strange at this can be demonstrated to be true in the light</p>
+<p>; but first all of the ancient method of analysing words and names into their component letters and syllables.</p>
+<p>Analysis of Eighteen Parvas</p>
+<p>Thus</p>
+<p>Mahabharata, the whole of the story general design the minutest well picture detail, and systems thought the great their corresponding form</p>
+<p>SanskHt, written religions, pictorial understood, by means of the method of letter-analysis, in the light of the Vedas, Upanishads, Brahmawas, and the systems of Hindu</p>
+<p>Like all other sacred works, philosophy.</p>
+<p>the of an mind, but product, not individual great school which and thought, flourished</p>
+<p>India the past;</p>
+<p>its proves how was magnitude necessary only that sacred and should properly explained, presented literature interesting and agreeable</p>
+<p>That this method has story-form. led to a great misunderstanding of the original idea, cannot be it in the popular mind more than denied</p>
+<p>; but it has preserved</p>
+<p>And anything have could done.</p>
+<p>the</p>
+<p>Mahaibharata else continues to live in the heart of millions of people to this day, when great and abstruse systems of thought have long been forgotten, and are studied only by the learned</p>
+<p>But all few.</p>
+<p>story,—the can understand the delight the the child, pleasure of youth, and the comfort of age</p>
+<p>; and for those whO' wish to understand the idea more exactly, there is the method</p>
+<p>The this system has been letter-analysis.</p>
+<p>great loss</p>
+<p>; and through the passage of</p>
+<p>; but the gain greater still indeed the Mahabharata centuries and the long of time, lapse yet</p>
+<p>It would be of to give a brief outline of the lives.</p>
+<p>interest this extraordinary work according its Parvas or story Sections,</p>
+<p>This would be explained in detail in the second volvnao.</p>
+<p>XXXlll</p>
+<p>/. Adi Parva</p>
+<p>The Ad and narrates the</p>
+<p>Parva^</p>
+<p>Origins, relates creation of different forms and terms of the of life forces</p>
+<p>It describes how Nyaya and Vai^eshika systems of thought. Man {VandavK brothers), born in the Vai^eshika and brought and</p>
+<p>Sankhya</p>
+<p>Nyaya from escapes the system, the Nyaya®; and understands the idea of Action as a sacrifice</p>
+<p>; and with Draupadf, who represents</p>
+<p>As this is the so is united meets of God-consciousness, step realization his first</p>
+<p>(p. xxvii). He has KHsh;2a, the Supreme Purusha of Vedanta escaped from Sankhya and Nyaya but</p>
+<p>Vaij'eshika his into is recognised as akin to Nyaya</p>
+<p>; and with position in the latter is, for the moment, that he satisfied 3.</p>
+<p>is Vrana or Heart-energy as Breath</p>
+<p>But</p>
+<p>(Arjuna)</p>
+<p>that is the human arm;</p>
+<p>action, and its instrument performs all it is Arjuna who wins Draupad/, and so the creative sacrifice</p>
+<p>But Prfl«a is not only physical Air, the element of of Action.</p>
+<p>it functions in every part of the body,—Ether. Action (p. 70)</p>
+<p>Buddhi, and the</p>
+<p>Heart and so to understand Mind, itself,</p>
+<p>But Man has so far attained Vrana must know of these.</p>
+<p>all only to the Vaijeshika or Mind-stage, associated with Purushic</p>
+<p>; and Ether on the one hand and Buddhi on the other</p>
+<p>(p. xii)</p>
+<p>of Vrana must be the knowledge limited to these for the this Arjuna marries three more</p>
+<p>Corresponding present.</p>
+<p>in the Sambhava of the Mahabhorata commences</p>
+<p>The main story Section of the idi Parra ; and Sambhava literally means « origin or source."</p>
+<p>This refers to the persecution of the ’Pand&amp;r&amp;s by Duryodhana, and' their escape from “the House of Lac."</p>
+<p>Vaiseshika is the higher limit of Sawkhya, and its centre is Nyaya ^ xii),</p>
+<p>Nyffya recognises its kinship with Taiseshika; and so the Pawiavas are allowed by Dhritarrrsh^ra to live in Khawdava-prastha or Indra-prasiha, while he himself lives at Hastinapura, the amd share half of his kingdom; city of Nyaya.</p>
+<p>THE MrSTBRY OP THE MAHABHARATA xxxiv and</p>
+<p>Subhadm', wives,</p>
+<p>Ulupi, the</p>
+<p>Chitrangad^a!, sister</p>
+<p>The</p>
+<p>Ether;</p>
+<p>and</p>
+<p>Arjuna Krishna.</p>
+<p>thereby refers first of knowledge and action, understands the senses born of its to one another, and to the twofold character their relation Mind on the one hand</p>
+<p>The and</p>
+<p>Action on the other.</p>
+<p>to the Mind, by means of which he realises the second refers power of Imagination, born when Pra«a functions connection with the Mind.</p>
+<p>This is Babhruvahana, the child of this union; who image life on</p>
+<p>“carries the manifest brow,”—the his all place of both the Imagination and the Mind®. The third refers to Buddhi, closely allied to the energy of the Heart</p>
+<p>; and so Subhadra is the sister of Ki»'ish«a, the Supreme Purusha</p>
+<p>United</p>
+<p>Arjuna the</p>
+<p>Heart.</p>
+<p>with her, realises self-consciousness or Egoism ; and so out of this union partial</p>
+<p>The meaning of UlMpt can be obtained by analysing the name into IT, 1, u, p, t; of Chitrarngada by analysing into Chitra, anga, da; and of Subhadra by understanding her character as the sister of Krishrta.</p>
+<p>The place of the Mind</p>
+<p>Babhruvahana may is the Brow (p. 155). also be written as Babhrw-vahana, for Babhru is written as Babhn^ (MWD. p.</p>
+<p>Babhrw-vahana</p>
+<p>(Ba, bhrM, vahana)</p>
+<p>means</p>
+<p>“(Vahana) 721).</p>
+<p>literally</p>
+<p>(ba) Praknti or the imago of manifest Carrying life on (bhrw) the brow.” Prom this we can understand the cause of Sleep as well as Dreams. A person said, when the indiyidnal soul itself (Chh. Up. Ylt sleeps, retires into</p>
+<p>; SBE. Vol.</p>
+<p>other words, when Pra«a or Breath, the viii, 1</p>
+<p>I, p. 99). vehicle of the individual soul, withdraws itself from the objects of the senses, and</p>
+<p>By lying down and closing our into the Heart, we go to sleep.</p>
+<p>retires eyes we withdraw ourselves from the objects of the senses; but before "Ptam can it must pass through the regions of retire into the Heart, and</p>
+<p>Now when it is in contact with the Mind, we see (Chitra) images of Buddhi. things swimming us; and then we dream;</p>
+<p>is a common before and experience that, just before we go to sleep, an image or a shadow passes before us, and it appears before the brow.</p>
+<p>Thus we dream when Pra«a, having withdrawn itself from the senses, is yet in contact with the Mind; and we cease to dream when it passes into Buddhi, and thence into the Heart. Cf, Keith’s Indian Logic and Atomism, p. 67.</p>
+<p>XXXV is born Abhimanyu or Abhimana^, meaning Egoism.</p>
+<p>Thus, when</p>
+<p>Prana</p>
+<p>Breath in Ether or the</p>
+<p>(Arjuna)</p>
+<p>functions organs of the is Mind-consciousness on the one senses, there hand and Action on the other</p>
+<p>; when it functions in connection with the Mind, Imagination</p>
+<p>; and when is born it dwells on Buddhi or the</p>
+<p>Intellect, is partially conscious itself as Egoism or Abhimana®.</p>
+<p>//. Sabha Parva.</p>
+<p>Thus Man {Pandava^ is established in the Vai^eshika or the philosophy of the Mind, associated with Nyaya on the one</p>
+<p>He wishes to underhand, and Yoga on the other (p. xii).</p>
+<p>these two ends of Vabeshika more clearly stand</p>
+<p>; and so he gets a Sabha® or an Assembly-Hall as a built himself, for of Nyaya.</p>
+<p>Thereafter picture performs the</p>
+<p>Rajas»ya sacrifice, as expressive of the idea of Yoga^.</p>
+<p>But this rouses the jealousy of those who believe the viz., Duryodhana and others for Nyaya Nyaya, is associated with Vabeshika on the one hand and pure Safikhya on the</p>
+<p>The indiyidual soul, by identifying itself with the body, becomes identified with Abhimana(MBh. Santi P. XII, ccovi,</p>
+<p>Ahantora</p>
+<p>(I-ness complete self-censciousness) and Abhimana (Egoism partial self-con-</p>
+<p>Ahankara</p>
+<p>4tman sciousness)</p>
+<p>are distinguished.</p>
+<p>the sjarit, (Adhyatma) ; while Abhimcma is of the elements (Adhibhwta) or the physical body</p>
+<p>(MBh.</p>
+<p>&lt;S&lt;mti P. XII,</p>
+<p>Again, according</p>
+<p>S««khya, cccxiv, Abhimana is born of Mahat (MBh. Santi P. XII, cccrii, 28) ; and Mahat is</p>
+<p>Hence Abhimana is identified with Buddhi (MBh. Santi P. XII, ccoiii, 18).</p>
+<p>of both Buddhi and Prana or the individual soul, and may be regarded born as a modification of the two- Cf. Nyaya Darsana, IV, ii, 3.</p>
+<p>The and that is complete self-consciousness, last stage attained when the individual soul retires into the Heart, and beholds itself within. This happens when Arjuna goes to the city of Indra in the Vana Parva.</p>
+<p>This idea of Sabhcr is obtained by analysing it into Sa, bh, a.</p>
+<p>means and we</p>
+<p>“of RajasMya”;</p>
+<p>from</p>
+<p>Rcrjaswya get idea this Rajas, M, ya, into which the word may be analysed.</p>
+<p>THE MYSTERY OF THE MAHABHARATA XXXVl Other (p. xii). So long as Man was content with the Vai^eshika, is the higher not matter very much, for that limit of it did his association with Yoga was</p>
+<p>But Ny«ya and Sahkhya too.</p>
+<p>; for Yoga can easily dangerous to the very existence of Nyaya</p>
+<p>Nyaya and</p>
+<p>Sankhya and</p>
+<p>Vedanta, excludes that lead</p>
+<p>They thought completely it necessary, therefore, xii).</p>
+<p>And bring down Man to accept the Nyaya system of thought.</p>
+<p>instance of Duryodhana, at the his so DhntarashzJra, built his own point of own of Nyaya, from</p>
+<p>Sabha, picture called Man it was not the same as his and to see view*,</p>
+<p>Thus own, and to hold a friendly ^ discussion on the subject. was held the great “Gambling Match” between YudhislVhira and ^akuni.</p>
+<p>Gambling Match: A</p>
+<p>The</p>
+<p>Contest</p>
+<p>Systems</p>
+<p>The Gambling Match is a contest of systems of Philosophy.</p>
+<p>; and the different points of view of the combatants philosophy may be represented as follows</p>
+<p>Nyaya</p>
+<p>Vaiseshika Pandavas:</p>
+<p>Nyaya</p>
+<p>Saukhya Kauravas:</p>
+<p>The and</p>
+<p>Vaiseshika, are established the</p>
+<p>Pa?z^j!kvas</p>
+<p>; and the latter choose their own common Kauravas in Nyaya</p>
+<p>“ game</p>
+<p>Nyaya and played ground, the vis., Dhy'itarashifra’s Sabha or Assembly-Hall, which is a picture of</p>
+<p>We have observed that Nyaya has a this system of thought.</p>
+<p>as the Kauravas have chosen twofold character but,</p>
+<p>(p. xiii)</p>
+<p>to be their own their own ground, the basis of discussion that the Supreme Purusha is a of view of Nyaya, point vis., mere spectator of Praknti, and the latter does all the work of from</p>
+<p>Pa«davas the are</p>
+<p>Starting this position, creation.</p>
+<p>show how can they themselves required establish Vaiseshika, and make good its connection with Yoga as well.</p>
+<p>the “game” comof the Game.</p>
+<p>Conditions</p>
+<p>Before menced, two parties agreed to</p>
+<p>; and certain conditions® the</p>
+<p>Nyaya has two points of view (p. xiii).</p>
+<p>This is the language of the text (Sabha P. II, xlix, fld ; Cf. II, Ixxni, 13-15).</p>
+<p>Sabha P. II, lix, 4.</p>
+<p>\:xxxvn they were the means of proof were to be sought in</p>
+<p>(1) that the evidence of the senses’, and this is the principal form of and evidence accepted systems thought, called all that the character of God as an Pratyaksha Pramfl:«a</p>
+<p>; and (2) Actor was not to be taken for granted.</p>
+<p>It was to be assumed that God had nothing to do with the life or manifestation of and was a mere witness and the performance</p>
+<p>Action®, spectator of the work done by Prakriti that is the point for the common ground of view of between the contest-</p>
+<p>Nytfya, it was for Yudhish/hira to prove</p>
+<p>Proceeding from this, ants.</p>
+<p>that God point of view, and show is an Actor his Vaireshika</p>
+<p>Is God an Actor-</p>
+<p>Thus, the question to be decided was, too. or not ?</p>
+<p>akin to the and, conversely, as the individual soul Supreme Soul, Is Action the goal of life, or its abandonment?</p>
+<p>Yuphishithra Loses the Game,</p>
+<p>Yudhish/hira accepted the common ground of Nyaya, as chosen by the Kauravas and had agree the idea exclusion the of God from as a</p>
+<p>Praknti as the senses well</p>
+<p>Action,</p>
+<p>He argued and lost</p>
+<p>; and S'akuni, the “game.” condition of and won who</p>
+<p>Duryodhana, and played argued the for conclusion was in favour of Nyaya and Sankhya, ms., that the negation of Action® was the end of life.</p>
+<p>Draupadi in the Assembly Hall.</p>
+<p>had</p>
+<p>Yudhishdiira he knew and argued the question in the that light whole Man,—the all including the character of the understood, functions of his Hands and Feet, of Mind, Pra^a, and Buddhi</p>
+<p>This is signified by the word Aksha (Sabh® P.</p>
+<p>2-3), which</p>
+<p>Iri, is usually translated as Dice ; but it also means “ an organ of sense and that is also its significance in Pratyaksha (Praid-aksha) Piamana, or the evidence of the senses.</p>
+<p>is signified by “Kitava” fSabh® P. II, Iviii, 12</p>
+<p>; Ixi, 1), which</p>
+<p>This is usually translated as “ a cheat ".</p>
+<p>But Kitava (K, i, ta, va) really meanff is excluded from the that “the Supreme Purnsha of action as well senses Prakriti.”</p>
+<p>signified by<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">10</a></sup></p>
+<p>THE MYSTERY OF THE MAHABHARATA xxxviii and so he had gambled away all his wealth and kingdom as</p>
+<p>One idea alone remained in well as his brothers and himself. the end,—of Action conceived and performed as a</p>
+<p>Sacrifice and that was Draupadf.</p>
+<p>Should acts of sacrifice, conceived as creative, and meant for the benefit of the world*, be performed, they also be abandoned ?—that was the or should question</p>
+<p>So Draupadf too was staked, and and it could not be burked.</p>
+<p>*• game ” was idea of for the condition of the that the lost God was to be excluded</p>
+<p>; and acts of sacrifice, from all Action the idea of God, all other acts, and so must without are like conform to the conclusion that they should be renounced.</p>
+<p>of Draupadz or</p>
+<p>But the very “stake discussion about Action as a sacrifice was out of place in that “ Assembly Hall or the system of Ny«ya philosophy for its very conception is is pervaded by the God-idea</p>
+<p>; and it is, for that reason, that it</p>
+<p>Vedanta;</p>
+<p>and</p>
+<p>Vedanta</p>
+<p>Nyaya excludes the step first</p>
+<p>Hence</p>
+<p>Draupadz completely she protests that xii).</p>
+<p>her “monthly to appear</p>
+<p>Hall, she the unfit of cloth;”*—both in “one season”® and dressed piece method of letter-analysis, which describe, in the light of the essence of Action which her character as being of the very idea of God which was being denied, and pervaded by the was excluded from the debate.</p>
+<p>Uncovering of Draupadi.</p>
+<p>But she was brought into-</p>
+<p>; and those who did so had to take the Hall under compulsion</p>
+<p>They denied her very character their chance of the result.</p>
+<p>and when pervaded the</p>
+<p>God-idea;</p>
+<p>properly this,</p>
+<p>That is the real idea of Sacrifice. Cf. Bh0. Ill, 9-10 ; 14-15 ; 20-21</p>
+<p>The word in the text is “Rajasvalti”;</p>
+<p>GuKa, but</p>
+<p>Rajas,</p>
+<p>(MWD.</p>
+<p>and so “Rajasvala”</p>
+<p>means characterised activity p. 863); characterised by Rajas or activity.”</p>
+<p>“Ekavaste";</p>
+<p>The when word the analysed text but,<sup id="fnref:p51-1"><a class="footnote-ref" href="#fn:p51-1">11</a></sup></p>
+<p>XXXIX her. But is the meaning of the attempt to uncover * rendered, idea of Action as a sacrifice essence of the of the really God</p>
+<p>; and so she remembered Knsh«a, and the attempt to “uncover” her failed.</p>
+<p>But result was not regarded as the conclusive, and still the argument went on</p>
+<p>; and was held that acts of sacrifice too must be abandoned if the position of as proved by 5‘akuni was sound.</p>
+<p>But here the tables Kyaya, were turned on those who argued in this way.</p>
+<p>For, if acts of where was need to be renounced, had also the sacrifice believing that God existed at all, even as a spectator of the work of Praknti? Was it not more logical to hold to the pure utterly excluding God, and Saflkhya position, to believe that is the sole creator of life ? That this was the Praknti logical not be denied utter negation of Action, could result of the And it endangered the position of Nyasya itself.</p>
+<p>Here</p>
+<p>Sacrifice and the idea of Nyava, it is necessary clearly to understand why the negation as a of Action idea of Nyaya in our sacrifice destroys the search itself.</p>
+<p>the Known the Unkown</p>
+<p>Truth, we argue from after the first and most rudimentary idea is that all (pp. 311-312),</p>
+<p>; and this is the point of view is created by Praknti alone life of the pure Sahkhya system.</p>
+<p>But</p>
+<p>(Pra,</p>
+<p>Prak/'iti kri,</p>
+<p>; and that is its very meaning, being characterised by Action</p>
+<p>Now the Sahkhya holds</p>
+<p>“ to act.”</p>
+<p>from</p>
+<p>Kri, that derived a womb are innumerable this world of pain;</p>
+<p>there that from the other, and that they individual souls, each separate have come to be associated with Praknti by the merest chance. The chief object of each soul, is to see Praknti in therefore, its bondage as soon as aspects, and from escape all its</p>
+<p>Hence of all the utter the goal</p>
+<p>(pp, 95-101)). possible and when that born of Prakrit! renunciation of Action,</p>
+<p>But the soul attains to perfect freedom and happiness. done, is, How can the soul escape from Prakriti, when the question soul ? And the including is the sole creator Prakrit!</p>
+<p>life, i, vas, t, ra) which really</p>
+<p>The word in the text is "Vivastro:” (V, associated mth the Mind-energy, and in that dwell means that “ Prakriii</p>
+<p>The Kanravas desire to prove this position;</p>
+<p>whereast the senses of action.”</p>
+<p>insists on her character as indicated in “ Ekavastr«r.” Dranpadt</p>
+<p>THE MYSTERY OP THE MAHABHARATA how can the soul abandon all Action, born of Praky-itt, when, without performing the most necessary duties, even the barest become would impossible ?‘ the this pure, existence</p>
+<p>And so we unadulterated Sankhya have has reply.</p>
+<p>duty and of peforming actions admit the necessity</p>
+<p>Some action is indeed necessary but, is argued, sacrifice. we must so act that, while acting, we should still be free from of God as a</p>
+<p>; and so the next step leads to the idea its effects</p>
+<p>; and this is Nyijya. mere witness and spectator of Pralo-iti is conceived lobe akin to the Supreme Soul, the individual soul we too should live and act like the latter, as .spectators of life and should characterised our pefect actions self-all perform them only and we should as a duty and a control, of Ny«ya; and now,</p>
+<p>This is the position if as a sacrifice.</p>
+<p>arrived at with respect to Uraupad/, of the conclusion result even acts of sacrifice are to be abandoned, what would become the camp of Nyaya</p>
+<p>Hence is a there protest itself?</p>
+<p>for he represents Ny«ya himself;</p>
+<p>and so the Dh^'itaraishifra®, to put an end to the contest, and king is obliged blind, old kingdom and</p>
+<p>Draupadf, placate restore their the lo.st if he must the need Vandaxas admit once more.</p>
+<p>For, Action as a sacrifice, he must recognise the claim of Draupad2 latter is characterised by God-consciousness, too</p>
+<p>; and, as the that Man debate must</p>
+<p>(?and‘Avas) has the lost all</p>
+<p>Thus restored, and regains old position before.</p>
+<p>his as a sacrifice, the first step to Draupadf, or Action conceived is the sheet-anchor of the Pawofavas, and leads them Vedanta, to victory in the end.</p>
+<p>The Second Game.</p>
+<p>But Duryodhana not satisfied. Whatever might happen to Nyaya, as a result of this discussion, that Yudhish^hira had not be held established could his position by any direct evidence of the senses, which was one</p>
+<p>And so they must discuss</p>
+<p>" game.” of the conditions of the</p>
+<p>BhG. Ill, 8.</p>
+<p>This, when properly is the meaning of the ci*y of the interpreted, jaokal, the braying of the ass, and the scream -of the birds in the Agni-hotra or the Sacrificial chamber of the Bang (Sabha P. II, Ixxi, 22). the problem yet once more</p>
+<p>; and whoever loses must go out to seek the proof of his point of view in the facts of manifest life, and return to the subject thereafter again.</p>
+<p>This is the second Gambling Match, and the stake exile thirteen for years. The conditions</p>
+<p>Man the game are the same as before.</p>
+<p>plays and loses</p>
+<p>; and goes out to seek the proof of (Pawflfavas) God-knowledge world and the manifest the life, unmanifest kingdom of the Heart.</p>
+<p>Ill, Vana Parva</p>
+<p>In the Vana Parva is described the story of Man’s quest</p>
+<p>He realises that the idea of Action as a sacrifice after Truth. can give but a</p>
+<p>; and perfect idea of God-consciousness partial truth can be attained only of Pra«a in the light the con-</p>
+<p>As in the</p>
+<p>A6. Parva Arjuna sciousness of the individual soul. had gone out to understand the character of Ether, Mind, and</p>
+<p>; xxxv n. 2), he seeks now Buddhi</p>
+<p>(pp. xxxiii the realise character of the Heart</p>
+<p>; and so he goes to his ancient home, the imperishable city that</p>
+<p>This is the meaning is situated within. of his visit to Indra’s kingdom* for the weapons wherewith to fight the Kauravas in the field again. He succeeds and returns. Man pure Vedointa, and duly armed is enthroned for the next encounter.</p>
+<p>Man has been</p>
+<p>But time is the not yet.</p>
+<p>established in Vedanta, as the best guarantee of the success of Yoga, its first manifest form in the world of life</p>
+<p>; but Vedanta, like all other and has systems, threefold character, associated with as Mind</p>
+<p>; and Buddhi to be well rooted</p>
+<p>(p. xii) Vedanta Man must once more understand yet the idea of Buddhi and Mind from the point of view of Vedanta.</p>
+<p>In this Parva Man understands the relation ofVedanta to Yoga or the</p>
+<p>; and system of Buddhi represented by the as the latter number 12</p>
+<p>(p. xii), he spends twelve years of exile in this way.</p>
+<p>Indra represents the same idea of "Pvam. or Breath as Arjuna does and so he is the</p>
+<p>“fether”</p>
+<p>of Arjuna.</p>
+<p>Indra, like Arjuna, real rises from Jdind- and Buddhi- stage into self-consciousness of the Heart ; and then alone he succeeds (Kaosh. Upi IV, 20 ; SBB. Vol. I, p. 307).</p>
+<p>THE MYSTERY OP THE MAHABHARATA xJii</p>
+<p>Virata Farm</p>
+<p>Man relation of Vedanta to to understand has the still idea of the Mind is done Vai^eshika, based on the</p>
+<p>; and that</p>
+<p>This is the thirteenth year of his exile, and in Virata Parva. this number refers to the energy of the Heart</p>
+<p>; p, 199).</p>
+<p>(p. xii</p>
+<p>Vaueshika and</p>
+<p>Nyaya,</p>
+<p>Heart-energy according But,</p>
+<p>; and Man analogous to the energy of the Mind (p. xvi, n, has now to understand the idea of the Mind</p>
+<p>(Vai^eshika) in relation to the Heart (Vedanta)</p>
+<p>; and so this year of his exile fits in with the significance attaching to the number thirteen.</p>
+<p>Udyoga Parva</p>
+<p>Thus Man has been established in Vedanta, with firmly its range extending to Yoga and Vai^eshika</p>
+<p>This is</p>
+<p>(p, xii). recognised in Udyoga Parva, and it is admitted that Vedanta</p>
+<p>Vedanta</p>
+<p>Yoga*.</p>
+<p>have seen that has superior excludes both Nyaya Vaweshika at its lower end, and that</p>
+<p>Hence, as the Pawnfavas (Man) are established and Sankhya.</p>
+<p>of a compromise with the in Vedanta, there is no possibility</p>
+<p>The who demand</p>
+<p>Nyaya. Kauravas, represent</p>
+<p>Pa?ifl!avas from them only five villages or towns in which to spend their but Duryodhana to give them even days in peace is unable so much space as would be covered by the point of a needle.</p>
+<p>But Nyaya associated with</p>
+<p>Vaijeshika upper the is also the lower limit of Vedanta (p. xii); and end, and that if the Kauravas could be induced to accept the Vabeshika, there</p>
+<p>And .so Krishna goes to them himself to yet might be peace.</p>
+<p>But Vai^eshika has a threefold character® secure this result.</p>
+<p>meaning of Udyoga the</p>
+<p>This</p>
+<p>(Ud-yoga).</p>
+<p>signifies literal superiority in rank and power ; and so Ud-yoga means “ higher than Yoga.”</p>
+<p>This character threefold of Vaiseshika, separately considered, repesented by the three sons of Vyasa,</p>
+<p>"Pand^ Dhntarashira, and Vidara. The first represents the association of this system with Vedanta, and that is</p>
+<p>The second the idea</p>
+<p>(Pa«iavas).</p>
+<p>of his sons to its association fire refers with Nyaya and</p>
+<p>Sajikhya ; and the third is the centre of principal Yoga, with both resultant Yoga and Nyaya</p>
+<p>Vyosa associated</p>
+<p>(pp. xii, xiii,xxix).</p>
+<p>Mahabharata the author of the and othar himself, sacred books of the Hindus, repesents this threefold character of Vaiseshika united together in</p>
+<p>We shall examine his idea in the Second Volume. one.</p>
+<p>xliii</p>
+<p>; and the Kauravas understand it from their own point (p. xiii) of view, as associated withNyaya, which is exclusive of Vedanta (p. xii). And so, claiming the Vai^eshika for their own*, they wish to contest the position of Vedanta.</p>
+<p>The challenge</p>
+<p>On one side is accepted.</p>
+<p>is Vedanta, and other Vaueshika and as Vedanta the</p>
+<p>Nyaya.</p>
+<p>But, based on the unmanifest energy of the Heart, and the proof of each limited to the evidence of the senses in the world of the manifest, Vedanta is satisfied with Yoga for its substitute. And so is apparently between Yoga on the battle the one and Vaueshika and Nyaya combined on hand, the other, though the former may take such assistance from Vedanta, and</p>
+<p>The Fandaxas accordingly the latter from Sahkhya, as it can. muster</p>
+<p>Buddhi</p>
+<p>Yoga, and bring seven their forces for Yoga is represented Akshouhi«?s or divisions into the field, as we have seen</p>
+<p>To this Krishna, this number,</p>
+<p>(p. xii). the Supreme Purusha of Vedanta, adds himself, as an adviser and guide. The Kauravas, on the other hand, have the forces of Vaijieshika and Nyaya their command, and so they brinoeleven Akshouhi«fs or for the two divisions the into field; systems combined are represented by this number (p. xii). To this K^ishwa gives</p>
+<p>Sankhya system that</p>
+<p>Prak^iti or the can all</p>
+<p>But the debate is primarily between Yoga, under the add®. direction of Vedanta, on the one hand, and Vaweshika and Nyaya combined on the other; and the different points of view of the combatants may be indicated as follows Pandava.s; (Vedanta) Yoga Vaweshika</p>
+<p>Nyaya (Sankhya) Kaurava.?:</p>
+<p>Vaise-shika</p>
+<p>Battle of Kurukshetra.</p>
+<p>the previous contest of the Gambling Match the game were 0)</p>
+<p>the conditions the proof on each side was limited to the evidence of the that</p>
+<p>This is the significance of Duiyodhana’s attempt to capture Knsh«a, when the latter came to Hastinta^uva on his mission of peace (Udyoga P. V, Ixxxviii, 13; cxxx, 5),</p>
+<p>Krishna and</p>
+<p>Duryodhana, helped both</p>
+<p>Arjuna the principal in the the former he gave his own combatants, battle of Kurukshetra.</p>
+<p>latter his whole army and wealth</p>
+<p>; and to the self as a charioteer</p>
+<p>(TJdyoga P. V, yii, 15-23).</p>
+<p>THE MYSTERY OP THE MAHABHARATA xliv</p>
+<p>; and (2) that the idea of God was to be excluded from senses Praknti as all Action.</p>
+<p>In this debate the first condiwell tion must still hold good</p>
+<p>; but the Kauravas have given up the second themselves;</p>
+<p>have accepted they the position for Vaiieshika which, even as the higher limit of Nyaya, gives a substantial place to Purusha as a Creator, though still less than</p>
+<p>But they demand of Praknti (p. xiii). that proof from the Pa^i&amp;vas in respect of their idea of Yoga and Vedanta.</p>
+<p>Thus,</p>
+<p>Is God the chief Actor in the universe?</p>
+<p>And the question conversely, as the individual soul is akin to the Supreme Purusha, must all actions be performed, result, so irrespective of their long as they are performed as a sacrifice ?</p>
+<p>In other words. Is all Action imperatively necessary ? And so the battle this time to be fought in Kurukshetra, “the field where Action deemed imperatively necessary*.</p>
+<p>VI. Bhishma Parva</p>
+<p>The contending parties are gathered on either side but before the their whole and battle begins, position different of view are examined afresh; and points this gives the Bhagavad the Song of KHsh«a, the Supreme Lord of</p>
+<p>Gita, the universe.</p>
+<p>Bhagavad Gita in the Mahabharata.</p>
+<p>The Bhagavad Gita occupies a unique place in the story of the Mahiibharata.</p>
+<p>character and wonderful Its sublime range of thought are universally acknowledged</p>
+<p>; and so different does it appear to that there are many who be from the main story of the Epic, it is an</p>
+<p>But the Bhagavad Gita is believe that interpolation. an epitome of the whole Mahabharata, and explains the idea</p>
+<p>We have of the parent work in a most remarkable manner. observed that the battle of Kurukshetra is a mighty contest of great systems of thought from Sankhya to Vedanta® aWt the<sup id="fnref:p57-1"><a class="footnote-ref" href="#fn:p57-1">12</a></sup></p>
+<p>xlv existence of God and question of the the necessity of Action</p>
+<p>The Song of and the idea of the Bhagavad Gita is the same.</p>
+<p>is a brief survey of all systems of Hindu the Lord philosophy of God and with connection the idea the necessity</p>
+<p>; and so Action told on the of Kurukshetra, in the held</p>
+<p>Even a of contending armies, gathered the midst for fight. most casual reading of the Gita will show that this is its great of view</p>
+<p>; and its final theme, considered from points different</p>
+<p>Supreme with</p>
+<p>Purusha, the end</p>
+<p>Krishna,</p>
+<p>Vedasnta, in one,—for whose sake and in Tiniversal Creator and Actor as a sacrifice, and whose name must all Action be performed in whom will everything be merged in the end.</p>
+<p>The Bhagavad Gita</p>
+<p>Eighteen Chapters of the Gita.</p>
+<p>18 Chapters, and the number of the main Parvas consists or Sections of the Mahabharata is the same.</p>
+<p>Such is also the number of the Akshouhi^fs of the armies of the divisions as the number the days of the battle combatants, as well</p>
+<p>We have seen that this number consists of of Kurukshetra. 7, 6, and 5, and refers to the corresponding systems of thought, —Yoga, and Nyaya; and the</p>
+<p>Mah^aibharata</p>
+<p>Vai^eshika, battle between contending systems of philosophy. is a great The the Bhagavad Gita the same and, while it idea its own peculiar unity of thought, each of its Chapters retains has a bearing on the corresponding Parva of the parent work, day corresponding the battle the events the Kurukshetra.</p>
+<p>We have the combatants meet observed the that referred to as Dharma (pp. xii, common ground of Vai^eshika,</p>
+<p>; and so the very opening lines of the Gita indicate the xvii, xliii)</p>
+<p>of Dharma, idea of the the contest.</p>
+<p>field essential did my sons and Tandavas, eager for the Kurukshetra, what fight?”—asks who describes the</p>
+<p>Dhntarash^ra of</p>
+<p>Sanjaya,</p>
+<p>The great field old King. great scene of battle to the blind, to Dharma where</p>
+<p>Vaueshika system, the the relates</p>
+<p>; and the their debate relates to combatants meet subject</p>
+<p>Thus Action,</p>
+<p>Field of Action (p. xxiii). Kurukshetra or the examined from different points of view, is the subject-matter that the King, who represents and the</p>
+<p>Gita;</p>
+<p>this</p>
+<p>The to know.</p>
+<p>First Chapter of the- Nyaya desires himself,</p>
+<p>THE MYSTERY OE THE MAHABHARATA xivi Oita has a further bearing on the Adi or the First Parva of the describe the array of forces on either</p>
+<p>; and both Mahabhflsrata</p>
+<p>The Second Chapter, called Sainkhya-Yoga, corresponds side.</p>
+<p>; and we the Second or Sabh^ Parva of the parent work really a have</p>
+<p>Sabhias or the Assembly-Hall seen that the also called Sankhya-Yoga (pp. picture of Ny«ya, xviii)</p>
+<p>xii, the Gambling Match between Yudhish/hira and 5‘akuni and this manner a to the same idea (p. xxxvi).</p>
+<p>close relates study of the Bhagavad</p>
+<p>Gita will show that is an epitome of the MahabhdJrata, as wonderful as the Mahabharata itself*,</p>
+<p>Fight with</p>
+<p>Bhishma.</p>
+<p>have observed that the of Kurukshetra is between</p>
+<p>Yoga, the battle manifest first and Vaijeshika and Nyaya form of Vedanta, on the one hand, combined on the other</p>
+<p>; and the first to enter the field against</p>
+<p>Pafu/avas (Man)</p>
+<p>is the grandsire Bh/shma, the the Purusha of Ny«ya as Nyaya is represented by</p>
+<p>(p. xxix)</p>
+<p>and, the number 10</p>
+<p>But ten fights days.</p>
+<p>(pp. xii, xviii), for Nyaya only an</p>
+<p>; and extension of</p>
+<p>S«fikhya two can the only when defeated can proved</p>
+<p>Praknti that created by Purusha himself, and the manifest world that Purushic</p>
+<p>Bh?shma other character.</p>
+<p>words, can only when a Woman, “slain”</p>
+<p>Prakrili, can be personifying transformed into a Man, personifying Purusha.</p>
+<p>If this is done, Bhz'shma cannot help being convinced, and would be unable</p>
+<p>And argue or fight any more.</p>
+<p>this is actually what is said to have happened</p>
+<p>Bh/shma.</p>
+<p>the course the with fight 6‘ikhaKflfin, born as a girl, has been transformed into a man by means of fasting and Tapas</p>
+<p>(meditation and austerities)</p>
+<p>; and Bbshma gives up the fight when he sees before</p>
+<p>5ikha?iflfin down him.</p>
+<p>and coming lays arms,</p>
+<p>Arjuna, from his behind, vanquishes him.</p>
+<p>VIL Drona Parva</p>
+<p>The taken by Dro«a place of Bhz'shma the fight. He represents Heart-energy as Water or a Fluid</p>
+<p>; and believes</p>
+<p>The of each Chapter bearing of the Gdta on each corresponding Parva of the Mahabharata, lor the events of the corresponding day of battle will be examined in the Second Volume,</p>
+<p>ESTTBODUCTION xlvit that is analogous to the Mind, and</p>
+<p>PrakHtic in character</p>
+<p>As his Vai^eshika is only a continuation of Ny«ya (p. xxix). and Sankhya (p.</p>
+<p>xiii), he has to maintain that the end of life is Knowledge and not Action.</p>
+<p>Hence, according to him, the Mind is associated with the senses of knowledge rather than</p>
+<p>; so that the end of life is Knowledge and not those of action</p>
+<p>But is an Action.</p>
+<p>there obvious flaw his position. cannot hold that the Mind has nothing to do with the senses of action, for the Mind is really associated with both the senses •of knowledge and action persists in his opinion, he</p>
+<p>; but if he will have destroyed the very idea of the Mind, or his own son, Ayvatthaman, who represents the Mind.</p>
+<p>Thus he is on the liorns of a dilemma:</p>
+<p>that the Mind</p>
+<p>If he holds is associated with both of knowledge and the senses cannot action, maintain end</p>
+<p>Knowledge and that the alone life and</p>
+<p>But not</p>
+<p>Action he must be vanquished himself.</p>
+<p>that the Mind if he believes is concerned with the senses of</p>
+<p>And so when, knowledge alone, his son must die.</p>
+<p>consistent with his own</p>
+<p>Vaiyeshika point argues that the of view, Mind is associated only with the senses of knowledge, and so</p>
+<p>Knowledge and the goal</p>
+<p>Yudhish^hira not Action, life tells him</p>
+<p>But</p>
+<p>Dro«a that</p>
+<p>Ayvatthaman, his son, dead.</p>
+<p>as analogous to the Mind represents Heart-energy and so, if his son (Mind)</p>
+<p>he too must</p>
+<p>But Ayvatthaman is dead, die^ really cannot be slain, for he represents the correct idea of the Mind, as associated with of knowledge and both the senses whereas Dro«a would have in any been vanquished action</p>
+<p>For, if he holds that the Mind is associated with both case. the senses of knowledge and action, he is defeated, but his son that the Mind and if he believes is concerned with the lives knowledge</p>
+<p>But must senses son alone, die.</p>
+<p>his</p>
+<p>Heart-energy is analogous to the Mind, according to him.</p>
+<p>end of life is</p>
+<p>Dro«a, too dies after his son.</p>
+<p>holding that the Knowledge and not Action, argues in support of the idea that the Mind of knowledge is associated with the senses alone he fights for five and, as there are five senses of knowledge,</p>
+<p>As a result of his defective position, Yudhish^hira tells days.</p>
+<p>this, Dro^ is dead and that his son hearing suffers •him himself to be .slain.</p>
+<p>the mystery OF THE MAHABHARATA xlviii</p>
+<p>The</p>
+<p>Deceit</p>
+<p>Yudhishthira’s</p>
+<p>Lie.</p>
+<p>Krishna’s</p>
+<p>'and has now death of A^vatthaman been explained. idea of the to Dro«a told a the But is said that Yudhish^hira lie</p>
+<p>We have for A^vatthasman instance of K^ishwa, really lived.</p>
+<p>^ what and seen why yet</p>
+<p>A^vatthaiman not could slain true, when understood in the said was perfectly Yudhishifhira light of the context.</p>
+<p>Knsh«a is the Supreme Purusha of Vedanta</p>
+<p>; and yet, as the Mahabharata is ordinarily understood, all the subterfuges and dishonourable suggestions in the course of this great battle is at his suggestion that Arjuna screens emanate from him.</p>
+<p>; and when Bh?shma. himself behind 5ikha«flfin at the latter’s shoots down the old grandsire.</p>
+<p>lays down his arms, sight, is by means of his deceit that Jayadratha is slain is at his instance that Yudhish^hira tells a lie to Dro«a about A^vattho:-</p>
+<p>; and is by his direction that Bhfma, man’s death contrary strikes Duryodhana on the rules of the combat, the usual and thigh succeeds slaying him.</p>
+<p>the the story Bhagavad Pura«a, where too he figures as a principal character, some of his</p>
+<p>; and his stealing actions are equally indefensible cowherd-maidens the</p>
+<p>Gop/s, the the clothes deeply to him, and calling upon them to come out to him devoted naked from the water, deservedly condemned.</p>
+<p>But it is in the light of the method of letter-analysis, that easy to show, is due to a misinterpretation of the this misunderstanding all is both simple and context which, conception, original its</p>
+<p>We have explained why Bhz'shma could not sublime.</p>
+<p>fight</p>
+<p>; and we have shown with that YudhishAira did</p>
+<p>5'ikha«fl?in</p>
+<p>But if we examine the text, we shall find the not tell lie. idea to be very clearly defined.</p>
+<p>K^'ish^a advises YudhishAira fight according to Dharma, but to resort to Yoga (VII, not translator understands Dharma cxci, 11); and the to mean Righteousness or Virtue, and Yoga to be a trick or a device. But Dharma is another name for Vaueshika</p>
+<p>; and Yoga refers philosophical system of that name to the</p>
+<p>; and what Knsliwa really advises is that YudhishAira should cease arguing on the basis of Vai^eshika, which is common to both .himself and Dro«a, to the Yoga system, but on which his true positipn resort xlix he advises Bhz'ma not to fight according to</p>
+<p>Similarly, rests*.</p>
+<p>and once again Nydsya, but to resort to Maya: (IX,</p>
+<p>Iviii, 6, 9)</p>
+<p>Justice, and Maya the translator understands Nyaya to mean<sup id="fnref:p62-1"><a class="footnote-ref" href="#fn:p62-1">13</a></sup><sup id="fnref:p62-2"><a class="footnote-ref" href="#fn:p62-2">14</a></sup><sup id="fnref:p62-3"><a class="footnote-ref" href="#fn:p62-3">15</a></sup></p>
+<p>THE MYSTERY OP THE MAHABHABATA system of thought, and yiaya creative energy the of life and how word came</p>
+<p>Ved&lt;2!nta;</p>
+<p>the according signify</p>
+<p>What deceit has been these pages (pp. 85-91).</p>
+<p>explained in to warn really does</p>
+<p>Bh^'na not into the Kz-ishwa play</p>
+<p>Duryodhana, who</p>
+<p>Nyaya hands represents the system himself ; but to resort to Vedanta, as the basis of his own point of</p>
+<p>Knshwa is the Supreme Purusha, seated in the Heart view.</p>
+<p>to Man, who are but suggestions and and these hints acts according to his direction, to avoid error and hold on to Truth. How this has been misunderstood, can only be regarded all as tragic.</p>
+<p>His “ trick” in respect of Jayadratha’</p>
+<p>is to be understood</p>
+<p>The word in the same manner, is Yoga, which in the text refers to the Yoga system of philosophy, whereas the translator it to mean a trick. And it is by means of the Yoga understands system thought</p>
+<p>Krishna</p>
+<p>Arjuna that leads defeat Jayadratha in the fight.</p>
+<p>Krishna and</p>
+<p>The idea of his playing with and</p>
+<p>Gopi.s.</p>
+<p>the has stealing clothes</p>
+<p>Gopr's similar interpretation. KHsh«a the Supreme Purusha of Vedanta, made manifest is created by Purusha alone. in Action, holding that all life The Gopw® are his devotees, who believe in Action, but have not yet shed their Nyaya propensities, and believe that Action very Prakritic character;</p>
+<p>the idea for</p>
+<p>Prakriti</p>
+<p>They have made themselve.s derived from (kri) Action itself.</p>
+<p>and naked, bathing and are the river:</p>
+<p>the idea the same as in the case of the attempt made in nakedness is</p>
+<p>The very same word, respect of Draupad^ is used</p>
+<p>Vivastra, both aid</p>
+<p>Bhagavad the</p>
+<p>Mahabhrtsrata</p>
+<p>'Putcina.</p>
+<p>this</p>
+<p>; and, according to the method of letter-analysis, connection means that the senses of action are associated with Praknti and not Purusha (p. xxxix n.</p>
+<p>Again, Water or a river,</p>
+<p>; and a Woman symbolic of Praknti</p>
+<p>(p. 22 p. 37, n. 2) conceived as an instrument creation sacred literature a Woman and two xxviii, characterised energies,—creative, and</p>
+<p>Gc&gt;d«, who</p>
+<p>These life-supporting.</p>
+<p>li, n. 1, for meamag of Jayadratha.</p>
+<p>The of Aoiioa idea expr3.3Sed the meaning of the literal word Gopf (Ga, n, p, i). claim to be devoted to Krishna, yet believe that all Action</p>
+<p>; and so they have made to be ascribed to Praknti themselves</p>
+<p>'* nakedness,” naked</p>
+<p>; and this is the meaning of as has been and explained.</p>
+<p>Further, they hold that creative all life-energy and supporting referred</p>
+<p>Prakriti they have exposed their organs of creation as well as breasts, life, to Water or and they supporting are bathing</p>
+<p>Prak^iti naked</p>
+<p>This the very with inconsistent their river.</p>
+<p>for Knsh«a;</p>
+<p>and I(we</p>
+<p>Krishwa’s complaint really this (Bhagavad</p>
+<p>Parana, they are xxii,</p>
+<p>15-21).</p>
+<p>really Krishna’s devotees, they must not become “vivastra”</p>
+<p>(naked) and</p>
+<p>But should they happen in Water, to do so by stand</p>
+<p>They what must must mistake, they that case that all life-creative and agree life-supporting energy to be must come</p>
+<p>Purusha and referred alone they out of Water (Praknti). and expose both their life-creative and life-</p>
+<p>Knshwa,</p>
+<p>Supreme</p>
+<p>Purusha supporting organs the</p>
+<p>Then they must wear Vedanta.</p>
+<p>their clothes, believing that ail the senses of action are to be ascribed to Purusha alone and</p>
+<p>This is what the extraordinary story of Knsh»a not Praknti. and Gopz's really signifies.</p>
+<p>Death of Abhimanyu.</p>
+<p>Abhimanyu, the son of Arjuna, is slain by the Kauravas in this Parva. As we have explained, Abhimanyu is Abhimana or Egoism, born when the individual is associated with Buddhi and the elements (p, xxxv n. 1); soul</p>
+<p>It means and the idea of his death understand.</p>
+<p>easy pure that the self-consciousness, characteristic soul as Egoism or Adhimana Vedrttnta, cannot be attained so long when (Abhimanyu)</p>
+<p>for though, properly understood, lives;</p>
+<p>of the ^tman Abhimana modification or the individual</p>
+<p>Egoism world soul the manifest generally life.</p>
+<p>of Buddhi xxxv</p>
+<p>), and regarded born draws Man away to Yoga</p>
+<p>Vedanta from</p>
+<p>(pure self-consciousness)</p>
+<p>Nyaya and and</p>
+<p>Vai^eshika</p>
+<p>(Mind), (Buddhi), thence into</p>
+<p>Hence Abhimana Safikhya (Purushic and PrakHtic Ether). or Egoism (Abhimanyu) must be “ slain ” before the individual soul (Arjuna) can attain to perfection in Vedanta^.<sup id="fnref:p64-1"><a class="footnote-ref" href="#fn:p64-1">16</a></sup></p>
+<p>THE MYSl’ERY OP THE MAHABHARATA</p>
+<p>VIII, Karna Parva</p>
+<p>After Dro^a’s defeat, his place is taken by Kar«a who, as we have pointed out, is Seed, Vegetable kingdom, or Food (p. xxvi). The problem of Food has been examined in considerable detail in the sacred books of the Hindus.</p>
+<p>All creatures are produced from Food, and Food is the root of the physical body.</p>
+<p>It refers, to the physical energy of the Heart, or Blood therefore, into</p>
+<p>Hence he expresses attained only</p>
+<p>(d) the control of (ratha) the body." the idea of Nyi^ya, that necessary actions should be performed with self-is Knowledge and not Action control, but that the end of life</p>
+<p>(pp. xxxix-.xl). self-control expresses the idea in Action, and Dranpadt does of Sacrifice why the same, would</p>
+<p>Jayadratha explain away this seeks caiTy Dranpadf by force (Vana P. Ill, cclxrii, 24);</p>
+<p>for he thinks that she is more fit to be associated with him than the Pawiavas (Man).</p>
+<p>Abhimanyu slain in the absence of Krishna and Arjuna</p>
+<p>(Supreme soul), when he enters the “ Chakra-vyj&lt;ha ” of Drona, and individual Soul is unable to escape (DrOraa P. VH, xxxv, 19). and</p>
+<p>Chakra-vywha is usually understood to mean a kind of arrangement or array of forces ; but Chakra act" (MWD being derived from really implies</p>
+<p>Action, kri, “to p. 301); and Vywha means</p>
+<p>“detailed explanation, description;</p>
+<p>manifestation;</p>
+<p>(MWD. p. 1041). Chakra-vywha, therefore, means body,”<sup id="fnref:p65-1"><a class="footnote-ref" href="#fn:p65-1">17</a></sup></p>
+<p>liii trausforniecJ*, and builds up whole which the physicaF is swallowed by Pram or the same</p>
+<p>Food body.</p>
+<p>time,</p>
+<p>Hence which Breath®, another of Heart-energy.</p>
+<p>aspect Food atid Pram are spoken of as two gods, and sometimes even identified</p>
+<p>; and they minister to each other.</p>
+<p>of Food may be</p>
+<p>Thus the problem from two considered</p>
+<p>In one case Food main points of view.</p>
+<p>is superior to the body; •creates it and contributes the second its strength it is by Pram, which to Food. swallowed superior therefore, to these two ideas, Karm fights for two days. Corresponding In the first half of the battle he defeats all the P««^ava brothers, is himself slain by except Arjuna (Pram), but in the second he</p>
+<p>As Food can only overpower, for the time Arjuna or Breath. being, the functions of Buddhi, Mind, and Arms and Legs, by sending them to sleep, Karm cannot “kill” Yudhishifhira and</p>
+<p>But Food while defeating them.</p>
+<p>cannot overhis brothers power Pram at any stage and even in perfect sleep, induced by Food, when all other functions of the body are suspended. Pram continues to act undisturbed.</p>
+<p>Hence Arjuna cannot be defeated by Kar«a at all.</p>
+<p>The manner of Kama’s death is on a par with the rest of</p>
+<p>He has already torn away his the story of the</p>
+<p>Mahiaibhiairata.</p>
+<p>; and natural ear-rings and armour with which he was born now and</p>
+<p>Arjuna, the his car gets stuck the earth suggestion of Knsh«a, strikes him dead before he can extricate</p>
+<p>The armour and and the form represent ear-rings what really meant is proved that he repreperson that slain, a Pumshic, system from of thought. sents</p>
+<p>Prakritio, distinguished battle. Men slain, and not Women; Thus, in a sacred alone can be for is Man who claims to be Purushic in character, and to be seen what case, the death of Abhimanyn means that the really present is proved that Abhimana or Egoism, when separated from 4tman or the the Supreme and Knsh«a), and</p>
+<p>Soul</p>
+<p>(Arjuna individual soul as well as of Buddhi under belongs acting the direction</p>
+<p>(Tudhishthira), really</p>
+<p>(is Adhibhwta). Prakriti Or the elements same</p>
+<p>Thus</p>
+<p>Kar«a</p>
+<p>Heart-energy the represents</p>
+<p>Fluid, as Dro«a ananner</p>
+<p>(Cf. p. xvi, n, 1, 3).</p>
+<p>SBr. XII, ix, 1, 14; SBE. Vol. XLIV, p. 263.</p>
+<p>THE MYSTEEY OE THE MAHABHARATA Jiv of Seed (Food)</p>
+<p>; and these have to be tornouter skin or rind before Man can away, pounded, pulverised masticated, is why</p>
+<p>Kama, has swallow Food and that allowed liis ear-</p>
+<p>Now Food rings and armour to be torn away.</p>
+<p>is put into the is, How and mouth and masticated; and the next question</p>
+<p>It does so when Food when does Vrana or Breath swallow throat; and that approaches and gets stuck in the is the real meaning of Karwa’s car getting stuck in the earth. Then Arjuna (Vrana), at the suggestion of Krishna, slays Kar«a, or swallows for all Food Food;</p>
+<p>is regarded as an offering or sacrilce unto is really made in the name of K?'ish«a, Vrana'", and all sacrifice the Supreme Purusha of sacrifice himself.</p>
+<p>Salya Pat^va</p>
+<p>Seventeen days of battle are over, and one more remains; and Kar«a’s is taken place the brother of Madri.</p>
+<p>5‘alya, He represents the Sainkhya system of thought, holding that is Knowledge and the end of life and not</p>
+<p>Action;</p>
+<p>this system is based half of Ether the</p>
+<p>Prakritic</p>
+<p>(p. xii), fights for only half a day, and is easily disposed of.</p>
+<p>His taken</p>
+<p>Duryodhana;</p>
+<p>and place like his represents the Nyaya system.</p>
+<p>As this system is based father, too %hts on the</p>
+<p>Purushic half of Ether</p>
+<p>(p. xii), he for only</p>
+<p>Dro«a he</p>
+<p>Like</p>
+<p>Mind day®.</p>
+<p>argues half that the • concerned with only the senses of knowledge and not action and so the end is Knowledge and not</p>
+<p>But</p>
+<p>Action.</p>
+<p>life Bhfma, who represents .the correct notion of the Mind, easily the Mind proves that with both associated the senses of knowledge and action</p>
+<p>; and this, when properly interpreted, the between</p>
+<p>Bhzma the idea</p>
+<p>Club-fight last and Daryodhana, when</p>
+<p>Bhfma, of KHsh«a, the suggestion strikes Duryodhana on the thigh and slays him®,</p>
+<p>Haiti. Br. Up. VI, 9 ; SBB. Vol- XV, p. 312, nTiT</p>
+<p>Nyaya represented by the number ten in connection with the of Bhfshma;</p>
+<p>and ten days’</p>
+<p>fight day half connection with Duryodhana’s</p>
+<p>Hro«as fight.</p>
+<p>fire days’</p>
+<p>battle to the refers senses of five Icnowledge, as has been explained</p>
+<p>(p, xMi).</p>
+<p>xlix-1,</p>
+<p>Thus ends the eis:hteen days’</p>
+<p>or debate battle</p>
+<p>; and the-</p>
+<p>Kauravas, whole array of the the Ny«ya and representing Vaneshika systems, together with such assistance as they can derive from pure Sankhya, is defeated and destroyed.</p>
+<p>Only</p>
+<p>(1) A 5vattha!man '</p>
+<p>from ranks remain:</p>
+<p>persons their three who represents the idea of the Mind, correct as associated knowledge with both the senses and action Kntavarman®, who represents the idea of Action, performed a-id (3) Knpa®, who repreby means of control of the mind; sents Action as necessary in the light of the Sankhya.</p>
+<p>These three cannot be for they represent the idea of Action slain, in accordance with the three respective systems of thought, Vaii'eshika, Nyaya, and Sankhya, which were under debate.</p>
+<p>the Mind holding Aivatthiasman, that is associated with both of knowledge and action must admit the necessity the senses of action, and agree the end is both knowledge that life</p>
+<p>Kntavarman and admits the action.</p>
+<p>necessity of action accordance with the idea of Ny«ya, as characterised by control and Kripa in accordance with that of S&lt;2nkhya.</p>
+<p>The question in this great “battle’’ was, Is Action imperatively to be decided</p>
+<p>All the three have already admitted its necessity in necessary? accordance with the three systems of thought they represent and so they cannot be slain.</p>
+<p>Sauptika Parva the Tenth Parva;</p>
+<p>This in accordance with the and, the Mahabharata, system of thought followed the idea of the number ten, the ten senses of knowledge and action, vis,,</p>
+<p>As nothing of the great is examined this Section again.</p>
+<p>stha, man; MWD.</p>
+<p>Asvatthsmaa means-</p>
+<p>(Asva, really</p>
+<p>113),</p>
+<p>Mind, standing the knowledge and</p>
+<p>(stha)</p>
+<p>(asva)</p>
+<p>senses</p>
+<p>The</p>
+<p>Horse sacvod</p>
+<p>(asva)</p>
+<p>the senses of action.”</p>
+<p>literalnve i-epresents knowledge and</p>
+<p>(pp. 31G, ;?24-:i20).</p>
+<p>action</p>
+<p>Kntavarman</p>
+<p>(Krtla, var, man) moans " (KHta) Actions performed of (man)</p>
+<p>Mind,” This is the idea of Nya:ya the the with</p>
+<p>(var)</p>
+<p>control -(pp. Ksxix—xl).</p>
+<p>moans</p>
+<p>Act with</p>
+<p>(pa) the</p>
+<p>Kfipa<sup id="fnref:p68-1"><a class="footnote-ref" href="#fn:p68-1">18</a></sup></p>
+<p>THE MYSTERY OF THE MAHABHARATA Ivi Kaurava army remains, the question can be considered only in the light of the Vandsiva. forces that survive. And now is shown that, when the ten senses cease to be pervaded by the energy not only cut off from the idea of God, but of Ytana, they are this connection we have to they cannot alM.</p>
+<p>function remember the whole</p>
+<p>Kurukshetra, the that battle like Game of Dice, was fought in the evidence of the light of the senses; and it was for this reason that DhHshiJadyumna®, the brother of Draupad/, representing the sacrifice of the senses of knowledge, as she does of action, was chosen to be chief general</p>
+<p>And now a question is asked. What of the Yand&amp;va forces.</p>
+<p>Can they function without Pr«»a the character of the senses ?</p>
+<p>The and</p>
+<p>Breath ?</p>
+<p>the negative the reply absence of Krhhna. and Arjuna (Supreme Soul and Pra«a), all those who of knowledge and represent the senses action, others,—are shown Dhrish/adyumna and to be functionless; and they are defeated lie inactive and and they slain of the Kuru</p>
+<p>This done the three survivors sleep. army, who represent</p>
+<p>Action the systems light their as has been</p>
+<p>Thus, of thought, explained.</p>
+<p>the side</p>
+<p>Man the</p>
+<p>Vandavas, alone</p>
+<p>(Pa«fl!ava brothers)</p>
+<p>survives,</p>
+<p>K^ish«a,—Action accompanied by Draupadf and in sacrifice</p>
+<p>God-consciousness,—the and two divisions the idea Ved^!!nta; and so he (Man)</p>
+<p>in pure Vedanta.</p>
+<p>is established side of the Kauravas the too the necessity of action admitted by three systems under debate</p>
+<p>; and those the all who</p>
+<p>And defeated and disagreed are great slain.</p>
+<p>the “battle’’ ends.</p>
+<p>XI. Stn Parva</p>
+<p>Thus we have understood the real nature of Prakrit!</p>
+<p>to Purusha of Hindu the systems relation light all</p>
+<p>The quarrel of Pra«a and the Senses described in the Upanii; SBB.</p>
+<p>(Cf. Chh. Up. V,</p>
+<p>72-74:"; Brih. Up. VI, i; SBB. shads</p>
+<p>Yol.</p>
+<p>I, pp. Vol. XV, pp. 201-203).</p>
+<p>The bi-other and sister were both born out of a Sacrifice performed by their fether, King Drupada.</p>
+<p>Ivit a Woman,</p>
+<p>And as PrakHti is symbolised as Philosophy.</p>
+<p>fhe women</p>
+<p>Kauravas and</p>
+<p>Vandavas of the race the all expose their faces and come to the waters of the Gang®, which for those who are slain. represents Praknti itself, lamenting also we get</p>
+<p>Here This is given in the Strz Parva.</p>
+<p>the curse the wife of Ghrharashka, telling Krishna of his of Gandhart, approaching end after a period of 36 years.</p>
+<p>This, however, is pictorial method of representing two cycles of thought, but a consisting of 18 years; and we have already explained each this number signibes a conflict of three principal systems that</p>
+<p>We have seen how the cycle ascends of philosophy (p. xxx).</p>
+<p>; and now we see how from Nyaya to Vedanta it can shall descend from Vedanta to Nyaya.</p>
+<p>Pure Vedanta, based on unmanifest energy of the</p>
+<p>Heart, is unmanifest the the like in the world of the manifest is taken Heart</p>
+<p>; and its place</p>
+<p>But Buddhi by Yoga, based</p>
+<p>Buddhi.</p>
+<p>is generally underto be characterised by Knowledge more than Action; stood is easy to forget the idea of the Supreme Purusha as and so</p>
+<p>Then in one descending cycle of sole Actor the universe.</p>
+<p>(18 years) we come down from Buddhi or the Yoga thought to Mind</p>
+<p>Vaweshika; and then another system cycle to Purushic Ether or Nyaya. And then, as Vedanta (18 years) ends where Nyaya begins the very idea of the</p>
+<p>(pp. xi-xii), Supreme Purusha as Creator and Actor is forgotten and lost and so K.rshna passes away.</p>
+<p>This is the idea of the curse of Gandhar?.</p>
+<p>XIJ.</p>
+<p>Santi Parva</p>
+<p>The Twelfth Parva conforms idea of the number to the</p>
+<p>It refers to the Yoga system of thought (p. xii)</p>
+<p>; and, twelve. as the range of Yoga extends to Vai^eshika and Nyaya (p. xii),</p>
+<p>Nor all these systems of thought are reviewed in this Section. is Sankhya omitted, it is closely allied to Nyaya.</p>
+<p>And, as for Bheshma had been converted from Nyaya to Vedanta by witnessing how Prakrili (Woman) could be transformed into Purusha as the best person to survey them all. (Man), he is regarded</p>
+<p>XJII. Anusasana Parva</p>
+<p>The number thirteen the Heart or the system refers</p>
+<p>(p. xii); and so the idea of Vedanta is examined of Vedanta</p>
+<p>THE MYSTERY OF THE MAHABHABATA Iviii</p>
+<p>After having done work, by Bhishma his</p>
+<p>Section.</p>
+<p>this Bh/shma passes away.</p>
+<p>XIV Asvainedka Parva</p>
+<p>All systems of thought, from Sijsnkhya to Vedanta, have</p>
+<p>; and we have seen how Nyaya evolves now been examined of Sankhya through the idea of self-control or sacrifice of out</p>
+<p>Then we can rise from Nyaya to xxxix-xl). the senses Vaueshika; thence to Yoga; and thence to Vedanta.</p>
+<p>Thus all God-knowledge the control the basis sacrifice</p>
+<p>And and this must never be forgotten. the senses;</p>
+<p>knowledge and power, gaining</p>
+<p>Parva, after this all</p>
+<p>A^vamedha Yudhish/hira performs the the</p>
+<p>Sacrifice of the Horse or the senses for the Horse in sacred Sacrifice of knowledge and the senses represents action literature (pp. 316,324-326).</p>
+<p>Asramavasika Parva</p>
+<p>The last five Parvas of the Mahabharata are but a small</p>
+<p>The main events of the story of the whole work. fragment have now been told, and a brief description of its concluding that Man have scenes only remains.</p>
+<p>seen</p>
+<p>(Paw^^ava brothers) has been pure established</p>
+<p>Vedanta, associated the one hand and K^ish^a on with Draupadz on the other (p. Ivi). But pure Vedanta rests on the unmanifest energy of the is taken by Buddhi or Yoga Heart, and its place in the world</p>
+<p>But the range of Yoga extends to Vai^eshika of manifest life.</p>
+<p>so Man and</p>
+<p>Nyaya;</p>
+<p>and peace with</p>
+<p>(Vanda.va.s)</p>
+<p>lives</p>
+<p>But Man Nyaya</p>
+<p>(DhHtarashifra)</p>
+<p>the time being.</p>
+<p>for still his Yoga remembers that really born of Vedanta, which excludes Nyaya</p>
+<p>; and so Dhntarash^ra, old King of the blind, Nyaya, with whom the Fand^vas live in peace for some time, has to retire into the forest, accompanied by Gandhari, Kunti, and Vidura.</p>
+<p>This is given in the ^^ramavasika Parva</p>
+<p>; and after some time they all pass away.</p>
+<p>XVI.</p>
+<p>Matisala Parva</p>
+<p>With the death of Dhntarash/ra, one cycle of 18 years</p>
+<p>; and Man has come down from Yoga to Vaweshika. has passed</p>
+<p>IFTEODUCTIOiT lix Another and</p>
+<p>Vaweshika passes too;</p>
+<p>has cycle years)</p>
+<p>excludes Vedanta; and so the given place to Nyaya, which for KHsh«a has come pass. Vedanta had been time too to a Woman when was transformed</p>
+<p>(Sikha^alin) established into a Man, and Bhzshma was convinced and converted from</p>
+<p>Even so, when a Man Nyaya to Vedanta.</p>
+<p>(Samba) appears a Woman, disguised signifying the transformation Purusha (Man)</p>
+<p>into Praknti (Woman), the opposite result the Supreme Purusha of Vedanta, takes</p>
+<p>Krishna, place of Nyaya, and so he passes away. reduced the position This is given in Mausala Parva.</p>
+<p>XVII. Mahapfasthana Parva</p>
+<p>Thus Man has accepted the position of Nyaya once more. Praknti is regarded as the principal actor in life, and Purusha</p>
+<p>And so Arjuna (Prawa spectator of its work. is but a or the a poor guardian of the Women (forms is but individual soul) of Praknti) left in his charge by Krishna after his death.</p>
+<p>protect them by any action, and cannot great bow, his</p>
+<p>; and they are carried away falls helpless by his side Gawfl^iva, his control of their own accord. by “robbers” or pass out of Man</p>
+<p>He who believed in pure But the end is also near. Vedanta, cannot be satisfied with Nyaya; and so he too must'</p>
+<p>Man (PaWavas) dies, pass away.</p>
+<p>in the reverse order of his birth (p, 120); and as the birth of the Paw^ava brothers represents the birth of the child from the womb, head foremost, even so the manner of their death expressive of the manner in which a man all actions are suspended</p>
+<p>; and that is the</p>
+<p>First, dies.</p>
+<p>Then the legs are paralysed end of Draupadf, preceding all. and that is Sahadeva</p>
+<p>; and they are followed by arms</p>
+<p>; and that</p>
+<p>Then Breath and is Nakula.</p>
+<p>or Vxanz. passes out, that</p>
+<p>Mind</p>
+<p>Bhfma Arjuna and and that followed</p>
+<p>This is the manner Yudhish/hira or Buddhi comes last of all.</p>
+<p>to Nyaya, which conceives of death according of Breath</p>
+<p>; Buddhi as the ultimate energy Frana but as</p>
+<p>Air physical</p>
+<p>And and Knowledge</p>
+<p>Yudhish^hira as the end.</p>
+<p>final accompanied by</p>
+<p>(the senses of) Knowledge, personified as a</p>
+<p>THE MYSTERY OF THE MAHABHARATA DogS and proceeds world of the unmanifest, the life after death.</p>
+<p>to Vedanta,</p>
+<p>But the unmanifest (Heart)</p>
+<p>really belongs according to which Action in sacrifice, and not Knowledge,</p>
+<p>That is the abode of Indra, the performer the highest end. of many</p>
+<p>; and so YudhisWhira is told that</p>
+<p>(p. 345)</p>
+<p>sacrifices</p>
+<p>But Man his Dog cannot accompany him heaven.</p>
+<p>has chosen Nyaya and not Vedanta; and so Yudhish/hira (Buddhi or Intellect) cannot part with his Knowledge or Dog.</p>
+<p>But as all systems are connected with one another, it is not impossible for Man revert to Vedanta once more, and realise it as the</p>
+<p>And so is YudhishAira admitted to realms highest Truth.</p>
+<p>however Man any manner high desires for all paths lead unto Him, approaches the</p>
+<p>Eternal, is said®.</p>
+<p>XVHI. Svargarohana Parva</p>
+<p>And now there is the end.</p>
+<p>Yudhishjfhira, having accepted Nyaya, sees all things lop-sided at first is made,</p>
+<p>; but his choice</p>
+<p>He sees his is prepared to abide by the consequence. and he brothers and Draupad?</p>
+<p>in the tortures of Hell but is willing to remain with them to the last.</p>
+<p>Then, by the grace of God, the bonds of Man are broken once more</p>
+<p>; and he sees Vedanta the one imperishable Truth world of the the life</p>
+<p>And Unmanifest.</p>
+<p>Yudhish^hira transferred to Indra ’s</p>
+<p>Vedanta,—and kingdom abode, beholds the there his brothers, Draupadz, and K^ish^a, as well as the Kauravas and their friends,—all happy in having attained to the one eternal</p>
+<p>Thus ends Truth.</p>
+<p>the Mahabharata.</p>
+<p>the story of</p>
+<p>Its first scene opens in the Court of Brahma, the Supreme Purusha of Nyaya; and its last closes in the abode of Indra, the god who</p>
+<p>The ancient Hindus animals with associated different ideas of life</p>
+<p>The jackal, monkey way.</p>
+<p>cow, this horse, elephant, dog, deer, lion, and ass,—each had its place in their system of thought;</p>
+<p>and so had birds, parrot, hawk, the swan, fish and different peacock, valtnre, as well as etc., kinds of snakes.</p>
+<p>This would appear to have given rise to fables and animalof later times. stories</p>
+<p>BhG. IV, 11.</p>
+<p>Ixi</p>
+<p>Yoga of Vaueshika and represents the evolving idea into Vedanta (p, xli, n, 1),</p>
+<p>Thus ends the story of the Mahabharata,—a great picture</p>
+<p>The</p>
+<p>Hindu</p>
+<p>Systems</p>
+<p>Philosophy.</p>
+<p>Battle all Kurukshetra might perhaps be regarded as a contest between Vedanta and the religion of Buddha</p>
+<p>; and its conclusion might of Vishnu appear for a the time, to indicate religion that, ‘(Vedanta) came it was succeeded by and then prevail</p>
+<p>But the Mahabharata serves Buddha’s the story illustrate a more permanent cycle of thought in the course of his life Man Tiuman</p>
+<p>At one time in believes in this affairs.</p>
+<p>as providing an answer material world</p>
+<p>(Praknti)</p>
+<p>that all to him. Then slowly, dissatisfied with the answer, relates turns to God as</p>
+<p>Supreme</p>
+<p>Creator of the universe.</p>
+<p>the sole. For a time he holds to this belief and grows in his faith</p>
+<p>; and then the cycle moves down again</p>
+<p>; and once more he comes to him in the world around rather than in God.</p>
+<p>This believe</p>
+<p>,- and</p>
+<p>; and then the cycle moves up again •continues for a time to God once more.</p>
+<p>This turns slowly is the course of human life, and this the cycle of human thought</p>
+<p>; and it is this in the Mahabharata more than that is pictured the contest of particular religions and creeds.</p>
+<p>There would yet deeper reason appear to be a for the •success of Nyaya in to Vedanta in preference this world,</p>
+<p>Mahabharata.</p>
+<p>Vedanta the represented the story stresses the necessity of performing all actions as a sacrifice, for Man to</p>
+<p>; and it seems irrespective of their result difficult</p>
+<p>Action is apparently accept truth this for painful its and accompanied seems performance;</p>
+<p>change,</p>
+<p>Action,</p>
+<p>From this point of view the Mahabharata would be regarded the story of a great controveray between Hinduism and Buddhism which in ancient times, and which the European scholars raged would</p>
+<p>India</p>
+<p>C., when Buddha was</p>
+<p>Century B.</p>
+<p>Thereafter hssign the</p>
+<p>6th.</p>
+<p>born. Buddhism came to prevail, and extended into Asia ; and then, after a time, to modern</p>
+<p>This might</p>
+<p>Hinduism.</p>
+<p>gave perhaps place,</p>
+<p>India, giving a clue the date of the composition of the •regarded</p>
+<p>Epic. But such hypotheses are'aften nuisleading.</p>
+<p>THE MYSTERY OF THE MAHABHARATA Ixii</p>
+<p>Man wishes to seek joy and avoid pain painful in its result.</p>
+<p>this truth of Vedanta, and so finds witfi it difficult to realise</p>
+<p>He appears to get more comfort universal Action for its goal.</p>
+<p>; and feels it more in in contemplation and absence of change harmony hold with nature that the limitations his</p>
+<p>And Knowledge and not so he</p>
+<p>Action the highest end.</p>
+<p>Supreme</p>
+<p>Purusha finds more regarding the satisfaction spectator of Praknti, and the himself as a mere witness and individual soul, akin to the Eternal, to be of the same character is the severe logic of facts which compels him to realise too.</p>
+<p>the Law</p>
+<p>Vedanta and the only that</p>
+<p>Action</p>
+<p>Life, it seems as though he would consistent scheme of thought; but accept this only for a time, and then slowly recede into Nyaya. But the cycle of thought rises yet again, and he turns slowly</p>
+<p>In this way we to Vedanta rise and once from more.</p>
+<p>fall Nyaya to Vedanta, and Vedanta to Nyaya from time to time*.</p>
+<p>But of the story of the Mahabharata, this interpretation solving some of the most intricate problems of philosowhile phy and raises a number of other questions.</p>
+<p>The religion, simplest and the most obvious would be,</p>
+<p>Is not the Mahabharata a or a work, historical semi-historical called</p>
+<p>Itihasa® Were not the Kauravas and Pandavas real, living men of flesh blood? and Rama and Krishna too? Are there not great and and famous places associated with their birth, life-history and death ? and into a narrative of pure philoto pass this all of ideal systems of thought ? The sophy or a picture reply</p>
+<p>The ancients did not regard thoughts as is obvious. this difthings, and</p>
+<p>Matter was ferent essence from held that all out of the Mind (p. 68)</p>
+<p>; and so to them an Idea was created living a form of life as material things, perceptible to the</p>
+<p>They were witness to a great and<sup id="fnref:p75-1"><a class="footnote-ref" href="#fn:p75-1">19</a></sup><sup id="fnref:p75-2"><a class="footnote-ref" href="#fn:p75-2">20</a></sup></p>
+<p>Ixiii tion,—deeper and more perfect than ours</p>
+<p>; and so were able* to arrange all forms of life in terms of systems of thought ; and picture India itself as an image of the manifest universe</p>
+<p>(Figs.</p>
+<p>And 34 and pp. 331-332).</p>
+<p>they constructed their heroes and</p>
+<p>Solar and -dynasties of ideal kings, the the Lunar together with an hierarchy race, gods, ascetics,</p>
+<p>Br«hma«as and to represent i?ishis, their theories all,</p>
+<p>The picture they drew is so human and creation.</p>
+<p>true life, because</p>
+<p>Ideas are conceived as real, living forms of flesh and blood, with human emotions and human sympathies, and</p>
+<p>And so perfect was actions of real, living human beings. the and wide their system, great thought, their their all Hindu life came, to be that in course of time, •authority, had drawn. fashioned the picture they after</p>
+<p>Religions, institutions, laws, castes, names of places, kingdoms, and kings, ideas they had expressed</p>
+<p>; and</p>
+<p>India became a followed the</p>
+<p>All this might appear miniature of the manifest universe. be very extraordinary at first</p>
+<p>; but the proof of the lies sacred books themselves. The tendency to personify Thoughts of life, and express Ideas in terms of Art, into forms is of the essence of all creative work,</p>
+<p>; and as old as civilization itself not uncommon places and institutions so named in to see</p>
+<p>And this universal application of Thoughts to modern times.</p>
+<p>no more Things wonderful than the ancient systems Hindu Philosophy and Religion, which spread over the world and have shock and survived the time, ages, their</p>
+<p>And so we continue to exist, however mutilated, to this day.</p>
+<p>might see the yet traditional forms, old, practices, of the Hindus, the same agelong idea ceremonies, and ritual</p>
+<p>The test of Truth must</p>
+<p>(pp. 171-177). of creative principles</p>
+<p>; and while the method lie in its application to the facts of life meaning gives the words, the of letter-analysis original result may life and institutions of the still be the verified Hindus, which have continued almost unchanged through the long lapse of years.</p>
+<p>These speculations with regard to the Mahabharata have ramifications; and it yet wider is permissible to believe that the stories of the Old Testament, often as mysterious as those -of the Purams and have a similar the Epics, interpretation.</p>
+<p>THE MYSTERY OF THE MAHABHARATA Ixiv to the same ancient system of thought.</p>
+<p>This corresponding</p>
+<p>Ideas make their way easily would be nothing strange, for the New Testament</p>
+<p>; and even through the world is believed by many to be but a re-statement and a newer witness of the</p>
+<p>And then, might we not regard ancient Epics of Old.</p>
+<p>the Greece also in the same light ?</p>
+<p>But all this must await further investigation and require the collaboration of many minds.</p>
+<p>In the present work I have, as far as possible, referred to</p>
+<p>Sanskrit texts, and thought the original to give it desirable ample</p>
+<p>I have for obvious references.</p>
+<p>But, reasons, limited myself to the j^ig Veda, the most ancient as well as the most sacred, where other Vedas only repeat the same hymn or the</p>
+<p>I given many same idea.</p>
+<p>Nor have references, though easily available, where one to the Vedas has</p>
+<p>References sufficed.</p>
+<p>Ralph</p>
+<p>Upanishads, are</p>
+<p>Sir translation the</p>
+<p>Griffith’s Br«hma«as, etc., unless otherwise stated, to the Sacred Books of the East, published by the Oxford University Press while</p>
+<p>Mah^bharata references the are translation its M. N. Dutt, and the original is the Bombay edition, published</p>
+<p>Narayan &amp;</p>
+<p>Gopal would impossible acknowledge the whole obligation in the composition of this book. The sacred works of the Hindus are the legacy of India and the heritage of the world. THE MYSTERY OF THE MAHABHARATA THE MEANING OF THE MAHABHARATA</p>
+<p>The Mahabharata, commonly supposed</p>
+<p><em>Scan pages 14–77 of the <a href="https://archive.org/details/in.ernet.dli.2015.188637">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p16-1">
+<p>or convincing</p>
+<p>satisfactory</p>
+<p>meauiog, “As</p>
+<p>in the Cell</p>
+<p>“Tatlui: pi«(ie</p>
+<p>it is</p>
+<p>See Chapters III, IV and V. (’l^nda), so is it in Brahmtrwiia.”</p>
+<p>See Chapters II and VI.&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>p, 42.</p>
+<p>Mahtaibhcyraia an account</p>
+<p>all the</p>
+<p>systems</p>
+<p>of Hindu</p>
+<p>and contain</p>
+<p>philosophy;</p>
+<p>in the former get</p>
+<p>the</p>
+<p>following,&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-2">
+<p>Formerly there was only infinite Fpace, motionless and immovable. Without sun, moon,</p>
+<p>stars and</p>
+<p>it seemed to</p>
+<p>Then Water</p>
+<p>wind,</p>
+<p>asleep. like something</p>
+<p>Then from the pressure originated</p>
+<p>darlcer within darkness. of Water sprang Wind.”</p>
+<p>XII, dxxxiii, 9-10. This</p>
+<p>all the</p>
+<p>gives</p>
+<p>ideas</p>
+<p>connection with the</p>
+<p>Heart,</p>
+<p>as a Dark substance;</p>
+<p>as Water or a Fluid; and as Wind or Air*&#160;<a class="footnote-backref" href="#fnref:p29-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>2. MBh. Santi P. XII, oooxsii, 91. 1. This is the idea of the curse of Brahma.&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-1">
+<p>fem.</p>
+<p>ofka) conceived as creative, having (dvar)</p>
+<p>and refers to the organs</p>
+<p>gates</p>
+<p>of the senses, from the ears downwards, through which</p>
+<p>Breath or Pra/ia passes, as</p>
+<p>Hence the human body is called " a city with nine through gates or</p>
+<p>holes. gates”—(BhG. V, 13) the two ears, two eyes, two nostrils, one mouth, one organ of creation, and one rectal organ of excretion. Knsh«a is' universal Heart-energy or Prana ; and so he Is said to dwell either in the Heart, or the organs of the senses of knowledge and action, for these “nine gates” are both of these (p. 70). As we have seen, the idea of Arjuna is the same {p. xxvi) ; hence the two are</p>
+<p>The whole idea is that Heart-energy is always creative, whether identified. nnmanifest in the Heart within, or manifest as physical Air or Prana, passing through the “ gates ”</p>
+<p>is indicated by</p>
+<p>of the body.</p>
+<p>This</p>
+<p>idea of oreativeness</p>
+<p>a Woman or&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-2">
+<p>ka”, the feminine form of “ka ”, meaning, “ the body”; and female energy is</p>
+<p>always regarded</p>
+<p>instrument</p>
+<p>of creation in</p>
+<p>sacred&#160;<a class="footnote-backref" href="#fnref:p41-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-3">
+<p>Women must be considered as instruments which set going literature.</p>
+<p>MBh. Santi P. XII, ocxiii, the stream of creation.”</p>
+<p>MBh. Vana P. Ill, xiii, 1.&#160;<a class="footnote-backref" href="#fnref:p41-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-1">
+<p>Acts</p>
+<p>purify the</p>
+<p>of Sankhya)</p>
+<p>only Cf. Eapila (the author</p>
+<p>said,</p>
+<p>MBh. Santi P. XII, cote,. body. Knowledge, howeTer, is the highest end.” 38-39.&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-1">
+<p>See pg.</p>
+<p>2._See p, 337, n. 5. Tait. Up. II. i-5 ; [Skt.] Vol. XV, -pp. 54-57.&#160;<a class="footnote-backref" href="#fnref:p44-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>deceit.”</p>
+<p>\: But Niktiti</p>
+<p>This</p>
+<p>translated</p>
+<p>Nifcriti, ^Ni, kri, ti) really means a negation of.Action.&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-1">
+<p>Prakriti</p>
+<p>means</p>
+<p>i, ka, mSf t, ra),</p>
+<p>that</p>
+<p>Supreme^</p>
+<p>out</p>
+<p>the</p>
+<p>arises Purusha, and iherain dwell the senses of action ” This is the idea of Vedanta; und it is this that Draupad/ represents.&#160;<a class="footnote-backref" href="#fnref:p51-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-1">
+<p>The</p>
+<p>literal meaning of Knrukshetra is “ (Kshetra) the Yield, where the imperative form (karu,</p>
+<p>to act) Action Is imperatively necessary.”</p>
+<p>of kri, This range from Sa«khya to Vedanta is indicated by the very name, Mahabharata</p>
+<p>(Maha,</p>
+<p>meaning</p>
+<p>a, Bharata),</p>
+<p>“(a) Leading from</p>
+<p>(Maha) Mahat, representing the Sartkhya</p>
+<p>(p. xii) to Bharata, meaning Breath Pra»ia, referring to Vedanta.” Maha is used in compounds for Mahat [Skt.] p, 794); and Bharata refers to Breath or Prana</p>
+<p>(.SBr. I, v, 1, 8; [Skt.] Vol. XII, p. 133).&#160;<a class="footnote-backref" href="#fnref:p57-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-1">
+<p>But Nyasya</p>
+<p>Nyijya to imply illusion</p>
+<p>the</p>
+<p>refers</p>
+<p>or deceit.</p>
+<p>A-dharma,</p>
+<p>unrighteousness,</p>
+<p>vve get</p>
+<p>addition</p>
+<p>translated&#160;<a class="footnote-backref" href="#fnref:p62-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-2">
+<p>Anrita”</p>
+<p>in the text, both of which are understood to mean «‘Mithy^” and</p>
+<p>Fui'ther, we have</p>
+<p>from Knshna, “Save us from</p>
+<p>the</p>
+<p>following falsehood. Under the circumstances as the present, falsehood (Anrita) is better Dro/m. than</p>
+<p>Speaking</p>
+<p>for the</p>
+<p>sake of saving truth</p>
+<p>falsehood</p>
+<p>(Anrita)</p>
+<p>(Satya).</p>
+<p>cxci, 48) life, one does not become</p>
+<p>a sinner” (VII,</p>
+<p>All these</p>
+<p>expressions</p>
+<p>light of the method of letter^ will bear a very</p>
+<p>different interpretation in the</p>
+<p>Adharma</p>
+<p>means and</p>
+<p>(A-dharma)</p>
+<p>“(A) Different</p>
+<p>from syllable-analysis. (Dharma)</p>
+<p>means</p>
+<p>Vaiseshika</p>
+<p>system.” the</p>
+<p>Mifchytr</p>
+<p>i, th, y, a)</p>
+<p>that</p>
+<p>are protected by the Mind, but they lead to the “the senses</p>
+<p>of knowledge</p>
+<p>Heart;”</p>
+<p>Heart</p>
+<p>characterised by energy</p>
+<p>the</p>
+<p>and,</p>
+<p>the creative</p>
+<p>Mind and Dro«a</p>
+<p>agrees that</p>
+<p>the</p>
+<p>analogous</p>
+<p>to the Heart, he action,</p>
+<p>Mind must</p>
+<p>the</p>
+<p>with (the senses agree</p>
+<p>that</p>
+<p>associated</p>
+<p>ofj action</p>
+<p>too.</p>
+<p>ri, ta) means&#160;<a class="footnote-backref" href="#fnref:p62-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-3">
+<p>Breath, piercing through the senses of action; Anrita (An,</p>
+<p>that Vvam</p>
+<p>as Vram and</p>
+<p>Breath makes</p>
+<p>for action; and signifies</p>
+<p>to the Mind, the Heart-energy,</p>
+<p>analogous</p>
+<p>latter</p>
+<p>is associated with the</p>
+<p>Satya,</p>
+<p>as has been explained (pp. 124-12o), senses of action</p>
+<p>too.</p>
+<p>refers to Thus</p>
+<p>if YudhishAira Buddhi.</p>
+<p>Drofia</p>
+<p>cannot</p>
+<p>defeated</p>
+<p>argues</p>
+<p>on the</p>
+<p>(Dharma)</p>
+<p>or Buddhi Vaiseshika basis</p>
+<p>(Satya);</p>
+<p>the</p>
+<p>idea of both</p>
+<p>for</p>
+<p>lead to the conclusion that the end of life of these</p>
+<p>is Knowledge and will</p>
+<p>YudhishAira</p>
+<p>Yoga not Action.</p>
+<p>must,</p>
+<p>therefore,</p>
+<p>resort</p>
+<p>the</p>
+<p>system</p>
+<p>manifest form (Yoga)</p>
+<p>the</p>
+<p>and</p>
+<p>give up Vaiseshika</p>
+<p>first</p>
+<p>Ved(irnta,</p>
+<p>He must base himself on the</p>
+<p>ef Buddhi (Satya). (Dharma) and the basis idea of the analogy of the Mind</p>
+<p>to the Heart; and by</p>
+<p>showing that the associated with</p>
+<p>infer that the former latter</p>
+<p>action,</p>
+<p>too</p>
+<p>(Mithydr).</p>
+<p>be 2vam And must</p>
+<p>Heart-energy</p>
+<p>clearly</p>
+<p>define</p>
+<p>or Breath, and show how</p>
+<p>Thus he would be able to</p>
+<p>associated with</p>
+<p>action</p>
+<p>(Anrita), succeed by</p>
+<p>means</p>
+<p>and not Dharma and</p>
+<p>Yoga,</p>
+<p>and</p>
+<p>Mithyc?,</p>
+<p>Anrita, The meaning of Anrita and Mithytr, Satya.</p>
+<p>as falsehood,</p>
+<p>would appear to</p>
+<p>as Maja</p>
+<p>the same have</p>
+<p>and followed</p>
+<p>course</p>
+<p>signifying</p>
+<p>illusion</p>
+<p>not energy.</p>
+<p>seem</p>
+<p>words</p>
+<p>degraded when creative</p>
+<p>would</p>
+<p>that</p>
+<p>these</p>
+<p>were V^d^rnta v^as dethroned, and other systems came to^’eign in its place</p>
+<p>(p. Ixi)^&#160;<a class="footnote-backref" href="#fnref:p62-3" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-1">
+<p>It was after this that Arjuna was</p>
+<p>to slay Jayadratha (Jayai</p>
+<p>able who</p>
+<p>the</p>
+<p>idea that “(Jaya)</p>
+<p>Final</p>
+<p>can be ratha), represents</p>
+<p>victory&#160;<a class="footnote-backref" href="#fnref:p64-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-1">
+<p>an explanation, manifestation, or body of Action;” and the position of Drona is that whenever the</p>
+<p>engages</p>
+<p>individual</p>
+<p>soul</p>
+<p>action,</p>
+<p>modified</p>
+<p>Egoism</p>
+<p>into Abhimraa; hence</p>
+<p>actions should be abandoned.</p>
+<p>this the reply is that Egoism, in the sense of Dro«a,</p>
+<p>a modification of Buddhi (Santi P. XII, cccvii, 28; ccoiii, 18) and not Atman; and</p>
+<p>arises only in the absence of Atman.</p>
+<p>Hence,</p>
+<p>the</p>
+<p>absence of both Krislwm and Arjuna, and</p>
+<p>at the bidding</p>
+<p>of Yudhishthira</p>
+<p>(Buddhi), Abhimanyu</p>
+<p>goes out</p>
+<p>to fight (Drowa P. VII, xxxv).</p>
+<p>Then</p>
+<p>shown</p>
+<p>Abhimana</p>
+<p>that</p>
+<p>Egoism</p>
+<p>belongs really</p>
+<p>the</p>
+<p>elements</p>
+<p>(Adhibhwta) and</p>
+<p>not</p>
+<p>the</p>
+<p>(Adhyatma:</p>
+<p>soul P.XXXV, n, 1); and</p>
+<p>can</p>
+<p>that</p>
+<p>enter</p>
+<p>the</p>
+<p>“body</p>
+<p>actions"</p>
+<p>(Chakravy«ha), but not escape fi’om</p>
+<p>it; and so</p>
+<p>is Abhimanyu</p>
+<p>“slain."</p>
+<p>The idea of “death”</p>
+<p>in sacred literature has</p>
+<p>been explained.</p>
+<p>Death really means “bebg assigned</p>
+<p>to Prakriti", as distinguished from Parasha,</p>
+<p>is of Purusha fiJT all</p>
+<p>and</p>
+<p>death</p>
+<p>life</p>
+<p>of Prakriti</p>
+<p>(p. 2C0); and so when a&#160;<a class="footnote-backref" href="#fnref:p65-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-1">
+<p>(Kri) (Kfi, pa)</p>
+<p>five literally This is the idea of Sff«khya. senses of action.”&#160;<a class="footnote-backref" href="#fnref:p68-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p75-1">
+<p>mighty senses.</p>
+<p>civiliza-</p>
+<p>Cf. BhG. IV,</p>
+<p>is understood to mean</p>
+<p>literal meaning</p>
+<p>Itihasa</p>
+<p>History;</p>
+<p>but</p>
+<p>the&#160;<a class="footnote-backref" href="#fnref:p75-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p75-2">
+<p>(Iti) That of the word</p>
+<p>(Iti, h, a, sa)</p>
+<p>(h) Praknti</p>
+<p>(a) leading</p>
+<p>to say,</p>
+<p>Thus we see that the idea of Itihasa or the Mahabharata</p>
+<p>(sa) Purusha.” is, How does Praknti lead</p>
+<p>to Purusha according</p>
+<p>to the</p>
+<p>systems</p>
+<p>different of Hindu Philosophy ?</p>
+<p>(Cf. p.</p>
+<p>xliv,&#160;<a class="footnote-backref" href="#fnref:p75-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="preface.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: PREFACE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+PREFACE
+</div>
+</div>
+</a>
+<a href="the-meaning-of-the-mahabharata.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. THE MEANING OF THE MAHABHARATA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. THE MEANING OF THE MAHABHARATA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

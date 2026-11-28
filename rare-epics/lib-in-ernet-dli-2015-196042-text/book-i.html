@@ -1,0 +1,890 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-in-ernet-dli-2015-196042-text/book-i.html">
+<link rel="prev" href="introduction.html">
+<link rel="next" href="book-ii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ec8afd9609"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. Book I - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-book-i" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. Book I
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Vishnu Purana (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vishnu-purana.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Vishnu Purana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. Book I
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="book-i.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. Book I
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-book-i" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Book I
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="book-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Book II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Book III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Book IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Book V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Book VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="selections-from-the-upanishads.html" class="md-nav__link">
+<span class="md-ellipsis">
+Selections from the Upanishads
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-vi-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+Book VI · Introduction
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-katha-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. The Katha Upanishad
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="svetasvatara-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Svetasvatara Upanishad
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brihad-aranyaka-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Brihad Aranyaka Upanishad
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chhandogya-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Chhandogya Upanishad
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="papers-on-indian-religious-reform-for-thoughtful-hindus.html" class="md-nav__link">
+<span class="md-ellipsis">
+Papers on Indian Religious Reform for Thoughtful Hindus
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-temple-of-jagannath.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. The Temple of Jagannath
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-vi-introduction-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Book VI · Introduction (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="festivals.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Festivals
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pilgrims.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Pilgrims
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-evils-connected-with-the-worship-of-jagannath.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. The Evils Connected with the Worship of Jagannath
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dyaus-pita-the-heaven-father-etc.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Dyaus Pita, The Heaven Father, Etc
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appeal-to-educated-hindus-on-religious-reform.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Appeal to Educated Hindus on Religious Reform
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="history-of-christianity-in-india-a-sketch.html" class="md-nav__link">
+<span class="md-ellipsis">
+History of Christianity in India; A Sketch
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-vi-introduction-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+Book VI · Introduction (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-syrian-christians-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. The Syrian Christians in India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="roman-catholic-missions-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Roman Catholic Missions in India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-protestant-missionaries-to-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. First Protestant Missionaries to India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="c-f-schwartz.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. C. F. Schwartz
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="protestant-missions-according-to-nationalities.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Protestant Missions According to Nationalities
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="christianity-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. Christianity in India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="early-missions.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. Early Missions
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="william-carey.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. William Carey
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="english-chaplains-and-bishops.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. English Chaplains and Bishops
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="missions-now-at-work.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. Missions Now at Work
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rev-m-alexander-duff.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. Rev. M. Alexander Duff
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-brahmo-samaj.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. The Brahmo Samaj
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-nagas.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. The Nagas
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="khasis.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. Khasis
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="turabas.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. Turabas
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-orisias.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. The Orisias
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-santals.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. The Santals
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-tribes-of-chota-nagpore.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. The Tribes of Chota Nagpore
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hindustanis.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. Hindustanis
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rajputana.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. Rajputana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="punjabis.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. Punjabis
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tibetans.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. Tibetans
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kashmiris.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. Kashmiris
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="afghans-or-pathans.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. Afghans or Pathans
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sindis.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. Sindis
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gujranatis.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. Gujranatis
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mahrattas.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. Mahrattas
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gonds.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. Gonds
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="telugus.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. Telugus
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-tamils.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. The Tamils
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canarese.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. Canarese
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nilgiri-tribes.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. Nilgiri Tribes
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="malayalis.html" class="md-nav__link">
+<span class="md-ellipsis">
+49. Malayalis
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bible-translations-and-societies.html" class="md-nav__link">
+<span class="md-ellipsis">
+50. Bible Translations and Societies
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="summary-view-of-the-progress-of-christianity-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+51. Summary View of the Progress of Christianity in India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-christian-government-has-effected-important-reforms.html" class="md-nav__link">
+<span class="md-ellipsis">
+52. A Christian Government Has Effected Important Reforms
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="social-and-moral-reforms-have-been-promoted.html" class="md-nav__link">
+<span class="md-ellipsis">
+53. Social and Moral Reforms Have Been Promoted
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-prospects-of-christianity-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+54. The Prospects of Christianity in India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="politically-ancient-europe-and-modern-india-etc.html" class="md-nav__link">
+<span class="md-ellipsis">
+55. Politically Ancient Europe and Modern India, Etc
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-change-which-took-place-in-europe.html" class="md-nav__link">
+<span class="md-ellipsis">
+56. The Change Which Took Place in Europe
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-change-which-will-take-place-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+57. The Change Which Will Take Place in India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-india-would-be-benefited-by-the-adoption-of-christianity.html" class="md-nav__link">
+<span class="md-ellipsis">
+58. How India Would Be Benefited by the Adoption of Christianity
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="moral-and-religious-advantages.html" class="md-nav__link">
+<span class="md-ellipsis">
+59. Moral and Religious Advantages
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Index
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-book-i" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Book I
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-book-i">Chapter 1: Book I<a class="headerlink" href="#chapter-1-book-i" title="Permanent link">&para;</a></h1>
+<h2 id="11-book-i">1.1 Book I<a class="headerlink" href="#11-book-i" title="Permanent link">&para;</a></h2>
+<p>Book V. is mainly devoted to the history of Krishna ; his .death denoting the commencement of the Kali Yuga.</p>
+<p>Book VI. Treats of the Kali Yuga, the three different kinds of dissolution, and the means of liberation.</p>
+<p>Each Book will now be reviewed, somewhat in detail.</p>
+<p>This Book is divided into 22 Chapters, the principal contents of which will be noticed in turn.</p>
+<p>Chap. 1. Invocation,* Authorship.</p>
+<p>The Parana begins with, ! Glory to Vasudbva.^^ Vasudeva grammatically denotes son of V^sudeva, from whom Krishna was descended ; but the Purana derives it from VaSy ^abiding,' ‘ dwelling.’ He in whom all things abide. Vishnu is invoked as possessed of the three gunas, Satwdy goodness, Rajas, passion, Tamas, darkness ; the cause of creation, preservation, and destruction. The author says, ^ I will narrate a Purana equal in sanctity to the Vedas.</p>
+<p>The Purana is supposed to be communicated by Parasara, a disciple of Kapila and grandson of Vasishtha, to his disciple Maitreya. The latter puts a number of questions about creation and dissolution, the situation and extent of the earth and solar system, the history of the* gods, sages, and kings; the duties of Brahmans, &amp;c.</p>
+<p>Parasara professes to give an account of them as originally imparted by Brahma in answer to the questions of Daksha. In the last chapter a different statement is made about the origin and transmission of the Purana. •</p>
+<p>Chap. 2. •Creation ; the Mundane Egg.</p>
+<p>The chapter begins with praise to Vishnu, who is called Hiranyagarbha (a name of Brahmd ‘as born from a golden egg), Hari, and Sankara (Siva), the creator, preserver, and destroyer of the world.</p>
+<p>Purusha (spirit), is the first form of the supreme. Pradhana (matter) is the chief principle, called by the sages also Prakriti. Intellect is first developed, which becomes threefold as affected by the qualities of goodness, passion, and darkness. The qualities which reside in the five elementary substances are in ether, sound; air, touch;</p>
+<p>light, heat; water, taste; earth, smell.</p>
+<p>The elements, combined with Intellect and the rest, formed an 3gg which gradually expanded like a bubble in the water. This ^ast egg, compounded oi the elements and resting on the waters, vas the natural abode of Vishnu in the form of Brahma. Its womb, vast as the mountain Meru, was composed of the mountains; aiid the mighty oceans were the waters that filled its cavity. In that egg were the continents, and seas and mountains, the planets and divisions of: the universe, the gods, demons, and mankind.</p>
+<p>Affecting the quality of activity, Hari becoming Brahma, engaged in the creation of the universe. Vishnu, with the quality of goodness, preserves created things through successive ages till the close ot a period turned a Kalpa ; when the same mighty deity, Jauarddana (worshipped by man), invested with the quality of darkness, assumes the awful form of Rudra, and swallows up the universe. • Having thus devoured all things, and converted the world into one vast ocean, the Supreme reposes upon his mighty serpent couch amidst the d4ep. He awakes after a season, and again, as Brahma, becomes the author of creation.</p>
+<p>Thus the one only god, Janarddana, takes the designation of Brahm^, Vishnu, and Siva, accordingly as he creates, preserves or destroys.</p>
+<p>Chap. 3. The Measures op Time.</p>
+<p>The different measures of time from a Kashtha, equal to 15 twinklings of the eye; up to a hundred years of Brahma are described. Thirty Kashthas make a Kala, and 30 Kalas one Muhurtta ; 30 Muhurttas constitute at day and night of mortals; 30 such days make a month. §ix months form an Ayana, and two Ayanas a night and day of the gods. Twelve thousand divine years, each composed of (360) such days, constitute the period of the 4 Yugas. They are thus distributed : the Kreta age has 4000 divine years; the Treta 3000; Dwapara 2000; and the Kali 1000, The four ages constitute a great age. A thousand such aggregates are a day ot Brahma, and 14 Manus reign within that term. A Manwantarais equal to 71 times the number of years contained in the 4 yugas, with some additional years. This is the duration of a Manu, 4,320,000 yeai's. Fourteen times this period constitutes a day of Brahma. At the end of this day a dissolution of the universe occurs* Brahma sleeps for a might equal to his day ; at the close of which he creates anem Of such days and nights is a year of Brahma composed ; and a hundred such years constitute his whole life. One half of bis existence has expired.</p>
+<p>Chap. 4. Narayana raises the World.</p>
+<p>The name Narayana is thus explained ; The waters are called Nirif because they were the offspring of Kara (the supreme spirit) ; and as in them his first (ayana) progress (in the character of Brahmd) took place, he is thence named Narayana (he whose place of moving was the waters).</p>
+<p>Narayana being desirous to raise the earth, as in preceding Kalpas he had assumed the form of a fish or tortoise, soon this took the figure of a boar, and plunged into the ocean. When the goddess Earth saw him thus descending, she adored him devoutly. Thus hymned by the earth, the mighty boar uplifted upon his ample tusks the earth from the lowest regions. Placed on the summit of the ocean, it floats like a mighty vessel, and from its expansive surface does not sink beneath the waters. Then having levelled the earth, the great eternal deity divided it into portions by mountains. He constructed in like manner the 4 (lower) spheres, earth, sky, heaven, and the sphere of the sages (Maharloka).</p>
+<p>Chap. 5. Crbation op the World’s Inhabitants.</p>
+<p>Maitreya said, " Now unfold to rpe, Brahman, how that deity created the gods, sages, progenitors, demons, men, animals, trees, and the rest, that abode on earth, in heaven or in the waters; how Brahma at creation made the world with the qualities, the characteristics, and the forms of things.” •</p>
+<p>Two or three conflicting accounts are given of Creation. The following is the last, and goes more into detail.</p>
+<p>Brahma being desirous of creating the 4 orders of beings termed gods, demons, progenitors, and men, collected his mind into itself. While this concentrated, the quality of darkness pervaded his body ; and thence the Asurs were first born from his thigh. Continuing to create, bnt assliming a different shape, he experienced pleasure ; and thence from his mouth proceeded the gods endowed with the quality of goodness. The form abandoned by him became day, in which the good qiiality predominates ; and hence by day the gods are most powerful, and by night the demons. Thinking of himself as the father of the world, the pitris were born from his side. Assuming the quality of passion, men were produced, in whom foulness predominates.</p>
+<p>Next Brahma in darkness put forth beings of hideous aspects. Those beings hastened to the deity — some who exclaimed, “ Oh preserve us” were called Rakshasas (fron» rahsha, to preserve). Others who cried out, ^^Let us eat,” were called Yakshas (from yaksha to eat). Beholding them so disgusting, the hairs of Brahma were shrivelled up, and falling from his head they became serpents. Birds he formed from his vital vigour; sheep from his heart ; goats from his mouth;</p>
+<p>kine from his belly and sides ; and horses, elephants, i3eer, camels and other animals from his feet ; whilst from the hairs 3f his body sprang herbs, roots and fruits.</p>
+<p>From his eastern mouth Brahma created the Rig-Yeda ; from his southern mouth, the Yajur Yeda; from his western mouth, the J^ama Yeda; and from his northern mouth, the AtharvaYeda.</p>
+<p>Chap. 6. Origin op the Four Castes.</p>
+<p>Brahma desirous of creating the world, there sprang from his Qouth beings especially endowed with the quality of goodness; otters from his breast, pervaded by the quality of foulness, others from his thighs, in whom foulness and darkness prevailed; and others from his feet, in whom the quality of darkness predominated. Thus were, in succession, beings of the several castes, Brahmans, Kshatriyas, Vaisyas and Sudras, produced from the mouth, the breast, the thighs, and the feet of Brahma. These he created for the performance of sacrifices. By sacrifices the gods are nourished; and by the rain which they bestow mankind are supported.</p>
+<p>The beings who were created by Brahma were at first endowed with righteousness and perfect faith. In their sanctified minds Hati dwelt. After a while that portion of Hari which has been described as one with I^dla (time) infused into created beings sin, as yet feeble, though formidable. Sin gaining strength, mortals were afflicted with pain arising from heat and cold and the like. Men next began to employ themselves in manual labour as a means of livelihood, and cultivated grain. Sacrifices were offered daily. Those however, in whose hearts the drop of sin derived from Kala, was still more developed assented not to sacrifices, but reviled both thera,--the gods, and the followers of the Vedas.</p>
+<p>Chap. 7. The Mind-born Sons op Brahma, etc.</p>
+<p>Brahma created several mind-born sons, like himself; namely Brigu, Pulastya, Kratu, Marachi, Daksha, Atri, Vasishtha, etc., the nine Rishis celebrated in the Puranas. Brahma was filled with wrath at their being undesirous of progeny, and from his forehead sprang Rudra, of vast bulk, half male, half female. Brahma said to him Separate yourself.^^ Then Rudra became two-fold, disjoining his male and female natures, which he multiplied.</p>
+<p>Then Brahma created the Manu Swayambhuva, identical with himself, for the protection of created beings ; and the female portion of himself he constituted Satarupa, whom the divine Manu took to wife. Their numerous descendants are afterwards mentioned.</p>
+<p>Madhusiidana is the author of the uninterrupted vicissitude of creation, preservation, and destruction.</p>
+<p>Chap. f. The Origin op Rudra.</p>
+<p>In this chapter a different account is given of the origin of Rudra. In the beginning of the Kalpa when Brahma purposed to create a son like himself, a youth of a purple complexion appeared crying. Brahma said to him, ** Why dost thou weep Give me a name,” replied the boy, “Rudra be thy name,” said Brahma. As the boy still wept 7 times, Brahma gave him 7 other names;</p>
+<p>persons, regions, wives, and posterity belong. The and to these 8 8 manifestations are Rudra, Bhava, Sarva, Isana, Pasupati, Bhima, Ugra, and Mahadeva. Among their sons were Saturn, Venus, Mars, Hanuman, and Mercury. ^</p>
+<p>Two accounts are given of the origin of Sri or Lakshmi, the wife of Vislmu. She is said to have been a daughter of Bhrigu, , and also to have been born from the sea of milk when it was churned for Amrita. It is explained that the latter was a later birth. Di:fferent names are given to her. The chapter concludes thus ^^Of gods, animals and men, Hari, is all that is called male; Lakshmi is all that is termed female ; there is nothing else than they.” Chap. 9. Indea coesed ; the Chuening op the Ocean.</p>
+<p>Durvasas (ill clothed), a rishi, noted for his irascible temper, presented a garland to Indra. The latter, instead of placing it on his own head, put it on the brow of his elephant, which took hold of it with his trunk and threw it on the ground. Upon this Durvasas said to Indra, In like manner as thou hast cast the garland I gave thee down on the ground, so shall thy dominion over the universe be whelmed in ruin.”</p>
+<p>Henceforward the three worlds lost their vigour ; all plants withered and died ; sacrifices were no longer offered. The Asurs, or Daityas taking advantage of this, attacked the feeble gods, who, overcome in fight, fled with Indra and the rest to Brahma. The gods were recommended to apply to Vishnu. Brahma, as their mouth-piece, first addressed Vishnu, and they followed. Vishnu told them thus</p>
+<p>Let all the gods, associated with the Asuras, cast all sorts of medicinal herbs into the sea of milk, and then taking the mountain Mandara for th« churning-stick, the serpent Vasuka for the rope, churn the ocean together for Ambrosia. To secure the assistance of the Daityas, promise to give them an equal portion of the fruit of your associated toil. 1 will take care that the enemies of the gods shall not partake of the precious draught; that they shall share in the labour alone.”</p>
+<p>Tho gods did as commanded. Hari himself, fn the midst of the milk sea in the f orjn of a tortoise, served as a pivot for the mountain as it was whirled around. From the ocean thils churned rose the cow Surabhi, Varuni, the goddess of winQ, the Parijata tree, the Apsarasas, the Moon, Dhanwantari, the physicianpf the gods, and Lakshmi.</p>
+<p>The Daityas seized the Amrita cup that was in the hand of Dhanwantari, but Vishnu recovered it and delivered it to the gods, by whom it was quaffed. The incensed demons fell upon the gods, but the latter into whom the Amrita had infused new vigour, put the former to flight, and they fled to Patd;la. The gods then resumed their reign, and the three worlds prospered.</p>
+<p>Chap. 10. The Childeen of the Rishis.</p>
+<p>The wives and children of the mind-born sons of Brahma are enumeralied. Only a few can be mentioned. Anasuya, the wife of Atri, was the mother of three sinless sons, Soma (the moon), Dur-</p>
+<p>THE VISHNU PURANA. vasas, and the ascetic Dattatreya» Sannati, the wife of Kratu, brought forth 60,000 sages, no bigger than a joint of the thumb,, chaste, pious, resplendent as the rays of the sun. The chapter concludes with the words : He who with faith recapitulates the account, shall never want offspring.”</p>
+<p>Chap. 11. Dhruva leaves his Father’s Palace.</p>
+<p>TJttanapada, a son of Manu Swayambhuva, had a son called Uttama, by Suruchi his favourite wife. By Suniti, another queen, he had a son called Dhruva. One day Dhruva saw Uttama sitting on his father’s knee, and wished to go beside him. Saruchi, who was present, told him that the place belonged to her son alone. Dhruva, in a passion, went to his&lt;mother and complained to her. She vainly tried to soothe him. He told her that he would yet acquire by his own actions glory such as even his father bad not enjoyed. Leaving the palace he went for advice to seven munis sitting in a jungle in the neighbourTiood. They recommended him to worship Vishnu.</p>
+<p>Chap. 12. Dhruva’s Austerities.</p>
+<p>Dhruva, by severe penance and the worship of Vishnu on the banks of the Yamuna, acquired such power, that the earth could not support his weight. The celestials afraid lest Dhruva should usurp their authority, tried by terrible ‘'demons and jackals to disturb his devotions ; but with his toind intent upon Vishnu, they were foiled. The gods then went to Vishnu ajid sought his help.</p>
+<p>Vishnu pleased with bis worship by Dhruva, appeared to him, and promised to bestow any boon he asked. Dhruva sought an exalted station, superior to all others. Vishnu then raised him to the skies as the pole-star, to sustain the stars and planets, above the sun and moon, as long as the duration of a Kalpa.</p>
+<p>Chap. 13. ^</p>
+<p>Pbithu, the first King op the Earth.</p>
+<p>Anga, a descendent of Dhruva, had by his wife Sunithd only one son, named Vena, whose right arm was rubbed by the Kishis, for the purpose of obtaining from it progeny. From the arm of Vena, thus rubbed, sprung a celebrated monarch named Prithu, by whom, in olden time, the earth was milked for the advantage of mankind.</p>
+<p>Vena was a wicked monarch who forbade sacrifices to any other than himself. The rishis then fell upon the king, beat him with blades of holy grass, and slew him. As robbers then began to plunder, the rishis then rubbed the thigh of Vena-^and a black dwarf came out who was called Nishada. His descendants inhabit the Vindhya mountains. The wickedness of Vena being thus expelled, the rishis then rubbed the right arm of Vena, and an illustrious son, named Prithu, was produced. The people beseeching him to grant vegetables, he took his bow atid arrows to asfeatl the Barth, who fled from him in the form of a cow. The earth promised to restore vegetation if Frith u would level the earth. Prithu did so, and introduced civilization among his subjects, and was first called Raja, As he had spared the life of the Earth, she was called Prithivi, the daughter of Prithu. Such is the virtue of the tale of Prithu’s birth, that those who hear it recited shall be relieved from affliction.</p>
+<p>Chap. 14. The Descendants op Prithu.</p>
+<p>grandson of Prithu, named Prachiuaverhis, married Savarna, the daughter of the ocean, by whom he had ten sons, styled Prachetasas. Prachiuaverhis had been enjoined to multiply mankind. For this purpose he told his sons to propitiate Vishnu. Thu^ instructed by their father, the sons plunged into the depths of the ocean, and with minds wholly devoted to Narayana were engrossed with religious austerities for 10,000 years. At the end of that period Vishnu appeared to them, mounted in Garuda, and gave them the boon which they desired.</p>
+<p>Chap. 15. Daksha, the son op the Prachetasas.</p>
+<p>Soma the moon, gave the Prachetasas to wife Marisha, the daughter of the woods. Upgn her they begot the patriarch Daksha. This great sage obeying the command of Brahma, ruMdo movable and unmovable things, bipeds and quadrupeds. Subsequently by his will he gave birth to females, 27 of whom he bestowed on the moon to regulate the course of time. From that period forwards, living creatures were engendered by sexual intercourse. Before the time of Daksha, they were variously propagated by the will, by sight, by touch, and by the influence of religious austerities. One of Daksha^s descendants was Prahlada.</p>
+<p>Chap. IJj — 20. History op Prahj.ada.</p>
+<p>Hiranyakasipu, a grandson of Daksha, chief of the Daityas, through a boon of Brahma, dethroned Indra, and claimed to be lord of the three Worlds. The gods fled in disguise. One day when his son Prahlada appeared before his father, he spoke of Vishnu as the supremo lord. To this the king rejoined, Are you desirous of death, fool, that yon give the title of supremo lord to any one whilst I survive Vishnu,'^ said Prahlada, ^Os the creator and protector, not of me alone, but of all human beings, and even, father, of yon.^^ Away with the wretch,^’ cried the king.</p>
+<p>When Prahlada appeared a second time before his father, ho again praised Vishnu. The king then ordered his attendants to kill him; but their weapons fell harmless from his body. Next great poisonous snakes were set upon him, but their fangs were broken, The young prince was next assailed by vast elephants.</p>
+<p>THE VISHNU PURINA. but their tusks were bluuted against his breast. Then said the king, ‘‘ Let fire consume him,” but it was only cool and fragrant. At the request of the Brahmans, the king then liberated his sou,</p>
+<p>As Prahlada continued to set forth the praises of Vishnu, the king ordered his cooks to mix deadly poison with his food. Prahlada, repeating the name of Vishnu, ate the food without injury. Hiranyakasipu next ordered his magicians to destroy Prahlada by their incantations. Before uttering them, the Brahmans tried to convince Prahlada that he should honour his father as superior to Vishnu. As he would not be persuaded, the priests by their magic raised a female demon who tried to kill Prahlada; but her fiery trident broke on his breast and consumed the priests. At the intercession of Prahkda, Vishnu restored the priests to life.</p>
+<p>When Prahlada again in presence of his father praised Vishnu, the king ordered him to be thrown headlong from the summit of his palace, which was many yojanas in height; but he was uninjured by the fall. Samvara, a mighty enchanter, v;as next ordered to destroy Prahlada, but through Vishnu he was foiled.</p>
+<p>Prahlada then went to his teacher, who instructed him in the principles of government. When again he was summoned by the king, again Prahlada extolled Vishnu. Kahu, Bali, and other powerful Asurs were ordered to bind, Prahlada, and throw him into the sea. As he floated on the surface of the waters, the Daityas were told to hurl rocks, thousands, of miles high, upon him. With mind undisturbed, Prahlada lay at the bottom of the sea, praising Vishnu.</p>
+<p>When Prahlada, at the bottom of the sea, meditated that Vishnu was identical with his own spirit, and became one with him, his bonds burst asunder, and putting aside the rocks, he came forth from the sea and praised Vishnu. Vishnu then appeared to Prahlada, and offered to bestow any boon. He then asked pardon for his father, and mukti for himself, both of which *were granted.</p>
+<p>When Prahlada next met his son, he kissed him, and treated him with kindness. After bis, father had been put to death by Vishnu in the man-lion incarnation, Prahlada became sovereign of the Daityas, and was blessed with a numerous progeny. Finally he obtained exemption from existence.</p>
+<p>'^Whoever listens to the Jiistory of Prahlada is immediately cleansed from his sins.”</p>
+<p>Chap. 21. Familibs op the Daityas.</p>
+<p>Prahlada had a son named Virochana; whose son was Bali, who had a hundred sons.</p>
+<p>Vaiswanara had two daughters who were both mjbrried to Kasyapa, and bore him 60,000 distinguished Danavas.</p>
+<p><em>Scan pages 18–25 of the <a href="https://archive.org/details/in.ernet.dli.2015.196042">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Introduction">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+Introduction
+</div>
+</div>
+</a>
+<a href="book-ii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. Book II">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. Book II
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
