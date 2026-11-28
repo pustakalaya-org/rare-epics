@@ -1,0 +1,667 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-ic-240607-text/book-vii.html">
+<link rel="prev" href="book-vi.html">
+<link rel="next" href="book-viii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ec8afd9609"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>7. BOOK VII. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#71-book-vii" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+7. BOOK VII.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Ramayan of Valmiki (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="consultation.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONSULTATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-rama-yan.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE RAMA'YAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. BOOK I.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. BOOK II.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. BOOK III.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. BOOK IV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. BOOK V.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. BOOK VI.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+7. BOOK VII.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="book-vii.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+7. BOOK VII.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-book-vii" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 BOOK VII.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="book-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. BOOK VIII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. BOOK IX.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="additional-notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADDITIONAL NOTES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-book-vii" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 BOOK VII.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-7-book-vii">Chapter 7: BOOK VII.<a class="headerlink" href="#chapter-7-book-vii" title="Permanent link">&para;</a></h1>
+<h2 id="71-book-vii">7.1 BOOK VII.<a class="headerlink" href="#71-book-vii" title="Permanent link">&para;</a></h2>
+<p>I came by night, to fill ray jar Prom this lone stream wnere no men are. Ah, who this deadly shaft has shot 1 Whom have I wronged,..and knew it not? Why should a boy so harmless feel The vengeance of the winged steel ? Or who should slay the guiltless son Of hermit sire who injures none, W ho dwells retired in woods, and there Supports his life on woodland fare ? Ah me, ah me, why am 1 slain, What booty will the murderer gain l In hermit coils I bind my hair, Coats made of skin arid bark I wear. Ah, who the cruel died can praise Whose bile toil no fruit repays, As Impious as the wretch's crime "Who dares his master’s bed. to climb ? Nor does my parting spirit grieve But for the life which thus I leave Alas, my mother and my sire,— I mourn for them when I expire. ■Ah me, that aged, helpless pair, Long cherished by ray 'watchful ears, How will it he with them this day When to the Five1 I pass away ? Pierced by the self-same dart we die, Mine aged mother, sire, and I. Whose mighty hand, whose lawless mind Has all the three to death consigned ?’ When I, hv love of duty stirred, That touching lamentation heard,<sup id="fnref:p250-1"><a class="footnote-ref" href="#fn:p250-1">1</a></sup> Pierced to the heart by sudden woe, 1 threw to earth my shafts a.ml bow. My heart was full of grief and dread As swiftly to the place 1 sped, Where, by my arrow wounded Sore, A hermit lay on Sarji; ss shore. His matted hair was all unbound, His pitcher empty on the ground, Ami "by the fatal arrow pained, He lay with dust and gore detained. I stood confounded and amazed His dying eyes to mine he raised, And spoke this speech in accents stern, As though his light my son) would burn; ‘ How have I wronged thee King, that I Struck by thy mortal arrow die % The wood my home, this jar I brought, And water for my parents sought This one keen shaft that strikes me through Slays sire and aged mother too. Feeble and blind, in helpless pain, They wait for me and thirst in vain. They with parched lips their pangs must bear, And hope will end it) blank despair. Ah me, there seems ftp fruit in store For holy zeal or Scripture lore, Or else ere now my sire would know That his dear son is lying low. Yet, if my mournful fate be knew, "What could his artn so feeble do ? The tree, firm-rooted, ne’er may be The guardian of a stricken tree. Haste to my father, and relate "While time allows, my sudden late,</p>
+<p>THE &lt;UfM4YAN.</p>
+<p>Book H Le»t he consume thee, as the fire Burns up the forest, in his ire- This little path, O King, pursue; My father’s cot thou soon wilt view. There sue for pardon to the sage Best he 'should curae thee in his rage. First from the wound extract the dart That kills me with its deadly smart, F/en as the flushed impetuous tide Eats through, the river’s yielding side,’ I feared to draw the arrow out, And pondered thus in painful doubt; ‘ Now tortured by the shaft he lies, But if 1 draw it forth he dies.' Helpless I stood, faint, sorely grieved • The hermit’s son my thought perceived; As one. o’ercomo by direst palp He scarce had strength to speak again, With writhing limb and struggling breath, Nearer and ever nearer death • My senses undisturbed remain, And fortitude has conquered pain: Now from one fear thy soul be freed, Thy hand has made np Brahman blench Let not this pang thy bosom wring; No twice-born youth am i, Q King, For of a Yaisya sire I came, Who wedded with a Sudr&amp; dame.'</p>
+<p>These words the boy could scarcely say. As tortured by the shaft he lay, Twisting his helpless body round, Then trembling senseless on the ground, Then from his bleeding side I drew f be Rankling shaft that pierced him through, HM ntoLXUl,</p>
+<p>THE lU M A Y A N,</p>
+<p>247 With death’s last fear my face he eyed, And, rich in store of penance, died.’</p>
+<p>CANTO IXIV.</p>
+<p>U i&#36;ARATEA'S DEATH. The son of Raghu to his queer? Thus far described the unequalled scene, And, »b tire hermit’s death he rued, The mournful story thus renewed ‘ The deed ray heedless hand had wrought Perplexed me with remorseful thought, And all alone I pondered still How kindly deed might salve the ill. The pitcher from the gTound I took, And filled it from that fairest brook. Then, by the; path the hermit showed, I reached his sainted sire’s abode I came, I saw; the aged pair, Feeble and blind, were sitting there, Hike birds with clipped wings, side by side, With none their helpless steps to guide. Their idle hours the twain' beguiled With talk of their returning child, And still the cheering hope enjoyed, The hope, alas, by me destroyed. Then spoke the sage, as drawing near The sound of footsteps reached his ear ‘ Dear son, the water quickly bring; Why hast thou made this tarrying ? Thy mother thirsts, and thou hast played, And bathing in the brook delayed. She weeps because thou earnest n ot; Haste, 0 toy sat!, within the cot. i f she or I have ever done A thing to pain thee, dearest son, Dismiss the memory from thy mind; A hermit thou, be good and kind. On thee our lives, out ail, depend: Thou art thy friendless parents friend. The eyeless couple’s eye art thou: Then why so cold and silent now</p>
+<p>With sobbing voice and bosom wrung I scarce could mo ve my faltering tongue, And with my spirit filled with dread 3 looked upon the sage, and said, While mind, and sense, and nerve I strung To fortify my trembling tongue, And let the aged hermit know His son's sad fate, my fear and woe ‘ High-minded Saint, not I thy child, A warrior, Dasaratha styled. T bear a, grievous sorrow’s weight. Born of a deed which good men hate. My lord, I came to Sarju’s shore, And in my hand my bow I bore For elephant or beast of chase Thai seeks by night his drinking place. There from the stream a sound T heard As if a jar the water stirred. An elephant, I thought, was nigh I aimed, and let an arrow fly. Swift to the place I made my way, And there a wounded hermit lay Gasping for breath; the deadly dart Stood quivering in his youthful heart.’ I. hastened near with pain oppressed He faltered out his last behest, And quickly, as he buda.ra© do,' From his pierced side the shaft I drew. I drew the arrow from the rent, And up to heaven the hermit went, Lamenting, as from earth he passed, His aged parents to the last. Thus, unaware, the deed was done: My hand, unwitting, killed thy son. For what remains, 0, let me win Thy pardon for my heedless sin.’ As the sad tale of sin 1 told, The hermit’s grief was uncontrolled; With flooded eyes, and sorrow-faint, Thus spake the venerable saint: I stood with hand to hand applied, And listened as he spoke and sighed: • If thou, 0 King, hadst left unsaid By thine o wn tongue this tale of dread, Thy head for hideous guilt accursed Had in a thousand pieces burst. A hermit’s blood by warrior spilt, In such a case, with purposed guilt, Down from his high estate would bring Even the thunder’s mighty King. And he a dart who conscious sends Against the devotee who spends His pure life by the law of Heaven— That sinner’s head will spill, in seven. Thou livest, for thy heedless hand Has wrought a deed thou hast not planned, Else thou and all of Kaghu’s fine Had perished by this act of thine, jsjpw guide us,’ thus the hermit said,</p>
+<p>LK1V.</p>
+<p>THE R fM A Y A if,</p>
+<p>251 ‘ Forth to the spot where he lies dead, (Guide us, this day, 0 Monarch, we For the last time our son would see: The 1 em it dress of shin he wore Rent from his limbs disdained with gore; His senseless body lying slain, His soul in Y area's dark domain.’ Alone the mourning pair I led, Their souls with woo disquieted; And let the dame and hermit lay Their hands upon the breathless clay. The father touched his son, and pressed The body to his aged breast; Then falling by the dead boy’s side, He lifted up his voice, and cried. * Hast thou no word, my child, to say ? No greeting for thy sire to-day ? Why art thou angry, darling '? why Wilt thou upon the cold earth lie ? If thou, my son, art wroth with me, Here, duteous child, thy mother see. What.! no embrace for me, my son ? No word of tender love—not one 1 Whose gentle voice, so soft and clear, Soothing my spirit, shall I hear When evening comes, with accents sweet Scripture or ancient lore repeat ? Who, having fed the sacred fire, And duly bathed, as texts require, Will cheer, when evening rites ai done, The father mourning for hjs son ? Who will the daily meal provide For the poop wretch who lacks a guide, Feeding the helpless with the best</p>
+<p>THE RAM JYAN.</p>
+<p>Book 11 ^ '.Berrios and roots, like some dear guest ? How can these hands subsistence find For thy poor mother, old and blind l The wretched votaress how sustain, Who mourns her child in ceaseless pain ? Stay yet a while, my darling, stay, Nor fly to Yaiaa’s malm to-day, To-morrow 1 thy sire and she 'Who hare thee, child, will go with thee 1 Then when I look on Yama, I To great Vivasvat’a son will cry: ' Hear, King of justice, and restore Our child to feed us, I implore. Lord of the world, of migiuy ferae. Faithful and just, admit my claim, And grant this single boon, to free My soul from fear, to one like me.’ Because, my son, untouched by stain, By sinful hands thou fullest slain, Win, through thy truth, the sphere where those Who die by hostile darts repose. Seek the blest home prepared for all The valiant who in battle fall, Who face the foe .and scorn to yield, In glory dying on the field. Rise to the heaven where Dhundhumfir And Nahush, mighty heroes, are, Where Janamejay and the blest<sup id="fnref:p258-1"><a class="footnote-ref" href="#fn:p258-1">2</a></sup><sup id="fnref:p258-2"><a class="footnote-ref" href="#fn:p258-2">3</a></sup><sup id="fnref:p258-3"><a class="footnote-ref" href="#fn:p258-3">4</a></sup> Canto 1X17, By fvrveut rites and Scripture learned By those whose sacred fires have glowed, Whose liberal hands have fields bestowed % givers of a thousand cows. By lovers of one faithful spouse By those who serve their masters well, And cast away this earthy-shell. N one of my race can ever know The bitter pain of lasting woe. But doomed to that dire fate is he V hose guilty hand has slaughtered thee.’</p>
+<p>Thus with wild tears the aged saint Made many a time his piteous plaint, Then with his wife began to shed The funeral water for the dead. But in a shape celestial dad, Won by the merits of the lad, The spirit from the body brake And to the mduming parents spake: ‘ A glorious home in realms above Rewards my care and filial love. Fou, honoured parents, soon shall be Partakers of that home with rue.’</p>
+<p>He spake, and swiftly mounting high, With Indra near him, -to the sky On a bright car, with flame that glowed, Sublime the duteous hermit rode. The father, with his consort’s aid, The funeral rites with water paid, And thus his speech to me renewed Who stood in suppliant attitude ‘ Slay me this day, 0, slay me, King, For death no longer has -a sting. .Childless am I: thy dart has done"</p>
+<p>THE EA'M.A'YAN.</p>
+<p>Book.il, To death my dear, my only eon. Because the boy I loved so well Slain by thy heedless arrow fell, My curse upon thy soul shall press With bitter woe and heaviness, 1 mourn a slaughtered child, and thou Shalt feel the pangs that kill me now. Bereft and suffering e’en as I, So shall thou mourn thy son, and die. Thy hand unwitting dealt the blow That laid a holy hermit low, And distant, therefore, is the time When thou shalt sniffer for the crime. The hoar shall come when, crashed by woes- Like these I feel, thy life shall close: A debt to pay in after days Like bis the priestly fee who pays,’ This curse or me the hermit laid TSfor yet his tears and groans were stayed. Then on the pyre their bodies cast The pair; and straight to heaven they passed. As in sad thought I pondered long Back to my memory came the wrong Done in wild youth, 0 lady dear, When ’twas my boast to shoot by ear. The deed has borne the fruit, which now Bangs ripe upon the bending bough Thus dainty meats the palate please, And lure the weak to swift disease. Now on my soul return with dread The words that noble hermit said, That I for a dear son should grieve, And of tire woe my life should leave.,'</p>
+<p>Thus spake the king with many a. tear; Then to his wife he cried i n fear: ‘ I cannot see thee, love; but, lay Thy gentle hand in mine, I pray. Ah me, if Rama touched me thus, If once, returning home.to us, He bade me wealth -and lordship give, Then, ■•■■■&gt; I think, my sou! would live. Unlike myself, unjust, and mean Have been my ways with him, my Queen, But like himself is all that he, My noble son, has done to, me. His son, though far from right he stray, What, prudent sire would cast away? What banished son would check his ire, Nor speak reproaches of his sire ? I eer&lt; thee not: these eyes grow blind, And memory quits my troubled mind. Angels of Death are round m e: they Summon my soul with speed away. 'What, woe more grievous can there be, That, when from light and life 1 flee, I may not, ere I part, behold My virtuous Rfima, true and bold ? Grief for my son, the brave and true, Whose joy it was my will to do, Dries up my breath, as summer dries The last drop in the pool that lies. N ot men, but blessed Gods, are they Whose eyes shall see his face that day • See him, when fourteen years are past, With earrings decked return at last. My fainting mind forgets to think: Low and more low my spirits sink. Each from its seat, my senses steal: 2fi6</p>
+<p>TUB R A M Z A N.</p>
+<p>Book IT. I cannot hear, or taste, or feel This lethargy of soul o’ercoroes Each organ, and its function numbs So when the oil begins to fail, The torch’s rays grow faint and pale. This flood of woe caused by this hand Destroys me helpless arid unmanned, Resistless as the floods that bore A passage through the river shore. Ah Ragbu’s son, ah mighty-aimed, By whom my cares were soothed and charmed. My son in whom I took delight Now vanished from thy father’s sight! Kausalya, ah, I cannot see; Sun i itrsl, gentle devotee ! Alas, Kaikeyi, cruel dame, My bitter foe, thy father’s shame!’ Kausalya and Sumitrd kept Their watch beside him as he wept. And Dasaratha moaned and sighed, And grieving for his darling died.</p>
+<p>CANTO LXV.</p>
+<p>THE WOMENS LAMENT. And »joys’ the night had past away, And -brightly dawned another day; The minstrels, trained to play and sing, Flocked to the chamber of the king: Bards, who their gayest raiment wore, And heralds famed for ancient lore And singers,-,with their songs of praise, Made music in their several ways. There .as they poured their blessings choice, And hailed their king with hand and voice, Their praises with a swelling roar Echoed through court and corridor, Then as the barite his glory, sang, From beaten palms loud answer rang, As glad applauders clapped their hands, And told his deeds in distant lands. The swelling concert woke, a throng O f sleeping birds to life and song: Some in the branches of the trees, Some caged in halls and .galleries. Nor was the soft string music mute; The gentle whisper of the lute, A nd blessings sung by singers skilled The palace of the monarch filled. Eunuchs and dames of life unstained, Koch in the arts of waiting trained, Drew near attentive as before, And crowded to the chamber door These skilful when, and how to shed The lustra! stream o’er limb and head, Others with golden ewers stood Of water stained with sandal wood. And many a maid, pure, young, and fair, Her load of early offerings bare, Cups of the flood which all revere, And sacred things, and toilet gear. Each several thing was duly brought Ai rule of old observance taught, And lucky signs on each impressed Stamped it, the fairest and the best. There anxious, in their long array, All waited till the shine of day But when the king nor rose nor spoke, Doubt and alarm within them woke. Forthwith the dames, by duty led, Attendants on the monarch’s bed, Within the royal chamber pressed To wake their master from his rest. Skilled in the lore of dreaming, they First touched the bed on which he lay. But none replied: no sound was heard, Nor hand, nor head, nor body stirred. They trembled, and their dread increased, Fearing his breath of life had ceased, And bending low their heads, they shook Like the tali reeds that fringe the brook. In doubt and terror down they knelt, Looked on his face, his cold hand felt, And then the gloomy truth appeared Of all their hearts had darkly feared. Kausalyii and Sutnitrfi, worn With weeping for their sons, forlorn, Woke not, but lay in slumber deep Avid still as death’s unending sleep. Bowed down by grief, her colour fled, Her wonted lustre dull and dead, Kituhdya shone not, like a star Obscured behind a cloudy bar, Beside tue king’s her couch was spread, And next was Queen Sumitni’s bed, Who shone no more with beauty’s glow, Her face bedewed with tears of woe. There lapped in sleep each wearied queen, There as in sleep, the king was seen; And swift the troubling thought came o’er Their spirits that he breathed -no more. At once with wailing loud and high The matrons shrieked a bitter cry, As widowed elephants bewail Their dead lord in thb woody vale. At the loud shriek that round them rang, KanSalva and Sumitra sprang Awakened from their beds, with eyes Wide open in their first surprise. Quick to the monarch’s side they came, And saw and touched his lifeless frame; One cry, 0 husband 1 forth they sent, And prostrate to the ground they went The king of Kosal’s daughter* there Writhed, with the dust on limb and hair, Lustreless, as a star might lie Hurled downward from the glorious sky. When the king’s voice in death was stilled, The women who the chamber filled, KatiSaly.-f, daughter of tfjc king of another Koaal. Saw, like a widow elephant slain, Kausalya prostrate in her pain, Then all the monarch's ladies led By Queen Kaikeyi at their head. Poured forth their tears, and weeping :.o, Sank on the ground, consumed by woe. The cry of grief so long and lovul Went up from all the royal crowd, That, doubled by the matron train, It made the palace ring again. Filled with dark fear and eager eyes, Anxiety and wild surmise; Echoing with the cries of grief Of sorrowing friends who mourned their chic*;, Dejected, pale with deep distress, Hurled from their height of happiness: Such was the look the palace wore Where lay the king who breathed no more.</p>
+<p>CANT S' LXYI.</p>
+<p>r/ifi1 e m b a l m in g: Kauialy&amp;’s eyes with tears o’erflowed, Weighed down by varied- sorrows’ load; On her dead lord her gaze she bent, Win : lay like fire whose might is spent, Like the great deep with waters dry. Or like the clouded sun on high. Then on her lap.she laid his head, And on Kaikeyi looked and said ‘ Triumphant now enjoy thy reign Without a thorn thy side to pain. Thou hast pursued thy single aim. And killed the king, 0 wicked dame. .Far from my sight my Rama flies, My perished lord has sought the skies. No friend, no hope my life to cheer, 'I cannot tread the dark path here. Who would forsake her husband, who That God to whom her love is due, And wish to live one hour, but sho Whoso heart no duty owns, like thee ? The ravenous sees no fault: his greed Will e’en on poison blindly feed. Kaikeyi, through a bump-back maid, This royal house in death has laid. King Janak, with his queen, will hear Heart-rent like me the tidings drear Of Rama banished by the king, Urged by her impious counselling. H o son has he, his age is great, Ami slnh'ng1 with the doable weight, H e for bis darling child will pine, And pierced with woe his life resign. Sprung from Videba’s monarch, she A sad and lovely devotee, Roaming the wood, unmeet for woe, Will toil and trouble undergo. She in the gloomy night with fear The cries of beast and bird will hear, And trembling in her wild alarm Will cling to Rama’s sheltering arm, Ah, little knows my duteous son That I am widowed and undone— My Rama of the lotus eye, Gone hence, gone hence, alas, to die. Now, as a. loving wife and. true, 1 , e'er; this day, will perish too: Around his form these arms will throw, And to the fire with him will go.5 Clasping her husband’s lifeless clay A while the weeping votaress lay, Till chamberlains removed her thence O’ercome by sorrow’s violence. Then in a cask of oil they laid Him who in life the world had swayed, And finished, as the lords desired, All rites for parted souls required. The lords, all-wise, refused to burn The monarch ere his son’s return; So for a while the corpse they set. Embalmed in oil, and waited yet The women heard: no doubt remained, nto LX V I</p>
+<p>TJi S' JfcftMXWAN.</p>
+<p>268 And wildly for the king they plained; With gushing tears that drowned* each eye- Wildly they waved their arms on high, A ad each her mangling nails impressed, Deep in her head and knee and breast ‘ Of' Rfhna reft,—who ever spake. The sweetest words the heart to take-, Who-firmly to the truth would cling — Why: dost thou leave us, mighty King ? How can the consorts thou, hast left Widowed, of Raghu’s son bereft,. Live with ear foe- Kaikeyi.near,. The wicked queen we hate and fear ? She threw away the king, her spite Drove R'^ma forth and LakshmaA might, And gentle SitS. :,how will she Spare any , whosoe’er it be ?</p>
+<p>Oppressed with sorrow, tear-distaiued,. The royal women thus complained. Lake might when not a star appears, Like a sad widow drowned in tears,. Ayodhya’s city, dark a,nd dim, Reft of her lord was sad'for him.. When thus for woe the king to heaven had fled.</p>
+<p>And still on earth his lovely wives remained. With dying light the sun to rest, bad sped,</p>
+<p>And night triumphant o’.er the landscape reigned.</p>
+<p>3 6 i</p>
+<p>CANTO LXVII,</p>
+<p>TiSTJ? P R A I S E O P K IN G S. That night of sorrow passed away, And rose again the God of Day. Then all the twice-born peers of state Together met for high debate. Jiiviiii, lord of mighty fame, Aud Gautam, and Katyiiyan came. And Markandeya’s reverend agfc, And Vamadeta,' glorious sage: Sprang from Mndgalya's seed the one, The other ancient Kasyap’s son; With lesser lords these Briihmans each Spoke in his torn bis several speech, And turning to Vasishtba, best Of household priests, him thus addressed ‘ The night of bitter woe has past, Which seemed a hundred years to last, Our king, in sorrow for bis sod, 'Reunion with the Five has w on. His soul is where the Blessed are, While Rfana roams in woods afar, A ml Lakshman, bright in glorious deeds, Goes where his well-loved brother leads. And Bharat and Satrughna, they Who smite their foes in battle fray, Far in the realm of Keka.ya stay, Where their maternal grandsire’s care Keeps Rajagriba’s city fair. Net one of old fksbvaku’s race Obtain this day the sovereign’s place, Or havoc and destruction straight Our kingless land will devastate In kingless lands no thunder’s voice, No lightning wreaths the heart rejoice. Nor does Parjanya’s heavenly rain .Descend upon the burning plain. Where none is king, the sower’s hand &lt; lasts not the seed upon the land; The son against the father strives, And husbands fail to rule their wives. In kingless realms no princes call Their friends to meet in crowded ball; No joyful citizens resort To garden trim or sacred court. In kingless realms no Twice-born care To sacrifice with text and prayer, No-r Brahmans, who their vows maintain, The great solemnities ordain. The joys of happier days have ceased No gathering, festival, or feast Together calls the merry throng Delighted with the play and song. In kingless lands it ne’er is well With sons of trade who buy and sell; No men win.) pleasant tales repeat Delight the crowd with stories sweet In kingless realms we ne’er behold Young maidens decked with gems and gold, Flock to the gardens blithe and gay To spend their evening hours in play. No lover in the flying car Hides with his love to woods afar.</p>
+<p>THE RXMrfKAR,</p>
+<p>Boek 11. In kingless lands no wealthy swain Who keeps the herd and reaps the grain, lies sleeping, blest with ample store. Securely near his open door, Upon the royal roads we sue No tasked elephant roaming free, Of three-score years,, whose head and neck Sweet tinkling hells of silver deck We hear no more th &gt; glad-applause "When his strong bow each rival draws. No clap of hands, no eager cries That cheer each martial exercise. In kingless realms no merchant bauds- Who travel forth to. distant lands, With precious wares their wagons load, And fear no danger on the road, No sage secure in self-control, .Brooding on God with mind and soul, In lonely wan tier irfgs finds his home Where’er at eve his feet may roam, la kingless realms no- man is sure He holds his life and wealth secure-. In kingless lands no warriors smite The foeman’s host in glorious fight. In kingless lands the wise no more-, Well trained in Scripture’s holy lore, In shady groves and gardens meet To argue in their calm retreat. No longer, in religious fear, Do they who pious vows revere, Bring dainty cates and wreaths of flowers As offerings to the heavenly powers. No longer, bright as trees in spring, Shine forth the children of the king</p>
+<p>THE RAM A Y AN. g h ^ « n f o L A W /.</p>
+<p>267 Resplendent in the people’s eyes With aloe wood and sandal dyes. A brook where water once has been, A grove where grass no more is green, Kins with no herdsman’s.guiding hand— So wretched is a kingless land. The car its waving banner rears, Banner of fire the smoke appears: Our king; the banner of our pride, A God with Gods is glorified. In kingless lands no law is known, And none may call his wealth his own, .Each preys on each from hour to hour, As fish the weaker fish devour. Then, fearless, atheists overleap The bounds of right the godly keep, And when no royal powers restrain, Preeminence and lordship gain. As in the frame of man the eye Keeps watch and ward, a careful spy, The monarch in his wide domains Protects the truth, the right maintains. He is the right., the truth is he, Their hopes in him the well-horn see. On him his people’s lives depend, Mother is he, and sire, and friend. The world were veiled in blinding night, And none could see or know aright, Ruled there no king in any state The good and ill to separate. We will obey thy word and will As if our king were living still: As keeps his hounds the faithful sea, So we observe tby high decree. 268</p>
+<p>THE RAM AY AN.</p>
+<p>Book 11 0 best* of Brahmans, first in place, Our kinglet® land lies desolate Some scion of Ikahvriku’s race Do thou as monarch consecrate,’</p>
+<p>209</p>
+<p>CANTO LXYIII.</p>
+<p>THE ENVOYS. Vasisbtha heard their speech and prayer. And thus addressed the concourse there, Friends, Brahmans, counsellors, and all Assembled in the palace hall: ' Ye know that Bharat, free from care, Still lives in Raj agriha1 where The father of his mother reigns Satrughna by his side remains. Let active envoys, good at need, Thither on fleetest horses speed, To bring the hero youths away: Why waste the time in dull delay ? ’ Quick came from all the glad reply: ‘ Vasishjha, Let the envoys'fly,’ He heard their speech, and thus renewed His charge before the multitude: * Nandan, Asok, Siddharth, attend, Von r ears, Jayanta, Vijay, lend • Be yours, what need requires, to do I speak these w&lt; rds to all of you. With coursers of the fleetest breed To Raj agriha’s city speed. Then rid your bosoms of distress, And Bharat thus from me address: ‘ The household priest and peers-by us<sup id="fnref:p275-1"><a class="footnote-ref" href="#fn:p275-1">5</a></sup> Send health to thee and greet thee tiros; ‘ Come to thy fathers home with haste; Thine absent time no longer waste,’ But speak no word of Rama, fled, Tell not the prince his sire is dead, Nor to the royal youth the fate That rains Raghu’s race relate. Go quickly hence, and with you hear Fine silken vestures rich and rare, And gems and many a precious thing As gifts to Bharat and the king.’ With ample- stores of food supplied, Each to his home the envoys hied, Prepared, with steeds of swiftest race, To Kekaya’s land1 their way to trace. They made all due provision there, And every need arranged with care, Then ordered by VaSishtha, they Went forth with speed upon their way. Then northward of Pralamba, west Of Apartila, on they pressed,, Crossing the Mai ini that flowed With gentle stream athwart the road. They traversed Gauge’s holy waves Where she Hastinapura5 laves, Thence to Panchiila3 westward fast Through K urujangal’s land4 they passed.<sup id="fnref:p276-1"><a class="footnote-ref" href="#fn:p276-1">6</a></sup><sup id="fnref:p276-2"><a class="footnote-ref" href="#fn:p276-2">7</a></sup><sup id="fnref:p276-3"><a class="footnote-ref" href="#fn:p276-3">8</a></sup><sup id="fnref:p276-4"><a class="footnote-ref" href="#fn:p276-4">9</a></sup> On, on their course the envoys held By urgency of task impelled, Quick glancing At each lucid flood And sweet lake gay with flower and bud. Beyond, they passed unwearied o’er, Where glad birds till the flood and shore Of Saradantla racing fleet With heavenly water clear and sweet. Thereby a tree celestial grows Which every boon on prayer bestows: To its blest shade they humbly bent, Then to Kulinga’s town they went. Then, having passed the Warrior’s Wood, In Abhikala next they stood, O or sacred Ikshumat?1 came, Their ancient kings’ ancestral claim. They saw the learned Brahmans stand, Each drinking from his hollowed hand, And through Blhlka2 journeying still They reached at length Sudaman’s bill: There Vishnu’s footstep turned to see, Vipasa3 viewed, and Salmalf, And many a lake and river met, Tank, pool, and pond, and rivulet, And Irons saw, and tigers near, And elephants and herds of deer, And still, by prompt obedience led, Along the ample road they sped.<sup id="fnref:p277-1"><a class="footnote-ref" href="#fn:p277-1">10</a></sup> Then when their course so swift and long, Had worn their steeds though fleet and strong, To Girivraja’s splendid town They came by night, and lighted down. To please their master, and to guard</p>
+<p>The royal race, the lined right, The envoys, spent with riding hard,</p>
+<p>To that fair city came by night,1<sup id="fnref:p278-1"><a class="footnote-ref" href="#fn:p278-1">11</a></sup></p>
+<p>CANTO LXi.W</p>
+<p>B H AR AT'S DREAM, The night those messengers of state Had past with in the city’s gate, In dreams the slumbering Bharat saw A sight that chilled his soul with awe. The dream that dire events foretold Left Bharat’s heart with horror cold, And with consuming woes distraught, Upon his aged sire he thought. His dear companions, swift to trace The signs of anguish on his face, Drew near, his sorrow to expel, And pleasant tales began to tell. Some woke sweet music’s cheering sound, And others danced in lively round. W ith joke and jest they strove to raise His spirits, quoting ancient plays; But Bharat still, the lofty-souled, Deal to sweet tales his fellows told, Unmoved by music, dance, and jest, &amp;at silent, by bis woe oppressed. To him, begirt by comrades near, t hus spoke the friend he held most dear: * Why ringed around by friends, art thou So silent and so mournful now ?’ Hear thou,’ thus Bharat made reply, ' What chills ray heart and dims mine eye. I dreamt I saw the king my sire</p>
+<p>27/iT B 1M 1YA N.</p>
+<p>Book 11 274 Sink headlong in a lake of mire Down from a mountain high in air, His body soiled, and loose his hair. Upon the miry lake lie seemed To lie and welter, as 1 dreamed; 'With hollowed hands full many a draught Of oil he took, and loudly laughed. With head cast down I saw him make A meal on sesamutnand cake; The oil from every member dripped, And in its clammy flood he dipped. The ocean’s bed was hare and dry, The moon had fallen from the sky, And all the world lay still and dead, With whelming darkness overspread. The earth was rent and opened wide, The leafy trees were scorched, and died; I saw the seated mountains split, And wreaths of rising smoke emit The stately beast the monarch rode His long tusks rent and splintered showed; And flames that quenched and cold had lain Blazed forth with kindled light again, I looked, and many a handsome dame, Arrayed in brown and sable came, And bore about the monarch, dressed, On iron stool, i n sable vest. And then the king, of virtuom mind, A blood -red wreath around him twined, Forth on an ass-drawn chariot sped, As southward still lie bent his head. Then, crimson-clad, a dame appeared Who at the monarch laughed and jeered; And a she-monster, dire to view, ita LX1X.</p>
+<p>THE R/fM/fYAN.</p>
+<p>275 Her hand upon his body threw. Such is the dream I dreamt by night, Which chills me yet with wild affright: Either the king or .Rama, I Or Lakshman now must surely die. For when an ass-drawn chariot seems To bear1 away a man in dreams; Be sure above his funeral pyre The smoke soon rears its cloudy spire, This makes my spirit low and weak, My tongue is slow and loth to speak: My lips and throat are dry for dread, And all my soul disquieted. My lips, relaxed, can hardly speak, And chilling dread has changed nay cheek. I blame myself in aimless fears, And still no cause of hi-..me appears. I dwell upon this dream of ill</p>
+<p>Whose changing scenes I viewed,</p>
+<p>And on the startling honor still</p>
+<p>My troubled thoughts will brood.</p>
+<p>Still to my soul these terrors cling,</p>
+<p>Reluctant to depart,</p>
+<p>And the strange vision of the king</p>
+<p>Still weighs upon my heart.’</p>
+<p>276 ■</p>
+<p>CAiNTO I,XX.</p>
+<p>BHARA T'S DEPARTURE. While thus he spoke, the envoys borne On horses taint and travel-worn Had gained the city fenced around With a deep moat’s protecting bound. An audience of the king they gained, And honours from the prince obtained; The monarch’s feet they humbly pressed, To Bhamt next these words addressed: ' The household priest and peers by us Send health to thee and greet thee thus: * Come to thy father’s house with haste Thine absent time no longer waste. Receive these vestures rich and rare, These costly gems and jewels tail*, And to thy uncle here present, .Each precious robe and ornament. These for the king and him suffice— Two hundred millions is their price-— These, worth a hundred millions, be Reserved, 0 large-eyed Prince, ior thee.’</p>
+<p>Loving Ins friends with heart and soul, The joyful prince received the whole, Due honour to the envoys paid, And thus in turn his answer made; ‘ Of Dasaratha tidings tell: Is the old king my father well ? Is R&amp;ma, and is Lakshmsn, he P 0 C m to LXX.</p>
+<p>TEE 1UMJYAN.</p>
+<p>277 Of the high-soul, from sickness free ? And she who walks where, duty leads, Kausalyfi, known for gracious deeds, Mother of Rama, loving spouse, Bound to her lord by well kept vows ? And Lakshman’s mother too, the dame Surnitra skilled in duty’s claim, Who brave Satrughha also bare, Second in age,—-her health declare. And she, in self-conceit most sage, With selfish heart most prone to rage, My mother, fares she well ? has she Sent message or Command to hie V Thus Bharat spake, the mighty-souled, And they in brief their tidings told f All they of whom thou akkest dwell, 0 lion lord, secure and well: Thine all the smiles of fortune are Make ready: let theiti yoke the car.’ Thus by the royal envoys pressed, Bharat again the band addressed ‘ I go with you: no long delay, A single hour I bid you stay; Thus Bharat, son of him who swayed Ayodhy&amp;’s realm, bis answer made, And then bespoke, his heart to please, Hie mother’s sire in words like these ■ I go to see my father, King, Urged by the envoys’ summoning And when thy soul desires to see Thy grandson, will return to thee.’ The king his grandsire kifesed his head, And in reply to Bharat said:<sup id="fnref:p283-1"><a class="footnote-ref" href="#fn:p283-1">12</a></sup> The mother of a son like thee! Greet well thy sire, thy mother greet, 0 thou whose anas the foe defeat; The household priest, and all the rest Amid the Twice-born chief and best • And Kama and brave JLafcsbnrnj, who Shoot the long shaft with aim so true.’ To him the king high honour showed, And store of wealth and gifts bestowed, The choicest elephants to ride, And skins and blankets deftly dyed, A thousand strings of golden beads, And sixteen hundred mettled steeds; And boundless wealth before him piled Gave Kekaya to Kaikeyf s child. And men of counsel, good and tried, On whoso firm truth he aye relied, King Asvapati gave with speed Prince Bharat on his way to lead. And noble elephants, strong and young, From sires of Indrasira sprung, And others tall and fair to view Of great Aira vat’s lineage true; And well yoked asses fleet of limb The prince his uncle, ga ve to him. And dogs within tire palace bred, Of body vast and massive head, With mighty fangs for battle, brave. The tiger’s match in strength, he gave. Yet Bharat’s bosom hardly glowed To see the wealth the king bestowed; For be would speed that hour away, Such care upon his bosom lay: Those eager envoys urged him thence. And that sad vision's influence, lie left his coart-yard, crowded then With elephants, and steeds and men,, And, peerless in immortal fame,. To. the great royal street he came. He' saw, as farther still he went, The inner rooms most excellent, And passed the doors, to him unclosed, Where, cheek nor bar his way opposed. There Bharat stayed, to bid adieu To grandsire and to uncle too*, Then, with Satrughna by his side-, Mounting his ear, away he hied. The strong-wheeled ears were yoked, and they More than a hundred, rolled away ■ Servants, with horses, asses, kiaej. Followed their lord in endless line. So, guarded by his own right hand,</p>
+<p>Forth high-souled Bharat hied, Surrounded by a lordly band</p>
+<p>On whom the king relied. Beside him sat Satrughna dear, The* scourge o f trembling foes: Thus from tire light of Indra’s sphere A saint, made perfect goes.</p>
+<p>CANTO LX X L fill A RAT'S RETURN-, Then Bharat’s face was eastward Lent As from the royal town he went. He reached Sudfona’s fart her side, And' glorious, gazed upon the tide; Passed Hi£diaf, and saw her toss Her waste ring billows hard to cross. Then old IkshvAktis famous son O’er Satadru * his passage won. Near Aifadhana on the strand, And came; to Aparparya|’s land. O’er Lila’s flood he harried fast, Aknrvatfs fair stream he passed, Crossed o’-er A'gneya’s rapid rill, And Salyakartan onward still. Silavaha’s swift stream he eyed, True to his vows and purified, Then crossed the lofty hills, and stood In Cbaitraratbaa mighty wood. He reached the confluence where meet Saras vati5 and GangA fleet, And through Bharunda forest, spread Northward of Ylramatsya, sped. He sought Kalinda’s child, who fills<sup id="fnref:p286-1"><a class="footnote-ref" href="#fn:p286-1">13</a></sup><sup id="fnref:p286-2"><a class="footnote-ref" href="#fn:p286-2">14</a></sup> The soul with joy, begirt by hills, Reached Yamuna, and passing o’er, Rested his army on the shore He gave his horses food and rest, Bathed reeking limb and drooping crest. They drank their fill and bathed; them there, And water lor their journey bare. Thence through a .mighty wood he sped All wild and uninhabited, A;; in fair chariot through the skies, Most, fair in shape a Storm-God flies. At Ansudhana Ganga, hard To cross, his onward journey barred, So turning quickly thence he came To I’ragyaf’s city dear to fame. There having gained the farther side To Kufikoshtikd he hied The stream he crossed, and onward then To Dbarmavardhan brought his men. Thence, leaving Toran on the north, To Jambuprastha journeyed forth. Then onward to a pleasant grove By fair Varutha's town he drove, And when a while he there had stayed, Went eastward from the frmndly shade. Eastward of IJjjihan', where The Priyak trees are tali and fair. He passed, and rested there each steed Exhausted with the journey’s speed. There orders to his men addressed. With quickened pace he onward pressed, A. while at Sarvatfrtha spear, Then o’er UttanikA he went. O’er many a stream beside he sped W :.th coursers on the mountains bred, And passing Hastiprishfhak, look The road o’er Ku&#36;ika s fair brook. Then, at Lohitya’s village, be Crossed o’er the swift Kapfvati, Then passed, where EkaSala stands, The Sfchanumati’s Hoed and sands. And Gomati of fair renown By Vinata’s delightful town. When to Kalinga near he drew, A wood of Sal trees charmed the view; That passed, the sun began to. rise, And Bharat saw with happy eyes, Ayodbya’s city, built and planned By ancient Manu’s royal hand. Seven nights upon the; road had passed, And when he saw the 1 own at last Before him in her beauty spread, Thus Bharat to the driver said: * This glorious city from afar. Wherein pure groves and gardens are, Seems to my eager eyes to-day A lifeless pile of yellow clay. Through all her streets where erst a throng Of men and women streamed along, Uprose the multitudinous roar: To-day I hear that sound no more. !Sb longer do mine eyes behold The leading people, as of old, On elephants, cars, horses, go. Abroad and homeward, to and fro. The brilliant gardens, where we heard The wild note of each rapturous bird, Where men and women loved to meet. 'X t»i pleasant shades, for pastime sweet,— These to my eyes this day appear Joyless, and desolate, and drear; Each tree that graced the garden grieves, And every path is spread with leaves, The merry cry of bird and beast, That spake aloud their joy, has ceased: Still is the long melodious note That charmed us from each warbling throat Why blows the blessed air no more, The incense-breathing air that bore Its sweet incomparable scent Of sandal and of aloe blent ? Why,are the drum, and tabour mute ? W by is the music of the lute That woke responsive to the quill, Loved by the happy, hashed and still ? M y boding spirit gathers hence Dire sins of awful, consequence, And omens, crowding on my sight, Weigh down my soul with wild affright. Scarce shall I find my friends who dwell Here in Ayodhya .safe and w ell: For surely not without a cause This crushing dread my soul o’erawes.’</p>
+<p>Heart-sick, dejected, every sense Confused by terror’s influence, On to the town he quickly swept Which .King IkshvAku’s children kept. H e passed through Varjayanta’s gate, With, weary steeds, disconsolate, And all .who near their station held, His escort, crying Victory, swelled, W ith heart distracted still he bowed Farewell to all the following crowd, Turned to the driver and began To question thus the weary man * Why was I brought, 0 free from blame, So fast, unknown for what I came ? Vet fear of ill my heart appals, And all my wonted courage falls. For I have heard in days gone by The change's seen when monareiis die; And all those signs, 0 charioteer, I see to-day surround me here Each kinsman’s house looks dark and grim, No hand delights -to keep it trim; The beauty vanished, and the pride, The doors, unkept, stand open wide. No morning rites are offered there, No grateful incense loads the air. And all therein, with brows o’ercast, Sit joyless on the ground and fast. Their lovely chaplets dry and dead, Their courts unswept, with dust o’erspread, The temples of the Gods to-day No more look beautiful and gay. Neglected stands each holy shrine, Each image of a Lord divine. No shop where flowery wreaths are sold Is bright and busy as of old. The women and the men I mark Absorbed in fancies dull and dark, Their gloomy eyes with tears bedewed, A poor afflicted multitude.’ His mind oppressed with woe and dread, Thus Bharat to his driver said, Viewed the dire signs Ayodhyn showed. And onward to the palace rode.</p>
+<p>CANTO IX X iL</p>
+<p>BEAR A T ’S INQUIRY. He entered in, he looked around, Nor in the house his father found; Then to his mother’s dwelling, bent To see her face, he quickly went. She saw her son, so long away, Returning after many a day, And from her golden seat in, joy Sprang forward to her darling hoy. Within the bower, no longer bright, Came Bharat lover of the right, And bending with observance sweet Clasped his dear mother’s lovely feet. Long kisses on his brow she pressed, And held her hero to her breast, Then fondly drew him to her knees, And questioned him in words like these ‘ How many nights have fled, since thou Leftest thy grand sire’s home, fail now ? By flying steeds so swiftly borne. Art thou not weak and travel-worn ? How fares the king my father, tell; is Yudh'ijit thine uncle well ? And now, my son, at length declare The pleasures of the visit there.’ Thus to the offspring of the king She spake with tender qu tinning, And to his mother made reply 286</p>
+<p>THE KAM A!AH.</p>
+<p>Book II, Young Bharat of the lotus eye; ‘ The seventh night has come and fled Since from my grandsire’s home I sped: My mother’s sire is well, and he, Yudbajit, from all trouble free. The gold and every precious thing Presented by the conqueror king, The slower guards behind convey: I left them weary on the way. Urged by the men my father sent, My hasty course I hither bent: Now, I implore, an answer deign, And all I wish to know, explain, Unoccupied I no w behold This couch of thine adorned with gold, And each of King Ikshvaku’s race Appears with dark anc! gloomy face. The king is aye, my mother dear, Most constant in his visits here. To meet my sire I sought this spot: How is it that I find him not ? I long to clasp my father’s feet: Say Where he lingers, I en t reat. Perchance the monarch may be seen Where dwells Kausalya, eldest queen.’ His father’s fate, from him concealed, Kaikeyi to her son revealed Told as glad news the Story sad, For lust of sway had made her mad ‘ Thy father, 0 my darling, know, Has gone the way all life must go Devout and famed, of lofty thought, In whom the good their refuge sought.’ When Bharat pious, pure, and true. Heard the sad Words' -which pierced him through, Grieved for the sire he loved so well Prostrate upon the ground he foil: Down foil the strong-armed hero, high Tossing his arms, and a sad cry, ‘ Ah, woe is me, unhappy, slain !' Burst from his lips again, again. Afflicted for his father's fate By grief’s intolerable weight, With every sense amazed arid cowed The splendid hero wailed aloud: ' Ah me, my royal father’s bed Of old a gentle radiance shed, Like the pure sky when clouds are past, And the moon’s light is o’er it Cast: Ah, of its wisest lord bereft, It shows to-day faint radiance left, As when, the moon has left the sky, Or mighty Ocean’s depths are dry;</p>
+<p>With clicking sobs, with many a tear, Pierced to the heart with grief sincere, The best of conquerors poured his sighs, And with his robe veiled face and eyes. Kaikeyi saw him fallen there, Godlike, afflicted, in despair, Used every art to move him thence, And tried him thus with eloquence ‘ Arise, arise, my dearest; why W ilt thou, famed Prince, so lowly lie ? Not by such grief as this are moved Good men like thee, by all approved. The earth thy father nobly swayed, And rites to Heaven he duly paid. A t length his race of life was run:</p>
+<p>THE IlfMJCYAN,</p>
+<p>Boob It, 288 Thou shoeldst not mourn for him, my soul</p>
+<p>Long on the ground he wept, and rolled From side to side, still ttoconsoled, And then, with bitter grief oppressed, ■ His mother with these words addressed ‘ This joyful hope my bosom fed When from my grandsire’s halls Taped— ‘ The king will throne his eldest sou, And sacrifice, as should be done.’ But all. is changed, my hope was vain, And this sad heart is rent in twain, For my dear father's face 1 miss, Who ever sought his loved ones’ bliss. But in my absence, mother, say, What sickness took my sire away 1 Ah, happy Iiama, happy they , Allowed his funeral rites, to pay ! The glorious monarch has not learned That I his darling have returned, Or quickly had he hither sped, .! And pressed Iris kisses on my head. Where is that hand whose gentle touch, Most soft and kind I loved so much, The hand that loved to brush away The dust that on his darling lay ? Quick, hear the news to Rama’s ear; Tell the great chief that 1 am here Brother, and sire, and friend, and all Is he, and I his trusty thrall, ;For noble hearts, to virtue true Their sires in elder brothers view. To clasp his feet I fain would bow He is my hope and refuge now. What said my glorious sire, who knew</p>
+<p>289 Virtue and vice, so brave and true ? firm in his vows, dear lady, say, What said he ere lie passed away ? What war his rede to me ? I crave To hear the last advice he gave,'' Thus closely questioned by the youth, Kaikcyf spoke the mournful truth: • The high-souled monarch wept and sighed, For Rama, Sita, .Lakshman, cried, Then, best of all who go to bliss, Passed to the world which follows this, 1 Ah, blessed are the people who Shall Rama and his SM view, And Lakshmap of the mighty arm. Returning free from scathe and harm,* Such were the words, the last of all, Thy father, ere he died, let fall, By Fate and Death’s dread coils enwound. As some great elephant is bound.’ He heard, yet deeper in despair, Her lips this double Woe declare, And with sad brow that showed his pain Questioned his mother thus again ‘ But where is he, of virtue tried, 1 Who fills Kaueaiya s heart with pride, Where is the noble Rama? where Is Lakshmap brave, and Situ, fair?’ Thus pressed, the queen began to tell The story as each thing befell, And gave her son in words like these, The mournful news she meant to please: ‘ The prince is gone in hermit dress To Dapdak’s mighty wilderness, And Lakshman brave and Sita share 200</p>
+<p>THE .RA'MJ'YAN.</p>
+<p>Book ITT The wanderings of the exile there.’</p>
+<p>Then Bharat’s soul with fear was stirred Lest Rama from the right had erred, And jealous for ancestral fame, He put this question to the dame ‘ Has Riima grasped with lawless hold A Brahman’s house, or land, or gold ? Has Kama harmed, with ill intent Borne poor or wealthy innocent'{ Was Rama, faithless to his vows, .Enamoured of another’s spouse ? Why was he sent to Dandak’;-: wild, .Like one who kills an unborn child ? ’</p>
+<p>He questioned thus; and she began To tell her deeds and crafty plan, Deceitful-hearted, fond, and blind Ajs is the way of womankind: ‘ No Brahman’s wealth has Rama seized, No dame his wandering fancy pleased His very eyes he ne’er allows To gaze upon a neighbour’s spouse. / But when I heard the monarch planned To give the realm to B&amp;rna’s hand, I prayed that Rama hence might flee, And claimed the throne, my son, for thee, The king maintained the name he bare, And did according to my prayer, And Rama, with his brother, sent, And Site, forth to banishment. When his dear son was seen no more, The lord of earth was troubled sore; Too feeble with his grief to strive, He joined the elemental Five. Up then, most dutiful! maintain Toy royal state, arise, and reign. For thee, my darling son, for thee All this was planned and wrought by me. Come, cast thy grief arid pai» aside, With manly courage fortified. This town and realm are all thine own, .And fear and grief are here unknown. Come with Vaiishtha’s guiding aid, And priests in ritual skilled Let the king’s funeral dues be paid, And every' claim fulfilled. Perform his obsequies with all That suits his rank and worth, Then give the mandate to install Thyself as lord of earth.’</p>
+<p>21*2</p>
+<p>CANTO LXXIII.</p>
+<p>KA1KEYI REPROACHED, But when ho heard the queen relate His brothers’ doom, his father s fate, Tims Bharat to his mother said With burning grief disquieted 'Alas, what boots it now to reign, Struck down by grief and well-nigh slain ? Ah, both are gone, my sire, and be Who was a second sire to me. Grief upon grief thy hand has made, And salt upon my gashes laid: For my dear sire has died through thee, A nd Rama roams a devotee. Thou earnest like the night of Fate This royal house to devastate. Unwitting ill, my hapless sire Placed in his bosom coals of fire. And through thy crimes his death he met, O thou whose heart on .sin is set. Shame of thy house ! thy senseless deed Has reft all joy from Itaghu’s seed. The truthful monarch, dear to fame, .Received thee as his wedded dame, And by thy act to misery doomed bias died by flames of grief consumed. KauSalyfi and Sumitra too The coming of my mother rue, And if they live oppressed by woe, For their dear sons their sad tears flow. Was he not ever good and kind — That hero of the duteous mind ? Skilled in all filial duties, he As a dear mother treated thee. KauSalyA too, the eldest queen, Who far foresees with insight keen, Did she hot ever show thee all A sister's love at duty’s cal) ? Ami hast thou from the kingdom chased Her son, with bark around his waist, To the wild wood, to dwell therein, And dost, not sorrow for thy sin ? The lov e 1 bare to Raghu’s son Thou knew eat not, ambitious one, If thou hast wrought this impious deed For royal sway, in lawless greed. With him and Lakshman far away, What power have I the realm to sway ? What hope will fire my bosom, when I see no more those lords of men? The holy king &gt;vho loved the right Belied on E&amp;ma’s power and might, His guardian and his glory : so Joys Meru in his woods below. How can I bear, a steer untrained, The load bis mightier strength sustained ? What power have I to brook alone This weight on feeble shoulders thrown ? But if the needful power were bought By strength of mind and brooding thought, No triumph shall attend the dame Who dooms her son to lasting shame. Now should no doubt that son prevent 294 From quitting thee on evil bent, But Rama’s love o’erpowers my will, Who holds thee as his mother still, Whence did the thought; O thou whose eyes Are turned to sinful deeds, arise— A plan our ancient sires would hate, 0 fallen from thy virtuous state'( For in the line from which we spring The eldest is anointed king: No xuoparcba from the rul'| decline, And, least of alt, Ikskvaku’s line, 0 &lt;»r holy sires, to virtue true, ‘Upon our race a lustre threw, But with subversive frenzy thou Hast marred our lineal honour now, Of lofty birth, a noble line Of previous kings is also thine Then whence this hated folly ? whence This sudden change that steals thy sense ? Thou shall not gain thine impious, will, 0 thou whose thoughts are bent on ill, Thou from whose guilty hand descend These sinful blows my life to end, Now to the forest will I go, Thy cherished plans to overthrow, And bring my brother, free from stain, His people’s darling, home again. And Rama, when again be turns, Whose glory like ja beacon burns, In me a faithful slave shall find To servo him with contented mind,’</p>
+<p>CANTO I.XXIV.</p>
+<p>BRA RAT'S LA XS9T When Bharat’s anger-sliarpon -cl tongue Reproaches on the queen had dung, Again, with mighty rage possessed, The guilty flame he thus addressed; ‘ Flee, cruel, wicked sinner, flee, Let not this kingdom harbour thee. Thou who hast thrown all right aside, Weep thou for me when J have died. C'anst thou one charge against the king, Or the most duteous R&amp;ma, bring ? The one thy sin to death has sent, The other chased to banishment. Our Line’s destroyer, sin-denied Like one who kills an unborn child, Ne’er with thy lord in heaven to dwell, Thy portion shall be down in hell. Because thy hand, that stayed for naught, This awful wickedness has wrought, And ruined him whom all held dear, My bosom too is stirred with fear. My father by thy sin is dead, And Rama to the wood is fled; And of thy deed I bear the stain, And fameless in the world remain. Ambitious, evil-souled, in show My mother, yet my direst foe, My throning ne’er thine eyes stall bless, Thy husband's wicked murderess, Thou art not Aivapati's child, That righteous king, most, sage ami taj’d, But thou vast bom, a fiend, i foo My father’s house to overthrow. Thou who hast made Kauialya. pure, Gentle, affectionate, endure Tire loss of him who was her bliss, ~ What worlds await thee, Queen, for this ? Was it not patent to thy sense That Rama was his friends’ defence, Kausalyas own true child most dear, The eldest and his father’s peer * Men in the son not only trace The fathers figure, form, and face, But in his heart they also find The offspring of the father’s mind; And hence, though dear their kinsmen are, To mothers sons are dearer far, There goes an ancient, legend flow Good Snrabhi, the God-loved cow, Saw two of her dear children strain, Drawing a plough and faint with pain, She saw them on the earth outworn, Toiling till noon from early morn, And as aha viewed her children’s woe, A Hood of tears. 1 &gt;egan to flow, As through the air beneath her swept The Lord of Gods, the drops she wept, Fine, laden with delicious smell, Upon his heavenly body fell. And Indra lifted up his eyes And saw her standing in the skies, Afflicted with her sorrow's weight. Canto %XXTV.</p>
+<p>THE IIAMJYAN.</p>
+<p>Til Sad, weeping, ail disconsolate. The Lord of Gods in anxious mood Thus spoke in suppliant attitude: ‘ No fear disturbs our rest, and how Come this great dread upon thee now 1 Whence can this woe upon thee fall, Say, gentle one who lovest all ? ’</p>
+<p>Thus spake the God who rules the skies, Indra, the Lord supremely wise; And gentle Surabhi, well learned In doi.O' nee, this speech returned ‘ Not thine the fault, great God, not thine, And guiltless are the Lords divine: 1 ihourn two children faint with toil, Labouring hard in stubborn soil, Wasted and sad I see them now, While the sun beats on neck and brow, Still goaded by the cruel hind,— No pity in his savage mind. O Indra, from this body sprang These children, worn with many a pang, For this sad sight I mourn, for none Is to the mother like her son.’ He saw her weep whose offspring feed In thousands over hill and mead, And knew that in a mother’s eye Naught with a son, for love, can vie. He deemed her, when the tears that came 'From her sad eyes bedewed his frame. Laden with their celestial scent, Of living things most excellent, If she these tears of sorrow shed Who many a thousand children bred, Think what a life of woe is left. KauSalya, of her Rjima reft. An only son was hors, and sbh Is rendered childless now by thee. Here and hereafter, for thy crime, Woe is thy lot through endless time. And now, 0 Queen., without delay, With all &lt;lne honour will I pay Both to ray brother and my sire The rites their several fates require. Book to Ayodbyd will I bring The long-armed chief, her lord and king,. And to the wood myself betake Where hermit stunts their dwelling make. .For, sinner h th in deed and thought! 'This hideous crime which thou hast wrought I cannot bear, or live to see The people’s sad eyes beat on me, Begone, to Dandak wood retire1, Or east thy body to the fire, Or bind around thy neck the rope "No other refuge niayst thou hope. When Rama, lord of valour true, Has gained the earth, his right and due, Then, free from duty’s binding debt. My vanished sin shall 1 forget,’</p>
+<p>Thus like an elephant forced to brook The goading of the driver’s hook, Quick panting like a serpen' maimed, He fell to earth with rage inflamed ^ s jg y . ■</p>
+<p>■■ 2tw</p>
+<p>CANTO LXXV, iTIZA* ABJURATION. A while he lay: he rose at length, And slowly gathering sense and. strength, With angry eyes winch tears bedewed, The miserable queen be viewed, And spake with keen reproach to her Before each lord and minister: ‘ No lust have I for kingly sway, My mother I no more obey: Naught of this consecration know Which Dasaratha kept in view, I with Satrnghna all the time Was dwelling in a distant clime: 1 knew of Rama's exile naught, That hero of the noble thought: I knew not how lair Sita rvent, And Lakshman, forth to banishment.’ Thus high-souled Bharat, mid the crowd, Lifted his voice and cried aloud Kausaiya heard, she x-aised her head, And quickly to SomitiA said: * Bharat, Kaikeyi’s son, is here,— Hers whose fell deeds I loathe and fear That youth of foresight keen I fain Would meet and see his face again,’ Thus to Su mitra spake the dame, And straight to Bharat’s presence came With altered mien, neglected dress, 300</p>
+<p>THE RsfM,fYA N</p>
+<p>Book 11. Trembling and faint, with sore distress, Bharat, Satrughna by his side, To iri' -t her, toward her palace hied. And when the. royal dame they viewed Distressed with litre solicitude, Sad, fallen senseless on the ground, About her neck their arms they wound. The noble matron prostrate there, Embraced, with tears, the weeping pair, And with her load of grief oppressed, To Bharat then these words addressed 1 Now all is thine, without a foe, This realm for which thou longest so Ah, soon Kaikeyi’s ruthless hand Has won the empire of the land, And made my guiltless Rama flee Dressed like some lonely devotee. Herein what profit has the queen, Whose eye delights in havoc, seen ? Me also, ine ’twere surely good To banish to the distant wood, To dwell amid the shades that hold My famous son with limbs like gold. Nay, with the sacred fire to guide, Will I, Surnitra by my side, Myself to the drear wood, repair And seek the son of Raghu there, This land which rice and golden corn And wealth of every kind adorn, Car, elephant, and steed, and gem,— She makes thee lord of it and them ’</p>
+<p>With taunts like these her bitter tongue The heart of blameless Bharat wrung, And direr pangs his bosom tore Than when the lancet probes a sore. With troubled senses all astray Prone at her feet he fell and lay. With loud lament a while he plained, And slowly strength and sense regained. With suppliant hand to hand applied He turned to her who wept and sighed, And tii us bespake the queen, whose breast With sundry woes was sore distressed: ‘ Why these reproaches, noble dome ? I, knowing naught, am free from blame. Thou knowest well what love was mine For Rama, thief of Raghu’s line. 0 , never be his darkened mind To Scripture’s guiding lore inclined, By whose consent the prince who led The good, the truthful hero, fled. May he obey the vilest lord, Offend the sun with act abhorred,1 Arid strike a sleeping cow, who lent His voice to Rama's banishment. May the good king &gt;vho all befriends, And, like bis sons, the people tends, Be wronged by him who gave- consent To noble Raima’s banishment. On him that king’s injustice tall, Who takes, as lord, a sixth of all, Nor guards, neglectful of his trust, His people, as a ruler must. The crime of those who swear to fee, At holy rites, some devotee, And then the promised gift deny,<sup id="fnref:p307-1"><a class="footnote-ref" href="#fn:p307-1">15</a></sup></p>
+<p>THE H fM JYAN. 302 Be his who willed the prince should fly. When weapons clash and heroes bleed, With elephant and harnessed steed, Ne’er, like the good, he his to fight Whose heart allowed the prince's flight. Though taught with care by one expert May be the Veda’s text pervert, With impious mind on evil bent, Whose voice approved the banishment. May he with traitor Ups reveal Whate’er he promised to conceal, And bruit abroad his friend’s offence, Betrayed by generous confidence. No wife of equal lineage horn The wretch’s joyless home adorn. Ne’er may he do one virtuous deed, And dying see no child succeed. When in the battle’s awful day Fierce warriors stand in dread array, Let the base coward turn and fly, And smitten by the foeman, die. Long may he wander, rags his wear. Doomed in his hand a skull to bear, And like an idiot beg his bread, Who gave consent when Rima lied. His sin who holy rites forgets, Asleep when shows the sun and sets, A load upon his soul shall lie Whose will allowed the prince to fly. His sin who loves his Master’s dame, His, kiudler of destructive flame, His who betrays his trusting friend Shall, mingled all, on him descend. By him no reverence due be paid ^ p t a t e i U</p>
+<p>THE IUMAYAN,</p>
+<p>303 To blessed God or parted shade May sire and mother’s sacred name In vain from him obedience claim. Ne’er may he go where dwell the good, Nor win their fame and neighbourhood, But lose all hopes of bliss to-day, Who willed the prince should fee away. May he deceive the poor and weak Who look to him and comfort, seek, Betray the suppliants who complain, And make the hopeful hope in vain. Long may his wife his kiss expect, And pine away in cold neglect. May he his lawful iqve despise, And turn on other dames his eyes, Fool, on forbidden joys intent. Whose will allowed the banishment. His sin who deadly poison throws To spoil the water as it flows, Lay on the wretch its burden dread Who gave consent when Itiima fled.’1 Thus with his words-he undeceived KausalyS’s troubled heart, who grieved For son and h usband reft away; Then prostrate on the ground he lay. Him as he lay half-senseless there, Freed by the mighty oaths he swaro, Kau&amp;ilya, by her woe distressed, With melancholy words addressed ‘ Anew, my son, this sorrow springs To rend my heart, with keener stings; These awful oaths which thou hast sworn<sup id="fnref:p309-1"><a class="footnote-ref" href="#fn:p309-1">16</a></sup></p>
+<p>y /ii? RAMAW&amp;N.</p>
+<p>Book II. 304 My breast with double: grief have torn. Thy soul, and faithful Lakskman’s too, Are still, thank Heaven l to virtue true. True to thy promise, thou sha.lt gain The mansions which the good obtain,' Then to her breast that youth she drew, Whose sweet fraternal love she knew, And there in strict embraces held The hero, as her tears outwdled. And Bharat’s heart grew sick and faint With grief and oft-renewed complaint, And all his senses were distraught By the great woe that in him wrought, Thus as he lay and still bewailed</p>
+<p>With sighs and loud lament Till all his strength and reason failed,</p>
+<p>The hours of night were spent.</p>
+<p>CANTO LX.XVL</p>
+<p>57/A FUNERAL. The saint Valishthn, best of all Whose words with moving wisdom fall, Bharat, Kaikeyi’s son, addressed, Whom burning fires of grief distressed: " 0 Prince, whose fame is widely spread, Enough of grief: be comforted. The time is come: arise, and lay Upon the pyre the monarch’s clay.’</p>
+<p>He heard the words Vasisbtha spoke, And slumbering resolution Woke. Then skilled in all the laws declare, He bade his friends the rites prepare, They raised the body from the oil, And placed it, dripping, on the Soil; Then laid it on a bed, whereon Wrought gold and precious jewels shone. There, pallor o’er his features spread, The monarch, as in sleep, lay dead. Then Bharat sought his father’d side, And lifted up his voice and cried: ‘ 0 King, and has thy heart designed To part and leave thy son behind ? Make Rama flee, who loves the right, And Lakshman of the arm of might ? Whither, great Monarch, wilt thou go, And leave this people in tiieir woe, Mourning their hero, wild with grief, Of RSma reft, their lion chief? Ah, who will guard the people well Who in Ayodhya’s city dwell, When thou, my sire, hast sought , the sky, And Rama has been forced to fly ? In widowed woe, bereft of thee, The land no more is fair to see: The city, to my aching sight, Is gloomy as a moonless night.' Tims, with o’erwhelmmg sorrow pained, Sad Bharat by the bed complained; And thus Yasishtba, holy sage, Spoke His deep anguish to assuage: * O Lord of men, no longer stay■; The last remaining duties pay Haste, mighty-armed, as I advise, The funeral rites to solemnize.’</p>
+<p>And Bharat heard Valisht,ha’s rede With due attention, and agreed. He summoned straight from every side Chaplain, and priest, and holy guide. The sacred fires he bade them bring Forth from the chapel of the king, Wherein the priests in order due, And ministers, the offerings threw. Distraught in mind, with sob and tear, They laid the body on a bier. And servants, while their eyes brimmed o’er, The monarch from the palace bore. Another hand of mourners led The long; procession of the dead Rich garments iu the way they cast, And gold and silver, as they passed- Then other hands the corse bedewed fragrant juices that exude From sandal, cedar, aloe, pine, And every perfume rare and fine. Then priestly hands;, the mighty dead Upon the pyre deposited- The sacred fires they tended next, And muttered low each funeral text; And priestly singers who rehearse The Simian' sang their holy verse. Forth from the town in litters Came, Or chariots, many a royal dame, And honoured so the funeral ground. With aged followers ringed around. With si ops in inverse order bent,* The priests in sad procession went Around the monarch’s burning pyre Who well had nursed each sacred fire; With Queen Kausalya and the rest, Their tender hearts with woe distressed, The Voice of women, shrill and clear As screaming curlews, smote the ear. As from a thousand voices rose The shriek that tells of woman’s woes. Then Weeping, faint, with loud lament, Down Sarjus shelving bank they went There standing on the river side</p>
+<p>With Bharat, priest, and peer, Their lips the women purified</p>
+<p>With water fresh and clear. Returning to the royal town,</p>
+<p>Their eyes with tear-drops filled, Ten days on earth they laid them down,</p>
+<p>And wept till grief was stilled.<sup id="fnref:p313-1"><a class="footnote-ref" href="#fn:p313-1">17</a></sup><sup id="fnref:p313-2"><a class="footnote-ref" href="#fn:p313-2">18</a></sup></p>
+<p>CANTO LXXVII, t h e g a t h e r in g o f t h e a s h e s. The tenth day passed ; the prince again Was free from every legal stain. He bade them on the twelfth the great Remaining honour celebrate. Much gold he gave, and gems, and food, To all the Brahman multitude. And goat* whose hair was white ami fine, And many a thousand head of k in c: Slaves, men and damsels, he bestowed, And many a car and fair abode Such gifts he gave the IMhman race, His father's obsequies to grace. Then when the morning’s earliest ray Appeared upon the thirteenth day, Again the hero wept and sighed Distraught and sorrow-stupefied; Drew, sobbing in his anguish near, The last remaining debt to clear, And at the bottom of the pyre, He thus bespoke hie. royal sire S * 0 father, hast thou left me so, Deserted in my friendless woe, When he to whom the charge was given To keep me, to the wood is driven ? Her only son is forced away Who was his helpless mother's stay: Ah, whither, father, art thou fled, nto LX XVII.</p>
+<p>THE R AIM AY AN. Leaving the queen uneomforted ?’ He looked upon the pile whore lay The bones half-burnt and ashes grey, And uttering a piteous moan, Gave way, by anguish overthrown. Then as his tears began to well, Prostrate to earth the hero fell; So from its seat the staff they drag, And cast to earth some glorious flag. The ministers approached again The prince whom rites had freed from stain: So when Yayati fell, each seer, In pity for his fate, drew near. Satnigbna saw him lying low O’erwhelmed beneath the rush of woe, And as upon the king he thought, He fell upon the earth distraught. When to his loving memory came Those noble gifts, that kingly frame. He sorrowed, by his woe distressed, As one by frenzied rage possessed ‘ Ah me, this surging sea of woe Has drowned us with its overflow The source is Manthard, dire and dark, Kaikeyi is the ravening shark: And the great boons the monarch gave Lend conquering might to every wave. Ah, whither wilt thou go, and leave Thy Bharat in his woe to grieve, Whom ever ’twas thy greatest joy To fondle as a tender boy ? Didst thou not give With thoughtful care Our food, our drink, our robes to wear ? Whose love will now for us provide, 1 When thou, our king and sire* hast died ? At such a time bereft, forlorn, Why is not earth in sunder torn, Missing her monarch’s firm control, His I ove of right, his lofty soul X Ah roe, for Rim a mma afar, My sire is where the Blessed are: How can I live deserted J 1 Will pass into the fire and die. Abandoned thus, I will not brook Upon Ayodhya'i; town to look, Once guarded by Ikshvaku’s race The wood shall be my dwelling-place,’ Then when the princes’ mournful train Heard the sad brothers thus complain, And saw their misery, at the view Their grief burst wilder out anew. Faint with lamenting, sad and worn, Each tike a bull with broken born, The brothers in their wild despair Lay rolling, mad with misery, there, Then old Yasishtba good arid true. Their father’s priest, ali lore who knew, Raised weeping Bharat on his feet, AnJ thus bespoke with counsel meet: ‘ Twelve days, my lord, have post away Since flames consumed thy father's clay: Delay no more: as rules ordain, Gather what bones may yet remain. Three constant pairs are ever found To hem all mortal creature? round Then mourn not thus, O Prince, for none Their close companionship may shun,’<sup id="fnref:p316-1"><a class="footnote-ref" href="#fn:p316-1">19</a></sup> ^^L-tfU nio LXXV1J.</p>
+<p>THE RJ'M.SYAN.</p>
+<p>311 Sumantra bade ^atrughna rise. And soothed hi? son! with counsel wise, And skilled in truth, his hearer taught How all things are and come to naught. When rose each hero from the ground, A lion lord of men, renowned, He showed like Indra’s flag,' whereon Fierce rains have dashed and suns have shone. They wiped their red and weeping eyes, And gently made their sad replies; Then, urged to haste, the royal pair Performed the rites that claimed their care.<sup id="fnref:p317-1"><a class="footnote-ref" href="#fn:p317-1">20</a></sup></p>
+<p>CANTO LXXVIIf.</p>
+<p>MAN THAR A FINISHED. Saorughna thus to Bharat spate Who longed the forest road to take: * He who in woe was wont to give Strength to himself and all that live— Bear Rama, true and pure in heart, Is banished by a woman’s art. Yet here was Lakshtnan, brave and strong, Could not his might, prevent the wrong t Could not his avm the king restrain, Or make the banished free again 1 One loving right and fearing crime Had checked the monarch s sin in time, When, vassal of a woman’s will, His feet approached the path of ill.’</p>
+<p>While Lakshman’s younger brother, dread Satrughna, thus to Bharat said, Cam e to the fronting door, arrayed In glittering- robes, the hum pback maid. There she, with sandal-oil besmeared, In garments meet for queens appeared And lustre to her form was lent By many a gem and ornament. She girdled with her broidered sone. And many a chain about her thrown. Showed like a female monkey round Whose body many a string is hound. When on that cause of evil fell k x X V l l l.</p>
+<p>T H E R J M S Y A X.</p>
+<p>S IS The quick eye of the sentinel, He grasped her in his ruthless hold, And hastening in, Satrughna told: ‘ Here is the wicked pest,’ he cried, ‘ Through whom the king thy father died, And Bima wanders in, the wood • Do with her as thou, deemest good.’ The warder spoke: and every word Satrughna’s breast to fury stirred He called the servants, all and each, And spake in wrath his hasty speech • Tltis is the wretch my sire who slew, And misery on my brothers drew: Let her this day obtain the meed, Tile sinner, of her cruel deed.’ He spake; and moved by fury laid His mighty hand upon the maid, Who as her fellows ringed her round, Made with her cries the hall resound. Soon as the gathered women viewed Satrughna in his angry mood, Their hearts disturbed by sudden, dread, They turned and from his presence tied. ‘ His rage,’ they cried, ‘ on us will fall, And ruthless, he will slay,us all. Come, to Kausalyd. let us flee: Our hope, our sure defence is she, Approved by all, of virtuous mind, Compassionate, and good, and kind.’</p>
+<p>His eyes with burning wrath aglow, Satrughna, shatterer of the foe, Dragged on the ground the hump-back maid Who shrieked aloud and screamed for aid. This way and that with n&lt;j remorse He dragged her with resistless force, And chains and- glittering trinkets burst Lay here and there with gems dispersed, Till like the sky of Autumn shone The palace floor they sparkled on. The lord of men, supremely strong, Haled in his rage the wretch along Where Queen Kaikeyi dwelt he came, And sternly then addressed the dame. Deep in her heart Kaikeyi felt The stabs his keen reproaches dealt. And of Satrughna’s ire afraid, To Bharat flew and cried for aid, He looked and saw the prince inflamed With burning rage, and thus exclaimed; • Forgive ! thine angry arm restrain A woman never may be slain. My hand Kaikeyi’s blood would spill, The sinner ever bent on ill, But Riwna, long in duty tried, Would hate the impious matricide And if he knew thy vengeful blade Had slaughtered e’en this hump back maid, Never again, be sure, would he Speak friendly word to thee or me.’ When Bharat’s speech Fatrughna heard, He calmed the rage his breast that stirred, Releasing from her dire constraint The trembling wretch with terror faint. Then to Kaikeyi’s feet she crept, And prostrate in her misery'wept. Kaikeyi on the hump-hack gazed,</p>
+<p>And saw her weep and gasp, Still quivering, with her senses dazed,</p>
+<p>L X X V III.</p>
+<p>TH E BIM .4TAN.</p>
+<p>315 From fierce S&amp;trughna’s grasp, With gentle words of pity she Assuaged her wild despair, E’en as a tender hand might free A curlew from the snare.</p>
+<p>CATftO LXXIX.</p>
+<p>7?/Al 7M 7’ ’S COMMA NDS. Now when the sun’s returning ray Had ushered in the fourteenth day. The gathered peers of state addressed To Bharat’s ear their new request: ‘ Our lord to heaven has parted bonce, Long served with deepest reverence; Rama, the eldest, far from home, And Lakshman, in the forest roam. 0 Prince, of mighty fame, be thou Our guardian and our monarch now, Lest secret plot or foeman’s hate Assail our unprotected state. With longing eyes, O Lord of men, To thee look friend and citizen, And ready is each sacred thing To consecra te our chosen king. Come, Bharat, end accept thine own Ancient hereditary throne. Thoe let the priests this day install As monarch to preserve us all.’</p>
+<p>Around the sacred gear lie bent His circling footsteps reverent, And, firm to vows he would not break, Thus to the gathered people spake ‘ The eldest son is ever king; So rules the house from which we spring Nor should ye, Lords, like men unwise, ^antolXXLX.</p>
+<p>Til £ ‘ RA'MJtYA N.</p>
+<p>317 With words like these to wrong advise, Lima is eldest born, and he The ruler of the land shall be. Now to the woods will I repair. Five years and nine to lodge me there, Assemble straight a mighty force. Cars, elephants, and foot and horse, For I will follow on his track And bring my eldest brother back. Whate’er the rites of throning need Placed on a car the way shall lead: The sacred vessels I will take To the wild wood for Bdma’s sake. I o’er the lion prince’s head The sanctifying balm will shed, And bring him, as the fire they bring Forth from the shrine, with triumphing. Nor will I let my mother’s greed In this her cherished aim succeed: In pathless wilds will I remain, And Rama here as king shall reign. To make the rough ways smooth and clear Send workman out and pioneer Let skilful men attend beside Our way through pathless spots to guide.’ As thus the royal Bharat spake, Ordaining all for Rama’s sake, The audience gave with one accord Auspicious answer to their lord: ‘ Be royal Fortune aye benign To thee for this good speech of thine, Who wishest still thine elder’s hand To rule with kingly sway the land.’ Their glorious speech, their favouring cries</p>
+<p>TUB RAM A Y AN.</p>
+<p>Book I I 318</p>
+<p>Made his proud bosom swell; And from the prince’s noble eyes</p>
+<p>The tears of rapture fell* 11 follow in this stanza, the Bombay edition in preference to Sefalegel’a which gives the tears of joy to the courtiers.</p>
+<p>CANTO LXXX.</p>
+<p>27//:’ TViF PREPARED. All they who knew the joiner’s art, Or distant ground in every part; Each busied in bis several trade, To work machines or ply the spade; Deft workmen skilled to frame the wheel, Or with the ponderous engine deal; Guidos of the way, and craftsmen skilled To sink the well, make bricks, and build; And those whose hands the tree could hew, And work with slips of cut bamboo, Went forward, and to guide them, they Whose eyes before had seen the way. Then onward in triumphant mood Went all the mighty multitude, Like the great sea whose waves leap high When the fed! niooh is in the sky. Then, in his proper duty skilled, Each joined him to his several guild, And onward in advance they went With every tool and implement. Where hush and tangled creeper Jay With trenchant steel they made the way; They felled each stamp, removed each stone, And many a tree was overthrown. In other spots, on desert lands, Tall trees were roared by busy hands. Where’er the line of road they took, They plied the hatchet, axe, and hook. Others, with all their strength, applied, Cast vigorous plants and shrubs aside, In shelving valleys rooted deep, And levelled every dale and steep. Each pit and hole that stopped the way They filled with stones, and mud, and clay, And all the ground that rose and fell With busy care was levelled well. They bridged ravines with ceaseless toil, And pounded .fine the flinty soil. Now here, now there, to right and loft, A passage through the ground they cleft, And soon the rushing flood was led Abundant through the new-cut bed, Which by the running stream supplied With ocean’s boundless waters v|gd. In dry and thirsty spots they sank Full many a well and ample tank, And altars round about them placed To fleck the station in the waste. With well-wrought) plaster smoothly spread, With bloomy trees that rose o’erhead, With banners waving in the air, And wild birds singing here and there, With fragrant sandal-water wot, With many a flower beside it set, Like the Gods’ heavenly pathway showed That mighty host’s i mperial road. Deft workmen, chosen for their skill To do the high-souled Bharat’s will, In every pleasant spot where grew Trees of sweet fruit and fair to view, As he commanded, toiled to grace With all delights his camping-place. And they who read the stars, and well Each lucky sign and hour could tell, Raised carefully the ten ted shade Wherein high-minded Bharat stayed. With ample space of level ground. With broad deep moat encompassed round; Like Mnndar in his towering pride, With streets that ran from side to side; Enwreathed with many a palace tail Surrounded by its- noble wall; With roads by skilful workmen made, Where many a glorious banner played, With stately mansions, where the dove Sat nestling in her cote above, Rising aloft supremely fair Like heavenly cars that float in air, Each camp in beauty and in bliss Matched Indra’s own metropolis. As shines the heaven on some fair night,</p>
+<p>With moon and constellations filled, The prince’s royal road was bright,</p>
+<p>Adorned by art of workmen skilled.</p>
+<p>CA Si TO LX XXL</p>
+<p>THE ASSEMBLY. Ere yet the dawn had ushered in The day should see the march begin, Herald and bard who rightly knew Each nice degree of honour due, Their loud auspicious voices raised. And royal Bharat blessed and praised, With sticks of gold the drum they smote, Which thundered out its deafening note, Blew loud the sounding shell, and blent Each high and low-toned instrument. The mingled sound of drum and horn Through ail the air was quickly borne, And as in Bharat’s ear it rang, Gave the sad prince another pang. Then Bharat, starting from repose, Stilled the glad sounds that round him rose, ‘ I am not king: no more mistake Then to Satrughna thus he spake; ‘ 0 see what general wrongs succeed Sprung from Kaikeyi’s evil deed ! The king my sire has died and thrown Fresh miseries on me alone The royal bliss, on duty based. Which our just high-souled father graced. Wanders in doubt and sore distress Like a tossed vessel rudderless. And be who was our lordly stay Roams in the forest far away, Expelled by this my mother1, who To duty’s law is most untrue.’</p>
+<p>As royal Bharat thus gave Wat To bitter grief in wild lament, Gazing upon bis face the crowd Of pitying women wept aloud. His lamentation scarce, was o’et, When Saint 'Vaiishtha, skilled* in lofa? Of royal duty, dear to fame, To join the great assembly came Girt by disciples ever true Still nearer to that half he drew. Resplendent, heavenly to behold, Adorned with wealth of gems and gold; E’en so a-naan in duty tried Draws near to meet his virtuous bride. He reached his golden seat o’erlaid With coverlet of rich brocade, There sat, in all the Vedas read, And called the messengers, and said: ‘ Go forth, let IMhtnan, Warrior, peer. And every captain gather here: Let all attentive hither throng Go, hasten : we delay too long. Satrughna. glorious Bharat bring, The noble children of the king,' Yudhajit* and Sumantra, all The truthful and the virtuous call/ He ended : soon a mighty sound Of thickening tumult rose around,<sup id="fnref:p329-1"><a class="footnote-ref" href="#fn:p329-1">21</a></sup><sup id="fnref:p329-2"><a class="footnote-ref" href="#fn:p329-2">22</a></sup></p>
+<p>THE Ma 'MA'YAX.</p>
+<p>Book J l ^ 32.4 As to the hall they bent their course With car, and elephant, and horse, The people all with glad acclaim Welcomed Prince Bharat as he came; E’en as they loved their king to greet, Or as the Gods Lord Jndra1 meet. The vast assembly shone as fair</p>
+<p>With Bharat’s kingly face As Dasaratha’s self were there</p>
+<p>To glorify the places. It gleamed like some unraffled lake</p>
+<p>Where monsters huge of mould With many a snake their pastime take<sup id="fnref:p330-1"><a class="footnote-ref" href="#fn:p330-1">23</a></sup></p>
+<p>CANTO IX X X II.</p>
+<p>T &amp; K D E P A R T U R E, The prudent prince the assembly viewed Thronged with its noble multitude, Resplendent as a cloudless night When the full moon is in his height: While robes of every varied hue A glorf o’er the synod threw. The priest in lore of duty akilled Looked on the crowd the hall that filled, And then, in accents soft, and; grave To Bharat thus his counsel gave * The king, dear son. so good and wise, Has gone from earth and gained the skies, Leaving to thee, her rightful lord, This rich wide land with foison stored. And still has faithful Ram a.stood Firm to the duty of the good, And kept his father’s best aright, As the moon keeps its owe dear light. Thus sire and brother yield to thee This realm from all annoyance free: Rejoice thy lords: enjoy thine own Anointed king, ascend the throne. Let vassal princes hasten forth From distant lands, west, south, and north, From Kerala,1 from every sea, And bring ten million gems to thee.’<sup id="fnref:p331-1"><a class="footnote-ref" href="#fn:p331-1">24</a></sup></p>
+<p>THE R 4 V A Y A N,</p>
+<p>Book 11.</p>
+<p>As thus the sage Vadishtha spoke, A storm of grief o’er Bharat broke, And longing to he just and true, His thoughts to duteous Rama flaw. With sobs and sighs and broken tones, E ’en as a wounded mallard moans, He mourned with deepest sorrow moved, And thus the holy priest reproved 4 0, how can such as Bharat dare The power and sway from him to tear, Wise, and devout, and true, and chaste, With Scripture lore and virtue graced ? Can one of Dasaratha’s seed Be guilty of so vile a deed ? The realm and I are Rrima’s : thou Shouldst speak the words of justice now, For he, to claims of virtue true, Is eldest born and noblest too, Nahush, Dilipa, could not be More famous in their lives than he. As DaSaratha ruled of righ t, So RAma’s is the power and right. If I should do this sinful deed, And forfeit hope of heavenly meed, My guilty act would dim the shine Of old Ikshvaku’s glorious line. Nay, as the sin my mother wrought Is grievous to my inmost thought, I here, my hands together laid, Will greet him in the pathless shade. To It dm a shall my steps he bent, My king, of men most excellent, Raghu’s illustrious son, whose sway Might hell and earth, and heaven obey.’</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0253.jpg" alt="Page 253 of the scan: a picture, a plate or a page with little text." loading="lazy" width="520" height="845">
+<figcaption><strong>Scan page 253.</strong> Page 253 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 250–332 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Ramayan_of_Valmiki_Vol._II/nid=240607">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p250-1">
+<p>The five elements of which the body consists,</p>
+<p>nd to which it returns.&#160;<a class="footnote-backref" href="#fnref:p250-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p258-1">
+<p>I) ill pa, Sager, Saivya, rest: Borne of all virtuous spirits, earned&#160;<a class="footnote-backref" href="#fnref:p258-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p258-2">
+<p>So dying York</p>
+<p>over the body of Suffolk:&#160;<a class="footnote-backref" href="#fnref:p258-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p258-3">
+<p>Tarry, dear cousin Suffolk !</p>
+<p>My until shall thine keep compsuy to heaven</p>
+<p>Tarry, sweet soul, for mine, then fly abreast.’</p>
+<p>K i u g Henry V. A c t I V . o.&#160;<a class="footnote-backref" href="#fnref:p258-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-1">
+<p>Rijagrilro. or Girivraja was the capital of Aivapati, BliantT maternal grandfather.&#160;<a class="footnote-backref" href="#fnref:p275-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p276-1">
+<p>The Kekayas or Kaikayaa in the Puujab appear amongst the tthie* nations in the wav of the Mahiibhi’uata; their king being a kinsman of Krishna.&#160;<a class="footnote-backref" href="#fnref:p276-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p276-2">
+<p>Hastinapura wa3 the capital of the kingdom of Kura, [Skt.] modern Delhi.&#160;<a class="footnote-backref" href="#fnref:p276-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p276-3">
+<p>The Panchiilas occupied the upper part of the Detail.&#160;<a class="footnote-backref" href="#fnref:p276-3" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p276-4">
+<p>- Kurijdng'.la and its inhabitants [Skt.] frequently mentioned in the M a h a b h a ra la , as in the A &amp; i-parv. 8780. 4837, a of.’</p>
+<p>Wll.sosi'e BisAnu P u r in a,</p>
+<p>fV, II. T. 17&#36;. Dr. Hat,i/ s, Note. T b e ’ O ^ v / x n n c of Amin. See As. S t*. Vol. XV., p. 420, 421, also Indische J ltei thumd;un&lt;le, Vol. X. p. 602, first foot-note.' Wm&gt;&lt;w's Vishnu P u rd n a, Vol. X, p. 421. Dr, Ham.’8 edition. The Ikshumatt was o, river in Kurukshetra.&#160;<a class="footnote-backref" href="#fnref:p276-4" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p277-1">
+<p>• Too Bithikas are described in the MaMbhirata, IXarna Parvan, with some detail, and ci mprekeud the different nations of the Punjab from the Sutlej to the Indus,’ Wilson’s Vis/tnu Purdnai. Vol. I.p. 167.</p>
+<p>The Bean, lXyphasis, or Siba.sk&#160;<a class="footnote-backref" href="#fnref:p277-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p278-1">
+<p>It would be lost labour to attempt to verify all the toi l's and streams mentioned ju Cantos LX VIII and LXX.1I. Professor ViU.,n observes ( VMnn Purana, p. 130. Dr. Hall's Edition) • States, m i tribes, and cities have disappeared, even from recollection; and some of the natural features of the country, especially the rivers, have undergone a total Notwithstanding these impediment ?, however, we should be'able to identify at least mountains and rivers, to a ranch greater extent than is non practicable, if our maps were not so miserably defective in their nomenclature. Nona of onr surveyor,, or geographer* have been oriental scholars.</p>
+<p>It may be doubted if any of them have been conversant, with the spoken language of the country.</p>
+<p>They. ha. e, consequently, put do.wn names at random, according to their Own inaccurate appreciation of sounds carelessly, vulgarly, and corruptly littered; and their maps of Ibid!.' are cro wded with appellations which bear no similitude whatever either to past or present denominations. tVe need not wonder that we cannot discover Sanskrit names in Eng­ fish maps, when, in the immediate vicinity of Calcutta, Bai ingore represents Barahanag&amp;r, Dakshiueavvar is metamorphosed into Duclsin. sore, and Olubaria intoIVtiloughbnry........... ............ There is scarcely a name in our Indian maps that does not afford proof if extreme in­ difference to accuracy in nomenclature, and of an ipcorrectneHS in estimating sounds, which is, in some degree, perhaps, a national defect.’ For furthei information regarding the road from Ayodhyii to Rajagtiha, ,180 Additional Notet,&#160;<a class="footnote-backref" href="#fnref:p278-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p283-1">
+<p>Go forth, dear child ; how blest Is she,&#160;<a class="footnote-backref" href="#fnref:p283-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p286-1">
+<p>' The Aitadlu, ‘tie hondicd-ebamielled—tibe Zanutms of THolemr, Hesjdtu. of Pliny—u the Sutlej ' W ilson's Vkhnu Purina V„1 lV p. ISO.&#160;<a class="footnote-backref" href="#fnref:p286-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p286-2">
+<p>The Ssraevetl or Suwooty u a tribuUry of the Capper or Gwggup is Sirliiml.&#160;<a class="footnote-backref" href="#fnref:p286-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p307-1">
+<p>Surname,h" pratime/iatu, advermia solera mingnt.</p>
+<p>An offence expressly forbidden by the fjawa of Mauw.&#160;<a class="footnote-backref" href="#fnref:p307-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p309-1">
+<p>Bharat does not intend these cursea for any par; ! iular person ; ha mereiy wishes to prove his own innocence by invoking them on hits own head if he had any share in banishing RiSms,&#160;<a class="footnote-backref" href="#fnref:p309-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p313-1">
+<p>The Saroaveda, the hymns of which airs chan tad aloud,&#160;<a class="footnote-backref" href="#fnref:p313-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p313-2">
+<p>Walking from right to left.&#160;<a class="footnote-backref" href="#fnref:p313-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p316-1">
+<p>Birth and death, pleasure and jiaiii, loss and gain.&#160;<a class="footnote-backref" href="#fnref:p316-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p317-1">
+<p>.Erected upoa a true or hip’ staff in honour A India.&#160;<a class="footnote-backref" href="#fnref:p317-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p329-1">
+<p>The commentator says ‘ .'•Uirughna accompanied by the other sons of the king.'&#160;<a class="footnote-backref" href="#fnref:p329-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p329-2">
+<p>Not Bharat’s uncle, but some councillor. O’er shells, sand, gems, and gold.&#160;<a class="footnote-backref" href="#fnref:p329-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p330-1">
+<p>&amp;xta3imtu, Lord of a hundred aacrificea, the performance of * hundred Aieamdhm or sacrifices of a horse entitling the sacrifices to this os&amp;U»d dignity,&#160;<a class="footnote-backref" href="#fnref:p330-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p331-1">
+<p>The modem Malabar.&#160;<a class="footnote-backref" href="#fnref:p331-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="book-vi.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 6. BOOK VI.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+6. BOOK VI.
+</div>
+</div>
+</a>
+<a href="book-viii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 8. BOOK VIII.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+8. BOOK VIII.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

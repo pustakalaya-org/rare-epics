@@ -1,0 +1,713 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-ic-240444-text/above-the-gunas.html">
+<link rel="prev" href="the-field-and-its-knower.html">
+<link rel="next" href="the-three-purushas.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ec8afd9609"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>13. ABOVE THE GUNAS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#131-above-the-gunas" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+13. ABOVE THE GUNAS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Essays on the Gita (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-i-the-synthesis-of-works-love-and-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+PART I THE SYNTHESIS OF WORKS, LOVE AND KNOWLEDGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-synthesis-of-works-love-and-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE SYNTHESIS OF WORKS, LOVE AND KNOWLEDGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-synthesis-of-devotion-and-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE SYNTHESIS OF DEVOTION AND KNOWLEDGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-supreme-divine.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE SUPREME DIVINE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-secret-of-secrets.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE SECRET OF SECRETS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-divine-truth-and-way.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE DIVINE TRUTH AND WAY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="works-devotion-and-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. WORKS, DEVOTION AND KNOWLEDGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-supreme-word-of-the-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE SUPREME WORD OF THE GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="god-in-power-of-becoming.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. GOD IN POWER OF BECOMING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-theory-of-the-vibhuti.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE THEORY OF THE VIBHUTI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vision-of-the-world-spirit.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE VISION OF THE WORLD-SPIRIT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-way-and-the-bhakta.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE WAY AND THE BHAKTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-field-and-its-knower.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE FIELD AND ITS KNOWER
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+13. ABOVE THE GUNAS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="above-the-gunas.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+13. ABOVE THE GUNAS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#131-above-the-gunas" class="md-nav__link">
+<span class="md-ellipsis">
+13.1 ABOVE THE GUNAS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-three-purushas.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE THREE PURUSHAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-fullness-of-spiritual-action.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. THE FULLNESS OF SPIRITUAL ACTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="deva-and-asura.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. DEVA AND ASURA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-gunas-faith-and-works.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE GUNAS, FAITH AND WORKS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-gunas-mind-and-works.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE GUNAS, MIND AND WORKS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="swabhava-and-swadharma.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. SWABHAVA AND SWADHARMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="towards-the-supreme-secret.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. TOWARDS THE SUPREME SECRET
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-supreme-secret.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. THE SUPREME SECRET
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-core-of-the-gita-s-meaning.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. THE CORE OF THE GITA'S MEANING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-message-of-the-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE MESSAGE OF THE GITA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#131-above-the-gunas" class="md-nav__link">
+<span class="md-ellipsis">
+13.1 ABOVE THE GUNAS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-13-above-the-gunas">Chapter 13: ABOVE THE GUNAS<a class="headerlink" href="#chapter-13-above-the-gunas" title="Permanent link">&para;</a></h1>
+<h2 id="131-above-the-gunas">13.1 ABOVE THE GUNAS<a class="headerlink" href="#131-above-the-gunas" title="Permanent link">&para;</a></h2>
+<p>n o t effect it fox us by an act of caprice or an arbitrary sanad of his favour.</p>
+<p>Divine works are effective for salvation because they lead us tow ards this perfec­ tion and to a know ledge of self and nature and G od by a grow ing unity w ith the inner M aster of our existence.</p>
+<p>D ivine love is effective because by it we grow into the likeness of the sole and suprem e object of our adoration and call down the answ ering love of the H ighest to flood us with the light of his know ­ ledge and the uplifting pow er and purity of his eternal spirit.</p>
+<p>Therefore, says the G ita, this is the suprem e know ledge and the highest of all know ings because it leads to the highest perfection and spiri­ tual status, pardm siddhim, and brings the soul to likeness w ith the D ivine, sadharmya.</p>
+<p>It is the eternal w isdom , the great spiritual experience by w hich all the sages attained to that highest perfec­ tion, grew into one law of being w ith the Suprem e an d live for ever in his eternity, not born in the creation, not troubled by the anguish of the universal</p>
+<p>This perfection, then, this sadharmya dissolution. is the w ay of im m ortality and the indispensable con­ dition w ithout which the soul cannot consciously live in the Eternal.</p>
+<p>T h e soul of m an could not grow into the likeness of the Divine, if it w ere not in its secret essence im perishably one w ith the Divine and part<sup id="fnref:p247-1"><a class="footnote-ref" href="#fn:p247-1">1</a></sup> and physical Nature.</p>
+<p>All existence is a manifesta­ tion of the divine existence and that which is within us is spirit of the eternal Spirit.</p>
+<p>We have come indeed into the lower material nature and are under its influence, but we have come there from the supreme spiritual nature: this inferior imperfect status is our apparent, but that our real being.</p>
+<p>The Eternal puts all this movement forth as his self-creation.</p>
+<p>He is at once the Father and Mother of the universe; the substance of the infinite Idea, Vijnana, the Mahad Brahman, is the womb into which he casts the seed of his self-conception; the Over-Soul he casts the seed; as the Mother, the Nature-Soul, the Energy filled with his conscious power, he receives it into this infinite substance of being made pregnant with his illimitable, yet st Iflirniting Idea.</p>
+<p>He receives into this Vast of self­ conception and develops there the divine embryo into mental and physical form of existence born from the original act of concept!ve creation.</p>
+<p>All we see springs from that act of creation; but that which is born here is only finite idea and form of the unborn and infinite.</p>
+<p>The Spirit is eternal and superior to all its manifestation; Nature, eternal without beginning in the Spirit, proceeds for ever with the rhythm of the cycles by unending act of creation and unconcluding act of cessation; the Soul too which takes on this or that form in Nature, is no less eternal than she, anadl ubhuv api.</p>
+<p>Even while in Nature it follows the unceasing round of the</p>
+<p>244 it is, in the Eternal from which it proceeds into them, for ever raised above the terms of birth and death, and even in its apparent consciousness here it can become aware of that innate and constant transcendence.</p>
+<p>What is it then that makes the difference, what is it that gets the soul into the appearance of birth and death and bondage,— for this is patent that it is only an appearance?</p>
+<p>It is a subordinate act or state of consciousness, it is a self-oblivious identifica­ tion with the modes of Nature in the limited workings of this lower motivity and with this self-wrapped egobounded knot of action of the mind, life and body. To rise above the modes of Nature, to be traigunyatita, is indispensable, if we are to get back into our fully conscious being away from the obsessing power of the lower action and to put on the free nature of the spirit and its eternal immortality. That condition of the sddharm ya is what the Gita next proceeds to develop.</p>
+<p>It has already alluded to it and laid it down with a brief emphasis in a previous chapter; but it has now to indicate more precisely what are these modes, these gunas, how they bind the soul and keep it back from spiritual freedom and what is meant by rising above the modes of Nature.</p>
+<p>Tire modes of Nature are all qualitative in their essence and are called for that reason its gunas or qualities, in any spiritual conception of the universe this must be so, because the connecting medium '- - ^ b e t w e e n spirit and m after m ust be psyche or soul pow er an d th e prim ary action psychological 'a n d qualitative, not physical a n d q u a n tita tiv e ; for quality is the im m aterial, th e m ore spiritual elem ent in all action the universal</p>
+<p>E nergy, h er prior dynam ics.</p>
+<p>T he predom inance of physical Science has accustom ed us to a different view of N ature, because there the first thing th at strikes us is the im portance of the quantitative aspect of h er w orkings and h er dependence for the creation of form s on quantitative com binations and dispositions.</p>
+<p>A n d yet even there d ie discovery th at m after is rather substance or act o f energy than energy a m otive pow er o f self-existent m aterial substance o r an inherent pow er acting in m after has led to som e revival of an older reading of universal N ature. T h e analysis of th e ancient Indian thinkers allow ed for the quantitative action of N ature, matra; b u t that it reg ard ed as proper to its m ore objective and form ally executive w orking, w hile th e innately ideaive executive pow er w hich disposes things according to the quality of their being a n d energy, gunct, swabhava, is the prim ary determ inant an d und erlies all the outer quantitative dispositions.</p>
+<p>In the basis of the physical w orld this is not a p p aren t only because there the underlying ideative spirit, the M ahad B rah m an , is overlaid an d hidden u p b y the m ovem ent of m after a n d m aterial energy.</p>
+<p>B ut even in the physical w orld the m iraculous varying results of different com binations and quantities of elem ents ;;. o th erw ise identical w ith each o th er a d m its conceivable ex p lan atio n if th e re is n o t a suPei or p o w er of variative quality of: w hich th ese m atefial dispo sitio n s are o nly th e con v en ien t m&lt;'c^ a n ^ a ^ d e v ic e s</p>
+<p>O r let us say at once, th ere m ust be a secret icieative capacity o f th e un iv ersal en erg y, V ijnana,^—ev en if w e su p p o se tha* ep er8Y a n ° huddhi, in stru m e n ta l id ea, them selves m echanical, in their n a tu re ,--w h ic h ^ xes tb e m a t^ e" .m a tic a n d d ecid es th e resu ltan ts ** ihese o u te r d is ­ p o s itio n s : it is th e om nipoterf</p>
+<p>^ e a bl tb e 8P ’r' 1 w hicvh in v en ts a n d m akes use of tbesc dev ices.</p>
+<p>A n d th e a fc u ' a n d m en tal e x istd u e q u ality at once o p en ly a p p e a rs as th e p rim ary Power anc^ a m o u n t o» n'3' m ^dCt !l);' e n erg y is o n ly am eco n d ary ffc to r" m en tal, th e vital, th e p h v sc"^ existence are all su b ject to the lim itations of q uaKt&gt;« a11 a re g overned b y its d eterm in atio n sj even t b-ougli th at tru th seem s m o re a n d m ore o b scu red as jw e d escen d th e scale o f existence.</p>
+<p>O n ly th e S pirit, w bicb b y tb c P ° w er its id ea-b ein g a n d its id ea-force called m&lt;that a n d vijneina fixes th ese conditio?18* n o t so d e term in e d, not subject to a n y lim itations either o f q u a b ty o r q u an tity b ecau se its in&gt;m£a su ra b le ar*d in d eterm m ■ ab le infinin' i. d ev elo p s a n d uf live action of<sup id="fnref:p251-1"><a class="footnote-ref" href="#fn:p251-1">2</a></sup> alxT ‘t ’nextlicable» sattwa&gt; raja,, tamos.</p>
+<p>These mjd « are descrjbt!&lt;j ;n the Gi,a on|y by Aeir ptycto°giial action in man, or incidentally in things f 'Y ?* !otK* according as they produce a psyfchoogicai or vital effect on human beings.</p>
+<p>If we‘ look</p>
+<p>“ mOTa f nera&gt; definition, we shall perhaps catch a glimpse of „</p>
+<p>,he aymbo)i(. ide„ of lhcKan reli ion winch attributes eac(l of ,hese to one member of ttle cosmic Trin; preserver Vishnu, rajM to t(le crealor Blah ° * ? dc8'r0y7 R“ l».</p>
+<p>Looking behind this , dea tor the rationale of a,.-.</p>
+<p>the mple ascription, we might define the three mock, or quaIilies of ,, ,e motion of the umve..,a, Energy as Nature.s ^ concomitant and ,nsc,arabIe p owers of k,neats and inertia.</p>
+<p>Bt( tW on,y ^ action of Force.</p>
+<p>I, is other.</p>
+<p>ciousness and force as twin terms of the one Ex,ster,ce&gt; always co.existem reality of being, howeyer in ,he prima, phenomenon of materia, Nature ,jght of con8cious_ ness may seem to d is a _ „ ,, * ppear m a vast action of nescent un,Hummed enctgy_ ^ pole of spintua! quiesecnc.</p>
+<p>,;on of force may geem to disappear in</p>
+<p>- aCu witness-cons</p>
+<p>* * illn e ss of the ° b ,Se™S the two extreiclousness*</p>
+<p>These two '</p>
+<p>8 aie and Prakriti, htB of an apparently sep*™ ea ;,rusKaabolish but at the nach at *t3 extrer ae P°mt c!o^s not in the depths of its owiW-V concC f *• V® eteTn* mate ch-»ra ctenstlc wa&gt; of being. Therefore, since consciousness is always there even in an apparently inconscient Force, we must find a corresponding psychological power of these three modes which informs their more outward executive action.</p>
+<p>On their psychological side the three qualities may be defined, tamas as Nature’s power of nescience, rajas as her power of active seeking ignorance enlightened by desire and impulsion, sattwa as her rower of possessing and harmonising knowledge.</p>
+<p>The three qualitative modes of Nature are in­ extricably intertwined in all cosmic existence. Tamas, the principle of inertia, is a passive and inert nescience which suffers all shocks and contacts without any effort of mastering response and by itself would lead to a disintegration of the whole action of the energy and a radical dispersion of substance. But it is driven by the kinetic power of rajas even in the nescience of Matter is met and eir^race by an innate though unpossessed preserving of harmony and balance and knowledge . d,</p>
+<p>■ action, iada» energy appears to be tamasic in its basic t disintegrative, nescient, mechanic and m movemen But it is dominated by a huge fore- and<sup id="fnref:p253-1"><a class="footnote-ref" href="#fn:p253-1">3</a></sup> ^ J g l ^ a t i v e endeavour an d m otion an d .impulsion m Prakrita, kinesis, pravritti, so seen in M after, appears m ore evidently as a conscious or half-conscious passion of seeking a n d desire a n d action in the dom inant character of L ife,—-for that passion is the nature of all vital existence.</p>
+<p>A n d it w ould lead by itself in its ow n nature to a persistent but alw ays m utable a n d unstable life a n d activity an d creation w ithout an y settled result.</p>
+<p>But m et on one side by th e disintegrating pow er of tam as w ith death a n d decay an d inertia, us ignorant action is on the other side of its functioning settled an d harm onised and sustained by th e pow er of sattw a, subconscient in the lower form s of life, m ore an d m ore conscient in the em ergence of m entality, m ost conscious in the effort of the evolved intelligence figuring as w ill and reason in the fully developed m ental being.</p>
+<p>Sattw a, the ‘;ari ciple understanding know ledge an d assim ilation, m easure an d equilibrium, itself w ould lead only to som e lasting oncer oi f~xec] anf] ju m jnous harm onies, is in the m otions of</p>
+<p>^ w orJd im pelled to follow the m utable stri actio*.</p>
+<p>tke eternaj Jdnesis and constantly overpow ered or 1* ecJ^ed in by the forces of inertia and nescience.</p>
+<p>T h 1;&#36; ;g ^ nppearance of a w orJd l e ^ ^ &amp;nd mutUally lim ited governed by the m play of th e three q u a l i t y roodes Gf N ature.</p>
+<p>(h e G ita applies thiig generah sed a n a ly sis of the universal E nergy to the P e n o lo g ic a l nature of m an in relation to his b o n d a g e ^ p rakriti an d the realisa-</p>
+<p>Idv of spiritual freedom.</p>
+<p>Sattw a, it tells us, is by the purity of its quality a cause of light and illum ina­ tion an d by virtue of that purity it produces no disease or m orbidity or suffering in the nature. W hen into all the doors in the body there com es a flooding of light, as if the doors and w indow s of a closed house w ere opened to sunshine, a light of understanding, perception an d know ledge,— w hen the intelligence is alert and illum ined, the senses quickened, the whole m entality satisfied and full of brightness and the nervous being calm ed and filled with an illum ined ease and clarity, prasada, one should understand that there has been a great increase an d uprising of the sattw ic guna in the nature.</p>
+<p>For know ledge and a harm onious ease an d pleasure and happiness are th e characteristic results of sattw a.</p>
+<p>The pleasure that is sattwic is not only that contentm ent which an inner clarity of satisfied w ill an d intelligence brings with it, hut all delight and content produced by the soul’s possession Gf itself in light or by an accord or an adequate and truthful adjustm ent betw een the regarding soul and the surrounding N ature and her offered objects of desire an d perception.</p>
+<p>R ajas, again, the G ita tells us, has for its essence attraction of liking and longing.</p>
+<p>R ajas is a child of the attachm ent of th s soul to the desire of o bjects; it is bom from the nature’s thirst for an u n ­ possessed satisfaction.</p>
+<p>It is therefore full of unrest and fever and lust and greed and excitem ent, a thing</p>
+<p>2 5 1 o f seeking im pulsions, an d all this m ounts in us w hen the m iddle guna increases.</p>
+<p>It is the force of desire w hich m otives all ordinary personal initiative o f action an d all that m ovem ent of stir an d seeking an d propulsion in our nature which is the im petus tow ards action and w orks, praoritti.</p>
+<p>R ajas, then, is evidently the kinetic force in the m odes of N ature. Its fruit is th e lust of action, hut also grief, pain, all kinds of su fferin g ; for it has no right possession of its object— desire in fact im plies non-possessionan d even its pleasure of acquired possession is troubled an d unstable because it has not clear know ledge and does not know how to possess nor can it find the secret of accord and rig h t enjoym ent. A ll the ignorant and passionate seeking of life belongs to the rajasic m ode of N ature, la m a s , finally, is born of inertia an d ignorance afid its fruit too is inertia an d ignorance,</p>
+<p>It is the darkness o f tam as w hich obscures know ledge and caUi,es all confusion an d delusion.</p>
+<p>Therefore it is tire opposite of sattw a, for the essence of sattw a is enhghtenrnent, and the essence of tam as is absence of light* nescience, aprakaga.</p>
+<p>But tam as brings in c a p a c ity and negligence of action as w ell as the incapacity afld negligence of error, inattention and m isunderstanding or n o n u n d erstan d in g; dolence, languor and sleep belong to this guna. Therefore it is the opposite too of rajas: for the essence of rajas is m ovem ent and im pulsion an d kinesis, pravHHi, but the essence of tam as is inertia,</p>
+<p>252 (i^ravrith.</p>
+<p>la m a s is inertia o f nescience a n d inertia of inaction, a double negative.</p>
+<p>T h ese three qualities of N ature are evidently present a n d active in all h u m an beings a n d none can be said to b e quite devoid of one and an o th er or free from any one of th e th re e ; none is cast in the m ould of one gu n a to the exclusion of th e others. A ll m en have in th em in w hatever degree the rajasic im p u lse of desire and activity an d the sattw ic boon o f light a n d hap p in ess, som e balance, som e ad ju st­ m e n t of m ind to itself a n d its su rroundings and obje cts, a n d all have their sh are of tam asic incapacity a n d ignorance or nescience.</p>
+<p>B ut these qualities are not c o n sta n t in any m an in th e quantitative action of their force or in the com binatio n of their elem ents ;' for th ey are variable and in a continual state o f m utual im pact, displacem ent a n d interaction.</p>
+<p>N ow o n e leads, now another increases an d predom inates, a n d each subjects us to its characteristic action a n d consequences.</p>
+<p>O n ly by a general and o rdinary p re ­ dom inance of one or other of th e qualities can a m an be said to b e either sattw ic or n asic or tam asic in h is n a tu re ; but this can only be a general an d not an exclusive absolute descrip* &gt;n.</p>
+<p>thre qualities are a trifle pow er w hicl<sup id="fnref:p257-1"><a class="footnote-ref" href="#fn:p257-1">4</a></sup></p>
+<p>sh ab ie dw eller in th e b o d y .”</p>
+<p>In a certain sense we can see at once that there m u st be this bondage in follow ing the action of the g u n a s ; for they are all lim ited by their finite of quality a n d operation a n d cause lim itation.</p>
+<p>I arnas is on both its sides an incapacity and therefore very obviously binds to lim itation.</p>
+<p>R ajasic desire as an initiator of action is a m o re positive p o w er, but still w e can see w ell enough th at desire w ith its lim iting and engrossing bold o n m an m ust alw ays be a bondage.</p>
+<p>B ut how, does sattw a, the pow er of know ledge an d h a p p in e ss, becom e a chain?</p>
+<p>It so becom es because it is a principle of m ental n ature, a principle of lim ited and lim iting know ledge an d of happiness w hich dep en d s upon right, foTlowing o r attainm ent of this or th at object or else on p articular states of the m entality, on a lig h t of m ind w hich can be only a m ore err less clear tw ilight.</p>
+<p>Its pleasure can only be a p assin g intensity o r a qualified ease.</p>
+<p>O th er is the infinite spiritual know ledge a n d the free self-existent delight of our spiritual being.</p>
+<p>B ut then th e e is the question, how does our infinite and im perishable spirit, even involved in N ature, £pme th u to confine itself to the low er action of P rakriti ,n :’</p>
+<p>ler&amp;° this bondage an d ho w is it ho t, like the e 8P’rh o f w hich it is a portion, free in its infinity e ‘n w^ e enjoying th e self-lim i­ j/ifion ? tations of its active<sup id="fnref:p258-1"><a class="footnote-ref" href="#fn:p258-1">5</a></sup> happiness, rajas attach^ ■ &gt; action, tamas covers up the knowledge and attaches to negligence of error and inaction. Or again, “sattwa binds by attachment to knowledge and at tachment to happ£ie&amp;., Taias binds the embodied spirit by attachment to we*ks, tamas binds by negligence and indolence and sleep. In other words, the soul t,v ^tachmen' # 4 enjoy­ ment of the gunas an/</p>
+<p>** irates its e rr consciousness on the P c'</p>
+<p>° Nr vP ^ tion or lire, mind and body in . &amp; ts4f in the form of these thi of its</p>
+<p>J sp irit^ J OW" Br&lt;f f °fr I the lib er.it/ aware of the f awa&gt; e liberated 1 Purusha, return to the perfect w * e lhji 1 nngs, l8neS3 above from the S*_ powerful on the vj* power</p>
+<p>^nd he*tw nation of all Nature.</p>
+<p>function of - h&lt;</p>
+<p>by the gunas, f^e k.ord o(ml, soul cannot act doing, qua]-minded in</p>
+<p>Mature and her by N e rnol es of N jmands freedom cessity of action, r ° f °U]r Wor^s insistence on the supreme above * * the aesire of the Y Wernature' ^</p>
+<p>,use of the soul's</p>
+<p>1 anc* 8ta * f e, im ie soul can be free</p>
+<p>\~h free fr 0^ frn.</p>
+<p>ah of tamasic action, bondag?LOm,ta a^an .ic works, pain of re­ in action.</p>
+<p>gnorance pain the con sequence</p>
+<p>25b •A .0 2 W io n , disappointm ent, i:ssatisfaction or tra n sie n c S 3 .L j therefore in attachm ent to th e Vuits of this kind ot activity attended as thjw are w ith th&lt;fse undesirable 0ccoEpi&amp; im ents there is no .profit.</p>
+<p>But of w orks rigitly done the fruit is p u rt* a n d sattw ic, the inner restit is know ledge a n d hap-&gt;pitiess.</p>
+<p>Yet attachm ent even</p>
+<p>&lt;&gt; . pleasurable things m ust be entirely y t in the m in d they are abandon*, lim ited anc</p>
+<p>■ 1, secondly, because, since sa*</p>
+<p>^ '? gled w ith a n d be-</p>
+<p>&lt;5*. '*t by r sieged ay at any m om ent overcome .1, securitJI ;n ltld t itself,</p>
+<p>’“re; But’ 1 n any clinging bond, o r ow i</p>
+<p>- th e w ork</p>
+<p>N ature, th e t, eit ial rajasic rightness of 'd seem to im p y a c d rjve Qf• ral action is ° ne attaching cau ttracting m an of icnowh sr modes.</p>
+<p>sattw ic is in that, other y act throag</p>
+<p>, or the action itself to j G i t a , w hile it *</p>
+<p>-esource desireless a n d t sts u p o n t e n&lt;</p>
+<p>ip the</p>
+<p>T o see th a t th w ar</p>
+<p>Ks aijortance or it, agency a n d cans s ttu m e r ^ ^ . for it is * at,,re a to that w hich is ature a ogt p0 ten.t O to rise above the k a n d to k,</p>
+<p>-ng it tl the gun . ^ the m ovem en res, mad-bhiva, by w hi.</p>
+<p>Only so f raias' . , ‘m a n d death a n d their co tus iJivm e,</p>
+<p>,n to birth sublet nts, decay</p>
+<p>, °W age and</p>
+<p>256 'i; suffering, the Iiberatedl soul shall enjoy in the end immortality and all that is eternal.</p>
+<p>But what, asks Arjima, are the signs of such a man, what his action and how is he said even in action to be above the three gunas? The sign, says Krishna, is that equality of which I have so constantly spoken ; the sign is that inwardly he regards happi­ ness and suffering alike, gold and mud and stone as of equal value and that to him the pleasant and the unpleasant, praise and blame, honour and insult, the faction of his friends and the faction of his enemies are equal things. He is steadfast in a wise imperturbable and immutable inner calm and quietude. He initiates no action, but leaves all works to be done by the gunas of Nature. Sattwa, rajas or tamas may rise or cease in his outer mentality and his physical movements with their results of enlightenment, of impulsion to works or of inaction and the clouding over of the mental and nervous being, but he does not rejoice when this comes or that ceases, nor on the other hand does he abhor or shrink from the operation ck the cessation of these things. He has seated himself in the conscious light of another principle than the nature of the gunas and that greater consciousness remains steadfast in him, above these powers and unshaken by their motions like the sun above clouds to one who has risen into a higher atmosphere. He from that height sees that it is the gunas that are in process of action and that their storm and calm are not himself but only a</p>
+<p>257 movement of Prakriti; his self is immovable above and his spirit does not participate in that shifting mutability of things unstable. This is the im­ personality of the Brahmic status; for that higher principle, that greater wide high-seated conscious­ ness, litita sth a , is the immutable Brahman.</p>
+<p>But still there is evidently here a double status, there is a scission of the being between two opposites; a liberated spirit in the immutable Self or Brahman watches the action of an unliberated mutable Nature, —Aksbara and Kshara. Is there no greater status, no principle of more absolute perfection, or is this division the highest consciousness possible in the body, and is the end of Yoga to drop the mutable nature and the gunas born of the embodiment in Nature and disappear into the impersonality and ever­ lasting peace of the Brahman? is that laya or dissolution of the individual Purusha the greatest liberation ? 1 here is, it would seem, something else; for the Gita says at the close, always returning to this one final note, “He also who loves and strives after Me with an undeviating love and adora­ tion, passes beyond the three gunas and he too is prepared for becoming the Brahman.’’ This “I” is the Purushottama who is the foundation of the silent Brahman and of immortality and imperishable spiritual existence and of the eternal dhanna and of an utter bliss of happiness. There is a status then which is greater than the peace of the Akshara as it watches unmoved the strife of the gunas. There is a</p>
+<p>258 nighest spiritual experience and foundation above immutability of the Brahman, there is an eter ' dharma greater than tire rajasic impusion to works' uA p r a v r itti, there is an absolute delight which is un­ touched by rajasic suffering and deyond the sattwic happiness, and these tilings are foind and possessed by dwelling in the being and power of the Purushottama. But since i» is acquired by bhakti, its status must be that dione delight, Ananda, in which is experienced the union of utter love* and possessing oneness, the cnwn of bhakti. And to rise into that Ananda, into tiat inexpressible oneness must be the completion of spiritual perfection and the fulfilment of the eternal immortalising dharma.<sup id="fnref:p263-1"><a class="footnote-ref" href="#fn:p263-1">6</a></sup></p>
+<p>THL THREE PURUSHAS*</p>
+<p>The doctrine of the Gita from the beginning to the end converges on all its lines and through ail the flexibility of its turtfi towards one central thought, and to that it is arrivng in all its balancing and reconciliation of the disagreements of various philo­ sophic systems and its careful syrithetising of the truths of spiritual expeuence, lights often conflicting or at least divergent when taken separately and ex­ clusively pursued along their outer arc and curve of radiation, but here brought together into one focus of grouping vision. This central thocght is the idea of a triple consciousness, three and yet o*r present in the whole scale of existence.</p>
+<p>There is a spirit here at work in the won is one in innumerable appearances. It is th loper of birth and action, the moving power of life, the inhabiting and associating consciousness in the myriad mutabilities of Nature; it is the constituting reality of all this stir in Time and Space; it is itself Time and Space and Circumstance.</p>
+<p>It is this multitude of souls in the worlds; it is the gods and men and creatures and thing? and forces and quali­ ties and quantities and powers and presences. It is Nature, which is power of the Spirit, and objects,</p>
+<p>* Gita XV.</p>
+<p>260 v v y y tf^ h are its phenom ena o f nam e a n d idea and form* a n d existences, w ho are portions an ti births a n d becom ings of this single self -existent spiritual entity, th e O n e, th e E tern al.</p>
+<p>But w h at w e see obviously at w ork before us is not this E tern al and h is conscious S hakti, but a N ature w hich in th e blind stress of her operations is ignorant o f th e spirit w ithin h er action.</p>
+<p>H er w ork is a confused, ignorant an d lim iting play of certain fundam ental m odes, qualities, principles of force in m echanical operation an d the fixity or th e flux of their consequences.</p>
+<p>A n d w hatever soul com es to the surface in h e r action, is itself in ap p earan ce ignorant, suffering, b o u n d to the incom plete a n d unsatisfying play of th is inferior N ature.</p>
+<p>H ie inherent Pow er in her is yet oth er than w hat it th u s seem s to b e; fo r, hidden in its tru th, m anifest in its appearances, it is the K sh ara, th e universal Soul, th e spirit in th e m utability o f cosm ic phenom enon a n d becom ing, o ne w ith th e Im m ut­ ab le a n d the S uprem e.</p>
+<p>W e have to arriv e at the 'ridden truth b eh in d its m an ifest a p p earan ces; w e have to discover the Spirit b eh in d these veils a n d to see all as the O n e , vasudeva iti samam, individual, universal, transcendent.</p>
+<p>B ut this is a th in g im pos­ sible to achieve w ith any com pleteness o f inner reality, so long as w e live concentrated in the in­ ferior N ature.</p>
+<p>F or in this lesser m ovem ent N ature is an ignorance, a M aya; sh e shelters th e D ivine w ith in its folds a n d conceals him from h erself a n d her creatures.</p>
+<p>T h e G o d h ead is hidden by th e M aya</p>
+<p>ESSAYS OR ™E GI1A of his ow n all-creaung Yoga, the Eternal figured in transience, Being absorbed an d covered up by its own m anifesting phenom ena.</p>
+<p>In the K shara taken alone as a thing in itself, the m utable universal apart from the undivided Im m utable and the i ranscendent, there is no com pleteness of know ledge, no com pleteness of our being and therefore no libera­ tion.</p>
+<p>But then there is another spirit of w hom we be­ come aware and w ho is none of these things, but self and self only.</p>
+<p>This Spirit is eternal, alw ays the sam e, never changed or affected by m anifesta­ tion, the one, the stable, a self-existence undivided and not even seem ingly divided by the division of things and pow ers in Nature, inactive in her action, im m obile in her motion.</p>
+<p>It is the Self of all and yet unm oved, indifferent, intangible, as if all these things which depend upon it w ere not-setf, not its ow n results and powers and consequences, but a dram a of action developed before the eye of an un­ m oved unparticipating spectator.</p>
+<p>For the m ind that stages and shares in the dram a is other than the Self w hich indifferently contains the action.</p>
+<p>Ih is spirit is tim eless, though we see it in 1 im e ; it is unextended in space, though we see it as if pervading space. W e becom e aw are of it in proportion as we draw back from out inw ard, or look behind the action and m otion for som ething that is eternal and stable, or get away from tim e and its creation to the uncreated, aw ay from phenom enon to being, from the personal</p>
+<p>262 to im personality, from becom ing to unalterable self-existence.</p>
+<p>T his is the A kshara, the im m utable in the m utable, the im m obile in the m obile, the im perishable in things perishable.</p>
+<p>O r rather, since there is only an appearance of pervasion, it is the im m utable, im m obile ane.| jmperishafce in which proceeds all the m obility of lw u tab le aid perishable things.</p>
+<p>T he K sbara spirit visible to us as all natural existence ajnd the totality of all existences moves a n d J-cj.s pervadingly in the im m obile and eternal A kshara.</p>
+<p>T h is m obile Pow er of Self acts in fundam ental stability of Self, as the second p rim p s of m aterial N ature, V ayu, w ith its contactual (otcC of aggregation and separation, attraction and rc sion, supporting the form ative force of the f (radiant, gaseous and electric) and other elem ei m ovem ents ranges pervadingly in the subtly massive stability of ether.</p>
+<p>T his A kshara is the self higher than the buddhi— it exceeds even that highest sub­ jective principle of N ature in our being, the liberat­ ing intelligence, through w hich m an • returning be­ yond his restless m obile m ental to his calm eternal spiritual self is at last free from the persistence of birth and th e long chain of action, of K arm a.</p>
+<p>Hiis self in its highest status, param dhcima, is an u n ­ m anifest beyond even the un,m anifest principle or the original cosmic Prakriti, A vyakta, an d , if the soul turns to this Im m utable, the hold of cosm os an d N ature falls away fro m it and it passes beyond birth to an unchanging eternal existence.</p>
+<p>These two then ate tin: two spirits we see in the world; one emerges in front in its action, the other remains behind it steadfast in that perpetual silence from which the action comes and in which all actions cease and ^appear into timeless being, Nirvana. Owav imaumrmhau kshorac cM^hara em cha.</p>
+<p>The cffir^rty which baffles our intelligence is that these two seem to be irreconcilable opposites with no real nexus between them or any' transition from the one to the other except by an intererant ovement of separation.</p>
+<p>The Ivshara acts, or at ^tsifmotive® action, separately in the Akshora; the ^ksb %*a stands apart, self-centred, separate in its</p>
+<p>Jvity from the Kshara.</p>
+<p>At first sight it would 'Tn, oal seem better, more logical, more easy of comi tension, if we admitted with the Sankhyas an original and eternal duality of Purusha and Prakriti, if nt&gt;t even an eternal plurality of souls.</p>
+<p>Out experience of the Akshara would then be simply the withdrawal of each Purusha into himself, his turning away fro:i Nature and therefore from all contact with other souls in the relations of existence; for each is self-sufficient and infinite and complete in his own essence,</p>
+<p>But after all the final experience is that of a unity of all beings which is not merely a community of experience, a common subjection to one force of Nature, but a oneness in the spirit, a vast identity of conscious being beyond all this end­ less variety of determination, behind all this apparent</p>
+<p>264</p>
+<p><em>Scan pages 247–268 of the <a href="https://www.indianculture.gov.in/rare-books/title=Essays_on_the_Gita/nid=240444">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p247-1">
+<p>an d parcel of his divinity : it could not be or becom e im m ortal if it w ere m erely a creature of m ental, vital</p>
+<p>243&#160;<a class="footnote-backref" href="#fnref:p247-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p251-1">
+<p>£ . " • * « w hole ‘d e t a i l a n d variety, N atu re, so m f in „ ^ ]y intricate in J y of th re e g eneral is figured as cast q n to th e m e</p>
+<p>in tertw in ed m o d e s of q u ality cv</p>
+<p>PrhSCnt’ in tertw in ed,&#160;<a class="footnote-backref" href="#fnref:p251-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p253-1">
+<p>i • i i ■</p>
+<p>it, even m and even mute rajasic kinesis which drives _ by its dispersion and disinte f f 10"' * bmW and</p>
+<p>.. • ideative element in its create and again by a sattwsc</p>
+<p>. t £ tree which is always apparently inconscient re</p>
+<p>, preservative order on the imposing a harmony and r</p>
+<p>Rajas, the principle o two opposite tendencies.</p>
+<p>2A9&#160;<a class="footnote-backref" href="#fnref:p253-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p257-1">
+<p>th*r jn te qshon determ ine th e character an d dis</p>
+<p>Jon anc[ through th at a n d its various m otions the K.tj,)ns</p>
+<p>th e n atu ral m an.</p>
+<p>But this triple powe; -s a t the sam e tim e a triple cord of bondage.</p>
+<p>t^ r t , g u n as b o m of P rak rit!" says th e G ita ‘ b m d in tie body th e im -&#160;<a class="footnote-backref" href="#fnref:p257-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p258-1">
+<p>h e reason, says tire G ita, is o u r attar [Skt.] ten t t&amp;th [Skt.] g unas and to the result of their w orkhgs.</p>
+<p>Sattw a*</p>
+<p>^ says,</p>
+<p>attaches to&#160;<a class="footnote-backref" href="#fnref:p258-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p263-1">
+<p>/Virafishoyaprem-aspadatuom dnandaiattwam.</p>
+<p>259&#160;<a class="footnote-backref" href="#fnref:p263-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-field-and-its-knower.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 12. THE FIELD AND ITS KNOWER">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+12. THE FIELD AND ITS KNOWER
+</div>
+</div>
+</a>
+<a href="the-three-purushas.html" class="md-footer__link md-footer__link--next" aria-label="Next: 14. THE THREE PURUSHAS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+14. THE THREE PURUSHAS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

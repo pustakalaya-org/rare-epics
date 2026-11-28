@@ -1,0 +1,692 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-ic-240444-text/swabhava-and-swadharma.html">
+<link rel="prev" href="the-gunas-mind-and-works.html">
+<link rel="next" href="towards-the-supreme-secret.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ec8afd9609"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>19. SWABHAVA AND SWADHARMA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#191-swabhava-and-swadharma" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+19. SWABHAVA AND SWADHARMA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Essays on the Gita (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-i-the-synthesis-of-works-love-and-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+PART I THE SYNTHESIS OF WORKS, LOVE AND KNOWLEDGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-synthesis-of-works-love-and-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE SYNTHESIS OF WORKS, LOVE AND KNOWLEDGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-synthesis-of-devotion-and-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE SYNTHESIS OF DEVOTION AND KNOWLEDGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-supreme-divine.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE SUPREME DIVINE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-secret-of-secrets.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE SECRET OF SECRETS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-divine-truth-and-way.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE DIVINE TRUTH AND WAY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="works-devotion-and-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. WORKS, DEVOTION AND KNOWLEDGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-supreme-word-of-the-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE SUPREME WORD OF THE GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="god-in-power-of-becoming.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. GOD IN POWER OF BECOMING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-theory-of-the-vibhuti.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE THEORY OF THE VIBHUTI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vision-of-the-world-spirit.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE VISION OF THE WORLD-SPIRIT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-way-and-the-bhakta.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE WAY AND THE BHAKTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-field-and-its-knower.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE FIELD AND ITS KNOWER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="above-the-gunas.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. ABOVE THE GUNAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-three-purushas.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE THREE PURUSHAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-fullness-of-spiritual-action.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. THE FULLNESS OF SPIRITUAL ACTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="deva-and-asura.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. DEVA AND ASURA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-gunas-faith-and-works.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE GUNAS, FAITH AND WORKS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-gunas-mind-and-works.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE GUNAS, MIND AND WORKS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+19. SWABHAVA AND SWADHARMA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="swabhava-and-swadharma.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+19. SWABHAVA AND SWADHARMA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#191-swabhava-and-swadharma" class="md-nav__link">
+<span class="md-ellipsis">
+19.1 SWABHAVA AND SWADHARMA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="towards-the-supreme-secret.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. TOWARDS THE SUPREME SECRET
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-supreme-secret.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. THE SUPREME SECRET
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-core-of-the-gita-s-meaning.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. THE CORE OF THE GITA'S MEANING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-message-of-the-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE MESSAGE OF THE GITA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#191-swabhava-and-swadharma" class="md-nav__link">
+<span class="md-ellipsis">
+19.1 SWABHAVA AND SWADHARMA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-19-swabhava-and-swadharma">Chapter 19: SWABHAVA AND SWADHARMA<a class="headerlink" href="#chapter-19-swabhava-and-swadharma" title="Permanent link">&para;</a></h1>
+<h2 id="191-swabhava-and-swadharma">19.1 SWABHAVA AND SWADHARMA<a class="headerlink" href="#191-swabhava-and-swadharma" title="Permanent link">&para;</a></h2>
+<p>free self-expression of die godhead within it.</p>
+<p>The sattwic doer becomes the Jiva in contact with his source, united with the Purushottama; he is no longer the personal doer of the act, but a spiritual channel of the works of the transcendent and universal Spirit. His natural being transformed and illumined remains to be the instrument of a universal and impersonal action, the bow of the divine Archer. What was sattwic action becomes the free activity of the perfected nature in which there is no longer any personal limitation, any tethering to this or that quality, any bondage of sin and virtue, self and others or any but a supreme spiritual self-determina­ tion.</p>
+<p>t hat is the culmination of works uplifted to the sole Divine Worker by a God-seeking and spiritual knowledge.</p>
+<p>But there is still an incidental question of great importance in the old Indian system of culture and, even apart from that antique view, of considerable general importance, on which we have had some passing pronouncements already by the Gita and which now falls into its proper place.</p>
+<p>All action on the normal level is determined by the gunas; the action which is to be done, artai&gt;yam kjarma, takes the triple form of giving, askesis and sacrifice, and any or all of these three may assume the character of any of the gunas.</p>
+<p>Therefore we have to proceed by the raising of these things to the</p>
+<p>369 jv jjy ,, highest sattwic height of which they are capable and go yet farther beyond to a largeness in which all works become a free self-giving, an energy of the divine Tapas, a perpetual sacrament of the spiritual existence.</p>
+<p>But this is a general law and all these considerations have been the enunciation of quite general principles and refer indiscriminately to all actions and to all men alike.</p>
+<p>All can eventually arrive by spiritual evolution to this strong discipline, this large perfection, this highest spiritual state. But while the general rule of mind and action is the same for ail men, we see too that there is a constant law of variation and each individual acts not only according to the common laws of the human spirit, mind, will, life, but according to his own nature; each man fulfils different functions or follows a different bent according to the rule of his own circumstances, capa­ cities, turn, character, powers. What place is to be assigned to this variation, this individual rule of nature in the spiritual discipline?</p>
+<p>The Gita has laid some stress on this point and even assigned to it a great preliminary importance. At the very start it has spoken of the nature, rule and function of the Kshatriya as Arjuna’s own law of action, swadharrna* ; it has proceeded to lay it down with a striking emphasis that one’s own nature, rule, function should be observed and followed,—even if defective, it is better than the<sup id="fnref:p374-1"><a class="footnote-ref" href="#fn:p374-1">1</a></sup> well-performed rule of another’s nature.</p>
+<p>Death in one’s own law of nature is better for a man than victory in an alien movement.</p>
+<p>To follow the law of another’s nature is dangerous to the soul.f contra­ dictory, as we may say, to the natural way of his evolution, a thing mechanically imposed and therefore imported, artificial and sterilising to one’s growth towards the true stature of the spirit.</p>
+<p>What comes out of the being is the right and healthful thing, the authentic movement, not what is imposed on it from outside or laid on it by life’s compulsions or the mind’s error.</p>
+<p>Tins awadharrna is of four general kinds formulated outwardly in the action of the four orders of the old Indian social culture, chfiturvarnya.</p>
+<p>ITat system corresponds, says the Gita, to a divine law, it “was created by me accord­ ing to the divisions of the gunas and works,’’— created from the beginning by the Master of existence.</p>
+<p>In other words, there are four distinct orders of the active nature, or four fundamental types of the soul in nature, swabhava, and the work and proper function of each human being corres­ ponds to his type of nature.</p>
+<p>This is now finally explained preciser detail.</p>
+<p>The works of Brahmins, Kshatriyas, Vaishyas and Shudras, says the Gita, are divided according to the qualities (gunas) bom of their own inner nature, spiritual temperament, essential character,</p>
+<p>(Swabhava).</p>
+<p>t III. 35.</p>
+<p>371 candour, knowledge, acceptance of spiritual truth are the work of the Brahmin, born of his swabhava. Heroism, high spirit, resolution, ability, not fleeing in the battle, giving, lordship (Uhu)ara-bh&amp;Va, the temperament of the ruler and leader) are the natural work of the Kshatriya.</p>
+<p>Agriculture, cattle-keeping, trade inclusive of the labour of the craftsman and the artisan are the natural work of the Vaishya. All work of the character of service falls within the natural function of the Shudra.</p>
+<p>A man, it goes on to say, who devotes himself to his own natural work in life acquires spiritual perfection, not indeed by the mere act itself, but if he does it with right knowledge and the right motive, if Ire can make it a worship of the Spirit of this creation and dedicate it sincerely to the Master of the universe from whom is all impulse to action.</p>
+<p>All labour, all action and function, whatever it be, can be consecrated by this dedication of works, can convert the life into a self­ offering to the Godhead within and without us and is itself converted into a means of spiritual perfection. But a work not naturally one’s own, even though it may be well performed, may look better from the outside when judged by an external and mechanical standard or may lead to more success in life, is still inferior as a means of subjective growth precisely because it has an external motive and a mechanical impulsion.</p>
+<p>One s own natural work is better, even if it looks from some other point of view defective.</p>
+<p>372 yr-VAv,</p>
+<p>Od'l One does not incur sin or stain when one acts in the true spirit of the work and in agreement with the law of one’s own nature.</p>
+<p>All action in the three gunas is imperfect, all human work is subject to fault, defect or limitation; but that should not make us abandon our own proper work and natural function.</p>
+<p>Action should be rightly regulated action, niyatam karma, but intrinsically one’s own, evolved from within, in harmony with the truth of one’s being, regulated by the Swabhava, swabhAva-niyatam karma.</p>
+<p>What precisely is the intention of the Gita? Let us take it first in its more outward meaning and consider the tinge given to the principle it enounces by the ideas of the race and the time—the hue of the cultural environment, the ancient significance. Ihese verses and the earlier pronouncements of the Gita on the same subject have been seized upon in current controversies on the caste question and interpreted by some as a sanction of the present system, used by others as a denial of the hereditary basis of caste,</p>
+<p>In point of fact the verses in the Gita have no bearing on the existing caste system, because that is a very different thing from the ancient social ideal of chaturvarna, the four clear-cut orders of the Aryan community, and in no way corresponds with the description of the Gita.</p>
+<p>Agriculture, cattle-keeping and trade of every kind are said here to be the work of the Vaishya; but in the later system the majority of those concerned in trade and in cattle-</p>
+<p>373 keeping, artisans, small craftsmen and others are actually classed as Shudras—where they are not put altogether outside the pale,—-and, with some excep­ tions, the merchant class is alone and that too not everywhere ranked as Vaishya.</p>
+<p>Agriculture, gov­ ernment and service are the professions of all classes from the Brahmin down to the Shudra.</p>
+<p>And if the economical divisions of function have been con­ founded beyond any possibility of rectification, the law of the guna or quality is still less a part of the later system,</p>
+<p>{here all is rigid custom, achiira, with no reference to the need of the individual nature.</p>
+<p>If again we take the religious side of the contention advanced by the advocates of the caste system, we can certainly fasten no such, absurd idea on the words of the Gita as that it is a law of a man s nature that he shall follow without regard to his personal bent and capacities the profession of his parents or his immediate or distant ancestors, the son of a milkman be a milkman, the son of a doctor a doctor, the descendants of shoemakers remain shoemakers to the end of measurable time, still less that by doing so, by this unintelligent and mechanical repetition of the law of another’s nature without regard to his own individual call and qualities a man automatically farthers his own perfection and aniv es at spiritual freedom.</p>
+<p>The Gita s words refer to the ancient system of chaturOarna, as it existed ox was supposed to exist in its ideal purity,—there is some controversy whether it was ever anything mote than</p>
+<p>374 an ideal or general norm more or less loosely followed in practice,—and it should be considered in that connection alone. Here too there is consider­ able difficulty as to the exact outward significance.</p>
+<p>The ancient system of the four orders had a triple aspect; it took a social and economic, a cultural and a spiritual appearance. On the economic side it recognised four functions of the social man in the community, the religious and intellectual, the political, the economic and the servile functions. There are thus four kinds of works, the work of religious ministration, letters, learning and know­ ledge, the work of government, politics, administra­ tion and war, the work of production, wealth­ making and exchange, the work of hired labour and service. An endeavour was made to found and stabilise the whole arrangement of society on the partition of these four functions among four clearly marked classes. This system was not peculiar to India, but was with certain differences the dominating feature of a stage of social evolution in other ancient or mediaeval societies. The four functions are still inherent in the life of all normal communities, but the clear divisions no longer exist anywhere.</p>
+<p>The old system everywhere broke down and gave place to a more fluid order or, as in India, to a confused and complex social rigidity and economic immobility degenerating towards a chaos of castes.</p>
+<p>Along with this economic division there existed the associa­ tion of a cultural idea which gave to each class its gious &lt; ustom, its law of honour, ethical rule, suitable education and training, type of character, family ideal and discipline.</p>
+<p>The facts of life did not always correspond to the idea,—there is always a certain gulf found between the mental ideal and the vital and physical practice,—but there was a constant and strenuous endeavour to keep up as much as possible a real correspondence.</p>
+<p>The importance of this attempt and of the cultural ideal and atmosphere it created in the past training of the social man, can hardly be put too high; but at the present day it has little more than a historical, a past and evolu­ tionary significance.</p>
+<p>Finally wherever this system existed, it was given more or less a religious sanction (more in the East, very little in Europe) and in India a profounder spiritual use and significance.</p>
+<p>’Shis spiritual significance is the real kernel of the teaching of the Gita.</p>
+<p>The Gita found this system in existence and its ideal in possession of the Indian mind and it recog­ nised end accepted both the ideal and system and its religious sanction.</p>
+<p>“The fourfold order was created by m e,” says Krishna “according to the divisions of quality and active function.”</p>
+<p>On the mere strength of this phrase it cannot altogether be concluded that the Gita regarded this system as an eternal and universal social order.</p>
+<p>Other ancient authorities did not so regard it; rather they distinctly state that it did not exist in the beginning and will collapse in a later age of the cycle.</p>
+<p>Still we may</p>
+<p>376 understand from the ph rase that the fourfold function of social man was considered as normally inherent in the psychological and economic needs of every com ­ munity and therefore a dispensation of the Spirit that expresses itself in the human corporate and indivi­ dual existence.</p>
+<p>The Gita*s line is in fact an intellec­ tual rendering of the well-known symbol in the Vedic Purasha-Sukta.</p>
+<p>But what then should be the natural basis and form of practice of these functions ? The practical basis in ancient times came to be the hereditary principle.</p>
+<p>A man’s social function and position were rto doubt determined originally, as they are still in freer, less closely ordered communities by environment, occasion, birth and capacity; but as there set in a more fixed stratification, his rank came practically to be regulated by birth mainly or alone and in the later system of caste birth came to be the sole rule of status.</p>
+<p>The son of a Brahmin is always a Brahmin in status, though he may have nothing of the typical Brahmin qualities or character, no intellectual training or spiritual experience or religious worth or knowledge, no connection what­ ever with the right function of his class, no Brahminhood in his work and no Brahminhocd in his nature.</p>
+<p>This was an inevitable evolution, because the external signs are the only ones which are easily arid conveniently determinable and birth was the most handy and manageable in an increasingly mecha­ nised, complex and conventional social order.</p>
+<p>For a time the possible disparity between the hereditary</p>
+<p>377 fiction a n d the in d iv id u al’s real inborn character and capacity w as m ade up or m inim ised by education and te am in g : but eventually this effort ceased to be sustained and the hereditary convention held absolute rule.</p>
+<p>T he ancient law givers, w hile recognising the hereditary practice, insisted th at quality., character and capacity w ere th e cue sound a n d real basis and that w ithout them the hereditary social status becam e an unspiritual falsehood because it h a d lost its true significance.</p>
+<p>T h e G ita too, as alw ays, founds its thought on the inner significance, it speaks indeed in one verse of the w ork born w ith a m an, sahcrjam karma; h u t this does not in itself im ply a hereditary basis.</p>
+<p>A ccording to the Indian theory' of rebirth, which the G ita recognises, a m a n ’s inborn n atu re and course of life are essentially determ ined by his ow n past lives, are the self-developm ent already effected by his past: actions a n d m ental a n d spiritual evolution and cannot depend solely on th e m aterial factor of his ancestry, p arentage, physical birth, w hich can only be of subordinate m om ent, o n e effective sign p erhaps, but not the dom inant principle.</p>
+<p>T h e w ord aahaja m eans that w hich is bom w ith us, w hatever is natural, inborn, in n a te ; its equivalent in all other passages is swabhdvaja.</p>
+<p>T he w ork o r function of a m an is determ ined b y his qualities, karma 1S d eter­ m ined by guna; it is the w ork b om o f his S w abhava, swabhavajam karma, a n d regulated by his S w abhava, swabhava niyatam karma.</p>
+<p>T h is em phasis o n an inner quality and spirit w hich finds expression in work, function and action is the whole sense of the Gita’s idea of Karma.</p>
+<p>And from this emphasis on the inner truth and not on the outer form arises the spiritual significance and power which the Gita assigns to the following of the Swadharrna.</p>
+<p>That is the really important bearing of the passage.</p>
+<p>Too much has been made of its connection with the outer social order, as if the object of the Gita were to support that for its own sake or to justify it by a religio-philosophical theory. In fact it lays very little stress on the external rule and a very great stress on the internal law which the Varna system attempted to put into regulated out­ ward practice.</p>
+<p>And it is on the individual and spiritual value of this law and not on its communal and economic or other social and cultural importance that the eye of the thought is fixed in this passage. The Gita accepted the Vedic theory of sacrifice, but gave it a profound turn, an inner, subjective and universal meaning, a spiritual sense and direction which alters all its values.</p>
+<p>Here too and in the same way it accepts the theory of the four orders of men, but gives to it a profound turn, an inner, subjective and universal meaning, a spiritual sense and direc­ tion.</p>
+<p>And immediately the idea behind the theory changes its values and becomes an enduring and living truth not bound up with the transience of a particular social form and order.</p>
+<p>What the Gita is concerned with is not the validity of the Aryan social order now abolished or in a state of deliquescence,</p>
+<p>379 —if that were all, its principle of the Swabhava and Swadharma would have no permanent truth or value,—-but the relation of a man’s outward life to his inward being, the evolution of his action from his soul and inner law of nature.</p>
+<p>And we see in fact that the Gita itself indicates very clearly its intention when it describes the work of the Brahmin and the Kshatriya not in terms of external function, not defined as learning, priestwork and letters or government, war and politics, but entirely in terms of internal character.</p>
+<p>lire language reads a little curiously to our ear. Calm, self-control, askesis, purity, long-suffering, candour, knowledge, acceptance and practice of spiritual truth would not ordinarily be described as a man’s func­ tion, work or life occupation.</p>
+<p>Yet this is precisely what the Gita means and says,----that these things, their development, their expression in conduct, their power to cast into form the law of the sattwic nature ■ are the real work of the Brahmin : learning, religious ministration and the other outer functions are only its most suitable field, a favourable means of this inner development, its appropriate self-expression, its waj of fixing itself into firmness of type and externalised solidity of character. War, government, politics, leadership and rule are a similar field and means for the Kshatriya; but his real work is the development, the expression in conduct, the power to cast into form and dynamic rhythm of movement the law of the active battling royal or warrior spirit,</p>
+<p>380 work of the Vaishya and Sudhra is expressed in terms of external function, and this opposite turn may have some significance.</p>
+<p>For the temperament moved to production and wealth-getting or limited in the circle of labour and service, the mercantile and the servile mind, are usually turned outward, more occupied with the external values of their work than its power for character, and this disposition is not so favourable to a sattwic or spiritual action of the nature.</p>
+<p>That too is the reason why a commercial and industrial age or a society preoccupied with the idea of work and labour creates around it an atmosphere more favourable to the material than the spiritual life, more adapted to vital efficiency than to the subtler perfection of the high-reaching mind and spirit.</p>
+<p>Nevertheless, this kind of nature too and its functions have their inner significance, their spiritual value and can be made a means and power for perfection.</p>
+<p>As has been said elsewhere, not alone the Brahmin with his ideal of spirituality, ethical purity and knowledge and the Kshatriya with his ideal of nobility, chivalry and high character, but *he wealth-seeking Vaishya, the toil-imprisoned *&gt;u dr a. woman with her narrow, circumscribed and subject life, the very outcast born from a womb of sin, papayonayah, can by this road rise at once towards the highest inner greatness and spiritual fieedom, towards perfection, towards the liberation and fulfilment of the divine element in the human being.</p>
+<p>Three propositions suggest themselves even at the first view and may be taken as implicit in all that the Gita says in this passage.</p>
+<p>First, all action must be determined from within because each man has in him something his own, some characteristic principle and inborn power of his nature.</p>
+<p>That is the efficient power of his spirit, that creates the dynamic form •of his soul in nature and to express and perfect it by action, to make it effective in capacity and conduct and life is his work, his true Karma : that points him to the right way of his inner and outer living and is the right starting point for his farther develop­ m ent,</p>
+<p>Next, there are broadly four types of nature each with its characteristic f unction and ideal rule of work and character and the type indicates the m an’s proper field and should trace for him his just circle of function in his outer social existence.</p>
+<p>Finally, whatever work a man does, if done according to the law of his being, the truth of his nature, can be turned Godwards and made an effective means of spiritual liberation and perfection, lire first and last of these propositions are suggestions of an evident truth and justice.</p>
+<p>The ordinary way of man’s indi­ vidual and social living seems indeed to be a con­ tradiction of these principles; for certainly we bear a terrible weight of external necessity, rule and law and our need for self-expression, for the develop­ ment of our true person, our real soul, our inmost characteristic law of nature in life is at every turn interfered with, thwarted, forced from its course,</p>
+<p>382 '^-■^tiren a very poor chance and scope by environmental influences. Life, State, society, family, all surrounding powers seem to be in a league to lay their yoke on our spirit, compel us into their moulds, impose on us their mechanical interest and rough immediate convenience.</p>
+<p>We become parts of a m achine; we are not, are hardly allowed to be in the true sense, rnanmhyaf parmha, souls, minds, free children of the spirit empowered to develop the highest charac­ teristic perfection of our being and make it our means of service to the race.</p>
+<p>It would seem that we are not what we make ourselves, but what we are made.</p>
+<p>Yet the more we advance in knowledge, the more the truth of the Gita's rule is bound to appear.</p>
+<p>lire child’s education ought to be an outbringing of all that is best, most powerful, most, intimate and living in his nature; the mould into which the man &#36; action anc! development ought to run is that of his innate quality and power.</p>
+<p>Fie must acquire new things, but he will acquire them best, most vitally on the basis of his own developed type and inborn force.</p>
+<p>And so too the functions of a man ought to be determined by his natural turn, gilt and capacities.</p>
+<p>The individual who develops freely in this manner will be a living soul and mind c.nd will have a much greater power for the service of the race.</p>
+<p>And we are able now to see more clearly that this rule is true not only of the individual but of the community and the nation, the group soul, the collective man.</p>
+<p>The second proposition of the four types and their functions is more open to dis­ pute.</p>
+<p>It may be said that it is too simple and positive, that it takes no sufficient account of the complexity of life and the plasticity of human nature, and, whatever the theory or its intrinsic merits, the outward social application must lead precisely to that tyranny of a mechanical rule which is the flat con­ tradiction of all law of Swadharma.</p>
+<p>But it has a profounder meaning under the surface which gives it a less disputable value.</p>
+<p>And even if we reject it, the third proposition will yet stand in its general significance.</p>
+<p>Whatever a man’s work and function in life, he can, if it is determined from within or if he is allowed to make it a self-expression of his nature, turn it into a means of growth and of a greater inner perfection.</p>
+<p>And whatever it be, if he per­ forms his natural function in tire right spirit, if he enlightens it by the ideal mind, if he turns its action to the uses of the Godhead within, serves with it the Spirit manifested in the universe or makes it a conscious instrumentation for the purposes of the Divine in humanity, he can transmute it into a means towards the highest spiritual perfection and freedom.</p>
+<p>But the Gita s teaching here has a still pro­ founder significance if we take it not as a detached quotation self-contained in meaning, as is too often done, but as we should do, in connection with all that it has been saying throughout the work and especially in the last twelve chapters.</p>
+<p>The Gita’s philosophy of life and works is that all proceeds</p>
+<p>384 ftonri the Divine Existence, the transcendent and universal Spirit. All is a veiled manifestation of the Godhead, Vasudeva, yato pravrittir bhutanam yeno sarvam idam tatam, and to unveil the Immortal within and in the world, to dwell in unity with the Soul of the universe, to rise in consciousness, know­ ledge, will, love, spiritual delight to oneness with the Supreme Godhead, to live in the highest spiritual nature with the individual and natural being delivered from shortcoming and ignorance and m ade a con­ scious instrument for the works of the divine Shakti is the perfection of which humanity is capable and the condition of immortality and freedom.</p>
+<p>But how is this possible when in fact we are enveloped in natural ignorance, the soul shut up in the prison of ego, overcome, beset, hammered and moulded by the environment, mastered by the mechanism of Nature, cut off from our hold on the reality of our own secret spiritual force?</p>
+<p>The answer is that all this natural action, however now enveloped in a veiled and contrary working, still contains the principle of its own evolving freedom and perfection.</p>
+<p>A God­ head is seated in the heart of every man and is the Lord of this mysterious action of Nature.</p>
+<p>And though this Spirit of the universe, this One who is all, seems to be turning us on the wheel of the world as if mounted on a machine by the force of Maya, shaping us in our ignorance as the potter shapes a pot, as the weaver a fabric, by some skilful mechani­ cal principle, yet is this spirit our own greatest self</p>
+<p>385 and it is according to the real idea, the truth of our­ selves, that which is growing in us and finding always new and more adequate forms in birth after birth, in our animal and human and divine life, in that which we were, that which we are, that which we shall be,—it is in accordance with this inner soultruth that, as our opened eyes will discover, we are progressively shaped by this spirit within us in its all-wise omnipotence.. This machinery of ego, this tangled complexity of the three gunas, mind,, body, life, emotion, desire, struggle, thought, aspiration, endeavour, this locked interaction of pain and pleasure, sin and virtue, striving and success and failure, soul and environment, myself and others, is only the outward imperfect form taken by a higher spiritual Force in me which pursues through its vicissitudes the progressive self-expression of the divine reality and greatness I am secretly in spirit and shall overtly become in nature.</p>
+<p>Oris action contains in itself the principle of its own success, the principle of the Swabhava and Swadharma.</p>
+<p>The jiva is in self-expression a portion of the Purushottama.</p>
+<p>He represents in Nature the power of the supreme Spirit, he is in his personality that Power; he brings out in an individual existence the potentialities of the Soul of the universe.</p>
+<p>This Jiva itself is spirit and not the natural ego; the spirit and not the form of ego is our reality and inner soul principle.</p>
+<p>The true force of what we are and can be is there in that higher spiritual Power and the mechanical Maya of the three gunas is not the intnbst and fundamental truth of its movements: it is only a present executive energy, an apparatus of lower convenience, a scheme of outward exercise and practice.</p>
+<p>The spiritual Nature which has become this multiple personality in the universe, parct prafcrUir jiVa-bhtiia, is the basic stuff of our existence : all the rest is lower derivation and outer formation from a highest hidden activity of the spirit. And in Nature each of us has a principle and will of our own becoming; each soul is a force of self-consciousness that formulates an idea of the Divine in. it and guides by that its action and evolution, its progressive self-finding, its constant varying seifexpression, its apparently uncertain but secretly inevitable growth to fullness. That is our Swabhava, our own real nature; that is our truth of being which is finding now only a constant partial expression in our various becoming in the world.</p>
+<p>The law of action determined by this Swabhava is our right law of self-shaping, function, working, our Swadharma.</p>
+<p>This principle obtains throughout cosmos; there is everywhere the one Power at work, one common universal Nature, but in each grade, form, energy, genus, species, individual creature she follows out a major Idea and minor ideas and principles of constant and complex variation that found both the perma­ nent dharma of each and its temporary dharmas. These fix for it the law of its being in becoming, the curve of its birth and persistence and change,</p>
+<p>387 the force of its self-preservation and self-increasing, the lines of its stable and evolving self-expression and self-finding, the rules of its relations to all the rest of the expression of the Self in the universe. I’o follow the law of its being, S wad karma, to develop tire idea in its being, Swabhava, is its ground of safety, its right walk and procedure.</p>
+<p>1 hat does not in the end chain down the soul to any present formulation, but rather by this way of development it enriches itself most surely with new' experiences, assimilated to its own law and principle and can most powerfully grow and break at its hour beyond pre­ sent moulds to a higher self-expression.</p>
+<p>To be unable to maintain its own law and principle, to fail to adapt itself to its environment in such a way as to adapt the environment to itself and make it useful to its own nature is to lose its self, forfeit its right of self, deviate from its way of self, is perdition, vinashti, is falsehood, death, anguish of decay and dissolution and necessity of painful self-recovery often after eclipse and disappearance, is the vain circuit of the wrong road retarding our real progress. This law obtains in one form or another in all Nature; it underlies all that action of law of universality and law of variation revealed to us by science.</p>
+<p>The same law obtains in the life of the human being, his many lives in many human bodies. Here it has an outward play and an inward spiritual truth, and the outward play can only put on its full and real meaning when we have found the inward spiritual</p>
+<p>388 truth, and enlightened all our action with, the values of die spirit.</p>
+<p>This great and desirable transforma­ tion can be effected with rapidity and power in pro­ portion to our progress in self-knowledge.</p>
+<p>And first we have to see that the Swahhava means one thing in the highest spiritual nature and takes quite another form and significance in the lower nature of the three gunas.</p>
+<p>There too it acts, but is not in full possession of itself, is seeking as it were for its own true law in a half light or a darkness and goes on its way through many lower forms, many false forms, endless imperfections, perversions, self-losings, self-findings, seekings after norm and rule before it arrives at self-discovery and perfection. Our nature here is a mixed weft of knowledge and ignorance, of truth and falsehood, of success and failure, of right and wrong, of finding and losing, of sin and virtue.</p>
+<p>It is always the Swabhava that is locking for self-expression and self-finding through all these things, swabhavas tu pravartate, a truth which should teach us universal charity and equality of vision, since we are all subject to the same per­ plexity and struggle. These motions belong, not to the soul, but to the nature.</p>
+<p>The Purusbottama is not limited by this ignorance; he governs it from above and guides the soul through its changes. The pure immutable self is not touched by these move­ ments; it witnesses and supports by its tangible eternity this mutable Nature in her vickitudes</p>
+<p>The real soul of the individual, the cenal being in us, is greater than these things, but accepts them in its outward evolution in Nature.</p>
+<p>And when we have got at this real soul, at the changeless universal self sustaining us and at the Purushottama, the Lord within us who presides aver and guides the whole action of Nature, we have found all tire spiritual meaning of the law of our life.</p>
+<p>For we become aware of the Master of existence expressing himself for ever in his infinite quality, anania-gunct, in all beings.</p>
+<p>We become aware of a fourfold presence of the Divinity, a Soul of self-knowledge and world-knowledge, a Soul of strength and power that seeks for and finds and uses its powers, a Soul of mutual­ ity and creation and relation and interchange between creature and creature, a Soul of works that labours in the universe and serves all in each and turns the labour of each to the service of all others. become aware too of the individual Power of the Divine in us, that which directly uses these fourfold powers, assigns our strain of self-expression, deter­ mines our divine work and office and raises us through it all to his universality in manifoldness till we can find by it our spiritual oneness with him and with all that he is in the cosmos.</p>
+<p>The external idea of the four orders of men in life is concerned only with the more outward work­ ing of this truth of the divine action; it is limited to one 'Tcuof its operation in the functioning of the three gunas. K js true that in this birth men fall very largely into ne of four types, the man of</p>
+<p>3 9 0 knowledge, the man of power, the productive vital man, the man of rude labour and service,</p>
+<p>These? are not fundamental divisions, but stages of self­ development in our manhood.</p>
+<p>The human being starts with a sufficient load of ignorance and inertia; his first state is one of rude toil enforced on his animal indolence by the needs of the body, by the impulsion of life, by necessity of Nature and, beyond a certain point of need, by some form of direct or indirect compulsion which society lays upon him, and those who are still governed by this tamas are the Sudras, the serfs of society who give it their toil and can contribute nothing or very little else in com­ parison with more developed men to its manifold play of life.</p>
+<p>By kinetic action man develops the rajasic guna in him and we get a second type of man. who is driven by a constant instinct for useful crea­ tion, production, having, acquisition, holding and enjoying, the middle economic and vital man, the Vaishya.</p>
+<p>At a higher elevation of the rajasic or kinetic quality of our one common nature we get the active man with a more dominant will, with bolder ambitions, with the instinct to act, battle, and enforce his will, at the strongest to lead, command, rule, carry masses of men in his orbit, the fighter, leader, ruler, prince, king, the Kshatriya,</p>
+<p>And where the sattwic mind predominates, we get the Brahmin, the man with a turn for knowledge, who brings thought, reflection, the seeking for truth and an intelligent or</p>
+<p>391 at the highest a spiritual rule into life arid illumines by it his conception and mode of existence.</p>
+<p>There is always in human nature something of all these four personalities developed or undeveloped, wide or narrow, suppressed ox rising to the surface, but in most men one or the other tends to predomi­ nate and seems to take up sometimes the whole space of action in the nature.</p>
+<p>And in any society we should have all four types,—even, for an example, if we could create a purely productive and com­ mercial society such as modern times have attempted, or for that matter a Sudra society of labour, of the proletariate such as attracts the most modern mind and is now being attempted in one part of Europe and advocated in others.</p>
+<p>There would still be the thinkers moved to find the law and truth and guid­ ing rale of the whole matter, the captains and leaders of industry who would make all this productive activity an excuse for the satisfaction of their need erf adventure and battle and leadership and dominance, the many typical purely productive and wealth­ getting men, the average workers satisfied with a modicum of labour and the reward of their labour. But these are quite outward things, and if that were all, this economy of human type would have no spiritual significance. Or it would mean at most, as has been sometimes held in India, that we have to go through these stages of development in our births; for we must perforce proceed progressively through the tamasic, the rajaso-tamasic, the rajasic or rajaso-sattwic to the sattwic nature, ascend and fix ourselves in an inner Brahminhood, brahmanya, and then seek salvation from that basis.</p>
+<p>But in that case there would be no logical room for the Gita’s assertion that even tire Sudra or Chandala can Iw turning his life God wards climb straight to spiri­ tual liberty and perfection,</p>
+<p>The fundamental truth is not this outward thing, but a force of our inner being in movement, the truth of the fourfold active power of the spiritual nature</p>
+<p>Each Jiva possesses in his spiritual nature these four sides, is a soul of knowledge, a soul of strength and of power, a soul of mutuality and inter­ change, a soul of works and service, but one side or other predominates in the action and expressive spirit and tinges the dealings of the soul with its embodied nature; it leads and gives its stamp to the other powers and uses them for the principal strain action, tendency, experience.</p>
+<p>The Swabhava then follows, not crudely and rigidly as put in the social demarcation, but subtly and flexibly the law of this strain and develops in developing it the other three powers.</p>
+<p>Thus the pursuit of the impulse of works and service rightly done develops knowledge, increases power, trains closeness or balance of mutuality and skill and order of relation, kach front of the fourfold godhead moves through the enlargement of its own dominant principle of nature and enrichment by the other three towards a total perfection.</p>
+<p>This development undergoes the</p>
+<p>393 Jaw of the three gunas.</p>
+<p>There is possible a tamaskr and rajasic way of following even the dharma of the soul of knowledge, a brute tamasic and a high sattwie way of following the dharma of power, a forceful rajasic or a beautiful and noble sattwie way of following the dharma of works and service. arrive at the sattwie way of the inner individual Swadharma and of the works to which it moves us on the ways of life is a preliminary condition of per ­ fection.</p>
+<p>And it may be noted that the inner Swadharma is not bound to any outward social or other form of action, occupation or function.</p>
+<p>Ihe soul of works that is satisfied to serve or that element in us can, for example, make the life of the pursuit of knowledge, the life of struggle and power or the life of mutuality, production and interchange a means of satisfying its divine impulse to labour and to service.</p>
+<p>And in the end to arrive at the divinest figure and most dynamic soul-power of this fourfold activity is a wide doorway to a swiftest and largest reality of the most high spiritual perfection.</p>
+<p>This we can do if we turn the action of the Swadharma into a worship of the inner Godhead, the universal Spirit, the transcendent Purushottama and, eventually, surrender the whole action into his hands, mayi sannyasya karmttni,</p>
+<p>Then as we get beyond the limitation of the three gunas, so also do we get beyond the division of the fourfold law and beyond the limitation of all distinctive dharmas, sarva-</p>
+<p>394 '^-'^dharm an parityajya, The Spirit takes up the indivi­ dual into the universal Swabhava, perfects and unifies the fourfold soul of nature in us and does its self-determined works according to the divine will and the accomplished power of the godhead in the creature.</p>
+<p>The Gita's injunction la to worship the Divine by our own work, s w a -k ^ m a n ^ ;■ our offering must be the works determined by our own law of being and nature, for from the Divine all movement of creation and impulse to act originates and by him all this universe is extended and for the holding together of the worlds he presides over and shapes all action through the Swabhava. To worship him with our inner and outer activities, to make our whole life a sacrifice of works to the Highest is to prepare ourselves to become one with him in all our will and substance and nature. Our work should be accord­ ing to the truth within us, it should not be an accomo­ dation with outward and artificial standards : it must be a living and sincere expression of the soul and its inborn powers. For to follow out the living in­ most truth of this soul in our present nature will help us eventually to arrive at the immortal truth of the same soul in the now superconscious supreme nature. There we can live in oneness with God and cur true self and all beings and, perfected, become a fault­ less instrument of divine action in the freedom of the immortal Dharma,</p>
+<p>395</p>
+<p>T ' / d d id :■</p>
+<p>The Teacher has completed all else that he needed to say, he has worked out all the central principles and the supporting suggestions and impli­ cations of his message and elucidated the principal doubts and questions that might rise around it, and now all that rests for him to do is to put into decisive phrase and penetrating formula the one last word, the heart itself of the message, the very core of his gospel.</p>
+<p>And we find that this decisive, last and crowning word is not merely the essence of what has been already said on the matter, not merely a concentrated description of the needed self-discipline, the Sadhana, and of that greater spiritual conscious­ ness which is to be the result of all its effort and askesis; it sweeps out, as it were, yet farther, breaks down every limit and rule, canon and formula and opens into a wide and illimitable spiritual truth with an infinite potentiality of significance. And that is a sign of the profundity, the wide reach, the great­ ness of spirit of the Gita’s teaching. An ordinary religious teaching or philosophical doctrine is well enough satisfied to seize on certain great and vital aspects of truth and turn them into utilisable dogma and instruction, method and practice for the guidance of man in his inner life and the law and form of his<sup id="fnref:p400-1"><a class="footnote-ref" href="#fn:p400-1">2</a></sup></p>
+<p><em>Scan pages 373–400 of the <a href="https://www.indianculture.gov.in/rare-books/title=Essays_on_the_Gita/nid=240444">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p374-1">
+<p>It, 31. twadhartnam api chavekshya.</p>
+<p>370&#160;<a class="footnote-backref" href="#fnref:p374-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p400-1">
+<p>Gita XVIII 49-56</p>
+<p>396&#160;<a class="footnote-backref" href="#fnref:p400-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-gunas-mind-and-works.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 18. THE GUNAS, MIND AND WORKS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+18. THE GUNAS, MIND AND WORKS
+</div>
+</div>
+</a>
+<a href="towards-the-supreme-secret.html" class="md-footer__link md-footer__link--next" aria-label="Next: 20. TOWARDS THE SUPREME SECRET">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+20. TOWARDS THE SUPREME SECRET
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

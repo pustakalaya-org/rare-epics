@@ -1,0 +1,751 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-ic-240815-text/introduction.html">
+<link rel="prev" href="preface.html">
+<link rel="next" href="bala-kanda.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ec8afd9609"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Ramayana of Valmeeki (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="bala-kanda.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. BALA KANDA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>I :— “ The Ramayana. ”</p>
+<p>« The record of the life and adventures of Sri Rama.’</p>
+<p>This expression is naturally applicable to all works that treat of Sri Rama ; but custom and tradition have limi­ ted it to the grand epic of Valmiki.</p>
+<p>Words are of three kinds -.—Rudhi, used in a conventional sense ; Yaugika, derivative, retaining that significa­ tion which belongs to its etymology;</p>
+<p>and Yaugika Rudha, having both an etymological and special meaning.</p>
+<p>Such names as Krishna belong to the first class; Dasarathi, the son of Dasaratha, is a type of the second; Panhaja, the lotus, represent the third.</p>
+<p>The last word, etymologically understood, means “born in the mud ; ” but other flowers such as the water-lily are not so called. is confined by convention to the lotus alone.</p>
+<p>Even so the expression ‘ Ramayana.’</p>
+<p>Many have sung ‘ the Life of Rama,’ but convention restricts it by pre-eminence to the immortal epic of Valmiki alone.</p>
+<p>The Gita, the Brahma Sutras, The Maha Bhashya and Rama, are by conventional usage and tradition understood to mean respectively, The Bhagavad Gita, The Brahama Sutras ot Vedavyasa, the Maha Bhashya of Patanjali and Rama the son of Dasaratha. ^ % g g F</p>
+<p>II :—1 The Original.*</p>
+<p>VJM~l</p>
+<p>Brahma, the Ancient of Days, sent down Narada to instruct Valmiki in the mysteries of Divine wisdom. Vedic Hymns was the form in which the teaching was imparted. Later on, the Four-faced One came down even unto where Valmiki abode and endowed him with the Open Eye of the Seer.</p>
+<p>The sage saw with clear vision into the past, the present, and the future; and the record thereof was given to the world in the form of a grand poem of 100 crores of stanzas—A. R . M anohara Kanda I; A. R. Yalta Kanda I; Adb. A, I.</p>
+<p>Brahma sung the life of Rama in a poem of 100 crores of stanzas and taught it to Narada and the other Rishis of this world - G. A., B ala Kanda, G. in his preface to his ‘Notes on B ala K anda’</p>
+<p>It contains 9 lakhs of cantos, 900 lakhs of chapters and 100 crores of stanzas —A. R. M anohara Kanda 17.</p>
+<p>In course of time, the holy sages received the inesti­ mable gift and continued to recite the epic in their hermit­ ages.</p>
+<p>Countless bands of the Shining Ones gathered over­ head in their bright aerial cars and listened entranced to the heart-compelling strains; showers of heavenly flowers rained on the heads of the blessed singers; and shouts of joy and acclamation rent the skies.</p>
+<p>Then began a mighty struggle among the denizens of the other worlds as to who should have exclusive possession of the sacred epic. The Dev as (Angels of Light) would have it-in their bright homes on high; the Daityas (the Lords of Darkness) and the Nagas (Dragons of wisdom) would, not rest until their nether worlds resounded with the Holy chant; but the Sages ahd Kings of the earth would have parted with their lives sooner.</p>
+<p>Hot was the discussion between the excited clai­ mants ; Brahma the Creator, Siva the Destroyer tried in vain ’%&gt;ar bit rare ; in the end, they and the ambitious aspirants along with them proceeded by common consent to where the Lord Vishnu lay reclined on the folds of the Serpent of Eternity, gently lulled by the throbbing waves of the Ocean of milk.</p>
+<p>They laid the case before him and besought a way out of the difficulty.</p>
+<p>Vishnu cut the Gordian knot by dividing the huge work equally and impartially among the three claimants, who, they averred, were all entitled to it.</p>
+<p>33 crores, 33 lakhs, 33 thousands,! 333 stanzas and 10 letters formed the portion of each. Maha Lakshmi, the Con­ sort of Vishnu, Sesha, the Serpent of Eternity, and Garuda, the divine Bird were initiated by the Lord into the three mighty Mantras (Spells) built up of the last 10 letters above mentioned. Lakshmi shared her knowledge with the Angels on high.</p>
+<p>Sesha instructed the Dragons and the Asuras in the Nether worlds.</p>
+<p>From Garuda came the knowledge of the mighty Mantra to the mortals of this Earth.</p>
+<p>What these mantras are and how they are to be utilised can best be learnt from the Science that treats of them (The Mantra Sastra).</p>
+<p>Thus proceeding, two letters remained undivided and indivisible.</p>
+<p>Siva requested that they might be his portions</p>
+<p>The Holy Name that they expressed, Rama, was reverently received by the Lord of the Kailasa ; and for all time he abides at the holy Kasi (Benares), to whisper it into the right ear of those who exchange their mortal tenements for the Robe of Glory ; and it takes them over safely through the tossing waves of material existence to the shores of the Regions of Light.</p>
+<p>Thereafter, the portion of the Earth was further divided among the seven spheres thereof—Pushkara, Saka, Plaksha, Kusa, Krouncha. Salmaii and Jambu. Each secured to itself 47,619,017 stanzas ; but 4 remained indivisible.</p>
+<p>Where­ upon. Brahma the Creator begged hard of his father to. be allowed to receive</p>
+<p>Later on, NareHa learnt them from him.</p>
+<p>“ I was before this</p>
+<p>Universe began and no other. Being and Not-Being are the Kosmic Ultimates; hut beyond them and ftehind them</p>
+<p>I remain.</p>
+<p>All else shall pass away and change—all Name and Form ; but, l remain.</p>
+<p>That which presents itself not as Truth, thai which manifests itself not as the Self, verily that is Maya, the great Illusion ca^|upon the Supreme One like a mist, like a pall of darkness.</p>
+<p>The Great Elements permeate all Name and Form likej^arp and woof; but the Manifested and the Unmanifested live in Me and move and have their being.</p>
+<p>The Supreme is the Life and Light of the Universe; but for It, it is not.</p>
+<p>Know thou the above and you know Me”. These are the Great Truths.</p>
+<p>The inhabitants of the</p>
+<p>Pushkara Dweepa divided equally their share between the two Varshas (continents) that compose i t ; but the nine Varshas of our Jambu Dweepa received 5,291,005 stanzas each and a seven-lettered mantra.—Kuru, Hiraiftjjp^a,</p>
+<p>Ramyaka, I^upiala, Ilavrita, Bhadraswa, Hari, Kimpurusha and Bharata.</p>
+<p>But the letter ‘ Sri ’ that remained, was held in comm^|by the nine Varshas.</p>
+<p>Later on, the Lord took form as VedSwyasa; the Kaliyuga will see the Brahmanas dull of intellect and short­ lived; so, he divided the one eternal Veda (Divine Wisdom) into many branches (Sakhas) to suit their varied capacities. Hence his name Veda-Vyasa,</p>
+<p>‘ He that adjusts or arranges the Vedas'. Further, he took what fell to the Bharata Varsha as its share of the Original Ramayana and based upon it the 17 Puranas, the Upapuranas, and the Maha Bharata. But, his soul knew not peace nor serenity. He sat with an acb ing heart on the banks of the swift-flowing Sarasvafl jam..</p>
+<p>IIP*®</p>
+<p>Naraaa came unto him and instructed him in the mysteries of the Self as contained in the four stanzas that constituted the Heartof all Wisdom. Veda-Vyasa assimilat­ ed it and embodied it in his falmous Sri Bhagavatha, the child of his mature wisdom and fullness of peace.</p>
+<p>The great sages, that later on gave to the world the vawous standard works on the Science of words, Astronomy, Astrology, Phonetics, Prosody, the Rules of Ritual and the Vedic glossaries, drew their materials4from the Original Ramayana; and there is not an episode, that embodies any truth, moral, social, religious or philosophical, but owes its origin to the same.— A. R. Yatra Kanda II.</p>
+<p>The Mahabharata has a similar mystery of i's own. Vyasa sung it of yore in 60 lakhs of stanzas, 30 of which he Angeis kept to themselves; the Fathers appropriated 15 ; the Rakshasas and the Yakshas had to content them­ selves with 14 ; while we on this mortal earth were blessed but with the remaining lakh. Vaisampayana has preserved it for us.</p>
+<p>24,000 stanzas make up the work, the numerous episodes excluded,</p>
+<p>But, there exists a compendium of the same in 150 stanzas and it is called the Anukramanika.</p>
+<p>III.—1The Singer.'</p>
+<p>Maharshi Valmeeki is held to be the composer of tire epic.</p>
+<p>The name means ‘ He who sprang out of the ant-hill.’ Said Brahma, the Fashioner of the worlds, ‘ Know this mighty sage as Valmeeki, in as much he has come out of the Valmeeka (the ant-hill),”—Brahm a Raivartha Parana.</p>
+<p>“I am the tenth son of Varuna, the Lord of the Waters (or the 10th in descent)”— V. R. VII. 96,19 ; “ Thus was sung the Ramayana by the mighty son of Varuna ; and Brahma signified hiseglad approval thereof”— F. R., VII. 10, X^:: ■'C All through the countless years, trees and shrubs sprang around him, while an immense ant-hill arose on all sides, completely concealing him from view.</p>
+<p>Later on, Varuna, the Lord of the Waters, sent down heavy rains, which dissolved the strange tenement; coming out oh it, the Gods hailed him as the son of Varuna, as Valmeeki.—Go. on V. R .— L 1.</p>
+<p>He came of the line of Bhrigu, the son of Varuna. V. A, VII., 94.</p>
+<p>Riksha of the line of Bhrigu, was later on known as Valmeeki.</p>
+<p>He held the office of Veda-Vyasa in the 24th Chatur Yuga—-V. P, III, 3.</p>
+<p>iii.</p>
+<p>He is the son of Varuna and brother of Bhrigu— E h., IV. 1.</p>
+<p>He is the same as Riksha, the son of Prachetas of the line of Bhrigu— V. R. I. 1 (Go.)</p>
+<p>He abides in the world of Indra. V. R. VII. 71— 11. ; M. B. II. 7.</p>
+<p>Once upon a time, there lived on the shores of lake Pampa, a Brahmana, Sankha by name. Journeying through the pathless woods that covered the banks of the Godavari, a fierce-eyed hunter sprang him and was not long transferring himself the clothes, the ornaments, the water pot and even the leathern sandals of the unfortunate</p>
+<p>Brahmana.</p>
+<p>It was mid&gt; summer and the sun was high in the heavens.</p>
+<p>His pitiless rays beat down upon the head of poor Sankha ; the red-hot sand burnt his tender feet to the very bone. folded the rags that the cruel mercies of the hunter leftd him and stood upon them while the forest solitudes resounded with his screams of agony.</p>
+<p>The iron heart of the hunter grew soft towards him. “ I did right” said he to himself “in depriving the poor fellow of what he had.</p>
+<p>It is but in the exercise of my duty and hereditary calling; but let me lay ^ 5a/3S&gt;profuse in his gratitude. “ May all good go with you !</p>
+<p>Verily, it is some good karma of a past life that put into your head the idea of making a present of a pair of sandals to a poor wayfarer and that, when he is in most need of it.” The hunter was curiously affected with the prophetic words of the Brahmana. “ Good sir ! May I know what merit I have laid by in a former birth ? ”</p>
+<p>“ Alas ! replied Sank ha, “ the fierce sun almost rneits my poor brains.</p>
+<p>My tongue cleaves to my mouth from dire thirst. Is this a place to dilate upon old-world stories ?</p>
+<p>Take me to some cool shady spot where I may rest my poor limbs.”</p>
+<p>A ray of pity illuminated the dark recesses of the hunter’s heart.</p>
+<p>Gently he led Sankha to the cool waters of a lake hard by; and the Brahmana plunged into its welcome depths, performed his midday prayers, offered due wor­ ship to the Gods, the Fathers and the Sages. Meanwhile, the hunter busied himself in providing his late victim with sweet fruits and roots ; Sankha partook of them, and quenched his thirst at the limpid lake ; then sought the leafy shade of a hospitable tree where the hunter followed him.</p>
+<p>“ Now will I reveal unto you some glimpes of your chequered past” said Sankha.</p>
+<p>“ There lived old a Brahmana, name Stambha, of the clan</p>
+<p>Sri Vatsa.</p>
+<p>Sala town he abode and with him his beautiful wife Kantimayee, a model of wifely virtues and whole-hearted devotion ; but, the wayward heart of the man turned away from her ; and he so forgot himself, his manhood and the duty he owed to a lady and his wife, that he installed in his home a harlot, in whose witching smiles he lived.</p>
+<p>Outraged in everything that a woman holds dear and sacred, Kantimayee yet remained loyal to her unworthy husband ; she was most assiduous in attending to the comforts of the man and ms paramour ; she anticipated their least wishes, supremely content if she could thereby win back her husband’s love.</p>
+<p>Years passed away thus ; and the wretch suffered the torments of Hell even before he reached it, in the shape of a cruel disease that made his days and nights one long agony.</p>
+<p>The woman who owned him body and soul, quiet­ ly robbed him of what wealth he had and sought another and more congenial companion of her pleasures.</p>
+<p>He came to know it and in his bitterness of his heart called down the deadliest curses upon the head of the betrayer and upon himself that so basely abused his wife’s loyalty and love. “ 1 stand alone in the world and helpless.</p>
+<p>I have wilful­ ly destroyed every chance of deserving any help from you or sympathy.</p>
+<p>My treatment of you was simply abominable. I placed the harlot in the sacred seat of tire wedded wife; I rejoiced to see the pure hands of my life’s partner serve all meekly, the unclean animal I had taken to my heart. Cruel were my words to you and crueller my behaviour. The Holy Books tell us, that the husband who wrings the heart of his loyal wife is doomed to the miserable lot of a eunuch for ten lives and seven ; the finger of scorn will ever point at him.</p>
+<p>Now, the reed on which I lent has broken and pierced my heart.”</p>
+<p>But Kantimayee lifted hands of appeal to him and cried, “ Lord of my heart 1 Your hand­ maiden is ever at your service. She is yours to commandnow and ever.</p>
+<p>You shall not lack for any sympathy or service that my poor self can render. Strange it is that you should feel shame-faced to ask it of me.</p>
+<p>Never did the slightest shadow of resentment darken my heart against you. As for what you say of my cheerless life, do 1 not know that I only pay back what I owed in my former birth ? I made my bed and I must lie upon it.</p>
+<p>And when was a dutiful wife known to be otherwise than loyal and loving to her lord?” Torch with she sped to her parents and got from them the wherewithal* to provide for his wants and necessities.</p>
+<p>One hot day in June, Devala the sage crossed the threshhold of the humble pair and requested hospitality. Kantimayee turned to her husband and said ‘ This holy man is a master physician.</p>
+<p>I am sure that he will relieve you of your cruel disease, if he is so-minded’.</p>
+<p>Thus she played upon his intense selfishness and unconsciously per­ suaded him to welcome the sage. She washed his scorch­ ed feet with cool water, placed a seat for him, fanned his weary limbs ; and when he had rested a while, entertained him with the very best her humble abode afforded.</p>
+<p>The water that washed his feet she took to her husband and said “ This is a very potent medicine and fails not " ; whereat, he eagerly drained it at a gulp.</p>
+<p>At last, the disease ate into his vitals and he became delirious with pain.</p>
+<p>she procured some medicine and was trying to force it into his mouth, when the man was seized with terrible convulsions and expired biting off linger of poor Kantimayee.</p>
+<p>She sold her ornaments and jewellery, bought fragrant wood with it, placed her unworthy husband upon it, set lire to the same and lay by his side in sweet content and supreme peace of heart.</p>
+<p>She took her place in the House of Glory.</p>
+<p>But the dominating tendency of his life asserted itself at the last moment and of the harlot was his last thought. The wheel of Karma has turned and he is now a hunterthe natural foe of the birds of the air and the beasts of the forests.</p>
+<p>You are no other than that rene­ gade Brahmana.</p>
+<p>Your partner in iniquity is now born among the hunters and is your wife.</p>
+<p>Since you con­ sented, unconsciously though, to welcome and entertain the Rishi Devala, a ray of pity, a flash of something noble crossed your dark heart and induced you to relieve my Offerings and make a gift to me of your old shoes.</p>
+<p>The holy water that washed the feet of the sage lias purified your unclean spirit; and you have been privileged to hear from me the details of your former life. In your last moments you bit off the finger of your faithful wife; now you live upon the flesh of slain beasts.</p>
+<p>You died in your bed ; and now the hard earth is your only bed.</p>
+<p>Nay, I will reveal to you what will befall you hereafter.”</p>
+<p>He opened the eyes of the hunter to liis next birth, instructed him in the right way of spending the holy month of Vaisakha.</p>
+<p>The hunter, now supremely repentant, gave back to his benefactor the arti­ cles of which he had dispossessed him and saw him safely out of the dark woods.</p>
+<p>The unexpected turn thus given to his life was productive of very favourable results.</p>
+<p>Kriiui, the sage, spent long years of severe austerities on the banks of a beautiful lake.</p>
+<p>When it was over, his life essence streamed through his eyes ; a serpent swallowed it and the quondam hunter took birth in its womb. Brainnana by birth, he was brought up by the rude hunters and. took to their ways of living.</p>
+<p>He mated with a woman of the lower classes arid had many children through her. He organized a gang of foot-pads, waylaid the travellers and lived upon his ill-gotten gains.</p>
+<p>One day, the Seven Sages chanced to pass through the forest.</p>
+<p>Our Brahmana hunter promptly held them up. “ Reverend Sirs!</p>
+<p>None pass this way without paying me toll.</p>
+<p>Nay, it is but duty that I owe my wife and young ones.</p>
+<p>So I request you to make a transfer of everything valuable you have.” The Holy Ones smiled in pity and said, “ My good man, please yourself. But do us a slight favour.</p>
+<p>Go home and put to your wife and children the following question</p>
+<p>‘ You share with me the gains of my calling, do you not ?</p>
+<p>Weil ; doubtless you will take a share of the; retribution natural to such a life of lawlessness and cruelty as I lead.’</p>
+<p>Fear not, but we will remain here, even until you come back with their answer ; '' and they bound themselves thereto the most solemn oaths.</p>
+<p>The hunter could not clearly explain to himself what they were after.</p>
+<p>But such a simple request did not deserve to be refused, So he went home and put the question to his wife and children.</p>
+<p>But they laughed in his face and cried, “Are you gone mad? Who can deny that we have a right to a share of your earnings ? But, as to a share of the results of your crimes, why, the very idea is supremely absurd.”</p>
+<p>The hunter was dazed with surprise at this outburst of frank selfishness.</p>
+<p>The holy presence of the Sages purified his nature and brought out its nobler instincts.</p>
+<p>So, back he sped to where his strange visitors were. Tears of repen­ tance and grief streamed down his rugged face as he clasped their feet and exclaimed in despair, “ Lords of Compassion ! blind have I been till now ; a life of cruelty and iniquity did I lead, and went back upon the’noble traditions of the Brahmanas, to whom I belong by birth. I have run through the entire gamut of crime. And now I take my refuge in your mercy.</p>
+<p>Extend the shadow of your protection over me.’1</p>
+<p>No other helper have I.</p>
+<p>Then they took council among themselves. “Our poor friend is a Brahmana ; but he has chosen to degrade himself and lead a hunter’s life. Yet, he seeks refuge of us ; and. it behoves us to do something for him. Let us try upon him the effect of the all-potent Name of Sri Rama.</p>
+<p>He can have no better weapon to fight his past evil.” They called him unto them and said, “My good man ! We instruct you in the mystery of a very powerful mantra. But, as you have a long course of purification to go through, you cannot receive it as it is; we shall reverse it for you.</p>
+<p>Meditate upon it with your heart anc} soul, day and night, till we come baclq” u’They then whispered into his ears the syllables M ara and vanished from his sight.</p>
+<p>I he hunter planted his staff where they stood a moment ago and sat down there in all earnestness, in all sin­ cerity, to meditate upon the mighty spell. Many thousands of years passed over his head. The world and all it held slipped away from his consciousness. His various bodies were gra­ dually purified of everything gross and material and shone in their splendour and radiance.</p>
+<p>But there rose around him where he sat, a large ant-hill, that in course of time concealed him from view. The Sages were as good as their word. They came back to where their hunter-disciple sat, lost in profound meditation.</p>
+<p>“ Come out into the living world ” called they; and he came out from the ant-hill.</p>
+<p>The Sages laid their hands on his head in sweet blessing and said, “ Holy One ! The Name of the Lord has consumed your past sins.</p>
+<p>You have stood face to face with the Great Mystery.</p>
+<p>You are our equal.</p>
+<p>A second time were you born when you came out of yonder ant-hill.</p>
+<p>The world shall know you hence as Valmeeki (Son of the Ant-Hill). ”</p>
+<p>Thus did Valmeeki narrate the events of his former birth to Him whose life he sung.—A . R. Rajya Kanda. .14; A d. R . II. 6 ; Bhav. P. III. 10.</p>
+<p>Bhrigu and Valmeeki were the sons of Charshani and Varuna—Bh. VI. 10.</p>
+<p>IV.—The N um ber of Stanzas.</p>
+<p>The 7 cantos are divided into 500 chapters and 24,000 stanzas.</p>
+<p>(V. R . VII. 94).</p>
+<p>Govindaraja’s commentary ex­ tends only to so many;</p>
+<p>But, the actual number is 24,253. The commentator explains it thus :—</p>
+<p>It is many thousands of years since the poem was Sung.</p>
+<p>Innumerable versions of it would naturally have</p>
+<p>; the carelessness of the later copyists might have also contributed to this irregularity.</p>
+<p>It may be that Valmeeki set himself to sing the epic in 24,000 stanzas ; but, he was obliged to exceed the limit, more especially as it was sung and not written.</p>
+<p>We ought to take it that 24,000 is the lowest limit.</p>
+<p>The work would not fall short of it.</p>
+<p>The Day of Brahma comprises 1,000 Mahayugas. AManvantarais 1/14 of it; but Amara Simha, in his Lexicon has it that it comprises 71 Mahayugas, ignoring the fractional portion.</p>
+<p>Even so, 24 is the nearest total number in thou­ sands, the odd stanzas being ignored. But, as it stands, the South Indian edition in Grantha characters commented upon by Govindaraja contains;</p>
+<p>Cantos.</p>
+<p>' Chapters, j Stanzas. Balakanda<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">1</a></sup> ' ; a^hen iie heard the grand epic sung by Kusa and L av iX L J</p>
+<p>VII. 71.</p>
+<p>“ Whom shall I give it to ” thought Valmeeki ; and it so chanced that the royal twins Kusa and Lava touched his feet and begged to be taught the sacred song.— V. R. I. 4.</p>
+<p>So Valmeeki must have composed it when Rama held sway at Ayodhva and had put Sita away from himself.</p>
+<p>“ When the Tretayuga draws to its close and its successor the Dwapara takes its place, in that Twilight of Ages, I come down on earth as Sri Rama, son to Dasaratha, and lift the load of sin and sorrow from her shoulders.”— M. B. Santi Parva III. 39.</p>
+<p>VI.— The Epic.</p>
+<p>‘■'■This we should do;</p>
+<p>that we should not.</p>
+<p>This secures to happiness here and hereafter;</p>
+<p>that plunges us in misery now and for ever.</p>
+<p>This is good for us ; that is not so.”</p>
+<p>Now, no one denies that such dis­ criminative knowledge is extremely desirable and useful to all that make the journey of life.</p>
+<p>Tire</p>
+<p>Holy Writ (Vedas), the World-histories (Puranas), and the sacred Epics (Kavyas) give us such knowledge, if we but get at their Heart-Doctrine.</p>
+<p>Every one of these go to develop in us the same faculty of</p>
+<p>Right Discrimination ; but, 1 there is a difference in the process.</p>
+<p>Now, the Holy Writ is almost kingly in its authority. There is no questioning it, no altering it. It must be taken as it is and must be obeyed to the very letter.</p>
+<p>You may not take out the word Agni in a Mantra and replace it by its synonym, say— Vanhi. Why? The results predicated would not come about ; nay, evil, and that of no light kind will come out of it.</p>
+<p>“ If a Mantra be not rendered aright in rhythm, intonation or accent, if the letters are misplaced or omitted, the results fail to appear ; and the fool woulc) have drawn down death upon himself. Behold ! Thwashta sought to create one who could slay Indra.</p>
+<p>But, a slight change of accent and intonation made it to bring into existence one who was killed by Indra.”—Sruti. We may not at present understand the results of each and every commandment ; but we dare not disobey them; for it will bring forth evil.</p>
+<p>No one sits down to argue the orders of a general on the battle field or of a king on his throne ; he does not analyse it, examine its legality, morali­ ty or philosophic fitness.</p>
+<p>Even so, study the Holy Writ with care ; learn from it what to do and what to avoid. Follow the Right and keep away from the Path of Un­ righteousness. But, all this is primarily based on an unrea­ soned desire for happiness and fear of evil.</p>
+<p>Now, the World-histories adopt a milder tone.</p>
+<p>They command not, but offer friendly advice.</p>
+<p>“ This one did right and lived in happiness here and hereafter.</p>
+<p>This another chose the path, of wickedness and came to grief and misery now and beyond.”</p>
+<p>Thus we are ied to con­ clude that Rama should be our ideal and not Havana. This is the more pleasant way of learning the Rules of Life.</p>
+<p>The Epic deals with the question in a different way. It is not the nature of women to wear their hearts on their lips; but, none the less, they obtain what they want—and very often more.</p>
+<p>Even so, the epics carry a meaning on their surface ; but, there runs an under current of deep thought and instruction.</p>
+<p>Lovers of literature seek to pierce through the veil of words into that which lies beneaththe heart of the poet; and once found, it is a perennial source of joy.</p>
+<p>Hence, the epic is the best teacher of the three.</p>
+<p>A perfect Epic is flawless in every way ; it abounds in all excellences ; it has a beauty all its own.</p>
+<p>Rightly has it been named “ The child of the poet’s heart.” ^-■"^&gt;/‘There are three varieties of it. The Gadya Knyya (narra­ tive prose) of which Kadambari is the type; the Padya Kavya (narrative poetry), represented by</p>
+<p>Raghuvamsa; the Chatnpu (narrative prose and poetry), like the Bhojachampu.</p>
+<p>Man has to hand countless materials that go to build up his Palace of Happiness; even so the Epic.</p>
+<p>The words and their connotations, these form its body; the Heart Doctrine is its breath of life ; Metaphor, Simile, Plyperbole and the other Figures of Speech serve to adorn it gaily; puns, innuendos and the other inferred hints make up its list of personal excellences, bravery, fortitude, valour and the like.</p>
+<p>Vaidarbhi and the other varieties of diction are its generic attributes and ennoble it.</p>
+<p>Kaisiki and the other modes of style are its graceful motions. The harmonious arrangement of words is known as the Sayya, the soft bed on which it reclines at ease.</p>
+<p>Fire brings out the sweetness of objects and distil for us their essences ; even so the Pakas, the various Modes of composition.</p>
+<p>These are the ingre­ dients that heighten the beauty of the Epic.</p>
+<p>Words fall into three clsses •—</p>
+<p>Vachaka,</p>
+<p>Lakshaka and Vyanjaka;</p>
+<p>likewise their meanings.</p>
+<p>The Vachya represents the connotation as laid down in authoritative lexicons.</p>
+<p>The philosophers hold that the primal words were assigned their respective sig­ nificance by the Divine Being. The Lakshya seeks an allied and derivative signification where the first fails to be appropriate.</p>
+<p>The Vyangya comes to light when the words have been arranged in their grammatical order and have expressed their natural meaning;</p>
+<p>is apart from the above and renders it more graceful and charming. Dhvani is another name for it.</p>
+<p>There are numerous Figures of Speech, c h ie f amongst W h ich are a hundred. These do not belie the name g iven<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">2</a></sup> pun), to Gathi (the way), there are 24 Gunas (attributes) that go to make up the character of the Epic.</p>
+<p>These are to be found in the arrangement of the words themselves.</p>
+<p>Recti (Diction):—-this excellent choice of words is divided into,</p>
+<p>Vaidarbhi—difficult word-joinings, harsh letters and long compounds, find no place in it.</p>
+<p>Gaudi—long and tedious compounds characterise it and harsh letter.s</p>
+<p>Panchali—a happy combination of the above.</p>
+<p>Vritti (Style):—the words and the sense aptly render the varying emotions.</p>
+<p>This is of four kinds.—</p>
+<p>Kaisiki—reflecting the higher emotions of Love and Pathos.</p>
+<p>Arabhati—painting the Wonderful, the Humourous and the Serene.</p>
+<p>Satvati—picturing to us the Heroic and the Dreadful.</p>
+<p>Bharati—wherein the Terrible and the Repulsive find a voice,</p>
+<p>Sayycr— the words must be so arranged that their rela­ tions might not be far-fetched.</p>
+<p>P ak a:—unripe fruits are wrapped up in straw or other­ wise subjected to the influence of heat to make them soft and mellow.</p>
+<p>The nobility and grandeur of composition gives a beauty and charm to the emotions of the heart.</p>
+<p>Draksha Paha (the Grape) • The grape requires not much effort to make it yield its sweet juice ; so, the piece charms us with its manifold graces even while we read it.</p>
+<p>Nalikera Paka (the Cocoanut) : You have to painfully remove its hard rind, break through the shell, get at the nut and even then, you have to chew it soft before you enjoy its refreshing juice. Even so, the Epic does not easily surrender itself to you in all its beauty, but puts you through the veritable Labours of Hercules before it rewards you.</p>
+<p>The grape melts in your mouth ; the cocoannt is hard to crack. Between these are found the Madhu (the Honey) the Ksheera (the Milk),the Kadali (the Plantain), and the like.</p>
+<p>The Epic Inferior has no Dhvani to boast of, but the superficial graces of words and their natural meanings. ‘ Chitra’ is another name for it.</p>
+<p>The Epic, Middling the natural meaning preponder­ ates while the Dhvani peeps in now and then.</p>
+<p>The Epic Superior the Dhvani is essentially conspi­ cuous and graces the words and their natural significance. Towns, the ocean, mountains, seasons, moonlight, sunrise, pleasant recreations in charming groves, aquatic sports, carousals, love-making, pangs of separation, wedding, birth of a son, councils of state, gambling, military expeditions, battles and the happy times of the hero have each a chapter or more devoted to them.</p>
+<p>Various feelings and emotions that sway the human heart find perfect expression. The chapters are not long and tedious.</p>
+<p>The metres used in them are sweet to the ear.</p>
+<p>Each chapter varies the metre at its close.</p>
+<p>This is the Epic Perfect;</p>
+<p>and the Ramayana of Valmeeki is its best exponent.</p>
+<p>Such a work is a source of joy to us in this world and in the other. “An Epic brings us fame, wealth and worldly wisdom ; it keeps our feet from the Path of Evil ; it needs but be studied to charm ; it ever counsels us aright like a true love.”—Kavya Prakasa.</p>
+<p>“ Who will say that the study of noble Epics destroys not the dark brood of sin and evil in us ? Whom does it not charm ? Whom does it not save from the wiles of wrong?’'— King Bhoja-</p>
+<p>The Malta Kavya% the Grand Epic.</p>
+<p>The Hero ennobles the Epic.</p>
+<p>His very name drives away from us the Things of Darkness, and gathers round us the sweet Angels of good. Such a one must be sung of by it.—Bham ahacharya.</p>
+<p>“ The Mount</p>
+<p>Meru towers aloft in greatness and grandeur ; but the Tree of Plenty (Kalpaka) makes it more charming and graceful.</p>
+<p>Figures of Speech, Style, Diction, and Modes do beautify the Epic, But the perfect Hero is its crest-jewel.”— Udbhatacharya.</p>
+<p>‘‘ An Epic owes its life and fame to its noble Hero. ”•— Rudra Bhatta.</p>
+<p>“ The Hero’s noble attributes hold together the poet’s word-gems that shine for all time around the necks of the lovers of literature.”—Sahitya Meemamsa-</p>
+<p>The poet may be modest of speech and his attain­ ments of no very high order; but his choice of a Hero compels the attention of the most fastidious—King Bhoja.</p>
+<p>Else, the wise pay no great heed to them.</p>
+<p>The Maha Bharata lives for ever in the hearts of men, only because the Lord Sree Krishna forms its central figure and hero.</p>
+<p>The Science of Reasoning finds a place in the life of the Great One, since it affords analogical evidence and in­ ference that the Lord is the instrumental and material cause of the universe.</p>
+<p>The Science of Ritual is also useful in this way.</p>
+<p>One should learn the Holy Writ first and then alone proceed to inquire into the nature of the various Rules of Life laid down therein ; so begins the teaching.</p>
+<p>It sets itself to bring home to our hearts the Divine attributes and excel­ lences. It is the hand-maiden of the Royql Science of Self,</p>
+<p>The Vedanta, the Science of the Absolute, leads us to the feet of the Supreme One by holding up for our venera­ tion and ideal</p>
+<p>His countless perfections.</p>
+<p>The Monists hold that the Absolute has no attri­ butes.</p>
+<p>How then can the Science deal with the same ? How then can Vedanta profess to expound to us the nature and attributes of Brahman ?</p>
+<p>Though some passages deny any attributes to It, we can yet postulate that the absence of imperfection is perfection.</p>
+<p>Or, we predicate attributes of It in Its condi­ tioned and manifested aspect. Hence, Sciences and World-histories find a place in the estimation of the Wise and attain deathless fame, in so far as they contribute to unfold to human minds the glory of the Great One.</p>
+<p>The Ramayana of Valmeeki is the oldest Epic in the world ; and it bids fair to rule the hearts of men to the very end of Time.</p>
+<p>He who sung it is throned aloft in the Temple of Fame. And why ? Sree Rama, the Supreme One, is the Hero of his immortal poem. He is the noblest of the noble.</p>
+<p>His Name dispels the Things of Gloom and Darkness and Evil.</p>
+<p>All excellences find their perfect expression in him.</p>
+<p>'‘He who hath not drunk of the beauty of Rama's presence, he upon whom the benign glances of Rama have not rested, even for a while, the world throws him out as a thing peculiarly vile ; nay, his very self scorns him."— V. K. II. 17.</p>
+<p>Of a truth, it is but a waste of time and labour to study poems that come not up to the above level.</p>
+<p>The Hero</p>
+<p>Fame and valour are his ; the Aims of Life lie next his heart; round him centre the chief events • in him shine forth all heroic qualities; and he alone enjoys the supreme good that the poem holds out* ^ z ^ T h c Hero must exemplify in himself the following :—</p>
+<p>High birth (V. R. II. 1).</p>
+<p>His natural beauty, though unadorned, should captivate the hearts of the beholders, even as though it was adorned to perfection,</p>
+<p>He must hold his head higher than any other ruler of men and should bow to no other.</p>
+<p>His munificence and generosity must quite over­ whelm those that seek him.</p>
+<p>The grandeur of his presence must illuminate the world, even like the noon-day sun.</p>
+<p>A right adaptation of means to ends, a marvel­ lous perception, almost intuitive, of the when, the where, and the how, of human actions.</p>
+<p>A heart ever wedded to the Great Law (PAUL 2).</p>
+<p>Divine origin (P. R. II. 1).</p>
+<p>A perfect knowledge and mastery of all the know­ ledge of his time (V. R. II. 2).</p>
+<p>Supreme simplicity and unassumingness.</p>
+<p>The Hero is of four kinds :—</p>
+<p>Dhirodatta. Joy and sorrow, anger and grief ha power to move him not.</p>
+<p>Deep is his heart beyond ken, even when overwhelming emotions would lay bare its profundity.</p>
+<p>He would not see any one, man or beast, in pain or grief, but would at once devote himself to relieve it.</p>
+<p>He is remarkable by the almost utter absence of self. He sees through the Eye of Wisdom , and listens through the Ear of Experience.</p>
+<p>The Heroic emotions dominate in him.</p>
+<p>Dhiroddhaia■ Proud and jealous, he is a man of impulses.</p>
+<p>Of fierce deeds, he boasts of them and of him­ self, whenever the mood is on him.</p>
+<p>His knowledge of things enable him to make others see and hear and feel</p>
+<p>R—31 uvhat he likes.</p>
+<p>Quick to feel and ready to revenge, the Terrible characterises him.</p>
+<p>(3) Dliira Santa, Of infinite patience, all griefs touch him and vanish.</p>
+<p>He has ever a smile and a gentle word for all.</p>
+<p>The Serene finds its expression in him ; and he is a Brahmana as a rule.</p>
+<p>(4) Dhira Lalita■ He leaves the cares of state and its control to his sons or his ministers.</p>
+<p>The gentler and finer arts of life occupy his time and attention.</p>
+<p>A happy life and a quiet is what he aims after.</p>
+<p>The emotion of Love is the key-stone of his character.</p>
+<p>The Rasas (Emotions).</p>
+<p>A modification of mental consciousness brought into existence through</p>
+<p>(1 ) Vibliava:—Youth, b ea u ty , in te llig e n c e , the moon­ light, the S o u th e rn z e p h y r, th e sp ring , the flow ers, the jo y o u s n o te s of b ird s an d th e lik e (F. R. IV. I.)</p>
+<p>(2) Anubhava:—The witching glances of women, the play of their eye-brows, and the like.</p>
+<p>(3) Satvika:— Utter sympathy with others, even to the extent of experiencing in himself their joys and sorrows; and</p>
+<p>(4) Sanchari :—The minor emotions, 32 in number, from Dispassion to Anxiety.</p>
+<p>Nine are the Rasas, the flashes that play over the dark waters of the human heart— Love, Humour, Pathos, the Terrible, the Heroic, Fear, the Repulsive, Wonder and Serenity.</p>
+<p>Man and woman are moved strangely by each other ; and this is known as Sthayi Bhava, varying with everyone of the above emotions. But, till it developes into any one of these, the others should not dominate it ; the modifying causes, mentioned above, Vi bhava and the like, should nourish it and give it an independent existence</p>
+<p>Rasa.</p>
+<p>Man loses himself tin the experience of above is a very superficial mention of the chief varieties; but, the reader may profitably consult Dasa Rupaka and other works on Rhetoric).</p>
+<p>Love, Valour, the Terrible, the Wonderful and the Serene ought to find a place in any narration of the life of the Hero.</p>
+<p>If the above are in any way unsuited to the Hero-type selected ; or if the Hero and the Heroine are wanting in mutual and perfect love ; or if the love of the Heroine stands higher than that of the Hero ; or it animals, birds and savages form the subject of narration or description, it is a Perversion of Emotion.</p>
+<p>In the Ramayana, Love and the other Emotions find apt and perfect expression. Rama takes Seeta to wife and lives happily with her in his father’s capital for many years. The course of true love runs smooth here. Havana kidnaps her; and then we have a fine description of the miseries of sepa­ rated lovers.</p>
+<p>The episode of Surpanakha is a fine touch of humour. Dasaratha pines away of sorrow, having lost, through his own folly, the son of his heart; Pathos, supreme and touching, characterises the entire scene. Lakshmana’s deeds of valour illustrate the Heroic in man.</p>
+<p>Ravana and his impious brood, with their cruelties, their savage grandeur and their unbounded might, voice forth the Terrible. incident of Mareecha and his kin is a fine picture of the Fearful.</p>
+<p>Kabandha, Viradha and their fellow-monsters, ap­ propriate to themselves the Repulsive.</p>
+<p>Wonderful past belief are the deeds of battle and might of Ravana, Indrajit, Kumbhakarna and the like ; and Sabari, the woman-saint, embodies the Serene in her noble life.</p>
+<p>But, Love in its myriad aspects dominates the epic throughout ; the other emotions are but auxiliary.</p>
+<p>Some hold that the epic is titled The Fallot Ravana and that the Heroic is the masteremotion, while the others are but secondary. Others contend</p>
+<p>Valmeeki named his grand-work the Seeiacharitra ana Grief forms the key-note of the whole, while the others are its complements.</p>
+<p>The Heroine.</p>
+<p>She partakes to a very great extent of the excellent characteristics of the Hero, in so far as they are applicable to women.</p>
+<p>Her very name must be a Word Power to keep away evil and attract the Angels of Light. (For a fuller description of the heroine and her innumer­ able varieties, Dasa Rupaka and other standard works on the Poetics may be consulted),</p>
+<p>V I —The Aims o f Life,</p>
+<p>“ An Ithihasa should take as its subject some famous episode of the Past ; it should lead us to the realisation of Virtue, Wealth, Love and Beatitude” says the Sabdasthoma. The only World-records that come up to the mark are the Ramayana of Valmeeki, the Mahabharata of Vedavyasa and the Samhita of Gargacharya.</p>
+<p>Valmeeki divides his grand epic into the Pnrvakanda, narrating the life and adventures of Sree Rama, the Divine Incarnation ; and the Uttarakanda, where Vasishtha ini­ tiates Sree Rama into the Science of Brahman. The former inculcates virtue, wealth and love ; the latter forms the Light on the Path of Perfection.</p>
+<p>Virtue consists in the proper discharge of duties that are consonant to the Holy Books, that do not militate against the Right, and that mark the stage of Evolution the . Jeeva has reached.</p>
+<p>Wealth is the acquisition and the enjoyment of the goods of this world, power, place, fame, authority, influence and the like,</p>
+<p>Love is the master-passion that draws man and woman to one another.</p>
+<p>Valmeeki has utilised the various incidents in epic to exemplify the workings of the above.</p>
+<p>A father’s word is a law to the son; to discharge it to his very best is his duty ; right or wrong, pregnant with weal or woe, he may not stop to consider; and Kama renounced, with a glad heart, the mighty empire that was his by right and exiled himself to the lonely woods.</p>
+<p>Brotherly love, almost ideal, and the attitude of the youngers towards the eldest, no where finds more touching expression than in the relations of Rama,'i Lakshmana, Bharata, and Satrughna to one another.</p>
+<p>A wife’s place is ever by the side of her ^husband. Sunshine or rain, joy or sorrow, pleasure or pain, she should ever share it with him; and Seeta is the ideal wife for all time.</p>
+<p>Sages, hermits, and holy men form the life and soul of a people ; and a king’s highest duty consists in seeing that they want for nothing and are protected against every­ thing that might interfere with the proper discharge of their noble trust. Rama passed his word to the saints of Dandaka and laid low Viradha, Kabandha, Havana and the other workers of evil.</p>
+<p>Kings and Emperors in the pride of their power and might, are as nothing before the spiritual glory of a Brahmana; the superhuman efforts of Visvamithra and the humble reverence paid by Sree Rama, the Divine king, to the pure and the holy Ones are a lesson for all mankind.</p>
+<p>Strength and power, wealth and valour far above the human, and fierce embattled hosts countless as the sands of the ocean, are as nothing, if the possessor thereof turns away from the Path of</p>
+<p>Right to work evil upon the good and the wise and uproot the foundations of Law and Justice ; and the dreadful fate that overtook Havana and the millions that owned his sway, is a warning not to be despised.</p>
+<p>Virtue ever outweighs wealth in the estimation of the good ; Rama gave up, with a joyful heart, the king­ dom of the Ikshvakus and the wealth of the earth.</p>
+<p>Any service rendered to us, be it the slightest, should ever bear fruit in us, even like the seed of the spreading banyan. Jatayu, the Vulture-King, defended Seeta with his life; and Rama, the incarnation of the Divine, rendered unto him the last offices and passed him on to the Worlds of Light.</p>
+<p>Sugreeva offered him his friendship, consolation and help, when Rama wandered, heavy of heart and sore of foot, in the frightful solitudes of Dandaka ; he preserved for him the ornaments that Seeta threw down to him when she was spirited away by Havana ; in return, Rama gave him back his wife and a kingdom along with her.</p>
+<p>Vibheeshana, sore afflicted and pierced to the heart by the cruel words of his brother, sought refuge with Rama; length of life beyond that of mortals and unbounded sway over the Rakshasas of the world were his reward.</p>
+<p>Love should be aver in consonance with Virtue and Law ; else, it is sweet poison.</p>
+<p>Dasaratha laid his manhood at the feet of the imperious Kaikeyi, exiled his noble son to the dreadful forests even in the prime of his youth ; and-— the slave of Love paid for it with his life. Rama yielded to the importunities of Seeta to chase the golden deer and lost her.</p>
+<p>Vali deprived his brother of his wife, all unjustly and in hasty wrath, and—his life was the forfeit.</p>
+<p>Ravana laid violent hands on Seeta and—doomed himself to destruction, root and branch.</p>
+<p>True it is there are only some episodes in it that place our feet on the Path of Liberation ; but, the mystery of Man, the Universe and the Absolute, the various Paths that lead to It do not find a prominent place in it.</p>
+<p>The Lttarakanda or as it is better known, the Vasishtha Ramayana, deals with it in its entirety.</p>
+<p>The Poorvakanda Was taught to the royal '^O.uta:&#36;/Kusa and Lava ; and the Science of Self may not be property expounded therein.</p>
+<p>It is divided into six cantos of 24,000 stanzas; the sixth is further divided into the Poorva (Yuddha) and the Uttarakandas.</p>
+<p>The spiritual teachings in the Ratnayana are given by Valmeeki to Rharadwaja. It is a monumental work by itself.</p>
+<p>It is arranged into six Kandas of 32,000 stanzas, the last canto being divided into the Poorva and the Uttara. It is more popularly known as Gnana Vasishtha Ramayana and the Yoga Vasishtha Ramayana.</p>
+<p>There are no grounds to class this among the minor Puranas, as some have done.</p>
+<p>VII. Its divine origin.</p>
+<p>The Almighty Father sat on His Throne of Glory in the highest heavens. HI is consorts—Sree, Boorni and Neela (Divine Energies)</p>
+<p>graced His side. The Angels of Light and the Emancipated Souls thronged the Divine Presence, singing His glories, hut, the Lord s look was far away, to where His children groped in darkness on this mortal earth. "Ah me, We pity of it! they are as well entitled to be in my presence as an y of these ; but, they will not.</p>
+<p>As the grains of gold in the ball of wax, they are swirled among the waves of Matter and are lost-</p>
+<p>And out of the depths of His infinite compas­ sion towards those poor souls ever bound to the Wheel of provided vehicles of manifestation to them, that might dedicate them to rts service and thereby reach His feet.</p>
+<p>Yet, they would not be saved.</p>
+<p>A poor wretch was wringing his hands in despair on the banks of a torrent roaring jn its flood.</p>
+<p>A kind soul took pity on him [ and SaVe him a boat well-furnished, saying, “ My good man ! eeP l0t- Take tin's boat of mine, and cross over to yonder an v -wiftly and in safety/’</p>
+<p>The poor wretch was profuse thanks J he jumped into the boat and set her head against the current.</p>
+<p>But, alas J when he was on the safe side of the stream, his evil genius put it into his head to go along with the current, to where the river shattered itself to pieces over a sheer wall of rock and lost itself in the abyss be ­ low. Even so, the children for whom His heart bled misused the means of salvation so mercifully furnished them and were engulfed in the Quicksands of Pleasure.</p>
+<p>Then the Lord said to Himself, “ Poor things ! they have no means of following the Right and keeping away from the Wrong”; and He gave them His commandments- -The Vedas.</p>
+<p>Yet, his children 'would not be saved.</p>
+<p>They failed to construe the Holy Books aright ; they misunderstood i t; they perverted its purpose. Then, like a king who sets out to reclaim his rebellious subjects by the might of his presence, He chose to come down from his Worlds of Light down to this dark dull Earth and resolved to take birth as Rama, Lakshmana, Bharata, and Satrughna; for, Example is better than Precept,</p>
+<p>The king sets the pace and Iris subjects do but follow him.. Meanwhile, Brahma and the bright Gods had sought his protection from the terrible Rakshasas that hung like a pall of darkness over the worlds.</p>
+<p>Dasaratluu had gone through untold austerities to have the privilege of being His earthly father.</p>
+<p>Further, has lie not promised to all beings, “ I come down among you in every cycle* to lay low the wicked, exalt the righteous and to restore-the Great Law.’ As Rama, he rid the worlds of Ravana and *as a type of filial duty. As Lakshmana, he killed In dr a jit and lived out a life of sweet service to the Lord. As Bharata, he destroyed the wicked Gandharvasand made his life a touch­ ing lesson of supreme surrender to the Lord; and as S^trughna, he rid the earth of Lavana and illustrated in his life the noble doctrine of absolute service to the Lord’s Elect.</p>
+<p>Brahma, the Fashioner of the Worlds, ever intent upon the welfare of all beings, thought it a duty and a privi­ lege to preserve for all time the grand Truths so tatfght</p>
+<p><em>Scan pages 34–61 of the <a href="https://www.indianculture.gov.in/rare-books/title=Ramayana_of_Valmeeki:_Rendered_into_English,_Pa.../nid=240815">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p46-1">
+<p>2,255 Ayodhyakanda ...</p>
+<p>119</p>
+<p>4,(15 Aranyakanda</p>
+<p>2,732 Kishkindhakanda</p>
+<p>2,620 Sundarakanda</p>
+<p>3,006 Yuddhakanda</p>
+<p>131</p>
+<p>5,990</p>
+<p>110 Uttarakanda</p>
+<p>3,234</p>
+<p>647________ 24,253</p>
+<p>V.— When was it sung f</p>
+<p>Valmeeki composed this epic before Sri Rama celebra­ ted his horse-sacrifice.</p>
+<p>Ravana and his brood had been wiped out.— V. R. I. 4.</p>
+<p>Satrughna went to Mathura, killed Lavana in fair fight and ruled for over twelve years in his town.</p>
+<p>Returning to Ayodhya, he spent a night at the hermitage of Valmeeki;</p>
+<p>R—30&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-1">
+<p>th e m of Alatfckara</p>
+<p>From</p>
+<p>Slesha (th e</p>
+<p>(o rn am e n tatio n ).&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="preface.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: PREFACE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+PREFACE
+</div>
+</div>
+</a>
+<a href="bala-kanda.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. BALA KANDA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. BALA KANDA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
