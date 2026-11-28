@@ -1,0 +1,796 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-hinduliteraturec00wilsuoft-text/book-i-sakontala-2.html">
+<link rel="prev" href="book-i-introduction.html">
+<link rel="next" href="act-second.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ec8afd9609"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>Book I · Sakontala (2) - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#book-i-sakontala-2_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+Book I · Sakontala (2)
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Hindu literature; comprising the Book of good counsels, Nala and Damayanti, Sakoontala, the Ramayana, and poems of Toru Dutt. With critical and biographical sketches (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hindu-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+Hindu Literature
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="translator-s-preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+Translator's Preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-winning-of-friends.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. The Winning of Friends
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-parting-of-friends.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. The Parting of Friends
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="war.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. War
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="peace.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Peace
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nala-and-damayanti-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Nala and Damayanti (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Part II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-ii-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+Part II · Introduction
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ramayana.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Ramayana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Book I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-i-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+Book I · Introduction
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+Book I · Sakontala (2)
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="book-i-sakontala-2.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+Book I · Sakontala (2)
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#book-i-sakontala-2_1" class="md-nav__link">
+<span class="md-ellipsis">
+Book I · Sakontala (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="act-second.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Act Second
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prelude-to-act-third.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Prelude to Act Third
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="act-third.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Act Third
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prelude-to-act-fourth.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Prelude to Act Fourth
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="act-fourth.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Act Fourth
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="act-fifth.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Act Fifth
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prelude-to-act-sixth.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Prelude to Act Sixth
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="act-sixth.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Act Sixth
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="act-seventh.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Act Seventh
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-i-introduction-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Book I · Introduction (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jogadhya-uma.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Jogadhya Uma
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buttoo.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Buttoo
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sindhu.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Sindhu
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="near-hastings.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Near Hastings
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#book-i-sakontala-2_1" class="md-nav__link">
+<span class="md-ellipsis">
+Book I · Sakontala (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="book-i-sakontala-2">Book I · Sakontala (2)<a class="headerlink" href="#book-i-sakontala-2" title="Permanent link">&para;</a></h1>
+<h2 id="book-i-sakontala-2_1">Book I · Sakontala (2)<a class="headerlink" href="#book-i-sakontala-2_1" title="Permanent link">&para;</a></h2>
+<p>PROLOGUE</p>
+<p>Benediction</p>
+<p>Isa preserve you ! he who is revealed</p>
+<p>In these eight forms by man perceptible-</p>
+<p>Water, of all creation's works the first;</p>
+<p>The fire that bears on high the sacrifice</p>
+<p>Presented with solemnity to heaven;</p>
+<p>The Priest, the holy offerer of gifts;</p>
+<p>The Sun and Moon, those two majestic orbs,</p>
+<p>Eternal marshallers of day and night;</p>
+<p>The subtle Ether, vehicle of sound,</p>
+<p>Diffused throughout the boundless universe;</p>
+<p>The Earth, by sages called " The place of birth</p>
+<p>Of all material essences and things ";</p>
+<p>And Air, which giveth life to all that breathe. STAGE-MANAGER [after the recitation of the benediction, looking towards the tiring-room]. — Lady, when you have finished attiring yourself, come this way. ACTRESS [entering]. — Here I am, Sir; what are your commands ? STAGE-MANAGER. — We are here before the eyes of an audience of educated and discerning men ; and have to represent in their presence a new drama composed by Kalidasa, called " Sakoontala, or the Lost Ring." Let the whole company exert themselves to do justice to their several parts. ACTRESS. — You, Sir, have so judiciously managed the cast of the characters, that nothing will be defective in the acting. STAGE-MANAGER. — Lady, I will tell you the exact state of the case.</p>
+<p>319</p>
+<p>No skill in acting can I deem complete,</p>
+<p>Till from the wise the actor gain applause:</p>
+<p>Know that the heart e'en of the truly skilful,</p>
+<p>Shrinks from too boastful confidence in self. ACTRESS [modestly]. — You judge correctly. And now, what are your commands? STAGE-MANAGER. — What can you do better than engage the attention of the audience by some captivating melody? ACTRESS. — Which among the seasons shall I select as the subject of my song? STAGE-MANAGER. — You surely ought to give the preference to the present Summer season that has but recently commenced, a season so rich in enjoyment. For now</p>
+<p>Unceasing are the charms of halcyon days,</p>
+<p>When the cool bath exhilarates the frame;</p>
+<p>When sylvan gales are laden with the scent</p>
+<p>Of fragrant Patalas; when soothing sleep</p>
+<p>Creeps softly on beneath the deepening shade;</p>
+<p>And when, at last, the dulcet calm of eve</p>
+<p>Entrancing steals o'er every yielding sense. ACTRESS. — I will. [Sings.</p>
+<p>Fond maids, the chosen of their hearts to please,</p>
+<p>Entwine their ears with sweet Sirisha flowers,</p>
+<p>Whose fragrant lips attract the kiss of bees</p>
+<p>That softly murmur through the summer hours. STAGE-MANAGER. — Charmingly sung! The audience are motionless as statues, their souls riveted by the enchanting strain. What subject shall we select for representation, that we may insure a continuance of their favor? ACTRESS. — Why not the same, Sir, announced by you at first?</p>
+<p>Let the drama called " Sakoontala, or the Lost Ring," be the subject of our dramatic performance. STAGE-MANAGER. — Rightly reminded ! For the moment I had forgotten it.</p>
+<p>Your song's transporting melody decoyed</p>
+<p>My thoughts, and rapt with ecstasy my soul;</p>
+<p>As now the bounding antelope allures</p>
+<p>The King Dushyanta on the chase intent. [Exeunt.</p>
+<p>Scene. — A Forest Enter King Dushyanta, armed with a bow and arrow, in a chariot, chasing an antelope, attended by his Charioteer. CHARIOTEER [looking at the deer, and then at the King].—</p>
+<p>Great Prince,</p>
+<p>When on the antelope I bend my gaze,</p>
+<p>And on your Majesty, whose mighty bow</p>
+<p>Has its string firmly braced ; before my eyes</p>
+<p>The god that wields the trident seems revealed,</p>
+<p>Chasing the deer that flies from him in vain. KING. — Charioteer, this fleet antelope has drawn us far from my attendants. See! there he runs: —</p>
+<p>Aye and anon his graceful neck he bends</p>
+<p>To cast a glance at the pursuing car;</p>
+<p>And dreading now the swift-descending shaft,</p>
+<p>Contracts into itself his slender frame:</p>
+<p>About his path, in scattered fragments strewn,</p>
+<p>The half-chewed grass falls from his panting mouth;</p>
+<p>See ! in his airy bounds he seems to fly,</p>
+<p>And leaves no trace upon th' elastic turf.</p>
+<p>[With astonishment.</p>
+<p>How now ! swift as is our pursuit, I scarce can see him. CHARIOTEER. — Sire, the ground here is full of hollows ; I have therefore drawn in the reins and checked the speed of the chariot. Hence the deer has somewhat gained upon us.</p>
+<p>Now that we are passing over level ground, we shall have no difficulty in overtaking him. KING. — Loosen the reins, then. CHARIOTEER. — The King is obeyed. [Drives the chariot at full speed.} Great Prince, see! see!</p>
+<p>VOT.. TTT. — 21 321 322</p>
+<p>Responsive to the slackened rein, the steeds</p>
+<p>Chafing with eager rivalry, career</p>
+<p>With emulative fleetness o'er the plain;</p>
+<p>Their necks outstretched, their waving plumes, that late</p>
+<p>Fluttered above their brows, are motionless;</p>
+<p>Their sprightly ears, but now erect, bent low;</p>
+<p>Themselves unsullied by the circling dust,</p>
+<p>That vainly follows on their rapid course. KING [joyously]. — In good sooth, the horses seem as if they would outstrip the steeds of Indra and the Sun.1</p>
+<p>That which but now showed to my view minute</p>
+<p>Quickly assumes dimension; that which seemed</p>
+<p>A moment since disjoined in diverse parts,</p>
+<p>Looks suddenly like one compacted whole;</p>
+<p>That which is really crooked in its shape</p>
+<p>In the far distance left, grows regular;</p>
+<p>Wondrous the chariot's speed, that in a breath,</p>
+<p>Makes the near distant and the distant near.</p>
+<p>Now, Charioteer, see me kill the deer. [Takes aim. A VOICE [behind the scenes]. — Hold, O King! this deer belongs to our hermitage. Kill it not ! kill it not 1 CHARIOTEER [listening and looking]. — Great King, some hermits have stationed themselves so as to screen the antelope at the very moment of its coming within range of your arrow. KING [hastily]. — Then stop the horses. CHARIOTEER. — I obey. [Stops the chariot.</p>
+<p>Enter a Hermit, and two others with him. HERMIT [raising his hand]. — This deer, O King, belongs to our hermitage. Kill it not! kill it not!</p>
+<p>Now heaven forbid this barbed shaft descend</p>
+<p>Upon the fragile body of a fawn,</p>
+<p>Like fire upon a heap of tender flowers!</p>
+<p>Can thy steel bolts no meeter quarry find</p>
+<p>Than the warm life-blood of a harmless deer?</p>
+<p>Restore, great Prince, thy weapon to its quiver;<sup id="fnref:p352-1"><a class="footnote-ref" href="#fn:p352-1">1</a></sup></p>
+<p>More it becomes thy arms to shield the weak,</p>
+<p>Than to bring anguish on the innocent. KING. — "Pis done. [Replaces the arrow in its quiver. HERMIT. — Worthy is this action of a Prince, the light of Puru's race.</p>
+<p>Well does this act befit a Prince like thee,</p>
+<p>Right worthy is it of thine ancestry.</p>
+<p>Thy guerdon be a son of peerless worth,</p>
+<p>Whose wide dominion shall embrace the earth. BOTH THE OTHER HERMITS [raising their hands]. — May heaven • indeed grant thee a son, a sovereign of the earth from sea to sea! KING [bowing]. — I accept with gratitude a Brahman's benediction. HERMIT. — We came hither, mighty Prince, to collect sacrificial wood. Here on the banks of the Malini you may perceive the hermitage of the great sage Kanwa. If other duties require not your presence, deign to enter and accept our hospitality.</p>
+<p>When you behold our penitential rites</p>
+<p>Performed without impediment by Saints</p>
+<p>Rich only in devotion, then with pride</p>
+<p>Will you reflect, Such are the holy men</p>
+<p>Who call me Guardian ; such the men for whom</p>
+<p>To wield the bow I bare my nervous arm,</p>
+<p>Scarred by the motion of the glancing string. KING. — Is the Chief of your Society now at home? HERMIT. — No ; he has gone to Soma-tirtha to propitiate Destiny, which threatens his daughter Sakoontala with some calamity; but he has commissioned her in his absence to entertain all guests with hospitality. KING. — Good ! I will pay her a visit. She will make me acquainted with the mighty sage's acts of penance and devotion. HERMIT. — And we will depart on our errand.</p>
+<p>[Exit with his companions. KING. — Charioteer, urge on the horses. We will at least purify our souls by a sight of this hallowed retreat. CHARIOTEER. — Your Majesty is obeyed.</p>
+<p>[Drives the chariot with great velocity. KING [looking all about him]. — Charioteer, even without being told, I should have known that these were the precincts of a grove consecrated to penitential rites. CHARIOTEER. — How so? KING. — Do not you observe?</p>
+<p>Beneath the trees, whose hollow trunks afford</p>
+<p>Secure retreat to many a nestling brood</p>
+<p>Of parrots, scattered grains of rice lie strewn.</p>
+<p>Lo! here and there are seen the polished slabs</p>
+<p>That serve to bruise the fruit of Ingudi</p>
+<p>The gentle roe-deer, taught to trust in man,</p>
+<p>Unstartled hear our voices. On the paths</p>
+<p>Appear the traces of bark-woven vests</p>
+<p>Borne dripping from the limpid fount of waters.</p>
+<p>And mark!</p>
+<p>Laved are the roots of trees by deep canals,</p>
+<p>Whose glassy waters tremble in the breeze;</p>
+<p>The sprouting verdure of the leaves is dimmed</p>
+<p>By dusky wreaths of upward curling smoke</p>
+<p>From burnt oblations ; and on new-mown lawns</p>
+<p>Around our car graze leisurely the fawns. CHARIOTEER. — I observe it all. KING [advancing a little further]. — The inhabitants of this sacred retreat must not be disturbed. Stay the chariot, that I may alight. CHARIOTEER. — The reins are held in. Your Majesty may descend. KING [alighting]. — Charioteer, groves devoted to penance must be entered in humble attire. Take these ornaments.</p>
+<p>[Delivers his ornaments and bow to the Charioteer.]</p>
+<p>Charioteer, see that the horses are watered, and attend to them until I return from visiting the inhabitants of the hermitage. CHARIOTEER. — I will. [Exit. KING [walking and looking about}. — Here is the entrance to the hermitage. I will now go in.</p>
+<p>[Entering he feels a. throbbing sensation in his arm-</p>
+<p>Serenest peace is in this calm retreat,</p>
+<p>By passion's breath unruffled; what portends</p>
+<p>My throbbing arm? Why should it whisper here</p>
+<p>Of happy love? Yet everywhere around us</p>
+<p>Stand the closed portals of events unknown. A VOICE [behind the scenes]. — This way, my dear companions;</p>
+<p>this way. KING [listening]. — Hark ! I hear voices to the right of yonder grove of trees. I will walk in that direction. [Walking and looking about.] Ah! here are the maidens of the hermitage coming this way to water the shrubs, carrying watering-pots proportioned to their strength. [Casing at them. ] How graceful they look !</p>
+<p>In palaces such charms are rarely ours;</p>
+<p>The woodland plants outshine the garden flowers.</p>
+<p>I will conceal myself in this shade and watch them.</p>
+<p>[Stands gazing at them. Enter Sakoontald, with her two female companions, employed in the manner described. SAKOONTALA. — This way, my dear companions ; this way. ANASUYA. — Dear Sakoontala, one would think that father Kanwa had more affection for the shrubs of the hermitage even than for you, seeing he assigns to you who are yourself as delicate as the fresh-blown jasmine, the task of filling with water the trenches which encircle their roots. SAKOONTALA. — Dear Anasuya, although I am charged by my good father with this duty, yet I cannot regard it as a task. I really feel a sisterly love for these plants.</p>
+<p>[Continues watering the shrubs. KING. — Can this be the daughter of Kanwa ? The saintly man, though descended from the great Kasyapa, must be very deficient in judgment to habituate such a maiden to the life of a recluse.</p>
+<p>The sage who would this form of artless grace</p>
+<p>Inure to penance — thoughtlessly attempts</p>
+<p>To cleave in twain the hard acacia's stem</p>
+<p>With the soft edge of a blue lotus leaf.</p>
+<p>Well ! concealed behind this tree, I will watch her without raising her suspicions. [Conceals himself. SAKOONTALA. — Good Anasuya, Priyamvada has drawn this bark-dress too tightly about my chest. I pray thee, loosen it a little. ANASUYA. — I will. [Loosens it. PRIYAMVADA [smiling]. — Why do you lay the blame on me^</p>
+<p>Blame rather your own blooming youthfulness which imparts fulness to your bosom. KING. — A most just observation !</p>
+<p>This youthful form, whose bosom's swelling charms</p>
+<p>By the bark's knotted tissue are concealed,</p>
+<p>Like some fair bud close folded in its sheath,</p>
+<p>Gives not to view the blooming of its beauty.</p>
+<p>But what am I saying? In real truth, this bark-dress, though ill-suited to her figure, sets it off like an ornament.</p>
+<p>The lotus with the Saivala entwined</p>
+<p>Is not a whit less brilliant : dusky spots</p>
+<p>Heighten the lustre of the cold-rayed moon:</p>
+<p>This lovely maiden in her dress of bark</p>
+<p>Seems all the lovelier. E'en the meanest garb</p>
+<p>Gives to true beauty fresh attractiveness. £AKOONTALA [looking before her]. — Yon Kesara-tree beckons to me with its young shoots, which, as the breeze waves them to and fro, appear like slender fingers. I will go and attend to it. [Walks towards it. PRIYAMVADA. — Dear Sakoontala, prithee, rest in that attitude one moment. SAKOONTALA. — Why so? PRIYAMVADA. — The Kesara-tree, whilst your graceful form bends about its stem, appears as if it were wedded to some lovely twining creeper. SAKOONTALA. — Ah! saucy girl, you are most appropriately named Priyamvada (" Speaker of flattering things "). KING. — What Priyamvada says, though complimentary, is nevertheless true. Verily,</p>
+<p>Her ruddy lip vies with the opening bud;</p>
+<p>Her graceful arms are as the twining stalks;</p>
+<p>And her whole form is radiant with the glow</p>
+<p>Of youthful beauty, as the tree with bloom. ANASUYA. — See, dear Sakoontala, here is the young jasmine, which you named " the Moonlight of the Grove," the self-elected wife of the mango-tree. Have you forgotten it? SAKOONTALA. — Rather will I forget myself. [Approaching the plant and looking at it.] How delightful is the season when the jasmine-creeper and the mango-tree seem thus to unite in mutual embraces ! The fresh blossoms of the jasmine resemble the bloom of a young bride, and the newly-formed shoots of the mango appear to make it her natural protector. [Continues gazing at it. PRIYAMVADA [smiling]. — Do you know, my Anasuya, why</p>
+<p>Sakoontala gazes so intently at the jasmine? ANASUYA. — No, indeed, I cannot imagine. I pray thee tell me. PRIYAMVADA. — She is wishing that as the jasmine is united to a suitable tree, so, in like manner, she may obtain a husband worthy of her. SAKOONTALA. — Speak for yourself, girl ; this is the thought in your own mind. [Continues watering the flowers. KING. — Would that my union with her were permissible ! and yet I hardly dare hope that the maiden is sprung from a caste different from that of the Head of the hermitage.</p>
+<p>But away with doubt: —</p>
+<p>That she is free to wed a warrior-king</p>
+<p>My heart attests. For, in conflicting doubts,</p>
+<p>The secret promptings of the good man's soul</p>
+<p>Are an unerring index of the truth.</p>
+<p>However, come what may, I will ascertain the fact. SAKOONTALA [in a flurry], — Ah! a bee, disturbed by the sprinkling of the water, has left the young jasmine, and is trying to settle on my face, [Attempts to drive it away. KING [gasing at her ardently}. — Beautiful! there is something charming even in her repulse.</p>
+<p>Where'er the bee his eager onset plies,</p>
+<p>Now here, now there, she darts her kindling eyes</p>
+<p>What love hath yet to teach, fear teaches now,</p>
+<p>The furtive glances and the frowning brow.</p>
+<p>[In a tone of envy.</p>
+<p>Ah happy bee ! how boldly dost thou try</p>
+<p>To steal the lustre from her sparkling eye;</p>
+<p>And in thy circling movements hover near,</p>
+<p>To murmur tender secrets in her ear;</p>
+<p>Or, as she coyly waves her hand, to sip</p>
+<p>Voluptuous nectar from her lower lip!</p>
+<p>While rising doubts my heart's fond hopes destroy,</p>
+<p>Thou dost the fulness of her charms enjoy. SAKOONTALA. — This impertinent bee will not rest quiet. I must move elsewhere. [Moving a few steps off, and casting a glance around.] How now ! he is following me here.</p>
+<p>Help ! my dear friends, help ! deliver me from the attacks of this troublesome insect. PRIYAMVADA AND ANASUYA. — How can we deliver you ? Call</p>
+<p>Dushyanta to your aid. The sacred groves are under the king's special protection. KING. — An excellent opportunity for me to show myself. Fear not — [Checks himself when the words are half-uttered.</p>
+<p>Aside.} But stay, if I introduce myself in this manner, they will know me to be the King. Be it so, I will accost them, nevertheless. SAKOONTALA [moving a step or two further off]. — What! it still persists in following me. KING [advancing hastily]. — When mighty Puru's offspring sways the earth,</p>
+<p>And o'er the wayward holds his threatening rod,</p>
+<p>Who dares molest the gentle maids that keep</p>
+<p>Their holy vigils here in Kanwa's grove?</p>
+<p>[All look at the King, and are embarrassed. ANASUYA. — Kind Sir, no outrage has been committed; only our dear friend here was teased by the attacks of a troublesome bee. [Points to Sakoontald. KING [turning to Sakoontald]. — I trust all is well with your devotional rites ?</p>
+<p>[Sakoontald stands confused and silent. ANASUYA. — All is well, indeed, now that we are honored by the reception of a distinguished guest. Dear Sakoontala, go, bring from the hermitage an offering of flowers, rice, and fruit. This water that we have brought with us will serve to bathe our guest's feet. KING. — The rites of hospitality are already performed; your truly kind words are the best offering I can receive. PRIYAMVADA. — At least be good enough, gentle Sir, to sit down awhile, and rest yourself on this seat shaded by the leaves of the Sapta-parna tree. KING. — You, too, must all be fatigued by your employment. ANASUYA. — Dear Sakoontala, there is no impropriety in our sitting by the side of our guest : come, let us sit down here.</p>
+<p>[All sit down together. SAKOONTALA [aside]. — How is it that the sight of this man has made me sensible of emotions inconsistent with religious vows? KING [gazing at them all by turns]. — How charmingly your friendship is in keeping with the equality of your ages and appearance PRIYAMVADA [aside to Anasuyd]. — Who can this person be, whose lively yet dignified manner, and polite conversation, bespeak him a man of high rank ? ANASUYA. — I, too, my dear, am very curious to know. I will ask him myself. [Aloud.] Your kind words, noble Sir, fill me with confidence, and prompt me to inquire of what regal family our noble guest is the ornament ? what country is now mourning his absence? and what induced a person so delicately nurtured to expose himself to the fatigue of visiting this grove of penance? SAKOONTALA [aside]. — Be not troubled, O my heart, Anasuya is giving utterance to thy thoughts. KING [aside]. — How now shall I reply? shall I make myself known, or shall I still disguise my real rank? I have it;</p>
+<p>I will answer her thus. [Aloud.] I am the person charged by his majesty, the descendant of Puru, with the administration of justice and religion; and am come to this sacred grove to satisfy myself that the rites of the hermits are free from obstruction. ANASUYA. — The hermits, then, and all the members of our religious society have now a guardian.</p>
+<p>[Sakoontald gazes bashfully at the King. PRIYAMVADA AND ANASUYA [perceiving the state of her feelings, and of the King's. Aside to Sakoontald]. — Dear</p>
+<p>Sakoontala, if father Kanwa were but at home to-day SAKOONTALA [angrily}. — What if he were? PRIYAMVADA AND ANASUYA. — He would honor this our distinguished guest with an offering of the most precious of his possessions. SAKOONTALA. — Go to ! you have some silly idea in your minds.</p>
+<p>I will not listen to such remarks. KING. — May I be allowed, in my turn, to ask you maidens a few particulars respecting your friend ? PRIYAMVADA AND ANASUYA. — Your request, Sir, is an honor. KING. — The sage Kanwa lives in the constant practice of austerities. How, then, can this friend of yours be called his daughter? ANASUYA. — I will explain to you, Sir. You have heard of an illustrious sage of regal caste, Viswamitra, whose family name is Kausika. KING. — I have. ANASUYA. — Know that he is the real father of our friend. The venerable Kanwa is only her reputed father. He it was who brought her up, when she was deserted by her mother. KING. — " Deserted by her mother ! " My curiosity is excited;</p>
+<p>pray let me hear the story from the beginning. ANASUYA. — You shall hear it, Sir. Some time since, this sage of regal caste, while performing a most severe penance on the banks of the river Godavari, excited the jealousy and alarm of the gods ; insomuch that they despatched a lovely nymph named Menaka to interrupt his devotions. KING. — The inferior gods, I am aware, are jealous of the power which the practice of excessive devotion confers on mortals. ANASUYA, — Well, then, it happened that Viswamitra, gazing on the bewitching beauty of that nymph at a season when, spring being in its glory</p>
+<p>[Stops short, and appears confused. KING. — The rest may be easily divined. Sakoontala, then, is the offspring of the nymph. ANASUYA. — Just so. KING. — It is quite intelligible.</p>
+<p>How could a mortal to such charms give birth ?</p>
+<p>The lightning's radiance flashes not from earth.</p>
+<p>[Sakoontald remains modestly seated with downcast eyes.</p>
+<p>[Aside.} And so my desire has really scope for its indulgence. Yet I am still distracted by doubts, remembering the pleasantry of her female companions respecting her wish for a husband. PRIYAMVADA [looking with a smile at Sakoontald, and then turning towards the King}. — You seem desirous, Sir, of asking something further.</p>
+<p>[Sakoontald makes a chiding gesture with her finger. KING. — You conjecture truly. I am so eager to hear the particulars of your friend's history, that I have still another question to ask. PRIYAMVADA. — Scruple not to do so. Persons who lead the life of hermits may be questioned unreservedly. KING. — I wish to ascertain one point respecting your friend —</p>
+<p>Will she be bound by solitary vows</p>
+<p>Opposed to love, till her espousals only ?</p>
+<p>Or ever dwell with these her cherished fawns,</p>
+<p>Whose eyes, in lustre vicing with her own,</p>
+<p>Return her gaze of sisterly affection? PRIYAMVADA. — Hitherto, Sir, she has been engaged in the practice of religious duties, and has lived in subjection to her foster-father ; but it is now his fixed intention to give her away in marriage to a husband worthy of her. KING [aside], — His intention may be easily carried into effect.</p>
+<p>Be hopeful, O my heart, thy harrowing doubts</p>
+<p>Are past and gone ; that which thou didst believe</p>
+<p>To be as unapproachable as fire,</p>
+<p>Is found a glittering gem that may be touched. SAKOONTALA [pretending anger] . — Anasuya, I shall leave you. ANASUYA. — Why so? SAKOONTALA. — That I may go and report this impertinent</p>
+<p>Priyamvada to the venerable matron, Gautami.2 ANASUYA. — Surely, dear friend, it would not be right to leave a distinguished guest before he has received the rights of hospitality, and quit his presence in this wilful manner.</p>
+<p>[Sakoontald, without answering a word, moves away. KING {making a movement to arrest her departure, but checking himself. Aside} . — Ah ! a lover's feelings betray themselves by his gestures.</p>
+<p>When I would fain have stayed the maid, a sense</p>
+<p>Of due decorum checked my bold design</p>
+<p>Though I have stirred not, yet my mien betrays</p>
+<p>My eagerness to follow on her steps. PRIYAMVADA [holding Sakoontald back]. — Dear Sakoontala, it does not become you to go away in this manner. SAKOONTALA [frowning]. — Why not, pray? PRIYAMVADA. — You are under a promise to water two more shrubs for me. When you have paid your debt, you shall go, and not before. [Forces her to turn back. KING. — Spare her this trouble, gentle maiden. The exertion of watering the shrubs has already fatigued her.</p>
+<p>The water- jar has overtasked the strength</p>
+<p>Of her slim arms ; her shoulders droop, her hands</p>
+<p>Are ruddy with the glow of quickened pulses;</p>
+<p>E'en now her agitated breath imparts</p>
+<p>Unwonted tremor to her heaving breast;<sup id="fnref:p361-1"><a class="footnote-ref" href="#fn:p361-1">2</a></sup></p>
+<p>The pearly drops that mar the recent bloom</p>
+<p>Of the Sirisha pendant in her ear,</p>
+<p>Gather in clustering circles on her cheek;</p>
+<p>Loosed is the fillet of her hair : her hand</p>
+<p>Restrains the locks that struggle to be free.</p>
+<p>Suffer me, then, thus to discharge the debt for you. [Offers a ring to Priyamvada. Both the maidens, reading the name Dushyanta on the seal, look at each other with surprise. KING. — Nay, think not that I am King Dushyanta. I am only the king's officer, and this is the ring which I have received from him as my credentials. PRIYAMVADA. — The greater the reason you ought not to part with the ring from your finger. I am content to release her from her obligation at your simple request. [With a smile.} Now, Sakoontala my love, you are at liberty to retire, thanks to the intercession of this noble stranger, or rather of this mighty prince. SAKOONTALA [aside]. — My movements are no longer under my own control. [Aloud.] Pray, what authority have you over me, either to send me away or keep me back? KING [gazing at Sakoontald. Aside}. — Would I could ascerfain whether she is affected towards me as I am towards her! At any rate, my hopes are free to indulge themselves. Because,</p>
+<p>Although she mingles not her words with mine,</p>
+<p>Yet doth her listening ear drink in my speech;</p>
+<p>Although her eye shrinks from my ardent gaze,</p>
+<p>No form but mine attracts its timid glances. A VOICE [behind the scenes}. — O hermits, be ready to protect the animals belonging to our hermitage. King Dushyanta, amusing himself with hunting, is near at hand.</p>
+<p>Lo ! by the feet of prancing horses raised,</p>
+<p>Thick clouds of moving dust? like glittering swarms</p>
+<p>Of locusts in the glow of eventide,</p>
+<p>Fall on the branches of our sacred trees;</p>
+<p>Where hang the dripping vests of woven bark,</p>
+<p>Bleached by the waters of the cleansing fountain.</p>
+<p>And see !</p>
+<p>Scared by the royal chariot in its course,</p>
+<p>With headlong haste an elephant invades</p>
+<p>The hallowed precincts of our sacred grove;</p>
+<p>Himself the terror of the startled deer,</p>
+<p>And an embodied hindrance to our rites.</p>
+<p>The hedge of creepers clinging to his feet,</p>
+<p>Feeble obstruction to his mad career,</p>
+<p>Is dragged behind him in a tangled chain;</p>
+<p>And with terrific shock one tusk he drives</p>
+<p>Into the riven body of a tree,</p>
+<p>Sweeping before him all impediments. KING [aside]. — Out upon it! my retinue are looking for me, and are disturbing this holy retreat. Well! there is no help for it ; I must go and meet them. PRIYAMVADA AND ANASUYA. — Noble Sir, we are terrified by the accidental disturbance caused by the wild elephant.</p>
+<p>Permit us to return into the cottage. KING [hastily]. — Go, gentle maidens. It shall be our care that no injury happen to the hermitage. [All rise up. PRIYAMVADA AND ANASUYA. — After such poor hospitality we are ashamed to request the honor of a second visit from you. KING. — Say not so. The mere sight of you, sweet maidens, has been to me the best entertainment. SAKOONTALA. — Anasuya, a pointed blade of Kusa-grass 3 has pricked my foot; and my bark-mantle is caught in the branch of a Kuruvaka-bush. Be so good as to wait for me until I have disentangled it. [Exit with her two companions, after making pretexts for delay, that she may steal glances at the King. KING. — I have no longer any desire to return to the city. I will therefore rejoin my attendants, and make them encamp somewhere in the vicinity of this sacred grove. In good truth, Sakoontala has taken such possession of my thoughts, that I cannot turn myself in any other direction.</p>
+<p>My limbs drawn onward leave my heart behind,</p>
+<p>Like silken pennon borne against the wind.<sup id="fnref:p363-1"><a class="footnote-ref" href="#fn:p363-1">3</a></sup></p>
+<p><em>Scan pages 349–363 of the <a href="https://archive.org/details/hinduliteraturec00wilsuoft">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p352-1">
+<p>The speed of the chariot resembled drawn by seven green horses, having that of the wind and the sun. Indra before him a lovely youth without legs, was the god of the firmament or at- who acts as charioteer, and who is mosphere. The sun, in Hindoo mythol- Aruna, or the Dawn personified, ogy, is represented as seated in a chariot&#160;<a class="footnote-backref" href="#fnref:p352-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p361-1">
+<p>The Matron or Superior of the female part of the society of hermits. Their authority resembled that of an abbess in a. convent of nuns.&#160;<a class="footnote-backref" href="#fnref:p361-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p363-1">
+<p>A grass held sacred by the Hindoos and freely used at their religious cere-</p>
+<p>monies. Its leaves are very long and taper to a needle-like point.&#160;<a class="footnote-backref" href="#fnref:p363-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="book-i-introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Book I · Introduction">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+Book I · Introduction
+</div>
+</div>
+</a>
+<a href="act-second.html" class="md-footer__link md-footer__link--next" aria-label="Next: 8. Act Second">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+8. Act Second
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
