@@ -1,0 +1,889 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-ic-243303-text/shalya-parva.html">
+<link rel="prev" href="karna-parva.html">
+<link rel="next" href="savarni-parva.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ec8afd9609"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. SHALYA PARVA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61-shalya-parva" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. SHALYA PARVA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Mahabharata of Krishna-Dwaipayana Vyasa: Udyogaparva (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="adi-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ADI PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="udyoga-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. UDYOGA PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bhishma-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. BHISHMA PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="drona-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. DRONA PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karna-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. KARNA PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. SHALYA PARVA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="shalya-parva.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. SHALYA PARVA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-shalya-parva" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 SHALYA PARVA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="savarni-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. SAVARNI PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mausala-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. MAUSALA PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mahaprasthanika-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. MAHAPRASTHANIKA PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ashramavasika-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. ASHRAMAVASIKA PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="moksha-dharma-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. MOKSHA DHARMA PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xxxiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Section XXXIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-cxlix.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Section CXLIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-clxxxvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Section CLXXXVI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-shalya-parva" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 SHALYA PARVA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6-shalya-parva">Chapter 6: SHALYA PARVA<a class="headerlink" href="#chapter-6-shalya-parva" title="Permanent link">&para;</a></h1>
+<h2 id="61-shalya-parva">6.1 SHALYA PARVA<a class="headerlink" href="#61-shalya-parva" title="Permanent link">&para;</a></h2>
+<p>'xgv,. unto Bhimasena’s car are yoked coursers endued with the speed of the wind and the splendour of the seven Hishis.</p>
+<p>And steeds of sable bodies and backs variegated like the wings of the Tittiri bird, all presented by his gratified brother Falguna, and superior to chose of the heroic Falguna himself, cheerfully bear Sahadeva.</p>
+<p>And Nakula of Ajmida’s race, the son of Madri, is borne, like Indra the slayer of Yitra, by excellent steeds presented by the great Indra himself, all mighty as the wind and endued with great speed.</p>
+<p>And ex­ cellent steeds of large size, equal unto those of the Pandavas themselves in age and strength, endued with great swiftness and of handsome make, and all presented by the celestials, cany those youthful princes, the sons of Subhadra and Draupadi!’ ”</p>
+<p>S ection LYI.</p>
+<p>"Bhritarashtra said,—‘Whom hast thou, 0 Sanjay, seen to have, from affection, arrived there, and who will, iu behalf of the Pandavas, fight my son’s forces ?’</p>
+<p>‘ Sanjay a said,— ‘I have seen Krishna, the foremost of fhe Andhakas and the Vrishnis, arrived there, and Chekitana. as also Satyaki otherwise called Yuyudhana.</p>
+<p>And those two mighty car-warriors, proud of their strength and famed over nil the world, have joined the Pandavas, each with a separate Akshauhini of troops. And Drupada, the king of the Ptinchalas, surrounded by his ton heroic so,is—Satyajit and others—■ headed by Dhrishtadyumna, ami well protected by Cikhandin, and having furnished his soldiers with every necessary, hath come there with a full Akthauhini, desirous of honoring Yudhishthira,</p>
+<p>And that lord of earth, Virata, with his two sons Sankha and Uttara, as also with those heroes Suryadatta and others— headed by Madiraksha and surrounded by one A kshauh in i of troops, hath, thus accompanied bv brothers and sons, joined the son of Pritha. And the son of Jarasundha the king ot Maghadha, and Dhristaketu the king of the Chedis, have separately j ■me there, each accompanied by an .1 '-'. h'mi of troops.</p>
+<p>And the rive brothers of li kaya, all haviior purple flags, have. joined the Pandavas, surrounded by an t 20 ] Akshauhini of troops,</p>
+<p>These, numbering to this extent, have I seen assembled there, and these, on behah of the Pandavas, will encounter the Dhartarashtra host! That great car-warrior, Dhrishtadymnna, who is acquainted with human, celestial, Gdnclharva, and Asura arrays of battle, leadeth that host. king, Bhishrna the son of Cantanu has been assigned to Cikhandin as his share. And Virata with all his Matsya warriors will support Cikhandin.</p>
+<p>The mighty king of the Madras hath b^en assigned to the eldest son of Pandu as his share, though some are of opinion that those two are not well matched, Duryodhana with his sons and his century of brothers, as also the rulers of the East and the South, have been assigned to Bhimasena as his share.</p>
+<p>Kama the son of Vikartana, and Jayadratha the king of the S'ndhios, have been assigned to Arjuna as his share.</p>
+<p>And those heroes also on the earth who arc incapable of being withstood and who are proud of their might, have been accepted by Arjuna as his share.</p>
+<p>And those mighty bowmen, the five royal • brothers of Kekaya, will put forth their strength in battle, accepting the Kekaya warrior* (on Dhritarashtra’s side) as antagonists.</p>
+<p>And in their share are included the Malavas also, and the Calwakas, as also the two famous warriors of the Trigarta host who have sworn to conquer or die.*</p>
+<p>And all the sons of Duryodhana and Pus^asana, as also king Vnhadvala, have been assigned to Subhadra’s son as his -hare.</p>
+<p>And those great bowmen, the sons of Draupadi, having cars furnished with gold-embroider­ ed banners, all headed by Dhrishtadyumna, will, O Bharat a, advance against Droua.</p>
+<p>And Clu knana on his car desireth i.o encounter Somadatta in single combat on his, while Satyaki is anxious to battle against the Blioja chief Kritavariuan,</p>
+<p>And the heroic son of Madri, Sahadeva, who setteth up terri­ ble roars in battle, hath intended to take as his share thy brother-in-laiv the son of Suvaia.</p>
+<p>Aud Nakula also, the son ot Modravati, hath intended to ;:akc as his share the deceitful</p>
+<p>Uhi a and the tribes of the Saraswata-.</p>
+<p>As for all the other<sup id="fnref:p230-1"><a class="footnote-ref" href="#fn:p230-1">1</a></sup></p>
+<p>the earth, 0 monarch, who will go to battle, the sons of Pamlu have, by naming them, distributed them in their own respective shares. Thus hath the Pandava host been, distributed into divisions.</p>
+<p>Do thou now, without delay, with thy sons, act as thou thinkest best!’ ”</p>
+<p>“Dhrifcarashtra said,— ‘Alas, all my foolish sons addicted to deceitful dice, are already dead when it is the- mighty Bhiuta with whom they desire an encounter in the field of battle !</p>
+<p>All the kings of the earth too, consecrated by Death himself for sacrifice, will rush to the Gandiva fire like so many moths !</p>
+<p>Methiuks my host is already put to flight by those illustrious warriors injured before by me i</p>
+<p>Who, indeed, shall follow to battle my warriors whose ranks will be broken by the sons of Pandu in the encounter ?</p>
+<p>All of them are mighty car-warriors, possessed of great bravery, of famous achievements, endued with great prowess, equal unto the suu or the fire ' energy, and all victorious in battle !</p>
+<p>Those that have Yudhish thira for their leader, the slayer of Madhu for their protector, the heroic Savyasachin and Vrikodara for their warriors, and Nakula, and Sahadeva, and Dhrishtadyumna the son of Pnshata, and Satyak’, and Drupada, and Dhrishtaketu with his son, nud Uttamiujas, and the unconquerable Yudhamanyu of the Panchalas, and Cikhandin, and Kshatradeva, and Uttara. the son of Virata, and the Kacayas, the Cbedis, the Matsyas, the Srinjayas, Vablnu the sou of Virata, the Panchalas, and the Prabhadrakas, for fighting for them, those, indeed, from whom Iudra himself cannot, if they are unwilling, snatch this earth, —-those heroes, cool and steady in fight, who can split the very mountains—alas, it is with them that arc endued with every virtue and possessed of superhuman prowess that this wicked non of mine, O Sanjaya, dcsireth to fight, disregarding mo even though 1 am crying myself hoarse !’</p>
+<p>“Duryodhana said,—‘Both the Pandavas and ourselves are ot the same race; both they and we crawl on the same earth Way then dost thou think that victory will declare itself for only the. Piudavas !</p>
+<p>Bhishma, Drona, Kripa, th unconquer­ able Kama. Jayadratho, Somudatta. and A^wathinnan mighty bowmen and endued with great energy,— me iacapu de of feeing vanquished *by Indra himself united with the celes­ tials !</p>
+<p>What sayst thou then, O father, of the Pandavas ? All these noble and heroic kings of the earth, bearing weapons, O father, arc quite capable, for my sake, of withstanding the Pandavas, while the latter are not capable of even gazing at my troops !</p>
+<p>I am powerful enough to encounter in battle the Pandavas with their sons.</p>
+<p>O Bharata, all those rulers of the earth who are anxious for my welfare will certainly seize all the Pandavas like a herd of young deer by means of a n et! tell thee, iu consequence of our crowds of cars and nets of arrows, the Panchalas and the Pandavas will all be routed 1’ ”</p>
+<p>“Dhritarashtra said,—‘0 Sanjaya, this my son speaketh like a mad man, for he is incapable of vanquishing in battle Yudhishthira the just!</p>
+<p>This Bhishma truly knoweth the might of the famous, powerful, virtuous, and high-souled Pandavas and their sons, for he doth not wish a battle with those illustrious ones !</p>
+<p>But tell me again, O Sanjaya, of their movements !</p>
+<p>Tell me, who are inciting those illustrious and mighty bo.vmen endued with great activity like priests en­ kindling (homo,) fires with liabations of clarified butter !’</p>
+<p>“Sanjaya said,— '0 Bharata, Dhrishtadyumna is always urging the Pandavas to war, saying,—Fight, ye best among the Bharatas ■</p>
+<p>Do not entertain the least fear !</p>
+<p>All those rulers of the earth who, courted by Dbritarashtra’s son, will come to that fierce encounter marked by showers of weapons,—indeed, I alone will encounter all those angry kings assembled together •with their relatives, like a whale seizing little fishes from the water.*</p>
+<p>Bhishma and Drona and Kripaand Kama and Drona's son and Galya and Suyodbana,— them all I will with­ stand like the bank resisting the swelling sea ! Uni a him saying thu the virtuous king Yudhishthira said,- -The Panchalas and tin Pandavas wholly depend upon thy prowess and steadiness ! Kcscue us safely from the war !</p>
+<p>I know, O mighty-armed one that thou art firm in the duties of the Kshatriya order ! Thou art, indeed, quite competent to alone smite the Kauravas ! When tin latter, eager for fight, will stand before us, what</p>
+<p>■* ba’ lat, The use «i the ablative here i. pecul-.,v&lt; to San-krir.—T. thou, O represser of foes, wilt arrange, will certainly be for our good !</p>
+<p>Even this is the opinion of those acquainted with the scriptures that the hero wTho, displaying his prowess, rallieth those that after the rout run away from the battle­ field, seeking for protection, is to be bought with a thousand ! Thou, 0 bull among men, art brave, mighty, and powerful &gt; Without doubt, thou art that deliverer of those that are over­ powered with fear on the field of battle !— And when the righteous Yudhishthira the son of Kunti said this, Dhrishtadyumna fearlessly addressed me in these words,— Go thou, O /&#36;'utn, without delay, and say unto all those that have come to fight for Duryodhana, say unto the Kurus of the Pratipa dynasty with the Valhikas, the son of Caradwata, and Kama and Drona, and Droua’s son, and Jayadratha, and Dufasana, and Vikarna, and king Duryodhana, and Bhishma,— Do not su ffer youpselves to be slain by Arjuna, who Is protected by t he. celestials.</p>
+<p>Before that happens, let some good man approach Yudhishthira and entreat that son of Panda, that best of men, to accept the kingdom (surrendered by them) without delay.</p>
+<p>There is no warrior on the earth like unto Savyasachin, son of Panda, of prowess i ncapable of being baffled. Tiie. ccU stial car of the holder of Gandiva is protect' l by the very gods.</p>
+<p>He is incapable of being vanquished by human beings.</p>
+<p>Do not, therefore, bend your mind to war !—</p>
+<p>S ection L V II.</p>
+<p>“Dhritarashti a said,—‘Yudhishthira the son of Panda in endued with Kshatriya energy and leadeth th</p>
+<p>Brahmacharya u ide of life from hi s very youth.</p>
+<p>Alas, with him these foolish sons of mine desire to fight, disregarding me that am thus bewailing !</p>
+<p>I ask thee, 0 Duryodhana, 0 foremost of the Bharata rant, desist from hostility!</p>
+<p>O chastiser of toes, under any circumstances, war is never applauded ! Halt the earth is quit e enough for the main I ■ nance of t,hvself and all thy followers !</p>
+<p>Give back unto the sons of Panda, O chastiser of foes, their proper share!</p>
+<p>All the Kuravas deem even this to be consistent ,ith justice that thou shouldst liiSkc peace with the high-souled ions of Fandu ! Reflect thou, 0 son, and thou wilt find that this thy army is for thy own death i</p>
+<p>Thou understandest not this from thy own folly i 1 myself do not desire war, nor Vahlika, nor Bhishma, nor Drona, nor Acwathaman, nor Sanjaya, nor Somadatta, nor Gala, nor Kripa, nor Satyavrata, nor Purumitra, nor Jaya, nor Bhuri^rnvas,—in fact, none of these desireth war ! Indeed, those warriors upon whom the Kauravas, when afflicted by the foe, will have to rely, do not applaud war !</p>
+<p>O child, let that be acceptable to thee!</p>
+<p>Alas, thou dost not seek it of thy own will, but it is Kama and the evil-minded Dusijasana and Cakuni the son of Suvala that are leading thee to i t !’</p>
+<p>“Puryodhana said,— ‘I challenge the Pandavas to battle, without depending upon thyself, Drona, or A9wathaman, or Sanjaya, or Vikarna, or Kamvoja, or Kripa, or Vahlika, or Satyavrata, or Purumitra, or Bhuriijravas, or others of thy party !</p>
+<p>But, O bull among men, only myself and Kama, O sire, are prepared to celebrate the sacrifice of battle with all the neccessary rites, making Yudhishthira the victim ! that sacrifice, my car will be the altar: my sword will be the smaller laddie, my mace, the larger one, for pouring libations; •—my coat of mail will be the assembly of spectators ; my four steeds will I,e the officiating priests; my arrows will be the blades of Ku^a grass ; and fame will bo the clarified butter I 0 king, performing, in honor of Yama, such a sacrifice in battle the ingredients of which will all be furnished by our­ selves, we will return victoriously, coverd with glory after hav­ ing slain our foes 1</p>
+<p>Three of us, O sire, viz, myself and Kama and my broth' r Duscasana,— will slay the Pandavos in battle ! Either I, slaying the Pand as, wilisway this Earth, or the sons of P&udu; having slain me, will enjoy this Earth ! king, 0 thou of unfading glory, I would sacrifice my life, kingdom, wealth, every thing, but would not bo able to live side by side with the Pindftvas ! O venerable one, I will not surrender to the Pandavas even that much of laud which may<sup id="fnref:p234-1"><a class="footnote-ref" href="#fn:p234-1">2</a></sup><sup id="fnref:p234-2"><a class="footnote-ref" href="#fn:p234-2">3</a></sup><sup id="fnref:p234-3"><a class="footnote-ref" href="#fn:p234-3">4</a></sup> ■ ■ 'this fool who is about to proceed to Yama’s abode ! Like tigers among a herd of deer, those foremost of smiters— the sons of Pandu,— will smite down your principal leaders assembled for battle !</p>
+<p>Methinks, the Bharata host, like a helpless woman, will bo afflicted and crushed and hurled to a distance by Yuyudhana of long arms !</p>
+<p>Adding to the strength of Yudhishthira’s army which without him was already sufficient, Cini’s son will take up his stand on the field of battle and scatter his arrows like seeds on a cultivated field!</p>
+<p>And Bhimasena. will take up his position in the very van of the combatants, and all his soldiers will fearlessly stand in his rear as behind a rampart.</p>
+<p>Indeed, when thou, 0 Duryodhana, wilt behold elephants, huge as hills, prostrated on the ground with their tusks disabled, their temples crushed and bodies dyed with gore,—-in fact, when thou wilt see them lying on the field of battle like riven hills, then, affraid of a contact with him, thou wilt remember these my words ! Beholding thy host consisting of cars, steeds, and elephants, consumed by Bhimasena and presenting the spectacle of a wide-spread con­ flagration’s track, tiiou wilt remember these my words !</p>
+<p>If ye do not make peace with the Paudavat, a heaving calamity wi" bo yours !</p>
+<p>Slain by Bhimasena with his mace, ye will rest in peace!</p>
+<p>Indeed, when thou wilt see the Kuril host levelled to the ground by Bhima like a large forest torn up by the roots, then wilt thou remember these my words !’ ”</p>
+<p>Vai^ampayaua continued.— “Having said this unto all those rulers of the earth, the king, addressing Sanjaya again, asked him as follows.”</p>
+<p>S ection L V III.</p>
+<p>“Dhritarashtr* said,—‘Tell me O thou of groat, wisdom, what the high-souled Vasudeva and Dliunaujaya said !</p>
+<p>f ani anHous to hear from thee all about this.’ ”</p>
+<p>“Sanjaya said,— Listen, O king, as T toll thee tin state in which I found Krishna and Dlmnanjaia</p>
+<p>1 will also. O Bharata, tell thee what those heroes said!</p>
+<p>0 king, mill looks bout down ami hands joined together, and with souses 'Tvell restrained, I entered the inner apartments for conferring with those gods among men ! Neither Abhimanyu nor the twins can repair to that place where the two Krishnas and Draupadi and the lady Satyabhama are.</p>
+<p>There I beheld those chastisers of foes, exhilarated with Basaia, wine, their bodies smeared with sandal paste and decked with - flowery garlands. Attired in excellent robes and adorned with celestial orna­ ments, they sat on a golden dais decked . with numerous gems and spread over with carpets of diverse texture and hue.</p>
+<p>And 1 beheld Ke&lt;;ava’s feet resting upon Arjuna’s lap w hile those of the high-souled Arjuna rested upon the laps of Krishna, and Satyabhama.</p>
+<p>Partna then pointed out to me (for a seat) a foot-stool made of gold.</p>
+<p>Touching it with my hand, I seat­ ed myself down on the ground.</p>
+<p>And when he withdrew his feet from the footstool, I beheld auspicious marks on both his soles.</p>
+<p>Tnese consisted of two longitudrinal limes running from heel to fore-toe.</p>
+<p>O sire, endued with black complexions, of high statures, and erect like gala trunks, beholding those youthful heroes both seated on the same seat, a great fear seized me ! They seemed to me to be India and Vishnu seated together, though Jluryodhana of dull sense koweth it not, in consequence of his reliance on Drona and Bhishma and on the loud vaunts of Kama!</p>
+<p>Tnat very moment 1 was convinced that the wishes of Yudhishthira the just who had those two for obeying his orders were certain to ‘ succeed.</p>
+<p>Hospitably entertained with food and drink, mid honored with other courtesies, I conveyed to them thy message, placing my joined hands on my head.</p>
+<p>Then Fartha, removing Kegava’s aus­ picious foot from his lap with his hand scarred by the flap­ pings of the bowstring, urged him to speak.</p>
+<p>Sitting up erect like I tidin’a banner, adorned with every ornamet, and r. ombling ludra himself in energy, Krishna then addressed me. And the words w hich that beet of speakers said were sweet, charming, and mild, though awful and alarming to the sons of Dhriimashtra.</p>
+<p>Indeed, the wmrds uttered by Krishna who alone is tit to speak, wore of correct emphasis and accent, and pregnant with meaning, though heart-rending in the cud!</p>
+<p>And Vasudova said,— O Sanjaya, say thou these worth. unto the wise Dhritarashtra and in the hearing of that foremost of the Kurus, Bhishma— and also of Drona having first saluted at our request, 0 SiUa, all the aged ones and having enquired after the welfare of the younger ones !</p>
+<p>Do ye celebrate diverse sacrifices, making presents unto the Srdhmanas, and rejoice ye with your sons and wives, for a great danger threatens y e ! Do ye give away wealth unto deserving persons, beget desirable sons, and do agreeable offices to those that are dear to thee, fo r king'Yudhishthira is eager fo r victory ! While I teas at a distance, Krishna weepingly invoked me, saying—Oh Govinda !</p>
+<p>0 Govinda !■— That debt, accumula­ ting with time, hath not yet been paid off by m e!</p>
+<p>Ye have provoked hostilities until that Savyasdchin who hath for his bow the invincible Gandiva of fiery energy and ivho hath me for his help-mate!</p>
+<p>Who, even if he were Purandarcc himself, would challenge Pdrtha having me for his help-mate, unless, of course, his span were full f</p>
+<p>He that is capable o f vanquishing Arjuna in battle is, indeed, able to uphold the Earth wifli his two arms, to consume all created things in anger, and hurl the celestials from Heaven !</p>
+<p>Among celes­ tials, Asuras, and men, among Yakshas, Gandharvas, and Ndgas,! do rot fiad the person that car encounter A rjuna in outlie.</p>
+<p>That wonilcrf til story svhich is heard oj an encounter ‘in the city of Virata between a single person on one side and innumerable warriors on the other, is sufficient proof of this!</p>
+<p>Thai ye dll fi id in all Ji ■ ‘Hons being routed in thit city oj Virata by that son of Panda singly, is sufficient proof of this !</p>
+<p>M :ght, prowess, energy, speed, lightness of hand, indrfaiigablenes8, and patience arc n&lt;4 to be found in any one, ele suvo Pdrtha!—Th.is spoke llrishike^a cheering up Lartha bv his words and roaring li e rainehargod clouds in the firmament.* Having heard these Words of K ava, the diadem-<sup id="fnref:p237-1"><a class="footnote-ref" href="#fn:p237-1">5</a></sup><sup id="fnref:p237-2"><a class="footnote-ref" href="#fn:p237-2">6</a></sup></p>
+<p>[Y a n a-</p>
+<p>S e c t io n L I X,</p>
+<p>Vaiyampayana said.— "Having heard these vrords of Sanjaya, the monarch endued with the eye of wisdom took that speech into his consideration as regards its merits and demer­ its.</p>
+<p>And having counted in detail the merits and demerits as far as he could, and having exactly ascertained the strength and weakness of both parties, the learned and intelligent king ever desirous of victory to his sons then began to com­ pare the power* of both sides.</p>
+<p>And having at last ascertained that the Pandavas were endued with strength and energy both human and divine, and that the Kurus were much weaker, Daritarashtra said unto</p>
+<p>Huryodhana,— ‘This anxiety, O Duryodhar.a, always filleth me !</p>
+<p>Indeed, it doth not leave</p>
+<p>Truly, it seemeth that I behold it with my eyes 1</p>
+<p>This conviction is not a matter of inference !</p>
+<p>All created beings show great affection for their offspring, and do, to the best of their power, what is agreeable and beneficial to them.</p>
+<p>This is generally to be seen also in the case of benefactors.</p>
+<p>They that are good always desire to return the good done to them and to do what is highly agreeable to their benefactors, Remembering vhat was done to him at Khandava, Agni will, no doubt, render aid to Arjuna in this terrible encounter be­ tween i he Kurus and the Pandavas.</p>
+<p>And from parental affection, Dharma and other celestials, duly invoked, will come together to the aid of the Pandavas.</p>
+<p>I think that to live them from Bhishma and Drona and Kripa, the celes­ tials will be filled with wrath resembling the thunderbolt in its effects.</p>
+<p>Endued with energy and well-versed in the use of weapons, those tigers am ug men, the -ons of Pritha, when uni ed with the celestials, will be inonpable of being even gaxed upon by human warriors ! Hr who hath the irresistible, ■ vcelienr, and celestial Gandiva for his bow ; he who hath a<sup id="fnref:p238-1"><a class="footnote-ref" href="#fn:p238-1">7</a></sup> " isdaxob structed in its action, is stationed the monkey-image of celestial origin ; whose car is unequalled on the earth girt by four seas, and the rattle of which as heard by men is like the roar of the clouds and which like the rolling of the thunder frightens the foe ; he whom the whole world regards as super­ human in energy ; he whom all the kings of the earth know to be the vanquisher of the very gods in battle ; he that taketh up live hundred arrows at a time and in the twinkling of the eye, shooteth them, unseen by others, to a great distance; that son of Pritha and tiger among car-warriors and chastiser of foes, whom Bhishma and Drona and Kripa and Drona’s son and Calya the king of the Madras and, in fact, all impartial persons, regard as incapable cf being vanquished by even earth­ ly kings of superhuman prowess, when ready for fight ; who shooteth at one strcch full five hundred arrows, and who is equal unto Kartavirya in strength of arms ; that great bowman, Arjut.a, equal unto Indra or Upendradn prowess,— I behold that great warrior committing a groat havoc in this terrible battle !</p>
+<p>0 Bharata, reflecting on this day and night, I am unhappy and sleepless, through anxiety for the welfare of the Kurus !</p>
+<p>A terrible destruction is about to overtake the Kurus !</p>
+<p>If there is nothing but peace for ending this quarrel, I am for peace with the Parthas and not for war !</p>
+<p>0 child, I always deem the Pandavas mightier than the Kurus !’ ”</p>
+<p>Section LX.</p>
+<p>Vai^ampayana said.—“Hear ing-the.se words of his father, the passionate son of Dhritnrashtra, inflamed with great virath, again said these words.— 'Thou think eat the Parthas having the celestials for their allies, are i capable of being vamp idl­</p>
+<p>Let this thy fear,- 0 best of kings, be dispelled !</p>
+<p>Tho gods attained to their divinity for absence of desire, ot envy, of cov ctou siK a n d of enmity, as also for their indifference to all worldly affairs.</p>
+<p>Formerly, Dwaipayana-Vyasn. nod Narnda of great ascetic austerities, and Rama the son oi Jimadagn:. told us this.</p>
+<p>The gods nevr like human beings, engage in work, O bull of the Bharata race, from desire, or v &gt;m h. or ifiovotousness, or envy !</p>
+<p>Indeed, if Agni, or Vayu, or Dharma, or Indra, or the A9wins had ever engaged in work from wor.dly desire, then the sons of Pritha could never have ■Gillen into distress !</p>
+<p>Do not, therefore, by any means, indulge m such anxiety, because the gods, O Bharata, always set their eyes on affairs worthy of themselves.</p>
+<p>If, however, envy or lust becomes noticeable in the gods in consequence of their yielding to desire, then, according to what has been ordained by the gods themselves, such envy or lust can never prevail. Charmed by me, Agni will be instantly extinguished, even if ho blazes up all around for consuming all creatures ! the energy with which the gods are endued is, indeed, great. Lut know, 0 Bharata, that mine is greater than that of the gods</p>
+<p>If the Earth herself cleaves in twain, or moun­ tain crests split, I can re-unite them, O king, by my in­ cantations before the eyes of all !</p>
+<p>If for the destruction i f this universe of animate and inanimate, mobile and im­ mobile creatures, there happencth a terrific tempest or stony shower of loud roar, I can always, from compassion for created beings, stop it before the eyes of all !</p>
+<p>When the waters are solidified by me, oven cars and ihfantry can move over them !</p>
+<p>It is I who set agoing all the affairs of both gods and Aauraa !</p>
+<p>Unto whatever countries I go with my Alrhauhir,i s on any mission, my steeds move whithersoever I desire ! Within my dominions there are no fearful snakes, and pro­ tected by my ineantrilions creatures within my territories are never injured by other that are frightful.</p>
+<p>The very clouds, O king, pour, as regards those dwelling in my dominions,, showers as much as they desire and when they desire ! All my subjects, again, are devoted to re ligion and arc never subject to calamities* of season.</p>
+<p>The Agwins, Yayu, Agni, Indra with the Maruts, and Dharma will not venture to protect my foes.</p>
+<p>If these had been able to protect by their might iny adversaries, never would the sons of Pritha have fallen iui-j such distress for three and ton years !</p>
+<p>I toll theo<sup id="fnref:p240-1"><a class="footnote-ref" href="#fn:p240-1">8</a></sup></p>
+<p>that nicthcr gods, nor Gandharvas, nor Asuras, nor Mdkshasas, are capable of saving him who hath incurred my displeasure !</p>
+<p>I have never before been baffled as regards the reward or punishment that I intended to bestow or inflict on friend or foe !</p>
+<p>If ever, 0 represser of foes, I said,— this is to he,— that hath always been /</p>
+<p>People, therefore, have always known me as a speaker of truth /</p>
+<p>All persons can bear wit­ ness to this my greatness, the fame of which hath spread all around.</p>
+<p>I mention this, 0 king, for thy information and not from pride !</p>
+<p>Never had I, 0 king, praised myself before, for to praise one’s own self is mean !</p>
+<p>Thou wilt hear of the de­ feat of the Pandavas and the Matsyas, the Panchalas and the Kekayas, of Satyaki and Vasudeva, at my hands !</p>
+<p>Indeed, as rivers, on entering the ocean, are entirely lost in it, so the Pandavas with all their followers, on approaching me, will all be annihilated !</p>
+<p>My intelligence is superior, my energy is superior, my prowess is superior, my knowledge is superior, my resources are superior by far to those of the Pandavas ! Whatever knowledge of weapons is in the grandsire, in l)rona, and Kripa, and Calya, and Cala, exist in me as well</p>
+<p>“Having said these words, O Pharata, Duryodliana, that represser of foes, again asked Sanjaya in order to ascertain the proceedings of Yudhishthira bent upon war.”*</p>
+<p>S ection LXI.</p>
+<p>Yaicc mpayana said.—“Without much minding Dhritara h ■ tra the son of Vich'travirya who was about to ask of Part ha, Kama said unto Dbritarashtra’s son these words, cheering up the spirit of the assembled Kurus.</p>
+<p>Coming to know of the false preteneef* under which I obtained the Brahma weapon of old from llama, the latter told me,— When thy hour will come thy memory will fail thee in respect of this ireapon /—liven<sup id="fnref:p241-1"><a class="footnote-ref" href="#fn:p241-1">9</a></sup></p>
+<p>preceptor !</p>
+<p>That great Rishi of fierce energy is capable of consuming even the entire Earth with her seas ! Ly attention and personal bravery, I appeased his heart. have that weapon with me still, and my period is not yet rutl •</p>
+<p>J am&gt; therefore, fully competent (to win victory) ! Lvit the responsibility be mine !</p>
+<p>Having obtained the favour of. that Rishi, I will slaying within the twinkling of the eye the Panchalas, the Karushas, the Hatsyas, and the sons of Pritha with their sons and grandsons, bestow on thee numerous regions won by my weapons !</p>
+<p>Let the grandsire and Drona and all the kings stay with thee !</p>
+<p>I will slay the sons of Pritha, marching forth with the cheif warriors of m y army</p>
+<p>Let that task be mine !’— Unto him speaking thus, Bhishma said,—‘What sayest thou, O Kama ?</p>
+<p>Thy intellect js clouded at the approach of thy hour !</p>
+<p>Knowest thou not, O Kama, that when the chief is slain the sons of Dhritarashtra will all be slain ?</p>
+<p>Having heard of the feat achieved by Dhananjaya, with Krishna only as his ally, at the burning of the Khandava forest, it behoveth thee with thy friends and relatives to restrain thy mind !</p>
+<p>The dart that the illustrious and adorable chief of the celestials, the great Indra, gavethee, thou wilt -oe, will be broken and reduced to ashes when struck by Ke^ava with his discus !</p>
+<p>That other shaft of ser­ pentine mouth that shineth (in thy quiver) and is respectfully worshipped by thee with flowery garlands, will, O Kama, when struck by the son of Pandu with his shafts, perish with thee ! O Kama, the slayer of Yana and Bhumi’s son (Naraka), vasudova himself, who hath, in the thickest of battle slain fo-M equal and even superior to thee,—protecteth the diademdecked Arjuna!</p>
+<p>“Kama mid,—‘Without doubt, the chief of the Vrishnis is even sol</p>
+<p>Further, I admit, that that high souled one i» f von more than that !</p>
+<p>Let, however, the grandsire listen to thi effect of the bit of harsh speech that he hath uttered ! lay down my weapons !</p>
+<p>The grandsire will henceforth be- 1)old me in court only and not in battle !</p>
+<p>After thou hast become quiet, the rulers of the earth will behold my prowess in thr world !’ '</p>
+<p>Vaioampayana continued.— “Having said this, that great bowman (Kama), leaving the court, went to his own abode. Bhishma, however, 0 king, addressing Diiryodhana in the midst of the Kurus, and laughing aloud, said,— ‘How truly doth the Suta’s son keep his promise !</p>
+<p>Why, having repeat­ edly given his pledge, saying,—The kings of Avanti and Kalinga, Jayadratha, and Ghediddhaja and Valhika stand­ ing as spectators, l will slay hostile warriors by thousands and tens of thousands,— how will he discharge that obliga­ tion ?</p>
+<p>Having distributed his divisions in counter array and scattering heads by thousands, behold the havoc committed by Bhimasena *</p>
+<p>Indeed, that moment when, representing him­ self as a Brahmana unto the holy and blameless Rama Yikartana’s son obtained that weapon, that vile wretch lost both his virtue and asceticism !’-r-0 king of kings, when Bhishma said this after Kama had gene away giving up his weapons, Duryodhana, that foolish son of Vichitravirya’s son, addressed Cintauu’s son in these words.”</p>
+<p>S ection LXII.</p>
+<p>“Duryodhana said,— “ The sons of Pritha are all as other men, and are, in fact, of earthly birth as other men. then dost thou think that they are sure to win victory ? Both ourselves and they are equal in energy, in prowess, in age, in<sup id="fnref:p243-1"><a class="footnote-ref" href="#fn:p243-1">10</a></sup></p>
+<p>mamabuahata.</p>
+<p>[Y akaintclligence, in knowledge of the scriptures, in weapons, in the art of war, in lightness of- hand, and in skill.</p>
+<p>All of ua are of the same species, all being men by brith.</p>
+<p>How then, O grandsire, dost thou know that victory will be theirs ? do not seek the accomplishment of m y aims by relying upon thee, or Drona, or Kripa, or Valhika, or upon the other kings ! Myself, and K am a the son of Vikart-ana, and m y brother Dusf-asana, will slay in battle the five Sous of Pandu by</p>
+<p>Then shall we, 0 king, gratify Brdhmanas whetted arrows ! by performing great sacrifices of diverse kinds, with abundant D'lkshindis, and by gifts of kine, and horses and wealth ! W hen my troops will drag by the aid of their mighty arms the Pandavas in battle like hunters dragging a herd of deer by a neC or whirlpools drawing a crewless boat, then the sons of Panda, beholding us their foe supported by crowds of cars and ele­ phant, will give up their pride, and not they alone hut Kecava also!’—-Hearing this, Vidura said,— 'Venerable persons of cer­ tain knowledge say that in this world Self-restraint is highly hi neficial.</p>
+<p>In the case of a Brahmana especially, it is his duty.</p>
+<p>lie whose Self-restraint followetli charity, asceticism, knowledge, and study of the Vedas, always winrn th success, forgiveness, and the fruit of his gifts.*</p>
+<p>Self-restraint enhanc ' ll energy, and is an excellent and holy attribute.</p>
+<p>Freed ftoiu sin and hia energy increased by Self-restraint, one acquireth even Brahma through it.</p>
+<p>People are always afoard of tl.vh:e that are without Self-restraint as if the latter wore very Rakthasas.</p>
+<p>Aud it is for keeping tlmse under check that the Self-PS is tent created the Kehatriyas !</p>
+<p>It hath been said 1 bat Self-restraint is an excellent vow for all Inc four modes of life,</p>
+<p>I regard those attributes a its indications which owe their origin to Self-restraint.</p>
+<p>Those indications are forgiveness, firmness of mind, abstention from injury, an equal regard for all things, truthfulness of speech, simplicity, control over the senses, patience, softness of speech, modesty, steadiness, liberality, mildness, contentment, and faith. that hath Self-restraint casteth ■ off lust, avarice, pride, wrath, sleep, boastfulness, self-esteem, malice, and sorrow.</p>
+<p>Purity and the absence of crookedness and fraud, are the distinctive marks of a man of Self-restraint.</p>
+<p>He that is not covetous, that is satisfied with a little, that regardeth not objects pro­ voking lust, and that is os grave as the ocean, is known 03 a man of Self-restraint.</p>
+<p>He that is well-behaved, of a good disposition and a contented soul, that knoweth his own Self and is possessed of wisdom, winneth great regard here and attaineth to a blissful state hereafter.</p>
+<p>Possessed ot mature wisdom, he that hath no fear of other creatures and whom other creatures fear not, is said to be the foremost of men.</p>
+<p>Seeking the good of all, he is a universal friend, and no one is made unhappy by him.</p>
+<p>Endued with gravity like that of the ocean and enjoying contentment in consequence of bis wisdom, such a man is always calm and cheerful.</p>
+<p>Regulating their conduce according to the acts practised by the righteous of olden times and before their eyes, they that are Self-restrained, being devoted to peace, rejoice in this world ! Or, abandoning Work because contented iu consequence of Knowledge, such a person, with his senses under control, moveth quietly in this world, waiting for the inevitable hour and absorption into Brahma !</p>
+<p>And as the track of feathery creatures iu the sky is incapable of being perceived, so the path of a sage enjoviug contentment m consequence of Knowledge is not vis,bla* Abandoning the world lie that betaketh himself, in pursuit of emancipation, to the Sannyata mode of life, bath bright<sup id="fnref:p245-1"><a class="footnote-ref" href="#fn:p245-1">11</a></sup><sup id="fnref:p245-2"><a class="footnote-ref" href="#fn:p245-2">12</a></sup></p>
+<p>Section. LXIII.</p>
+<p>'A idura said,—‘AA7e have heard, O sire, from old men, that' once on a time a fowler spread his net on the ground for catching feathery denizens of the air.</p>
+<p>And in that net were ensnared at the same time two birds that, lived together.</p>
+<p>And taking the net up, the two winged creatures soared together into the air.</p>
+<p>And seeing them soar into the sky, the fowler, ‘ without giving way to despair, began to follow them in the direction they flew.</p>
+<p>Just then an ascetic living in a hermi­ tage (close by), who had finished bis morning prayers, saw the fowh-r running in that manner hoping still to secure the feathery creatures.</p>
+<p>And seeing that tenant of the earth quickly pursuing those tenants of the air, the as otic, O Kauravya, addressed him in this Slot;a,—</p>
+<p>0 fowler, it appeal's very strange and wonderful to me that thou that art a treader o f the earth pursucst yet a couple o f creatures that arc tenants of the air !—</p>
+<p>The fowler said,—These two, united together, are taking away my snare.</p>
+<p>There, however, where they will quarrel they will come under my control.— ’</p>
+<p>Vidura continued,— ‘The two bird*, doomed to death, soon after quarreled.</p>
+<p>And when the foolish pair quarreled, they both fell on the earth.</p>
+<p>And when, ensnared in the meshes of death, they began to contend angrily against c c h Other, the fowler approached unperceived and seized them both. Even thus those kinsmen who fall out with one another for the sake of wealth fall into the hands of the enemy like the birds ] hav cited, in consequence of their quarrel.</p>
+<p>Eating together, talking together, asking after one another's welfare, and meeting together,—those are the duties of kinsmen and &lt;»t contention under any circumstances.</p>
+<p>Those kinsmen, that with loving hearts wait on the old, become unconquerable like o, forest guarded by Hons.</p>
+<p>While those, O bull of the Bharata rac e, that hating won e.'-ormous riches nevertheless behave like mean-minded men. always contribute to the pros­ perity of their foes !</p>
+<p>Kinsmen, 0 Dhritarashtra, O bull of</p>
+<p>Part* .]</p>
+<p>tTEYOGA PABVA.</p>
+<p>219 the Bharata race, are like charred brands, which blaze up when united but only smoke when disunited !</p>
+<p>I will now tell thee something else that I saw on a mountain breast.</p>
+<p>Having listened to that also, do, 0 Kauravya, what is for thy best ! Once on a time we repaired to the Northern mountain accom­ panied by some hunters and a number of Brahmanas fond of discoursing on charms and medicinal plants.</p>
+<p>That Northern mountain, Gandhamadana, looked like a grove, overgrown as its breast was on all sides with trees and plants.</p>
+<p>And blazing with diverse kinds of medicinal herbs, it was inhabited by Siddhas and Gcmdkarvas. And there we all saw a quantity of honey, of a bright yellow colour and of the measure of a jar, placed on an inaccessible precipice of the mountain.</p>
+<p>That honey, which was Kuvera's favourite drink, was guarded by snakes of virulent poison. And it was such that a mortal drink­ ing of it would win immortality, a sightless man obtain sight, and an old man would become a youth.</p>
+<p>It was thus that those Brahmanas conversant with sorcery spoke about that honey, And the hunters, seeing that honey, desired, O king, to obtain</p>
+<p>And they all perished in that inaccessible mountain-cave abounding with snakes.</p>
+<p>In the same way this thy son desirclh to enjoy the whole earth without a rival !</p>
+<p>He beholdeth the honey, but seeth not, from folly, the terrible fall ! It is true, Duryodhaua desireth an encounter in battle with Savya ichin, but I do not- see that energy or prowess in him winch may carry him safe through it.</p>
+<p>On ». single car Arjuua conquered the whole earth.</p>
+<p>At the head of their hosts Bhishma and Drona and others were frightened by Arjuna and utterly routed at the city of Virata.</p>
+<p>Remember what t "jk place on that occasion.</p>
+<p>He forghc h still, looking up to thy face and waiting to know what thou doesfc ! Drupada, u d the king of the Matsyas, and Dhananjnya, when angry, will, like I' vui :'s of fire urged by the wmd, K tve no remnant (of thy army) !</p>
+<p>O Dhritarashtra, Like up king Yudhishthira on thy lap since both parties can, under no circumstances, hove vic­ tory when they engage in battle !’ ”</p>
+<p>S ection LXIV.</p>
+<p>“Dhritarashtra said,— ‘Consider, 0 Duryodhana, 0 dear son, what I tell thee !</p>
+<p>Like an ignorant traveller thou thinkest the wrong path to be the right one, since thou art desir­ ous of robbing the energy of the five sons of Pandu who are even as the five elements of the universe in their subtile form upholding all mobile and immobile things !*</p>
+<p>Without the certain sacrifice of thy life thou art unable to vanquish Yudhishthira the son of Kunti, who is the foremost of all virtuous persons in this world !</p>
+<p>Alas, like a tree defying the mighty tempest, thou chafest at Bhimasena who hath not his peer (among men, in might and who is equal unto It ami himself in battle !</p>
+<p>What man of sense would encounter in battle the wielder of Gandiva, who is the foremost of all ■wielders of weapons as Mem among mountains ?</p>
+<p>What man is there whom Dhristadyumna the prince of Punchala cannot overthrow, shooting his arrows among the foe like the chief of the celestials hurling his thunder-bolt ?</p>
+<p>That honored warrior among the Andhakas and the rishnis, the irresistible Satyaki, ever engaged in the good of the Pandavas, will also slaughter thy host !</p>
+<p>WThat man of sense, again, would en­ counter the lotus-eyed Krishna who, as regards the measure of his energy and power, surpasseth the three worlds ? regards Krishna, his wives, kinsmen, relatives, his own soul, and th , whole earth, put on one scale, weigheth with Dhananjaya on the other !</p>
+<p>Tnat Vasudova, upon whom Arjuna rclieth, is irresistible, and that host where Keqava is, becomcth irre­ sistible everywhere !</p>
+<p>Listen, therefore, 0 child, to tin coun­ sels of those well-wishers of thine whose words arc always for thy good !</p>
+<p>Accept thou thy aged grandsire, Bhisbma the son of Can tan u, as thy guide !</p>
+<p>Listen thou to what [ say, and what these well-wishers f the Kurus, Drona, and Kripn, and Vikurna, and king Valhika, sny 1</p>
+<p>These all are as l my­ self •</p>
+<p>I» behoveth thee to regard them as much as thou th« element* in :l eir lubtile state -T. x^ e g 6rdest me, since, 0 Bharata, all these are conversant with morality and bear affection to thee as much as I m yself! The panic and rout, before thy eyes, at the city of Virata, of all thy troops with thy brothers, after surrender of the kine, — indeed, that wonderful story that is heard of an encounter at that city between one and many, is a sufficient proof (of the wisdom of what I say) !</p>
+<p>When Arjuna singly achieved all that, what will not the Pandavas achieve when united together ? Take them by the hand as thy brothers, and cherish them with a share of the kingdom !’ ”</p>
+<p>S ection LXV.</p>
+<p>Vaicampayana said.— “Having addressed Suvodhana thus, the highly blessed and wise Dhritarashtra again asked Sanjaya, saying,—‘Tell me, 0 Sanjaya, what thou hast not yet said, viz, what Arjuna told thee after the conclusion of Vasudeva’s speech, for great is my curiosity to hear it !’</p>
+<p>“Sanjaya said,—‘Having heard the words spoken by Yasudeva, the irresistible Dhananjava the son of Kunti when the opportunity nine, said these words in the hearing of Wisudeva !—0 Sanjaya, our grandsire the son of t'hntanu. and Dhritarashtra, and Drona, and Kripa, and Kama, and king Valhika, and Drona’s son. and Somadatta, and Cakuni the son of Snvala ; and Dus^asana, and Caia, and Purumitrn, and Vivincati; and Vikarna, and Chitrasena, and king Jape tsena, and Vinda and Anuviuda the two chiefs of Avanti, and Durmukha of the Kuru race ; and the kine of the Sindnu , and Dussaha, and Bburieravas, anti king Bhagaaatta, and king JalasandKa, and other rulers of th earth, assembled there to fight for the good of the Kauravas, are all on the eve of death !</p>
+<p>They have been assembled b Dhritarashtras son for being offered up ns libations on the blazing Pandava die ! In my name, O Sanjaya, enquire after the welfare of ti.,sc assembled kings according to their respeotive ranks, paying them proper regard at the same time !</p>
+<p>Thou ehouldst also, O Sanjaya, say this, in the presence of all the kings, unto Suyodhaua—that foremost of at! sinful m en1</p>
+<p>Wrathful and wicked, of sinful soul and exceedingly covetous, do thou, O Sanjaya, see that that fool with his counsellors hears all that I say.</p>
+<p>And with this preface, Pritha’s son Dhanarijaya en­ dued with great wisdom and possessed of large eyes with red corners, glancing at Vasudeva, then spoke unto me these words pregnant with both virtue and profit !— Thou hast already heard the measured words spoken by the high-souled chief of the Madhu race !</p>
+<p>Say unto the assembled kings that those are also my words !</p>
+<p>And say this also from me, unto those kings,—Do ye together try to act in such a way that libations may not have to he poured into the arrowy fire of the great sacrifice of battle, in which the rattle of carvjuecls will sound as mantras, and the rank-routing bow viull act as the ladle ! If, indeed, ye do not give up unto 1 udhishthira that slayer of foes his own share in the king­ dom. asked back by him, I shall then, by means of my arrows, send all of you, with cavalry, infantry, and elephants,</p>
+<p>' ‘ the inauspicious regions of departed siririts !—Then bidcui.g adieu unto Dhananjaya and Hari of four arms and bowing ‘uiio them both, I have with great speed come hither to convey those words of grave import to thee, 0 thou that art endued witn effulgence equal that of the very gods !’ ”</p>
+<p>S ection LXVI.</p>
+<p>Vaicampayana said.— “When Duryodhana the son of Dhritaraehtra showed little regard for the words spoken by Sanjaya, and when the rest remained silent, the assembled kings rose up and retired.</p>
+<p>And after all the kings of the earth had re-tir d, king Dhritarashtra, who always followed the counsels of h. • son from affection, wishing success to the assembled kings, began to enquire in secret of Sanjaya about the resolves of Ins own party, and of the Pandavas who wore hostile to him.* And Dhritarashtra said,—‘Tell me truly, O son of Gavalgani,<sup id="fnref:p250-1"><a class="footnote-ref" href="#fn:p250-1">13</a></sup> ^PiEwnat consists the strength and weakness of our own host. Minutely acquainted as thou art with the affairs of the Pandavas, tell me in what lies their superiority and in what, their inferiority !</p>
+<p>Thou art fully conversant with the strength of both parties.</p>
+<p>Thou knowest all things, and art well versed in all matters of virtue and profit !</p>
+<p>Asked by me, 0 Sanjaya, say, which of the parties, when engaged in battle, will perish ?’</p>
+<p>“Sanjaya said,— T will not say anything to thee in secret, O king, for then thou mayst entertain ill-feelings towards me Bring thou hither, O Ajamida, thy father Vyasa of high vows * and thy queen Gandhari!</p>
+<p>Conversant with morality, of keen perception, and capable of arriving at the truth, they will remove any ill-feelings thou mayst cherish against me ! their presence, O king, I will tell thee everything about the. intentions of Kegava and Partha !’ ”</p>
+<p>Vaigampayana continued.— “Thus addressed, Dhritarashtra caused both Gandhari and Vyasa to bo brought (here.</p>
+<p>And introduced by Vidura they entered the court without delay. And understanding the intentions of both Sanjaya and his son, Krishna-Dwaipayana endued with great wisdom said,—‘Say, O Sanjaya, unto the enquiring Dhritarashtra everything that, he desirech to know !</p>
+<p>Tell him truly all that thou knowest about Vasudeva and Arjuua !’ ”</p>
+<p>S ection LXVII.</p>
+<p>“Sanjaya said,—‘Those adorable bowmen, Arjuua and anudeva, who are perfectly equal unto each other in respect of their godlike nature, have taken their births of their own<sup id="fnref:p251-1"><a class="footnote-ref" href="#fn:p251-1">14</a></sup><sup id="fnref:p251-2"><a class="footnote-ref" href="#fn:p251-2">15</a></sup> (firtg to the will of the wielder himself, and dependeth on illu­ sion.</p>
+<p>Always conspicuous by its effulgence, ir. is invisible to the Kurus; and in ascertaining the strength or weakness of the Pandavas, tnat discus offers the best ground. Indeed, that scion of Madhu’s race, endued with great might, vanquished without au effort and in seeming playfulness the formidable Naraka and Camvara and Kansa and (Cisupala) the chief of the Chedis ’</p>
+<p>Possessed of divinity and of soul superior to everything, that most exalted of male beings can, by his will alone, bring the earth, firmament, and heaven under his control!</p>
+<p>Thou askest me repeatedly, 0 king, about the Pandavas for knowing their strength and weakness !</p>
+<p>Listen now to all that in brief!</p>
+<p>If the whole universe be placed on One scale and Janarddana on the other, even then Jauarddana will outweigh the entire universe !</p>
+<p>Janarddana at his pleasure can reduce the universe to ashes, but the entire universe is incapable of reducing Janarddana to ashes !</p>
+<p>Wherever thcro is truthfulness, wherever virtue, wherever modesty, wherever simplicity, even tncre is Govinda !</p>
+<p>And thither where Krish­ na is, success must be !</p>
+<p>That soul of all creatures, that most exalted of male beings, Janarddana, guidet'n, as if in sport, the entire eartn, the firmament, and the heaven !</p>
+<p>Making the Pandavas the indirect means, and beguiling the whole world, Janarddana wisheth to blast thy wicked sons that arc all addicted to sin !</p>
+<p>Endued with divine attributes, Ke§ava, by the power of his soul, causetl the wheel of Time, the wheel of the Universe, and the wheel of the Yuga, to revolve incessantly</p>
+<p>And I toil time trulj that that glorious Being is alone the Lord of Time, of Death, and ot this Universe of mobile and immobile creatures:</p>
+<p>Tim' great ascetic llari, though tne Lord of the whole Universe still betaketh himself<sup id="fnref:p252-1"><a class="footnote-ref" href="#fn:p252-1">16</a></sup> V jJ^ ^ ava beguileth all by the aid of liis illusion.</p>
+<p>Those men, however, that have attained to Him are not deceived !’ ”</p>
+<p>S ection LXVIII.</p>
+<p>‘'Dhritarashtra said,— ‘How hast thou, 0 Sanjaya, been able to know Madhava as the Supreme Lord of the universe; And how is it that I am unable to know Him as such ?</p>
+<p>Tell me this, 0 Sanjaya !’</p>
+<p>Sanjaya said,— ‘Listen, 0 king !</p>
+<p>Thou hast no Know­ ledge, whereas tny Knowledge hath suffered no diminution ! He that is without Kno wledge and is shrouded with the dark­ ness of Ignoranfce, kuoweth not Keeava.</p>
+<p>Aided by my Knowiedge, O sire, I know the slayer of Madhu to be the union of the Gross, the Subfile, and the Cause ; and that He is lLo Creator of all but is Himself increatc ; and also that, endued with Divinity, it is He from whom everything springs and it is He unto whom all things return I’1*</p>
+<p>Dhritarashtra Said,—&lt;6 son of Gavalgani, what is- the nature of that Faith which thou hast in Janarddana and in consequence of which thou know, st the slayer of Madhu to be the union of the Gross, the Subtile, and the Cause V</p>
+<p>Sanjaya said,— ‘Blessed be lliou, O king, I have no regard for the illusion (that is identified with worldly pleasures) and never practise the useless virtue*; (of vows and work with­ out reliance on Him and puri’y of Soul) !</p>
+<p>Having obtained purity of Soul through Faith, I have known Janarddana from the scriptures,-f-</p>
+<p>Dhritarasbtra said,— ‘O Duryodhana, seek thou the pro­ tect: n of Janarddana otherwise called Hrishikeea !</p>
+<p>O child, Sanjaya is one of our trustiest friends!</p>
+<p>Seek refuge with Kecava !’</p>
+<p>Duryodhana said,— Tf the divim son of Devaki, united</p>
+<p>Bv Knnn 1. lire iif,,.,, th« true understanding of the Cruti i : if vi •</p>
+<p>/V ramasi,"—</p>
+<p>(uwtair ■&lt;/,"- ■ “A A a &lt;n cud Msu/intfUtni'— the Crmis aiiJ</p>
+<p>[ 2f 1 ini friendship with Arjuna, were to slay all mankind, I cannot, even then, resign myself to Kecava !’*</p>
+<p>“Dhritaraahtra said,— ‘This evil-minded son of thine, 0 Gandhari, is resolved'to sink in misery ! Envious, wicked-souled, and vain, he setteth aside the words of all his superiors !’</p>
+<p>“Gandhari said,—‘Thou covetous wretch that disregardest the commands of the aged, abandoning thy father and myself and giving up prosperity and life, enhancing the joy of thy foes, and afflicting me with deep distress, thou wilt, O fool, remember thy father’s words, when struck by Bhimasena thou wilt bite the dust!’</p>
+<p>“Yyasa said,— ‘Listen to me, 0 king !</p>
+<p>Thou, 0 Dhritarashtrr art the beloved of Krishna.</p>
+<p>When Sanjayahath been f Qy envoy, he will verily lead thee to thy good !</p>
+<p>He knoweth Hvishikeqa,—that ancient and exalted One !</p>
+<p>If thou listenesfc to him with attention, he will certainly save thee from the great danger that hangs upon thee !</p>
+<p>O son of Vichitravirya, aubject to wrath and joy, men are entangled in various nets 1 They that are not contented with their own possessions, deprived of sense as they are by avarice and desire, they repeatedly become subject to Death in consequence of their own acts, like blind men (falling into pits) when led by the blind!</p>
+<p>The path that is trod by the wise is the only one (that leadoth to Brahma).</p>
+<p>They that are superior, keeping that path in view, overcome death and reach the goal by it.’</p>
+<p>“Dhritarashtra said,— ‘Tell me, O Sanjaya, of that path without terrors by which, obtaining Hrishikega, salvation may be mine !’</p>
+<p>“Sanjaya said,—‘A man of uncontrolled mind can by no<sup id="fnref:p254-1"><a class="footnote-ref" href="#fn:p254-1">17</a></sup> means know Junarddana whose soul is under perfect command. The performance of sacrifices without controlling one s senses is even no means to that end.</p>
+<p>Renunciation of the objects of our excited senses is due to spiritual ligh t; both spiritual light and abstention from injury arise doubtless from true wisdom.</p>
+<p>Therefore, 0 king, resolve to subdue thy senses with all possible vigor: let not thy intellect deviate from trio knowledge ; and restrain thy heart from wordly temptations that surround it.</p>
+<p>Learned Brahmanas describe this subjuga­ tion of the senses to be true wisdom ; and this wisdom is the path by which learned men proceed to their goal.</p>
+<p>0 king, Kesava is not obtainable by men who have not subdued their senses.</p>
+<p>He that hath subdued his senses dc ireth spiritual knowledge, awakened by the knowledge of scriptures and the pleasure of Yoga absorption.’ ”</p>
+<p>S ection LXIX.</p>
+<p>“Dhritarashtra said,— ‘I request thee, O Sanjaya, to tell me again of the lotus-eyed Krishna; for, by being acquainted with the import of his names, I may, O son, obtain that most exalted of male beings !'</p>
+<p>"Sanjaya said,—‘The auspicious names (of Ke^ava) have been previously heard by me. Of those I will tell thee as many as I know.</p>
+<p>Kegava, however, is immeasurable, being above the power of speech to describe !</p>
+<p>He is called Vaaudeva in consequence of his enveloping all creatures with the screen of illusion, or of his glorious splendour, or of his being the support and resting place of the gods.</p>
+<p>He is called V/sAnu because of his all-pervading nature.</p>
+<p>He is called Mddhava, O Bharata, because of his practices as a Muni, concentra­ tion of mind on tiuth, and Yoga absorption.</p>
+<p>Ho is called M~f'lhf,fnulana because of his having slain the Asura Modha and also because of his being the substanco of the twenty - four objects of knowledge.</p>
+<p>Born of the HMtwata raeu, ho is called Krishna because he unitoth in himse|f what trv implied by the two words Krislii which sig- tfioih ‘what e»isti&gt;.th’ and na which siguifieth ‘eternal peace'.</p>
+<p>He is called Pu i-</p>
+<p>1W/;s/‘ffl'. f''°im Punclarika implying his high and eternalabode, and Akslm implying ‘indestructible’ ; and he is called Janarddana because he striketh fear into the harts of all</p>
+<p>, t emg3,</p>
+<p>He iS °alled</p>
+<p>Because the attribufce of Sattwa is never dissociated from him and because a so he is never dissociated from i t ; and he is called Vrishabhelshana from Vnshabha implying the ‘Vedas’ and ilcshana lmp.ymg ‘eye’, the union of the two signifying that the</p>
+<p>U " S arc hls eye&gt; 01 the Vedas are the eyes through which</p>
+<p>That conqueror of hosts is called A ja or ic may be seen. unborn’, because he hath not taken his birth from any beinm the ordinary way.</p>
+<p>That Supreme Soul is called Damodara because unlike the gods his effulgence is increate and his own, and also because he hath self-control and great splendour. He is called HnshxTceea, from Hrishika moaning ‘eternal happi­ ness’ and Iqa m -aning ‘the six divine attributes’, the union signifying one having joy, happiness, and divinity.</p>
+<p>He is called 21ihavdhu because he upholdeth the earth and the sky with his two arms.</p>
+<p>He is called AdhoUshaja, because he never falleth down or suffereth any deterioration, and is called N&lt;trayana from his being the refuge of all human beingg. He is called 1'urushottama from P n ru implying ‘he that createth and preeerveth’ and sa meaning ‘he that destroyed’, the union signifying one that createth, preaerveth, and des­ troyed the universe.</p>
+<p>He possessed a knowledge of all things and. therefore, is called S'irva,</p>
+<p>Krishna is always in Truth and Truth is always in him, and Govinda is Truth’s Truth. Therefore, he is called Satya.</p>
+<p>Ho is called Vishnu because of Li. prowess, and Jish.nu because of his success.</p>
+<p>He is called A nanla from his Eternity, and Govinda from his knowledge of speech of every kind, lie maketh the unreal appear as real and thereby beguileth all creatures.</p>
+<p>Possessed of such attributes, ever devoted to righteousness, and endued with divinity, the slayer of Madhu, that mighty-armed one incap­ able „t decay, will come hither for preventing the slaughter of the Kurus !’ "</p>
+<p><em>Scan pages 229–256 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Mahabharata_of_Krishna-Dwaipayana_Vyasa:_Ud.../nid=243303">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p230-1">
+<p>The word used is Samiaptaia,</p>
+<p>«. a warrior w’un swears to conquer •i .he but uovei to turn die back on tint held, — T,&#160;<a class="footnote-backref" href="#fnref:p230-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p234-1">
+<p>be eov :red by the sharp point of a needle !'&#160;<a class="footnote-backref" href="#fnref:p234-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p234-2">
+<p>Dhritarashtra aid.—‘I now ubandm D ryodhana forever!&#160;<a class="footnote-backref" href="#fnref:p234-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p234-3">
+<p>nevertheless grieve for you all, ye kings, that will follow&#160;<a class="footnote-backref" href="#fnref:p234-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p237-1">
+<p>docked Arjuna of white steeds spoke to the same purpose.’ ”</p>
+<p>I hire avoided an Ufa]ass periphrasis tax the mke of brevity. I’akaft/sana doen not ne*:ui In.,, a here out clouds : mul A iui.uiu LI rth I a monos of Ih • on , season," u&lt;4 !:kc do. ,« oi auiurnu which produce nothing but empty roars.—T.&#160;<a class="footnote-backref" href="#fnref:p237-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p237-2">
+<p>27 j co , ie of cele rial quivers obtained from Varuna, large full of its, and inexhaustible; he oi whose banner, that like smoke «,.! wisdom of counsel.— T.&#160;<a class="footnote-backref" href="#fnref:p237-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p238-1">
+<p>CiUn nnpiii* energy,&#160;<a class="footnote-backref" href="#fnref:p238-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p240-1">
+<p>Itui/cu (the plural of h ; arc Lh« m/. .-.Uni,ties of husbandry, vie,</p>
+<p>,;n iniamoiir,_T, i..nundatum, drought, locusts, ’ its, birds, ami oj lor so great an offence 1 was cursed so lightly by that great&#160;<a class="footnote-backref" href="#fnref:p240-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p241-1">
+<p>Thia tloi * is rxplained variouslr.</p>
+<p>Nilakanlha auggcetB &amp; meaning</p>
+<p>I piefer to undereio.nd it in this [Skt.] thati^ very far-fetched.</p>
+<p>t 1 cq ivrtilid went</p>
+<p>*&gt; ii&amp;mj, to study .lit science of weapons, hr told a lie, fir., that he wau a Br'ihmana.—T.&#160;<a class="footnote-backref" href="#fnref:p241-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p243-1">
+<p>These three Slohns (16, 16, 17) are scarcely easy, and no wonder that the Bengali translators hare differed in interpret:in. it.</p>
+<p>There can be no doubt, however, that tin Burdwan Pundits have uudeistowl the passage correctly.</p>
+<p>The first line of Bhishma s speech is evidently ironical. The ahnti (tlokfi 16) is not Bhishma, but a quotation if Ivar na * oft-repeated h ast.</p>
+<p>If .riant were Bhishma, the whole succeeding Section in which Duryodhana save that he does not ttdy on BlnUiina and otherc for winning success would be unmeaning.</p>
+<p>The whole •. ■ 1eulty disappears on transposing th</p>
+<p>apostrophe about Bhitna's commit­ ting a great havoc after the conclusion of tloin ' as i h" v« &lt;i&lt; -</p>
+<p>ah •' e. Not that such transposition is absolutely necessary, but without 11 die connection would be a little loss obvious</p>
+<p>&lt;i is not the</p>
+<p>youth­ ful ttiler of th-Ohedts—the eon of Cnmpala -but some other wau tor, it seems,</p>
+<p>belonging to the Kuril patty,— I’. ■* .This i.t a very difficult sloka. Nilakantha, however, explains it correctly. All the Bengalee tramlal , have misinterpreted it ludicrou-.ly. with winch the tlo '&lt;t begins [Skt.] u l r e« yar.i, t before The tne solid line, and thin elipvl, h m e supplied, the moaning becomes cloai. ,vi .1, in meant by Self-restraint following chain-, UBcclieiew, t; , is Sc-lf-ruStruinl exi-ling along with thorn- qualities. and eternal regions assigned to him in heaven !’ ”&#160;<a class="footnote-backref" href="#fnref:p243-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p245-1">
+<p>The sense sc, os to be that hjt ing aLipdor-t' iVovk such a person&#160;<a class="footnote-backref" href="#fnref:p245-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p245-2">
+<p>9 not l«aru tangible maik* behind hiui for 0 ‘ bers to see and follow,&#160;<a class="footnote-backref" href="#fnref:p245-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p250-1">
+<p>Snme think three, and not. two, parties are referred to by the Words •Itmanasehn die., viz, ‘'his own, of others, and of the Pandaw .” The renetion of the particle r/u after each Word would teem to favor such a construction.—T.&#160;<a class="footnote-backref" href="#fnref:p250-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p251-1">
+<p>lord, the discus owned by Vasudeva of abundant energy oocupieth a space full five cubits in diameter, is capable uko ot b. .ag hurled at the foe (in forms largo or small) .veor-&#160;<a class="footnote-backref" href="#fnref:p251-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p251-2">
+<p>AtiniSdtngatra Samblutov- is explained by Nilakantha n? niOma</p>
+<p>janm-.i, ». t</p>
+<p>they were born not in consequence'of any act ot their past lives, but of their own will, and ior bench ng the earth, oarvabh&v;ga S trum'je is ‘ eqri-il in (1 lr codlike nature.” All tho Bengalee translators lravo failed in correctly rendering tbit ilolcu. —T to Work like a humble laborer that, Lilicth the fields ! Indeed,&#160;<a class="footnote-backref" href="#fnref:p251-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p252-1">
+<p>The wheel of Time, i. e., the year wuh &gt;r.e month* coming in the same round. The wheel of the Un verse me* a : ho birth, existence, and destruction of all things sacceeding in rop*M*d cycle*. The wheel of the</p>
+<p>means the win-el of Work, &gt;</p>
+<p>Work camr.g to repeated rebirths.— T.&#160;<a class="footnote-backref" href="#fnref:p252-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p254-1">
+<p>Some comrasntatora are for interpreting this sloka as indicative o f a milder disposition on the part of Duryodhana.</p>
+<p>W hat, according to them, Duryodhana says here is,— “ Tf Kegava alayeth all mankind &amp;c. &amp;c. I can not obtain him now,'1 t. e., ‘‘fivsu if 1 go to him, owing to m j sinful heart I shall fail to obtain communion with him.”</p>
+<p>I do not think, howi: 'cr, that thia can be the sense, for a feW lines lower down, even Grudhri i curs s him for his refusal to obey Dhritarkshtru’s com­ mand.</p>
+<p>h Dhritarashtra and G.indhkri take D jry oih a n a s reply as Aht very reverse of a modest one.— if,&#160;<a class="footnote-backref" href="#fnref:p254-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="karna-parva.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. KARNA PARVA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. KARNA PARVA
+</div>
+</div>
+</a>
+<a href="savarni-parva.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. SAVARNI PARVA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. SAVARNI PARVA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
