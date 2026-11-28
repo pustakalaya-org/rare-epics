@@ -1,0 +1,607 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-mahabharatakris00ganggoog-text/anucasana-parva.html">
+<link rel="prev" href="the-mahabharata.html">
+<link rel="next" href="the-mahabharata-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ec8afd9609"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>ANUCASANA PARVA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#anucasana-parva_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+ANUCASANA PARVA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Mahabharata of Krishna-Dwaipayana Vyasa translated into English prose (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mahabharata.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE MAHABHARATA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+ANUCASANA PARVA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="anucasana-parva.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+ANUCASANA PARVA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#anucasana-parva_1" class="md-nav__link">
+<span class="md-ellipsis">
+ANUCASANA PARVA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-mahabharata-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE MAHABHARATA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Section VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Section XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Section XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xix.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Section XIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Section XXII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xxvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Section XXVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xl.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Section XL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xli.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Section XLI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xliii.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Section XLIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-liii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Section LIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-lvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Section LVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-lxiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Section LXIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-lxvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Section LXVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-lxix.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Section LXIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-lxxiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Section LXXIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-cix.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Section CIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-cxxxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Section CXXXII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-cxxxvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Section CXXXVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-cxxxvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Section CXXXVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-cxli.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Section CXLI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-cxlvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. Section CXLVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-cli.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. Section CLI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-clx.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. Section CLX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-clxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. Section CLXII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-clxv.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. Section CLXV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appeal.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPEAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="advertisement.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADVERTISEMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notice.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTICE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mahabharata-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE MAHABHARATA (3)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#anucasana-parva_1" class="md-nav__link">
+<span class="md-ellipsis">
+ANUCASANA PARVA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="anucasana-parva">ANUCASANA PARVA<a class="headerlink" href="#anucasana-parva" title="Permanent link">&para;</a></h1>
+<h2 id="anucasana-parva_1">ANUCASANA PARVA<a class="headerlink" href="#anucasana-parva_1" title="Permanent link">&para;</a></h2>
+<p>TABLE or CONTENTS.</p>
+<p>ANUCASANA PABVA.</p>
+<p>Anufdsanika Parva.</p>
+<p>PAU. Yiidliishthira*3 despondency at the slaughter of his kinsmen on the field of Kurukshetra ... 1 Yudhishthira enquires how he may be cleansed Bhishma comforts Yudhishthira by telling him that the soul is not the cause of our acts ... ib The story of Mrityu, Qautami, Kala, the fowler, and the serpent ... ... ... ib Bhishma recites the story of Sudarfana and Dharma disguised as a Brahmana guest, in the absence of Sudar^ana, demands of his spouse her person ... ... ... ... 11 Dharma reveals himself to Sudar9ana as the latter comes to his house ... ... 12 Mrityu ia baffled and retires without striking</p>
+<p>Sudar9ana and Oghavati both of whom attain to the felicity of Heaven ... ... ib Bhishma recites the story of the promotion of yi(;wamitra firom the status of a Eshatriya to that of Brahmana ... ... ... IS The descendants of Vi^wamitra who became founders of great Brahmana houses ... ... 19 Yudhishthira wishes to know the merits of compassion and the characteristics of devout men ... ib Blushma recites the story of Vasava and the high-minded Cuka who did not desert the blasted tree wherein it had been bom ... ib Tudhiahthira enquires which of the two, Exeriiou and Destiny, which is more powerful .., Zi</p>
+<p>PAGF. Bhishma recites the conversation between the</p>
+<p>Grandsire Brahman and Va9ishtha in which the necessity of Exertion is shown, notwithstanding the force of Destiny ... ... S2 Tudhishthira enquires after the fruits of good Bhishma recites the diverse fruits of diverse good acts ... ... ... ... 26 Tudhishthira enquires who should be worshipped and who liked, &amp;c. ... ... 28 Bhishma's answer about the duty of worshipping good Brahmanas ... ... ib Yudhishthira's enquiry about the misery that awaits those who refuse to make gifts to Brahmanas after having promised to give them ... 31 Bhishma's answer setting forth the diverse kinds of misery that await these men ... ib The story of the jackal and the ape ... ... 32 The story of the head of a college of ascetics and a Oudra desirous of instruction ... ... 34 Tudhishthira enquires after the nature of the man or the woman in whom the goddess of</p>
+<p>Prosperity always dwells ... ... 41 The story of the conversation between Rukmini and the goddess Cree ... ... ... ib The persons with whom Cree does not reside ... 42 Tudhishthira enquires which of the two, man or woman, derives the greater pleasure from an act of union ... ... ... 44 Bhishma recites the story of king Bhangaswana, who had been metamorphosed into a woman, and Oakra the chief of the celestials ... ib Tudhishthira enquires how one should act in order to live happily both here and hereafter ... 48 Bhishma's answer indicating the chief duties of commission and omission ... ... 49 The di£ferent names of Mahade va and his puissance ... ib</p>
+<p>CONTENTS. iii Tudhishthira enq uires after the meaning of the scriptural inj unction to husband and wife about the performance of all religious duties together ... ... ... 148 Bhishma recites the story of Ashtavakra and the lady Dicja ... ... ... 149 Who is a proper object of gift ... ... 162 The ordinances in respect of the acts directed to be observed towards the deities and the</p>
+<p>Pitris on occasions of the Craddha ... ... l67 The circumstances under which a person may become guilty of Brahmanicide without actually slaying a Brahmana ... ... 180 Enumeration of the sacred waters on the Earth ... 181 The different merits upon bailiing in different</p>
+<p>Tirthas ... ... ... ... 182 Which countries, which retreats, which mountains, and which rivers are foremost in point of sanctity. . . 189 The story of Matanga, who was begotten upon a Brahmani by a Cudra, striving to become a Brahmana by penances ... ... 199 The status of a Brahmana cannot be acquired except by birth ... ... ... 204 The story of Vitahavya's promotion to the status of a Brahmana ... ... ... 206 What men are worthy of reverent homage ... 211 The discourse between Narada and Vasudeva ... ib The merits of persons that grant protection to living creatures ... ... ... 215 The story of the king of the Ka^is, the pigeon, and the hawk ... ... ... ib The worship of Brahmanas the foremost act laid down for a king ... ... ... 218 Bhiahma's characterisation of Brahmanas ... 224 The discourse between Cakra and Camvara ... 227 The comparative eligibility of Brahmanas for receiving presents oig^t-edbyGo it CONTBNTg.</p>
+<p>FAQS. The discourse between Panchacbuda and Narada on the character of women ... ... 281 Women are incapable of being restrained within The story of Vipula protecting his preceptor*!- wife against the schemes of Indra ... ... 237 Vipula's pride and the dice-players he saw on his way ... ... ... ... 2441 Vipula hurt by their observations regarding;</p>
+<p>himself ... ... ... ... 246 DeyaQarman explains to Yipula his transgression ..« 247 Vipula absolved by his preceptor ... ... 243 Upon what sort of a person should one bestow one's daughter in marriage ... ... 249 What constitutes or completes the union of marriage ... ... ... ••• 252 The passing and acceptance of dower do not constitute marriage ... ... ^.. 263 Bhishma refers to the opinion of Cantanu and his own conduct in liberating Amva the princess of Ka^i whom he had abducted for his brother Vichitravirya ... ..• 264f How a girl's kinsmen should act after receipt of a dower if the giver, without marrying, goes away and does not return for sometime ... 257 Upon what authority is the wealth of men inherited by others when they happen to have daughters ... ... ... 258 The different rules of succession ... ... 259 How should women be treated ... ... 261 The comparative eligibility of different kinds of sons to the sire's inheritance ... ... 262 The duties of persons born in the mixed orders ... 269 The different kinds of sons... ... ... 276 The blessedness that attaches to kine ... ... 279 The story of Chyavana and king Nahusha ... ib</p>
+<p>Googk Equality of the cow and the Brahmama</p>
+<p>PiOE. The rtory of Rama's birth ... ... ... 286 Chyavana foretells the intermixture between his xjw n racG ••• ••• ••• ••• ovis The different rewards of different kinds of acts ... 304 The rewards attached to the planting of trees and the digging of wells and tanks ... ... 308 What gift is^tlistinguished over all gifts ... 310 Bhishma adjures Yudhishthira to always revere the Brahmanas ... ... ... 313 Which gift is more meritorious, viz^ that to one who solicits or that to an unsolicitbg person ... 315 Where one meets with the rewards attached to gifts and sacrifices ... ... «.. 317 The gift of earth is the foremost of all gifts ... 321 The discourse between Oakra and YrihaBpati upon the same topic ... ... ... 325 What gifts should kings make — what gifts immediately gratify the Brahmanas — what fruits attach to them — what gifts are productive of rewards both here and hereafter ... 330 The conjunctions of the planets and starsjn relation to gifts ... ... ... 334 Diverse merits of diverse kinds of gifts ... 337 The merits that attach to gifts of sandals and shoes ... 339 Bhishma, at the request of Yudhishtbira, reverts to the subject of the merits attaching to gifts of sesame and land and kine and food ... ib The cow should never be given away for slaughter ... 343 What kine should not be given to Brahmanas ... ib The seasons when gifts of food produce particular The merits that attach to gifts of drink ... 345 The merits that attach to gifts of lamps or light for illumining dark places ... ... 346 Bhishma reverts to the topic, at Yudhisbthira's solicitation, of the merits of gifts, with especial reference to the gift of Earth ... 350 rkOK. A COW should never be given to a person that is not righteous ... ... ... 351 The calamities that befel Nriga who had unwittingly taken a cow belonging to a</p>
+<p>Brahmana and given it away unto another</p>
+<p>Brahmana ... ... ... ... 352 Nriga metamorphosed into a gigantic lizard till rescued by Krishna ... ... ... 354 Bhishma reverts to the merits, in detail, that attach to gifts of kine ... ... ... 355 The story of Uddalaki and his son Nachiketa ... ib Nachiketa cursed by his father falls dead at his feet ... 356 Nachiketa revived by his sire ... ... ib Nachiketa*3 narrative of his experiences of the kingdom of Yama ... ... ... 357 'The articles that may serve as substitutes for kine when kine are not procurable for gift ... 359 The protection of kine confers great merits on the protector ... ... ... 361 The discourse of the Grandsire to Indra on the subject of kine ... ... ... 363 The descent of the Grandsire's discourse from</p>
+<p>Indra to Bhishma through several Rishis and royal sages ... ... ... ... 371 'Tudhishthira enquires after the rewards that attach to the observance of diflferent kinds of vows . . . 372 Bhishma's exposition of those rewards ... ..* ib The ordinances that regulate the gift of kine ... 376 The merits attaching to gifts of kine continued .,. 380 Why the gift of a Kapila cow is more meritorious than that of any other ... .., 381 Bhishma's recital of the circumstances under which the Kapila cow was created ... *.. 382 VaQishtha's discourse to king Saudasa on what is most sacred and productive of most merit ... 385 Continuation of Va^ishtha's discourse on the pre-eminent sanctity of kine ... ... 3S7 The diverse merits attaching to gifts of diverse kinds of kine ... ... ... 388 The purificatory Mantras having reference to kme . . . 390 Vyasa's description of the region of kine which the blessed only attain ... ... ... 393 The dung of the cow is endued with Cree ... 396 The Grandsire's discourse to Indra on the superiority of kine ... ... ... 400 The origin of gold ... ... ... 403 The pre-eminence of gold as an object of gift ... 407 The opressions committed by Taraka on the deities ... 409 XJma's curse on the deities ... ... ... ib The curse did not touch Agni ... ... ib The deities pursue Agni who seeks to elude them ... 410' The deities at lasfc catch Agni ... ... 413 Agni solicited by the deities to beget a heroic son ... ib Agni inseminates Qanga with his energy ... 414 Unable to hold Agni's energy any longer, Ganga casts it oBF on the breast of Meru ... ... 415' The goddess Krittika adopts the child born of</p>
+<p>Agni's energy ... ... ... 41fi The birth of Bhrigu and others from the Grandsire's sacrifice ... ... ... 418 Bhrigu becomes the child of Mahadeva ... 420 ^ Angiras becomes the child of Agni ... ... ib Kavi (otherwise called Cukra) becomes the child of the Grandsire ... ... ... ib The offspring of Bhrigu and Angiras and Kavi ... 421 The felicity of those that make gifts of gold ... 423 The destruction of Taraka... ... ... 424 The ordinances respecting the Craddha ... 427 The different merits of performing the Craddha on different days ... ... ... 428 Yudhishthira enquires about those offerings in</p>
+<p>Craddhas which become eternal ... ... 429 The periods for which different offerings presented<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">1</a></sup></p>
+<p>FkQE. The different merits acquired by persons by performing the Craddha on different dates ... ^Sl The Brahmanas unto whom offerings made at</p>
+<p>Craddhas should be given away ... ... 482 The circumstances under which the Oiaddha was first conceived ... ... ... 439 Those Brahmanas that are observant of vows not mentioned in the Vedas may eat at Craddhas without incurring sin ... ... ... 545 Those Brahmanas that are observant of vows mentioned in the Vedas incur sin by eating at Craddhas in violation of their vows ... ib Is penance really identifiable with &amp;3t ... ... ib How may one come to be regarded as always observant of fiwts-^how of vows — how may one become an eater of Vighasa— how may one come to be regarded as fond of guests ... 44S The difference between the giver and the receiver of gifts ... ... ... 447 The story of Vrishadarbhi's son and the hungry</p>
+<p>Bishia with Arundhati and Ganda and</p>
+<p>Paijusakha ... ... ... ... ib The BiahiA explain the etymologies of their names to the Rakshasi who guards the path leading to a tank of lotuses ... ... 453 The Rakshasi slain by Zndra in the form of</p>
+<p>Cunasakha ... ... ... ... 456 The lotus-stalks gathered by the Rishis stolen ... 457 The oaths of the several Rishis ... ... ib Cunasakha's oath ... ... ... 459 Cunasakha's explanations ... ... ... ib The history of another assemblage of Rishis tak* ing oaths for clearing themselves from the charge of theft ... ... ... 461 The circumstances under which the gift of umbrellas and sandals at Craddhas was first introduced ... ... , . . 467 Tht gtory of Jamadagni and bis wife ... ... 468 Jamadagni's wrath with Sury a ... ... *469 Sarya pardoned by Jamadagni ... ... 470 Sorya makes over an umbrella and a pair of sandals to Jamadagni and pronounces the gifl of those articles to be meriborious ... ib Bhishma recites the discourse between Yaiudeva and the goddess Earth on the duties of a householder... ... ... .«• 471 The circumstances under which the gifb of lights and lamps originated ... ... ••• 472 The discourse between Manu and Suvarna, containing a narrative of what Cukra had said unto the Daitya king Yali regarding the offer of flowers, incense, and lights ... ... ib Agastya curses Nahusha and changes him into a huge serpent ... ... ..* 481 The place where they go after death who steal what belongs to a Brahmana ... ... 485 The story of Indra disguised as king Dhritarashtra seizing the white elephant named by . the Rishi Gautama ... ... ... 489 Indra's disguise penetrated by Qautama ... 496 What constitutes the highest Penance ... ... ib The foremost of penances is fisist ... ... 500 The reasons for which one becomes short-lived or long-lived ... ... ... ... 501 The acts that one is to do and to avoid ... ... 502 How should the eldest brother behave towards his younger brothers and how should the younger ones behave ta wards their eldest brother. . . 5 17 Angirasa's discourse on the ordinance relating to bats and the merits that attach to them ... 521 The particulars of those fasts that bestow merits equal to those of sacrifices ... ... 526 The foremost of all TiriAas ... ... ... 533 Tte Soul is the highest Tirtha ... ... ib The rewards for different kinds of fasts .... ... 541 How one becomes endued with the sources of happiness ... ... ... ... 54*3 What follows the man that dies ... ... 54ii How is it possible for Righteousness (and its reverse) to follow the doer ... ... 545 How is the vital seed originated .... ... 546 How Jiva, afterbirth, grows ... ... ib When the body is cast off, in what form does</p>
+<p>Jiva enjoy and endure felicity and misery ... ib - The different forma in which Jiva has to take birbh in consequence of different acts ... 547 The ends attained to with the aid of Righteousness ... 55S The six doors of Righteousness ... ... 557 How does one who injures another in thought, word, or deed, succeed in cleansing oneself ... 558 The demerits of eating meat and the merits of.</p>
+<p>abstaining from it ... ... ... 561 The discourse on meat continued; ... ... 567 The merits of those that throw away their bodies in the sacrifice of battle ... ... ... 570 The story of the successive transformations of the worm noticed by Vyasa ... ..♦, ... 571 The relative superiority of knowledge, penances, and gifts ... ... ... ... 577 The behaviour of good and chaste women ... 583 The relative efficacy of Conciliation and Gift ... 585 The story of the Brahman a and the-Rakshasa ... ib The different reasons for which one may become pale of hue ... ... ... ... 58S How should a man, coming into this world, and destitute of goods, conduct himself in order to attain to a high end ... ... • ... 589 Certain explanations regarding Craddhas ... 591 The slaughter of living creatures is sinful ... 593 The means by which he who slays living creatures at a Craddha may cleanse himself ••« it^ The acts by which Hari becomes gratified ... 597 The acts by which poor men may acquire the merits of sacrifices ... ... ... 601 The acts that are regarded as efficacious by</p>
+<p>Chitragupta... ... ... ... 608 Those acts by doing which the Pramathas may be kept out of one's way ... ... 611 Skanda's discourse on duties ... ... 614 The persons from whom Brahmanas, Kshatriyas,</p>
+<p>Vai9yas, and Oudras may accept food ... 616 The expiations which cleanse a Brahmana of the sin he incurs by accepting forbidden food ... 618 Which is better, charity er devotion ... ... 620 Bhishma's exposition of th« five kfeids of gifts ... 622 The puissance of Vishnu ... ... ... 624 The energy of Mahadeva ... ... ... 628 The discourse on diverse topics between Uma and Mahadeva ... ... ... 631 The circumstances under which one may be promoted or degraded to a higher or lower order than that of one's birth ... ... 650 Mahadeva's discourse on the manifestation of the fruits of acts ... ... ... 660 -By what conduct men may ascend to Heaven ... 661 What the duties are of women ... ... 668 Mahadeva discourses on the glory of Vasudeva ... 672 Bhishraa's consolations to Yudhishthira... ... 681 What Religion is the foremost of all Religions ... 684 The worship of Vasudeva is recommended by The thousand names of Vasudeva ... ... 685 The merits of those who recite those names or hear them recited ... ... ... 714, The Mantras that are most sacred ... ... 716 The merits of those that recite these Mantras ... 721 What course of conduct towards what classes of persons is regarded fruitless ... ... 723</p>
+<p>P6X. The story of Parana (the god of wind) and</p>
+<p>Arjuna the Haihaya king ... ..» 72&amp; The story of Utathya and Yaruna ... ... 730 The greatness of Agastya ... ... ... 732 The energy of Atri ... ... ... 734 The story of Ohyavana's success over Indra in the matter of the Afwins ... ... 7SS Krishna's discourse to his son Pradyumna on the puissance and gloiy cf the Brahmanas ... 740 The story of Durva?as entertained by Krishna ... 747 The glory of Rudia ... ... ... 751 Discourse on the authority of the scriptures ... 757 The indications of those that are wicked and of those that are good ... ... ... 761 On wealth and its acquisition ... ... 764 Yudhlshthira's discourse on Righteousness ... 766 The sacred names that cleanse one of all sins ... 769 The parting advice of Bhishma to Yudhishthira ... 778</p>
+<p>8warg(irohanika Parva. Tudhishthira's return to the city ... ... 774 Yudhishthira's return to Bhishma when the sun had commenced his north- ward course ... 775 Bhishma takes leave of all his relatives by a few words to each ... ... ... 776 Bhishma's last address to Yasudeva ... ... 777 Yasudeva gives Bhishma leave to cast ofif his body ... ib Bhishma casts off his body ... ... ... 778 Bhishma's body cremated ... ... ... 779 The Eurus repair to the sacred river Qanga for offering oblations of water ... ... ib Oanga's lament for the death of her son ... ib Krishna consoles Ganga ... ... ... 780</p>
+<p>FINIS.</p>
+<p><em>Scan pages 20–31 of the <a href="https://archive.org/details/mahabharatakris00ganggoog">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p26-1">
+<p>at Craddhas last «.. ... .•« 430 Digitized by Google&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-mahabharata.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: THE MAHABHARATA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+THE MAHABHARATA
+</div>
+</div>
+</a>
+<a href="the-mahabharata-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. THE MAHABHARATA (2)">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. THE MAHABHARATA (2)
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
