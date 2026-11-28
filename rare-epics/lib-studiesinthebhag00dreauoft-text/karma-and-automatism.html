@@ -1,0 +1,446 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-studiesinthebhag00dreauoft-text/karma-and-automatism.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="chapter-ii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=ec8afd9609"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. KARMA AND AUTOMATISM - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-karma-and-automatism" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. KARMA AND AUTOMATISM
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Studies in the Bhagavad Gîtâ (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studies-in-the-bhagavad-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+STUDIES IN THE BHAGAVAD GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. KARMA AND AUTOMATISM
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="karma-and-automatism.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. KARMA AND AUTOMATISM
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-karma-and-automatism" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 KARMA AND AUTOMATISM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-karma-and-automatism" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 KARMA AND AUTOMATISM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-karma-and-automatism">Chapter 1: KARMA AND AUTOMATISM<a class="headerlink" href="#chapter-1-karma-and-automatism" title="Permanent link">&para;</a></h1>
+<h2 id="11-karma-and-automatism">1.1 KARMA AND AUTOMATISM<a class="headerlink" href="#11-karma-and-automatism" title="Permanent link">&para;</a></h2>
+<p>innermost sources of life. So the man who is contained in the Self, who, centred in the Self, revels in it, has get no dread of actions.* He is not affected by these ; centred in himself, he is able to sustain his consciousness without the help of the upadhis to reflect himself, and for him truly no action exists.</p>
+<p>But the case is different with the baby Ego — the Ego whose inner powers of self-consciousness, existence and bliss are yet dormant. It is still under the dominance of Prakriti ; it is still like the foetus within the womb of Nature and requires the nurture of Prakriti in developing its latent powers. As already said the Law of Karma has its justification in such Egos, and we do well to let go the absolute standpoint of the emancipated conscious ness, and try to understand the functions of Karma as affecting us in the lowly levels in which we normally live, move and have our being.</p>
+<p>One of the foremost and, it may be said, the most important functions of Karma lies in drawing out the latent powers in the Divine Seed of the embryonic man by synchronous vibrations from without. It is as though the Divinity without, working through the sheaths of man, were wooing out the powers of self-conscious existence of the germinal Divinity within . The vibrations from the external world affect the undeveloped bodies of the baby Ego and produce modifications in these by rousing them into responsive vibration. Those vibrations to which the bodies can respond generate similar vibrations in them and, what is more, tend to throw out all con stituents in these bodies which stand in the way of response. Thus harmony is gradually established between the external forces and the particular body. The baby Ego — which by the necessities of its being is attached to these bodies, these wombs of growth, and which during the earlier stages of evolution is dependent on these bodies for consciousness and existence — is thus brought into contact -with the external stimuli, and the harmonious vibrations generate in it a sense of pleasure. The elements of existence, consciousness and bliss lying involved in these vibrations go to evoke in the Ego the consciousness of existence and bliss, the bodies serving the important function of transmitting or, rather, trans muting these vibrations into proper constituents of growth. The harmonious vibrations thus affect the inner consciousness and produce in it the modification of pleasure. The Ego is in turn roused from its state of absoluteness and unconsciousness to a recognition of the pleasurable and harmonious nature of the vibrations, and in the recognition there is an out-putting of the life of the Ego — a downpouring, so to say, of its inner latent powers.</p>
+<p>In this recognition there takes place within the Ego a definite formulation of its own being ; — the abstract and apparently unconscious being of the Divine Seed passing into a state of concreteness and becoming. Mathematically speaking, the Ego thus passes from its latent absoluteness into a kinetic state. The life within longs to mingle with the Divine Life without, the pul sations of which it faintly recognises ; and in this longing it accentuates the pleasurable vibrations and accelerates and vivifies it with its own life. It fecundates its own womb with its manifesting powers and thereby colours the upadhi with a tinge of its own. The upadhi is thus subjected to the working of two distinct sets of forces. There is the impulse and stimulation from the Divine Life without and there is also the downpouring of the life of the Ego. Thus influenced there is a consequent re-arrangement in its constituents which leads to a harmonious adjustment, making the body more susceptible to the stimuli and yet more plastic to the touch of the Ego within. The upadhi thus evolves in the development of the powers of co-ordination and adapta tion, developing definite lines of activity and, what is more, evolving special organs and senses later on. So the Upanishad says : "it wanted to see and eyes came; it wanted to hear and the ears came." The higher spirillse of consciousness, the higher possibilities of vibration with which the constituent atoms of the body were endowed by the action of the sacrifice of Brahma or the first life wave — the higher potencies of the spirit lying dormant in matter — are thus roused into activity and manifestation. They open out grander vistas of know ledge and bliss, and bring the Ego into contact with higher planes of being. Thus a vibration from the physical earth element would, under suitable conditions, re-manifest the vibrations of the element water involved in it, and so on till the divinity acting in matter is reached. Herein lies the possibility and guarantee of evolution. Truly evolution is re-finding. We shall have to return to this later.</p>
+<p>Thus vibrations of the external world which are harmonious to the organism of the Ego tend in the first place to rouse the Ego from its state of absoluteness and unconsciousness into a recognition of itself as defined and expressed by the vibration — as reflected in and through it. This recognition causes a recognition of its own bliss and being, in terms of the lower vibration, and there takes place a downpouring of the life of the Ego. The determination of its being, the concrete formulation of its own blissful nature, caused by the harmonic vibration — even though it be Mayavic in its nature— makes the self in man to recognise itself, and this produces a pleasurable sensation. The predication of its being, thus effected, connects the Ego with the upadhi which causes the reflection of itself, and the Ego, whose nature is bliss and self-consciousness, pours down its life, vivifying the upadhi and accentuating the vibration. The Ego passes from what we may call the state of non-being into being, from non-existence to existence, and in the process the upadhi, which reflects it and creates in it the sense of existence, gets enriched by the powers of the Ego. The absolute and dimensionless consciousness of the Human Self thus takes upon itself the limitations of matter, and, though it loses in dimension, yet it gains in definition and concreteness. Matter — the limitation of consciousness — however gains in the qualities of the Self, in the increased power of response. The very attachment to the physical bodythe mistaking of the reflected image therein for the true Self (due to the same Self acting in matter, to the involution of the same Self regarded as the first and the second life waves) — has thus the two-fold effect of serving as a mirror to the life within by which the Ego gains in the mediate knowledge of its own nature as reflected in and through the sheaths, as well as of impregnating matter with the seeds of the higher life and consciousness of the Divine Centre. Repeated recognitions of the I, as reflected through pleasurable vibrations of a similar nature, go to build the I -notion on a stable basis, evolving slowly the powers of memory and expectation. Actions are gradually initiated from within, and the general I-notion of the centre is fed, nourished and strengthened.</p>
+<p>But the effects of actions on the vehicles of the Ego are still more remarkable. As already said, the vivification of the upadhis by the awakened powers of the Ego helps in building these upadhis and making them more and more susceptible to its touch. Not only does the upadhi gain in the evolution of its latent powers, but every action, even when due to a sense of attachment to the particular body, has the important effect of drawing the centre of consciousness into matter, and thus impreg nating matter with the seeds of higher life and potency. The latent powers of the vehicles, the potencies of higher life involved in the constituent atoms of the vehicle, are brought out into activity and manifestation. The Ego thereby builds its own cosmos, the work which in the macrocosm is done by the self-imposed limitation of the Logos known- as the first and second life waves. It takes the matter of its system and stamps upon it its own characteristic mark ; it builds for itself the constituents of growth involved in the matter. It impregnates matter with its own life, so that the evolved qualities in the matter may help in feeding its own I -notion. It vitalises the upadhis with its own life, so as to make them its instruments for the recognition of its own being. The forms thus organized help in the expression of the inner life and re-act upon the inner consciousness, imparting to it the colourings of stability and permanence.</p>
+<p>Apart from these results, Karma or action produces other very important effects on the form side of our being. The energies of Nature, which are in essence the outcome oi;. the one Self limiting itself in matter, of the Logoic consciousness losing its powers in circumscribing itself, play ceaselessly upon the upadhis of the Ego. The energies contained in the upadhis are thus worked upon by the Devas acting in the external world. For the Devas are but the energies of Ishvara manifesting as He limits His absolute life and consciousness. The energies in Nature thus act upon the Ego, drawing it out, evoking its latent powers, and building its vehicles. Every activity thus induced in the higher, though as yet un organized, vehicles of the Ego is productive of results, not only in the increased powers of the Ego, not only in the downpouring of the hitherto latent energies and powers of the Ego and the consequent vivincation of the sheaths with the seeds of life, but also in the re-arrange ment of the bodies as regards their constituents. The harmony of the inner life with the outer forces in matter produces in the Ego a sense of pleasure. Identifying itself with these vibrations, the Ego — or rather its centre in the particular vehicle — is drawn outwards, and there is an out-putting of its life. These downpourings of the Egoic life, when consonant with the external energies, tend, if often repeated, to develop distinct lines of activity in the bodies congruous to the outer energies. Sharing thus in the life of the Ego, as well as in the life of the Logos expressing itself as outer energies, the bodies gradually develop what may be called special habits and lines of least resistance, which help in the reproduction of the original stimuli with the least dissipation of energy. Without these lines of activity, these modes of life and consciousness, the Ego would be like a child in a world yet unrealized, unable to express its life in terms of the matter of the plane, and incapable of translating and transmuting the outer vibrations for its development. These lines of activity are thus the result of the inter action of the life of the Ego with the life contained in the sheaths, as well as the life in the outer cosmos, and their harmony and mutual adjustment. Without the harmony with the forces obtaining in the outer world, these lines of least resistance in the sheath would be quite ineffective in expressing the inner life by removing the resistance of forces incongruous to it. The desire for self-realization, which prompts the involution of the inner life into the forms, would then be thwarted. Unless the body thus acted upon by the life forces of the Ego were able to be responsive to external forces, the expression of the Egoic life in the outward planes would not take place ; nor could the latent powers in the centre of consciousness be stimulated into activity and manifestation. Similarly, the mere harmony between the sheath and the external world corresponding to it does not help in expressing the life of the Ego. Like the body of the infant, the sheath, not yet dominated and harmonized by the inner life, is incapable of serving as a mirror to the life within. Unless there is developed in the body the power of answering to the delicate pulsations of the life of the Ego incased in a higher vehicle — unless the body can easily and without much expenditure of energy respond even to the faintest quiver of the inner life without colouring or distorting its expression — it cannot act as a vehicle to the Ego. The body has thus to be built according to the needs of the life within, and brought perfectly under control. The lives in the body must be so trained and subjugated that they may not in the least refract the expression of the life within, and, at the same time, the harmony of the body with the external world must not be disturbed. We have thus a three-fold harmony to effect the harmony of the outgoing energies of the Ego with the energies in the body as well as with those in the outer world. The involution of the life of the Ego, when congruous to and in harmony with the energies in the body and the cosmic forces, generates what we may call a power of automatic activity in the sheaths. The repetition of pleasurable actions harmonized with the external laws impregnates the bodies with the conscious ness of the Ego and thereby induces in them a kind of semi-consciousness. The bodies absorb the life and consciousness of the Ego, and thus there develop in them the germs of consciousness enfolded by the first and the second life waves, whereby they can adjust themselves under definite circumstances in such a way as to har monize with the nature and character of the life of the Ego, without any direct interference on the part of the Ego. Just as the training of the fingers in writing begins with determined action and deliberate effort on the part of the physical man, but when repeated leads to a strong physical habit which relieves the man from the task of constant interference and of conscious effort, and the writer can go on writing with his fingers while he may be thinking ; so the Ego — by deliberate and at the begin ning kamic efforts having impregnated the forces with its life and thereby having trained and subjugated them — can manage to some extent the affairs of the lower plane to which the particular body may belong with the help of the power of the automatic activity thus induced. The greater the power of automatism developed, the more purified the body, and the better harmonized it is with the external laws of the plane, the more possible becomes the withdrawal of the attention of the inner man. The bodies trained to express the inner life and brought under its control, when harmonized with the laws obtaining in the outer planes and purified of all resisting or tamasic constituents, are thus made able to work accurately and efficiently, simply under the super vision of the Ego. The Ego— by merely giving the initial impulse, by simply setting the forces in the body in harmony with the outer forces required to produce a definite result — can thus ensure the working out of the desired end, while he himself may be at the same time functioning in the higher planes of being.</p>
+<p>Let us take an example to illustrate the workings of this power of automatic activity. Consider the case of the organs of respiration and digestion. These, as the ancient wisdom teaches, were originally voluntary, depending upon the will of man and acting only through his direct interference. Thus a man had to will to breathe before the lungs would act ; he had to will, before the stomach would function. There was no solidarity of the physical vehicle, nor was it then a stable organism with its own laws. As may be imagined, man had to interfere with his physical vehicle at every possible point. He had to be constantly wide awake in the physical plane in order to make these organs work. The phenomenon of deep sighing, when one is engrossed in a super-physical subject, is a relic of the old order of things — the missing link, as it were, in the history of the development of the physical vehicle of man. The sympathetic nervous system of man, with its centres of activity, discloses the workings of the same law as affecting the physical plane. It would not be unreasonable to extend the operations of the truth thus disclosed to all the vehicles of man. Every quality evolved in matter is the result of the involution of life, individual or cosmic. If we then consider the effect of the impregnation of his vehicles by the will of man, and realize how much man has gained by the change effected in the bodies, from the state of pure passivity and dead weight, necessitating the constant interference of the inner consciousness, to the state of automatism and freedom, we shall understand why in the Shastras, Mokhsa is spoken of as being easier of attainment in this Kali Yuga, the Iron Age, when the physical upadhi has gained its limit of stability, than in the Golden Age itself. (_ *• Pf. ft</p>
+<p>Thus with the increasing stability and solidarity of the body, built at first by the kamic activity of the Ego and subsequently harmonized with the external forces, man's physical vehicle becomes more and more of an organism, reliable in its workings and perfect in its power of adaptation.</p>
+<p>When through pain we have learnt to take into our consideration the other important factor, viz., the cosmic self and its manifestations— when through suffering our eyes have been opened to the fact that the harmony between the Ego with its outputtings and the vehicle is not enough, and that the triple har mony between the inner centre of consciousness with the form through which it expresses itself and the vibrations obtaining in the outer macrocosm is indispens able — when gradually this triple harmony between the perishable, the imperishable, and the Supreme Purushas" of the Gita. has been attained, then the bodies become perfectly automatic. The Ego can now withdraw from actual interference in the workings of the vehicles ; for the vehicles, vivified by the life of the Ego, brought under its control, and harmonized with the external forces, can now automatically function in their respective planes, responding to and assimilating harmonious vibrations from without. Such a body allows the Ego to function on the higher planes of being, while serving at the same time as an obedient and intelligent servant, doing what is fit and proper for its master, and adjusting itself to the environment without dragging down the inner man along with it.</p>
+<p>Thus it is that by action the I -notion is fed and nourished into strength and independence — thus by action existence is realized. Action and the consequent vivification of the bodies with their final automatism is necessary to emancipate the Self from the thraldom of the bodies, and so the Gita says —</p>
+<p>" Without Karma being done the Purusha cannot attain to freedom from action."!</p>
+<p>*Gita xv., 16, 17. tG.tu in.. 4.</p>
+<p><em>Scan pages 13–22 of the <a href="https://archive.org/details/studiesinthebhag00dreauoft">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="chapter-ii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. CHAPTER II">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. CHAPTER II
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
