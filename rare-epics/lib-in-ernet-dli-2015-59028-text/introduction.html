@@ -1,0 +1,786 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-in-ernet-dli-2015-59028-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="section-ii-synopsis.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2ead9771f8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>Introduction - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+Introduction
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Essence Of Ramayana (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="essence-of-ramayana.html" class="md-nav__link">
+<span class="md-ellipsis">
+ESSENCE OF RAMAYANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+Introduction
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="section-ii-synopsis.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. SECTION II SYNOPSIS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-iii-the-ramayana.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SECTION III THE RAMAYANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-iv-characters-of-the-ramayana.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SECTION IV CHARACTERS OF THE RAMAYANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-v-sri-ramas-teachings.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. SECTION V SRI RAMA’S TEACHINGS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-vi-appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+SECTION VI APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">Introduction<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">Introduction<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>Salutations to the great sage Vaimiki, Lord Bama</p>
+<p>Ramayana, and other and heroes</p>
+<p>Sri</p>
+<p>Sita Devi, a remembrance of whom removes all obstacles life and auspiciousness and bestows prosperity, success in all undertaking.</p>
+<p>The Ramayana of Vaimiki the most perhaps ancient and</p>
+<p>It is known glorious epic in the world. as the Adikavyam, the first poem.</p>
+<p>Vaimiki Ramayana contains 24,000 slokas which have been grouped into 500 Chapters and that again into seven Khandas or sections viz.,</p>
+<p>Bala, Ayodhya, Aranyai? Kiskindha, Sundara, Yuddha and the Uttara Khanda.</p>
+<p>Ramayana is a marvellous book which contains</p>
+<p>Vedas and sacred the essence of all all scriptures.</p>
+<p>man.</p>
+<p>a reservoir which treasure for nectar immortality.</p>
+<p>del^eates contains son who kicks off the throne and of a character the senses and world the pleasures of fulfil his father and lives in the forest for a. the words period of fourteen years.</p>
+<p>depicts character of a father who sends even his most beloved son keep up word.</p>
+<p>order to delineates his exile in character of an ideal chaste wife who is devoted life and shares the to her husband till the fend of her adversities of her husband and serves him untiringly forest, and who also regards her husband as xlbove all, God.- also points the of a character brother, who places brotherly affection above everyand thing else in this world follows brother his palace and forest leaving pleasures all leading the way to ward off all dangers.</p>
+<p>Sri Rama we find a dutiful son, ideal husband and</p>
+<p>Lakshmana</p>
+<p>King.</p>
+<p>have brother whcr joys and sorrows of shares the ideal city and a Hindu his eldest brother in</p>
+<p>Can forest. wife have a nobler exemplar than the peerless'Sita ?</p>
+<p>very names of these great personages produce a holy thrill in every Hindu heart and hearts of all those who read Ramayana.</p>
+<p>Ramayana exercises moulding power great of man.</p>
+<p>contains object lessons for life husbands and wives, parents and children, brothers and sisters, friends and enemies.</p>
+<p>Ramayana highly and melodious beautiful,</p>
+<p>It contains genuine soul-stirring.</p>
+<p>Sanskrit classical sons, Kusa and</p>
+<p>Rama’s young poetry.</p>
+<p>were</p>
+<p>Lava’, the first reciters who sang to music this reputed work. It can be understood easily even boys.</p>
+<p>It is suitable beginners the study of Sanskrit.</p>
+<p>for of Hindu contains the behest culture and ideals a text-book civilfeation.</p>
+<p>morals for youths to inspire them to loftier and sublime ideals of conduct and character.</p>
+<p>all—</p>
+<p>Ramayana a book studied by that man, woman or boy in India.</p>
+<p>The teachings of the sacred book are wrought into the very of every life woman man, Indian and</p>
+<p>Mothers boy.</p>
+<p>tell storms their children, teachers to their students, the old to the young.</p>
+<p>It is a non-detailed te;xt-l&gt;ook few the students in schools.</p>
+<p>The description of nature</p>
+<p>Ramayana most sublime and</p>
+<p>One can actually feel that beautiful. the hills, the and are rivers, trees birds human one with and really joys sorrows. description battle scenes magnificent. chief characteristic of Ramayana is simplicity. Pathos and tenderness run through the whole poem.</p>
+<p>• Poetry and morality are charmingly united.</p>
+<p>There loftiness of moral tone.</p>
+<p>Ramayana is a book has historical basis.</p>
+<p>not a mere poem.</p>
+<p>antiquity.</p>
+<p>allegoric marvellous book for inspiring times all that has loomed large for centuries over the destinies people and will certainly continue to of millions do so for ages to come.</p>
+<p>Ramayana has been both also translated, verse and prose, in Italian, French, English and Latin.</p>
+<p>. The sag^ Valmiki taught the Ramayana his little disciples, Lava and Kusa, who were the first' to</p>
+<p>They came garb of world. sing ascetics from the hermitage of their teacher and sang the wonderful poem in the presence their father and the other heroes of the storyf</p>
+<p>Those who study the Sundara Kanda with daily and devotion attain wealth, happiness, prosfaith perity and sons.</p>
+<p>Its Origin</p>
+<p>0 Venerable Rishi</p>
+<p>Valmiki once asked Narada, tell me whether there is a perfect man in this Please world who is at once virtuous, brave, dutiful, truthful,, noble, steadfast in duty and kind to all beings.’’</p>
+<p>Narada replied,</p>
+<p>There is such a one, a prince of named</p>
+<p>Rama. Ikshwaku’s virtuous^ line and brave, is a gentle great hero.</p>
+<p>wise.</p>
+<p>immensely. loves his subjects protector</p>
+<p>He is just of Dharma.</p>
+<p>and steadfast.</p>
+<p>firm and</p>
+<p>Vedas and well-versed liberal.</p>
+<p>He is unique in the possesscience of arms.</p>
+<p>He is an and matchless in beauty. sion virtues obedient son, a kind husband, brother, loving merciful enemy and faithful friend, an ideal king, a</p>
+<p>All people adore him. ” a lover of all living beings.</p>
+<p>Valmiki over this glowing description reflecting was walking along banks of the river Tamasa.</p>
+<p>happened of Kroimchas (birds)</p>
+<p>pair see sporting with each other in love.</p>
+<p>Suddenly the male bird was shot dead by a cruel fowler and female mate rolling on the ground in the agony seeing her of pain screamed out most pitifully her lamentations. The sage felt great pity sight fallen and spouse and burst forth in the bird grieving his thou obt^</p>
+<p>Never, 0 fowler, exclamation, shalt hast killed a Krouncha in the midst of as thou rest,</p>
+<p>These words came his love.”</p>
+<p>out spontaneously the form of a musical verse having four feet of eight syllables each (Anus^p metre).</p>
+<p>Then Brahma Himself, the creator of the world, appeared and said, “ Sing Rama’s the poet before charming the same melodious metre.</p>
+<p>story long as this world endures, as long as the shine stars in heaven, so long shall thy song spread among men.”</p>
+<p>saying Brahma vanished.</p>
+<p>inspired the poet with the knowledge of Sri Rama’s whole story.</p>
+<p>Then</p>
+<p>' down meditation and saw</p>
+<p>Valmiki sat every event in Sri Rama’s story in detail in his Yogic</p>
+<p>Then he began to write the Ramayana. vision. melody of Ramayana was born from a heart of love</p>
+<p>When applied to and wounded pity for bird. Ramayana, the verse of</p>
+<p>Valmiki. sung out of pity for the Krouncha, can be interpreted thus, Sri Rama and</p>
+<p>Eavana two</p>
+<p>Krounchas.</p>
+<p>Sita represent represents the cruel hunter.</p>
+<p>was sepa-</p>
+<p>Sita cruelly rated from Rama by the cruel hunter Ravana.</p>
+<p>There both slight these cases.</p>
+<p>sinfflarity was hunter’s a fore-runner to Valmiki’s cruel act inspiration to narrate the Ramayana.</p>
+<p>Its Characters</p>
+<p>Sri Rama,</p>
+<p>Valmiki’s Ramayana hero an embodiment of every social and domestic virtue. His of filial duty is unparalleled in the history sense</p>
+<p>He was an ideal king and his Governof the world. ment was styled as</p>
+<p>Ramarajya ”, an ideal</p>
+<p>He was an ideal husband and</p>
+<p>Government. perfect father and a model of domestic virtues.</p>
+<p>His adherence to duty was remarkable and illuswife who was his even abandoned his trious.</p>
+<p>heart and the good of his sub-ensure soul life,</p>
+<p>He was jects and sacrificed his personal happiness. prepared to sacrifice his very life even secure contentment his people and to stick to his duty. He lived for his people.</p>
+<p>He was endowed with inborn humility, noble</p>
+<p>When forgiveness and largeness of heart. generosity, to Rama Lakshmana plot of referred evil Kaikeyi and Manthara over and was passed and others have ready to forgive forget evil calamities and done unto him.</p>
+<p>His fortitude adverse conditions was unique and matchless.</p>
+<p>word ‘‘Rama” means “ he who sports</p>
+<p>“ Ramabhadra ” means “ good Rama all beings He, is the supreme Purusha from the ideal of truth and duty set by Him.</p>
+<p>Some people say, Sri Rama only an ordinary man.</p>
+<p>not an</p>
+<p>He wept incarnation of God. bitterly when he lost his</p>
+<p>His bewailings rent wife.</p>
+<p>clouds when Lakshmana fell do^’ on the ground’ in an unconscious state, being struck with arrow</p>
+<p>Why did Rama</p>
+<p>Supreme</p>
+<p>Indrajit.</p>
+<p>Being</p>
+<p>He was sunk in the* forget his divine nature 1 real ocean</p>
+<p>If Rama of sorrow of Sita.</p>
+<p>ordeal always knew his true Self why did he grieve for loss of Sita 1</p>
+<p>The answer this question is that verily Ra&amp;ai* was the supreme Self.</p>
+<p>He never moved or did any-</p>
+<p>He was never subject to joy or sorrow,, birth thing. or death, pleasure or pain.</p>
+<p>Throughout his</p>
+<p>Sri life Rama behaved like an ordinary man only..</p>
+<p>He had to do that.</p>
+<p>Because Ravana had boon that could not be</p>
+<p>Devas, killed</p>
+<p>Asuras,</p>
+<p>Rakshasas, Yakshas, serpents, beasts, etc. He belittled the strength of man in</p>
+<p>Ravana his pride.</p>
+<p>could only killed man.</p>
+<p>So Sri Rama had to show that he waa an ordinary man only.</p>
+<p>Otherwise he would disdestroying Ravana if Rama exhibited qualified for himself a God, according boon Brahma.</p>
+<p>Sri Rama is known as Maryada</p>
+<p>Purushottama. He a^ered to the injunctions of the</p>
+<p>Shastras. led the life of an ideal householder to teach the world</p>
+<p>Grihasta.</p>
+<p>never swerved mch from truth and duty.</p>
+<p>The period</p>
+<p>Sri Rama which lived was the c owkg of Treta Yuga.</p>
+<p>Dwapara Yuga began when he departed from this world.</p>
+<p>the heroine of the Ramay ana.</p>
+<p>She is the</p>
+<p>Sita is womanhood.</p>
+<p>She of Indian is the noblest flower of womanhood never led a life of</p>
+<p>She ideal itself.</p>
+<p>and was serene and firm amidst</p>
+<p>She ease comfort.</p>
+<p>She was matchless among women. sorrows and trials. She was subjected to very severe tests in which her virtues were and courage, patience other purity, came out rigorously tried and she nobly successful.</p>
+<p>of womanly She was the Hindu ideal</p>
+<p>She virtues. was the most charming feminine picture excel-^ women</p>
+<p>Hindu from time immemorial are lence.</p>
+<p>their disinterested love and reputed for self-sacrifice.</p>
+<p>a peerless embodiment of these virtues. Sita</p>
+<p>She^ of her own happiness and comforts.</p>
+<p>thought never She lived to serve Sri Rama and make him happy.</p>
+<p>Lava and Kusa were the little disciples of Valmiki</p>
+<p>. They were under brought Rishi.</p>
+<p>his direct-</p>
+<p>They were well versed in the Vedas, guardianship. music and the science of archery, etc.</p>
+<p>He was</p>
+<p>Lava was a boy-warriof.</p>
+<p>modest, noble,</p>
+<p>He resembled in simple and guileless.</p>
+<p>every respect}- and outward form.</p>
+<p>father features his his possessed the same voice, the same modesty and same natural dignity which his father had.</p>
+<p>was</p>
+<p>He had jbold and humWe.</p>
+<p>sense of duty to a</p>
+<p>He was endowed with undaunted marhigh degree.</p>
+<p>could not brook the overbearing attritial spirit. butes of his rival, however great he might paid due respects to elders and Gurus.</p>
+<p>Kusa was a worthy elder brother of Lava. martial fire was burning in him.</p>
+<p>also possessed! the noble qualities like his brother.</p>
+<p>Ravana was a Rakshasa.</p>
+<p>Though he was a Rak-</p>
+<p>He was a Rakshasa by'</p>
+<p>was shasa</p>
+<p>Brahmin, Swabhava or nature.</p>
+<p>Despite his evil qualities</p>
+<p>He was a great Sama-Singer. was a great Tapaswin. He propitiated Lord Siva by chanting Sama verses instrument whose ^long with musical strings out of his own nerves. were made</p>
+<p>Asuras and Rak-</p>
+<p>No one •shasas were famous for their</p>
+<p>Tapas.</p>
+<p>could them doing &lt;Jompete with rigorous austerities.</p>
+<p>Tapas and fat Hiranyakasipu did his flesh till all, were absorbed.</p>
+<p>Ravana obtained a boon from Brahma himself</p>
+<p>The sun could not burn him, through severe Tapas. nor could the wind blow on him.</p>
+<p>The mighty ocean</p>
+<p>He could not be slain dared not his sight.</p>
+<p>stir "by any being save man.</p>
+<p>Ravana pride did his not include men among his opponents.</p>
+<p>Although he was although he did atrocicruel, he went to the abode yet crimes, of Vishnu. -ous he had This clearly shows earned that merits to heaven and he was a good de- .ascend</p>
+<p>Vishnu’s</p>
+<p>Ravana was one of of Lord votee, attendants</p>
+<p>He was Vishnu the boy</p>
+<p>Vaikunta.</p>
+<p>cursed saints, Sanaka, Sananadna, etc. to undergo the miseries ‘Of worldly earth plane for three lives as life opponent</p>
+<p>Vishnu each</p>
+<p>His incarnations. Vishnu is so kind that he bestows immortality eveil ;to his bitterest enemies.</p>
+<p>Adhyatma and Tulsidas.</p>
+<p>The Adhyatma Ramayana consists of 64 chapters seven Kandas .and</p>
+<p>4,200 verses.</p>
+<p>contains also like the Ramayana of Valmiki.</p>
+<p>part of the</p>
+<p>It is Brahmanda Purana.</p>
+<p>It treats of Bhakti and</p>
+<p>Gyana. It is a dialogue between Lord Siva and</p>
+<p>Parvathi on the divinity of Sri Rama.</p>
+<p>A devotee who associates his Lord with ausall listen to any picious attributes not imperfecwill the Adhyatma Eamations of his</p>
+<p>Therefore deity. yana speaks of the</p>
+<p>Sri Rama.</p>
+<p>Whereas divinity describes Rama the Ramayana of Valmiki a^ the tries to show how man despite his of men and hest ’weaknesses can rise to the status of divinity by placbefore him ideal of Truth and duty ing noble \:as Rama did.</p>
+<p>known</p>
+<p>Nothing the author this book.</p>
+<p>Tulsidas like the Adhyatma, makes real</p>
+<p>Sita and an illusory Sita play all the sub- -enter fire</p>
+<p>He says in the Aranya</p>
+<p>Kanda thus sequent parts. ‘'After Lakshmana had repaired to the forest to gather</p>
+<p>Sri Rama said to Sita,</p>
+<p>' Listen to and xoots fruits</p>
+<p>I am going to me, 0 Beloved Sita.</p>
+<p>wonderplay</p>
+<p>Enter have ful finished act.</p>
+<p>fire till entered ^annihilation of the</p>
+<p>.Rakshasas.’</p>
+<p>Sita only an image of herself (Maya Sita), of and left .fire the same appearance and the same characteristics.’’ Xakshmana was not aware of this great mystery.</p>
+<p>When Sita entered the she was abanafter fire doned by Rama,</p>
+<p>Tulsidas and the Adhyatma both that only entered illusory</p>
+<p>Sita fire, image and the social 'Tulsidas says, disgrace</p>
+<p>No one knew the doings were alone burnt in the fire.</p>
+<p>The gods, men and Rishis all remained of the Lord. looking.”</p>
+<p>The ^ast majority of people do not</p>
+<p>Ramastudy yana and reverence, under great souls.</p>
+<p>with faith They jump to hasty and unwise conclusions by mere of Ramayana and reading here superficial there. They read</p>
+<p>Epic reading novels with the like attitude of curiosity-mohgering and cavilling spirit. That is the reason why they are nob able to comprehend the truths, the depths and secrets of Ramayana..</p>
+<p>of Ramayana meaning this.</p>
+<p>allegoric Ravana</p>
+<p>His ten</p>
+<p>Aliamkara egoism.</p>
+<p>represents</p>
+<p>The city of Lanka heads the ten senses.</p>
+<p>represent</p>
+<p>Vibhishana Is the nine-gated city of physical body.</p>
+<p>Rama corresponds to</p>
+<p>Sita peace.</p>
+<p>intellect.</p>
+<p>kill the ten-headed Ravana is to kill the Gyana. egoism and curb the recover</p>
+<p>Sita senses.</p>
+<p>account attain the peace which the Jiva has lest attain Gyana is to have Darshan of desires. Rama or the Supreme Self.</p>
+<p>He who crosses this ocean of Moha and destroys the Rakshasas, Raga and Dwesha (likes and dislikes), is a Yogi who ever-united with</p>
+<p>Santi pr peace, in Atma and bliss of the enjoys eternal rests</p>
+<p>He is an Atma-Rama. soul or Atman.</p>
+<p>Sri Rama stands for the “Good'’ (Sattva)</p>
+<p>; Ravana^</p>
+<p>Sri Rama and Ravana fought with for the</p>
+<p>Evil</p>
+<p>Eventually Sri Rama became Victoriouseach other.</p>
+<p>Good alalways overcomes the negative. Positive ways overcomes evil.</p>
+<p>SCIENCE OP ASTRAS</p>
+<p>This is Dhanur Veda.</p>
+<p>This is divine science.</p>
+<p>Lord Rama</p>
+<p>Lords of Lord Siva, Lord Krishna, are</p>
+<p>Parasurama learnt supreme science.</p>
+<p>celestial this</p>
+<p>Dronacharya, this from Lord</p>
+<p>KripS^charya,,</p>
+<p>Siva.</p>
+<p>Vishwamitra were experts in Arjuna, Bhishma, this</p>
+<p>Parasurama-</p>
+<p>Bhishma from learnt this science. Indra also is an adept in this science.</p>
+<p>The arrow is charged with the Mantra.</p>
+<p>It is the^</p>
+<p>Mark how powerfdh Mantra that does all the work.</p>
+<p>Each Mantra is a Mantra.</p>
+<p>with countless filled of the work done by divine potencies.</p>
+<p>nature of one who an arrow depends upon</p>
+<p>Sankalpa</p>
+<p>One may aim at -sends the arrow.</p>
+<p>the destruction of a particular man or a place. One may protect himself by a cage of arrows.</p>
+<p>The sum total of all the bombs of the present day Buch bombs, flashlight bombs, high incendiary .explosive bombs, chasing bombs and the rest is noth-</p>
+<p>Brahmastra,—or or a</p>
+<p>Pasupatastra ing before</p>
+<p>These can burn Narayanastra.</p>
+<p>Astras three</p>
+<p>Unfortunately this divine science has become worlds.</p>
+<p>at the present moment. extinct will make a man</p>
+<p>The Mohanastra unconscious. Gandharva astra will delude a man.</p>
+<p>This produces delusion.</p>
+<p>Sri Rama sent an Astra on Havana’s party.</p>
+<p>All</p>
+<p>Rama.</p>
+<p>They Rakshasas appeared one killed another.</p>
+<p>on Rama</p>
+<p>Havana discharged</p>
+<p>(Nagastxa) arrows that became serpents full of poison.</p>
+<p>The arrows had their mouths serpents and vomitted forth fire like</p>
+<p>Then Rama discharged Gamdastra. all round.</p>
+<p>became and arrows</p>
+<p>Garudas cut serpent off arrows on all sides.</p>
+<p>Garudas are the enemies of ser-</p>
+<p>Gamdastra nullifies the effect of Nagastra. pents.</p>
+<p>against Vayu Astra.</p>
+<p>Parvatastra gives protection</p>
+<p>Sri Rama threw Mariohi into the It is like a shield. ocean with the Manavastra.</p>
+<p>If one throws away his bow and arrow and bows before the Narayana Astra that Astra will not produce any effect. This is called Astra Santi.</p>
+<p>Withdraw^ of Astra is called Astra</p>
+<p>Upasamhara*</p>
+<p>Arjuna sent this Brahmastra on Aswathama and withdrew it together</p>
+<p>Aswathama the Brahmastra discharged with who was unable to withdraw it.</p>
+<p>The ancient heroes or warriors of India used Astra® or weapons of various kinds in the war such as Nagastra,</p>
+<p>Agneyastra,</p>
+<p>Varunastra,</p>
+<p>Pasupatastra, Vayavyastra, Vajrastra, Gandharwastra, Mohanastra,</p>
+<p>Narayanastra, Ardhachandr-</p>
+<p>Garudastra, Indi’astra,</p>
+<p>Vignan-</p>
+<p>Dewastra,</p>
+<p>Manavastra,</p>
+<p>Parvatastra, astra,</p>
+<p>Nagastra asrra and</p>
+<p>Brahmastra.</p>
+<p>Indrajit directed on Lakshmana which made him senseless and bound</p>
+<p>Sri Rama</p>
+<p>Brahmastra to</p>
+<p>Ravana.</p>
+<p>used kill</p>
+<p>TMs This is the weapon of the highest potency.</p>
+<p>Gayatri Mantra charged with the reverse recited</p>
+<p>Aswathama and</p>
+<p>Arjuna</p>
+<p>Brahmastra used order,</p>
+<p>Even a against each piece of straw charged other. with Mantra becomes a powerful weapon.</p>
+<p>Mark how much power Mantra that does the work.</p>
+<p>Varuna</p>
+<p>Astra is water weapon there is in a Mantra of Agneyastra, that will neutralise ejSFects fire weapon.</p>
+<p>General!</p>
+<p>One is surprised when he reads in the Ramayana. that Sri Rama had an army of monkeys.</p>
+<p>They begin</p>
+<p>“ Why should Rama have an army to question</p>
+<p>Can monkeys talk and monkeys'”?</p>
+<p>do inteU^ent actions which can be done only by human beings</p>
+<p>The monkeys were aU incamations of the Devas. Sugriva was an Amsa of Surya.</p>
+<p>Hanuman was the</p>
+<p>Vali was an Amsa of Vayu.</p>
+<p>Nala was of Agni. ^n Amsia of Viswakarma.</p>
+<p>He said to Nandi^</p>
+<p>Once Ravana ridiculed Nandi. \:^your of a monkey.’’</p>
+<p>Nandi proface is like that</p>
+<p>‘‘ Your city^ a curse upon Ravana and nounced said, of Lanka will be burnt and destroyed by monkeys.’^’ Therefore the Devas had^to take the form of monkeys.</p>
+<p>every year</p>
+<p>Ramalila is celebrated in almost all the month the principal towns of Upper India in</p>
+<p>It reminds the Hindu of the of Rama^ Aswin.</p>
+<p>story and thousands people everywhere.</p>
+<p>attracts of good the s.aging of the actors are character, tKe. drama would produce marvellous influence on the minds of the people.</p>
+<p>Generally professional people do this performance with a mercenary spirit.</p>
+<p>Boys with no character act of Rama and</p>
+<p>Therefore no influencethe part</p>
+<p>Sita. is produced on</p>
+<p>People hear audience.</p>
+<p>flock to some and some music spend the time sort</p>
+<p>Good Sannyasins and amusement.</p>
+<p>Sadhus should take part- in enacting Rama Lila.</p>
+<p>Then it would a blessing to the people.</p>
+<p>In Kali Yuga, most of the persons are illiterate and are aU doing some kind they devotional</p>
+<p>Hindu Tapas, Japa, Prayer and meditation.</p>
+<p>ladies</p>
+<p>The Hindu, are devotional through their very nature. religion is maintained through the devotional nature to God of Hindu</p>
+<p>Devotion peculiar ladies.</p>
+<p>It is only those who characteristic of a Hindu lady. have imbibed western education and possess scientific</p>
+<p>They knowledge have become confirmed atheists. have no faith in chanting Mantra.</p>
+<p>Their fate is high-</p>
+<p>Justice Woodroffe has written a valuly deplorable. able book entitled “ Garland</p>
+<p>There he of Letters.’'</p>
+<p>only has treated this subject quite rationally. remedy for them acquire devotion</p>
+<p>Satsangh..</p>
+<p>worldly nature, change. Satsangh will overhaul their and</p>
+<p>Samskaras genuine infuse their materialistic</p>
+<p>Hear the famous couplet of Tulasi Das. Bhakti.</p>
+<p>“ Bin satsangh viv^ka na hoi,</p>
+<p>Rama Kripa Bin sulab na soi.”</p>
+<p>The grace of Rama cannot be obtained without ;the help of Satsangh and discrimination.</p>
+<p>of Rama Mantra</p>
+<p>Japa kinds of three viz., loud or vocal mental, low or semiverbal, petition of low Japa gives a reward thousand times</p>
+<p>The mental Japa gives a reward a more than verbal. crore of times more than verbal.</p>
+<p>May the blessings of bow-holder of Ayodhya upon us all</p>
+<p>Ram, Ram, Ram.</p>
+<p>Essence of Ramayana may be</p>
+<p>This read easily by even the busiest man who finds no time in going</p>
+<p>Long through the voluminous original details texts. have been condensed nicely in this book.</p>
+<p>Glory to that immortal Valmiki, the author of the Ramayana to Ramayana, the most sacred</p>
+<p>Glory</p>
+<p>Glory to Sri Rama, the hero and book of the world</p>
+<p>May celebrated Epic Sri Sita, the heroine of this *their blessings be upon you all</p>
+<p>Ananda Kutir,</p>
+<p>Swami Sivananda.</p>
+<p>25th July, /9i3.</p>
+<p><em>Scan pages 34–47 of the <a href="https://archive.org/details/in.ernet.dli.2015.59028">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="section-ii-synopsis.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. SECTION II SYNOPSIS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. SECTION II SYNOPSIS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
