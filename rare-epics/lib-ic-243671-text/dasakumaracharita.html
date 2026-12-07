@@ -1,0 +1,981 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-ic-243671-text/dasakumaracharita.html">
+<link rel="prev" href="introduction-to-the-dasakumaracharita.html">
+<link rel="next" href="../lib-ic-243700-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2ead9771f8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>11. DASAKUMARACHARITA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#111-dasakumaracharita" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+11. DASAKUMARACHARITA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Works by the Late Horace Hayman Wilson (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="analysis-of-the-puranas.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ANALYSIS OF THE PURANAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="i-brahma-purana.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. I. BRAHMA PURANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-padma-purana.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. II. PADMA PURANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iii-agni-purana.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. III. AGNI PURANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iv-brahma-vaivartta-purana.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. IV. BRAHMA VAIVARTTA PURANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="v-vishnu-purana.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. V. VISHNU PURANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vi-vayu-purana.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. VI. VAYU PURANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hindu-fiction.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. HINDU FICTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="medical-and-surgical-sciences-of-the-hindus.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. MEDICAL AND SURGICAL SCIENCES OF THE HINDUS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-mahabharata.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE MAHABHARATA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="extract-from-the-mahabharata.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. EXTRACT FROM THE MAHABHARATA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-dasakumaracharita.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE DASAKUMARACHARITA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+11. DASAKUMARACHARITA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="dasakumaracharita.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+11. DASAKUMARACHARITA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-dasakumaracharita" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 DASAKUMARACHARITA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-dasakumaracharita" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 DASAKUMARACHARITA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-11-dasakumaracharita">Chapter 11: DASAKUMARACHARITA<a class="headerlink" href="#chapter-11-dasakumaracharita" title="Permanent link">&para;</a></h1>
+<h2 id="111-dasakumaracharita">11.1 DASAKUMARACHARITA<a class="headerlink" href="#111-dasakumaracharita" title="Permanent link">&para;</a></h2>
+<p>dynasty, Altmash. In truth, the perfect preservation of the political divisions of Central India, and the con­ sistent delineation of manners unmixedly Hindu, might warrant the attribution of a still earlier date, but that this is opposed by tradition. The style would not be incompatible with an earlier tera, as it is not more ela­ borate than that of Bhavabhuti, who wrote in the eighth century, although it bears, perhaps, a closer affinity to that of parts of the Mahanataka, a drama ascribed to Bhoja himself*.</p>
+<p>In contradiction, however, to the date usually as­ signed to the work, or to any earlier sera, we have one internal proof that it is later even than the reign of Bhoja, for the last of the stories relates to a prince who is said to be a member of his race — the Bhoja vansa— implying, necessarily, the prior existence of that prince.</p>
+<p>This would be fatal to the evidence of the tradition, as well as of the general tenor of the composition, if there were not a possibility that the story in which the Bhoja vansa is alluded to is not a part of the original work. It is universally admitted that the Dasa Kumara Charita was left unfinished by the author, and no specification is to be found of the point at which it terminated. The story in question ends abruptly, and would so far confirm the gen­ eral admission, being in that case Daiidfs own com­ position : but the style undergoes a change, and the language is less elevated, and the incidents are more *</p>
+<p>[Lassen, Ind. Alt., IV , p. 817. 820 f.] diffusely narrated. These considerations suggest some doubt of the genuineness of this portion of the work, although they are not sufficient to justify a conclu­ sive opinion. If the work be, as it stands, the com­ position of Dandi, he must have flourished some time after Bhoja— not long, however— and in the time of some of his immediate descendants, as the mention of the Bhoja vansa is clearly intended to be compli­ mentary. This would not be incongruous with the pri­ ority of the author to the Mohammedan conquest; and we shall perhaps be not far wide of the truth in plac­ ing his composition late in the eleventh or early in the twelfth century.</p>
+<p>A work on Alankara, or Rhetoric, the Kavyadarsa, is also attributed to Dandi. It is not often met with, but there is a copy in the Bodleian Library. It is not of great extent, but the rules are illustrated by ex­ amples, taken, it is affirmed, from different authors: unluckily the authors are not named, and it would be a work of time and labour to identify the passages cited: apparently there are some from the Mahabbarata and Ramayana, and from the writings of Kalidasa. but there is nothing sufficiently ascertained to warrant any inference of the date of the composition.</p>
+<p>The date of the Dasa Kum&amp;ra Charita is not the only circumstance connected with it of a questionable character.</p>
+<p>The very name of the author suggests an uncertainty.</p>
+<p>Dandi properly designates a “ staff bearer” , but is commonly applied to a sect of religious mendicants, wiio jpiofess to be the spiritual descendants of Sankara Acharya, a reformer of the eighth century, and who are so termed because they cany a slender dan da, or wand. Many of the order have been literary characters; and it is not impossible that one of them may have amused his leisure with invent­ ing the stories in question, however inconsistent with his religious meditations.</p>
+<p>The work would thus be that of a dandi, not of Dandi; but it is not generally so considered, Dandi being ordinarily regarded, in this instance at least, as a proper name, and associated with the usual honorary prefix, or Sri Dandi"'.</p>
+<p>The Dasa Kumar a Charita, as universally recog­ nised, not only ends abruptly, but begins in an equally abrupt manner, introducing the reader at once to persons and events with whom he has no previous ac­ quaintance.</p>
+<p>This defect is supplied by an Introduc­ tory Section, the Purva Pithika, or Preliminary Chap­ ter. This Introduction is commonly ascribed to Dandi himself; but as it is somewhat less ambitiously writ­ ten, and as the incidents related are, in one or two cases, briefly repeated in the body of the work, and with some contradictions, doubts have been started as to the accuracy of the attribution. If not. the composi­ tion of the same hand, it must be one of nearly the same time and the same school, and may be regarded as the work of one of the author’s disciples. Its gene­ ral congruity, however, with the acknowledged compo­ sition of Dandi renders it not improbably his work " ■ *<sup id="fnref:p359-1"><a class="footnote-ref" href="#fn:p359-1">1</a></sup><sup id="fnref:p359-2"><a class="footnote-ref" href="#fn:p359-2">2</a></sup></p>
+<p>The same is not pretended of the Sesha, or Supple­ ment to the Charita, a continuation and conclusion of the stories. This is the avowed composition of Chakrapani Dikshita, a Mahratta Brahman, and is wiitten in a style which aspires to surpass that of the original. While, however, more laboriously constructed, and, in consequence, more difficult of interpretation, it falls very far short of its model in purity and vigour; and, as the narrative is puerile and meagre, it offers noth­ ing to repay the trouble of its perusal. It is of con­ siderable length, and on that account, as welt as of its want of interest, it has not been thought desirable to perpetuate it by the press.</p>
+<p>The introductory portion of the Dasa Kumara Cha­ rita has been twice remodelled and arranged, in an abbreviated form and in verse. One of these versions was made by a celebrated Dakhinf writer, Appa or Apyaya Dikshita, the author of a standard work on rhetoric, the Kuvalayananda. He was patronised by Krishna Raya, Raja of Vijayanagara, in the beginning of the sixteenth century*. This abridgment was print­ ed at Serampore in 1804, along with the Hitopadesa and the Satakas of Bhartri Hari. A similar metrical abridgment of the introduction bears the name of Vinayaka, but nothing more is known of the author. Both these abridgment are see exedingly inferior to the original in style and in interest. Neither contains more than two hundred slokas, and they are both too<sup id="fnref:p360-1"><a class="footnote-ref" href="#fn:p360-1">3</a></sup> much compressed to allow of any detailed description of the incidents narrated in the original: the narration is consequently scanty and dull, and not seldom ob­ scure.</p>
+<p>A writer who calls himself Maharajadhiraja Goplnatha has undertaken the bolder task of correcting,or ameliorating (Sansodhanam) the text.</p>
+<p>Like the two preceding, his introduction is in metre, and in three sections, but they contain six hundred and seventynine slokas, and are therefore much more diffuse. In the body of the work the author reverts to prose, where his so-called improvement— really a disfigure­ ment— consists in the occasional amplification or ex­ planation of the incidents of the original, the text of which, with such occasional interpolations or substi­ tutions, is given without any alteration. The story is also carried on to completion.</p>
+<p>There is also a Commentary on the text of the Dasa Kumara by Siva Rama Tiwari*, a Brahman of Bena­ res. It is not without utility, as explaining a few unu­ sual terms, but it is less comprehensive than could be desired.</p>
+<p>The subjects of the stories of the Dasa Kumara are those taken from domestic life, and are interesting as pictures of Hindu society for centuries probably an­ terior to the Mohammedan conquest.</p>
+<p>The portrait is not flattering: profligacy and superstition seem to be the characteristic features;— not, in general, the pro-</p>
+<p>[more correctly, Tripatbi; see Prof. F .-E . Hall, 1. !■» P- '^ 1 fligacy that invades private happiness, nor the super­ stition that bows down before imaginary divinities, but loose principles and lax morals, and implicit faith in the power of occult rites and magical incantations. The picture does not want some redeeming traits, and the heroes are described as endowed with enterprise and hardihood, with inviolable devotedness to their friends and kindred, and with tender and constant at­ tachment to the objects of their affection. The oppor­ tunities which are afforded to the youth of both sexes of forming connexions are of remarkable facility; and the absence of any intimation that the bonds which are so easily contracted are to be considered of brief duration, gives a character of respectability to the very informal unions which take place. The parties however, it must be remembered, are of those classes — the regal and military— among whom marriage by mutual consent, the Gandharba vivaha, is a recognised legal compact.</p>
+<p>The work presents a great number of names of cities and principalities, of which few vestiges remain. They are to be found, however, in the Purahas, in the travels of the Chinese in the fourth and sixth centu­ ries, and in the records of the Rajput states; and no doubt define the political divisions of the country which subsisted from a remote period until the subversion of the whole by the tide of Mohammedan invasion. In this respect the work may be considered of historical value, as adding contemporary testimony to the cor­ rectness of the political position of a considerable part of India, as derived from other sources of information. A brief sketch of the substance of the stories will best illustrate the light which they are calculated to reflect upon the social and political condition of India during probably the first ten centuries of our mra.</p>
+<p>The introduction to the Dasa Kumar a brings us ac­ quainted with Raj ah ansa, king of Magadha, or South Behar, the capital of which is Pushpapura, another name for Fatal iputra, the ancient Palibothra and modern Patna, the identity of which, generally admitted, has been recently confirmed by the discovery of the course of the old bed of the Sohe river, which united with the Ganges in the immediate vicinity of the city, con­ formably to the statement of Arrian, that Palibothra was situated near the confluence of the Erranoboas (the Hiranyabahu, a synonym of the Sohe) and the Ganges. For this conclusive evidence we are indebt­ ed to Mr.Ravenshaw, of the Bengal Civil Service (Me­ morandum on the ancient bed of the Sohe, J. As. Soc. B. No. 158). The term Pushpa-putra, the Flower-city, is synonymous with Kusumapura, and is essentially the same with what should probably be the correct reading, Patali-pura, the Trumpet-flower city. A le­ gend as old as the eleventh century, being narrated in the Katha-sarit Sagara, published and translated by Mr. Brockhaus, has been invented, to account for the name Patali-putra; but this has evidently been sug­ gested by the corruption of the name, and does not account for it. That Patna was called Kusumapura, the J lower-city, at a late period, we know from the Chinese-Buddbist travellers, through whom the name Ku-su-mo-pu-lo became familiar to their countrymen</p>
+<p>Rajahansa, having engaged in warfare with Manasara, the Raja of Malava (Malwa), was, in the first in­ stance, victorious, but was finally defeated, and ob­ liged to take shelter in the Vindhya forests, where his wife gave birth to a son, Rajavahana. The Raja had three hereditary ministers (Kulamatyas)— a peculiarity in the tenure of office under Government, of which the modern history of Hindu princes affords examples — named Dharmapala, Padmodbhava, and Sitavarma. Of these, the first had three sons, Sumantra, Sumitra, and Kamapala; Padmodbhava, the second, had two, Susruta and Ratnodbhava; and the third, Sitavarma, two, Sumati and Satyavarma. Of these, Kamapala, whose habits were dissolute, Ratnodbhava, who was curious of foreign travel, and Satyavarma, who was of an ascetic temperament, withdrew from court, and wandered about the world; the other four remained with the king, and, upon the death of their fathers, succeeded to their stations. They partook of their ma­ sters fortune, and attended him in his retreat; and when the prince Rajavahana was born, they also had each a son: Sumantra had Mitragupta; Sumitra, Matitragupta; Susruta had Visruta; and Sumati, Pramati. During Rajahansa’s forest abode, also, there were brought to him or to his queen, on different occa­ sions, five other youths, making, with the sons of the<sup id="fnref:p364-1"><a class="footnote-ref" href="#fn:p364-1">4</a></sup> four ministers and Rajavahana, the Ten Kumaras. Three of these were Arthap&amp;la, Pushpodbhava, and Somadatta, the sons, respectively, of the absent minis­ ters, Kamapala, Ratnodbhava, andSatyavarma, and the other two were Apaharavarmaand Upaharavarma: who were the sons of Praharavarma, the king of Mithila or North Behar, and friend of Rajahansa. Coming to the succour of his friend, he had been involved in his misfortune, and, attempting to regain his country with the reliques of his force, he had been attacked by the foresters, the Savaras, and lost his baggage and atten­ dants. His two children also fell into the hands of the barbarous tribes, and one of them was about to be of­ fered as a victim to Chaiidl, when he was saved by the timely interposition of a Brahman. The sacrifice of human victims by the tribes inhabiting the hills and forests of South Behar is often alluded to in the fic­ tions of this date; and the practice, we know, still pre­ vails among some of them, although it seems to have been driven farther to the South, being most pn-evalent among the Khonds of Gumsir. It is not long since, however, that proofs of its existence on the frontiers of the Jangal Mahals were brought to the knowledge of the British functionaries.</p>
+<p>The nine boys thus assembled were educated along ■with the prince, and became his constant associates. I he particulars of their education present a curious detail of what were considered, no doubt, essentially princely acquirements.</p>
+<p>The use of various tongues, skill in arms, and the menagement of horses and elephants, acquaintance with tradition, with the rules of polity, with rhetoric and logic, and with music, are qualifications sufficiently appropriate; but we should scarcely have expected to find the list extended to metaphysics, law , and the Vedas, and still less to as­ trology, medicine, magic, to proficiency in games ot skill or chance, and dexterity in thieving; yet such is the author’s beau ideal of princely training, and his narratives exhibit the practical application of those accomplishments. It is worthy of observation, as pait of the internal evidence of the date of the work, that, besides the specification of the Vedas, Itihasa, and Puraiias, the writings of Kautilya, more commonly called Chanakya, and the Kamandaki, are specified as the authorities for the science of Nfti, or polity.</p>
+<p>As soon as Raj avail an a and his associates had at­ tained a sufficient age, Rajahansa, in obedience to the injunctions of a pious Brahman, allowed them to set off to see the world. They departed together; but, in the course of a few days, Rajavahana was induced by a stranger Brahman to leave his companions privately, and assist him in obtaining the sovereignty of the sub­ terranean regions, or Patala. The enterprise succeeds; but when the prince returns to the spot where he had left his friends, they are all gone. Alarmed by his dis­ appearance, the youths had taken different directions in quest of the missing prince, and hence they sever­ ally met with separate adventures, the relation of which, when they at last find Rajavahana, constitutes the matter of the Dasa Kuraara Charita.</p>
+<p>The first whom prince Raj avahana, roaming in search of his friends, encounters, is Somadatta. This youth has been instrumental in releasing the daughter of the Raja of Ujjayim from the hands of the Raja of Lata, to whom she had been reluctantly conceded as a bride by her father; and has defeated the forces of Lata, and killed the king in single combat; in requital of which exploits the Raja of Ujjayim' gives his daughter to Somadatta, and adopts him as Yuvaraja, his col­ league and successor. He is on his way with his bride to the temple of Mahakala, when he falls in with his prince. Mahakala was one of the twelve Siva Lingas, which were in high repute about the time of the Mo­ hammedan invasion. The country of Lata was better known, apparently, to ancient than to modern geo­ graphy, being the Lar or Larike of Ptolemy, and ap­ plied to the country south of the Nerbudda, and along the Taptl, corresponding with Nimaur and Khandesh*.</p>
+<p>While yet in company with Somadatta, R&amp;j avahana is joined by another of his companions, Pushpodbhava. This adventurer, in the course of his peregrinations, was surprised by the fall of a man from a precipice upon his head, who proved to be his father, the mer­ chant Ratnodbhava, the son of the minister, the elder Pushpodbhava, who had been wrecked on his voyage from the island of Kalayavana sixteen years before; and having, on that occasion, lost his wife, had been miserable ever since; until at last, unable to support<sup id="fnref:p367-1"><a class="footnote-ref" href="#fn:p367-1">5</a></sup> his affliction longer, he casts himself from a rock, and is picked up by his son. Presently afterwards Pushpodbhava prevents a woman from burning herself, who proves to be his mother, and having brought his parents together he conveys them to Ujjayinl. Here he falls in love with a merchant’s daughter, whom he meets at the house of a friend, and she returns his af­ fection. She is wooed, however, by the Prince of Ujjayinf, Daruvarma, and is apprehensive of his violence. By Pushpodbhava’s advice, she gives out that her chamber is haunted by a Yaksha, an evil spirit , and that she will wed the person who shall free her from his presense. Daruvarma defies the goblin, and is vi­ sited by the damsel, when Pushpodbhava, disguised as a female attendant, beats him to death. The catas­ trophe is ascribed to the wrath of the spirit, and no further inquiry is made: the ceremony of exorcism is performed, and Pushpodbhava marries the damsel. This story turns upon a superstition common in the East, and familiar to us in the adventures of Tobias, although in this case it is employed very coolly as the pretext of murder. Daruvarma is represented, how­ ever, as odious for his profligacy and tyranny, and the infliction of deserved punishment is considered as justificatory of the crime.</p>
+<p>Raj avail an a resides for some time with his friends at Ujjayinf, when he beholds, at the festival of Kamadeva, Avantisundarf, the daughter of Manasara, the conqueror of his paternal kingdom, but who had re­ signed his sovereignty to his son Darpasara. He again</p>
+<p>DASA KUMARA CHARITA.</p>
+<p>3 5 7 ^ had gone to Rajagiri to perform austere penance, and had appointed his cousins Daruvarraa and Chandravarma in his place during his absence. The former of these, as has been just mentioned, has been killed, and Chandravarma reigns alone. The princess and Raja­ vahana are mutually smitten, and, through the con­ trivance of a friendly magician, are legally married in the actual presence ofChandravarma, the viceroy being made to believe that the scene is a mere delusion. With this incident terminates the Purva Pfthika, or Intro­ ductory Section.</p>
+<p>The first section of the body of the work represents lb'ij avail an a as domesticated in the interior apartments of the palace as the husband of Avantisundarl. Dur­ ing their repose the prince and his bride are disturbed by a dream, and, on awaking, find the feet of the Prince firmly bound by silver fetters. The princess is impru­ dently vociferous in the expression of her terror, and the attendants echo her clamour so loudly as to alarm the guard, who enter and discover Rajavahana. Chan­ dravarma commands Rajavahana to be put to death, but the execution is prohibited by the interposition of Manasara, who, although abdicated, exercises some influence over his son’s deputy, and has no objection to Rajavahana as a son-in-law. Chandravarma con­ fines Rajavahana in a wooden cage, and refers his sentence to Darpasara, who is engaged in austerities At Rajagiri, and in the meantime marches against Sinhavarma, the king of Anga, and besieges his capital, Champa, a name still preserved by a village in the neighbourhood of Bhagalpur. Rajavahana in his cage accompanies the march.</p>
+<p>Sinhavarma, sallying from Champa, is taken prisoner, and the city falls into the hands of the victor; so does the Princess Ambalika, of whom Chandravarma is enamoured, and whom he determines to wed.</p>
+<p>After the action, a messenger arrives from Darpasara, commanding that Rajavahana shall be put to death without delay. Chandravarma accordingly or­ ders that while he goes to solemnize his nuptials Ra­ javahana shall be brought forth to be thrown under the feet of a fierce elephant. While expecting the exe­ cution of the sentence, the chain falls from the feet of Rajavahana, and becomes a nymph of air — an Apsaras— condemned to that form by the anger of a Muni whom she had offended, and picked up by Manasara, a genius of the air, one of the Vidyadharas, to whom Avantisundarf had been promised by her brother. Finding, in one of his nocturnal peregrina­ tions, that the lady had chosen another lord, Manasara imposed the fetters on Rajavahana, and caused his detection. The time of the nymph’s transforma­ tion has now expired, and she takes her departure, leaving Rajavahana at liberty, having been previously removed from his cage.</p>
+<p>A clamour now arises that Chandravarma has been killed. Rajavahana, in the confusion, mounts the ele­ phant appointed to crush him, strikes down the dri­ ver, turns the animal towards the palace, and invites aloud the brave man who has slain the tyrant to come dasa kumara charita.</p>
+<p>3 5 9 to him for protection. The murderer accepts the sum­ mons, rushes through the crowd, springs upon the ele­ phant, and proves to be one of the Prince’s friends Apaharavarma.</p>
+<p>They defend themselves valiantly against the followers of Chandravarma, until intelli­ gence is brought of the arrival of Sinhavarma’s allies, with a host before which the troops of UjjayinI have tied. Their safety, and that of the king of Champa, is now ensured. Among the allies of the latter, R&amp;jav ah an a finds all the rest of his old companions, and by his desire they severally relate to him their ad­ ventures.</p>
+<p>Apaharavarma’s story forms the subject of the se­ cond hook, and is perhaps the best in the collection, being more rich than the others in varied incidents. Searching for the prince, he repairs to a celebrated hermit, Marlchi, to consult him where Rajavahana is to be found. Marfchi desires him to remain at Champa, and he will hear of his friend, and entertains him with his own adventures, having been beguiled into the love of a courtesan named Kamamanjari, who had wa­ gered her liberty with another of her class that she would lead the holy man into folly. She succeeds, per­ suades him to accompany her to the city, wins her wager, laughs at her lover, and sends him back to his hermitage overwhelmed with shame and self-reproach. The story presents a curious picture of the pains ta­ ken with the education of public women.</p>
+<p>Not only were their health, their physical development, and personal beauty attended to; not only were the graces x ^ 5 S d i deportment, and elegance of attire and ornament sedulously studied, but their intellectual training was an equal object of vigilance; and they were taught a variety of subjects calculated to heighten their fasci­ nation and strengthen their understanding. Dancing, music, and acting formed their profession, and they were also taught to paint, to dress delicate dishes, to compound fragrant perfumes, and to dispose tastily of flowers; to play various games; to read, to write, and to speak different languages; and they were instructed superficially, it is said, in grammar, logic, metaphy­ sics. A remarkable picture is also drawn of the de­ vices resorted to, to bring them into public considera­ tion, many of which may find a parallel in the contri­ vances by which public performers in European coun­ tries are sometimes forced into popularity. Apaharavarma, piqued by her cleverness, determines to humble the conceit of Kamamanjart, and sets off to Champa.</p>
+<p>On arriving near Champa, Apaharavarma finds a man by the road-side apparently in great distress. He proves to be another victim of Kamamanjari’s arts, formerly an opulent merchant, but ruined by his at­ tachment to her, and he is now an inmate of a Bud­ dhist convent. He is called, from his ugliness, Vinipaka. He repents his abandonment of the faith of his ancestors, and is desirous of returning to it.</p>
+<p>Apa­ haravarma recommends him to remain as he is for a short time, until he shall be replaced in possession of his property, which he undertakes to recover.</p>
+<p>The incident is worthy ot notice, as indicating the cotem­ porary existence ot the Buddhists at the date of the work, and an additional confirmation, therefore, of its not being later than the tenth or eleventh century; as after that period notices of Buddhists by Hindu wri­ ters are rare and inaccurate.</p>
+<p>Having proceeded into the city, Apaharavarma en­ ters into a gambling-house, such places being licensed under Hindu rule. Here he wins a considerable sum of money, and establishes his credit both for skill in play and for liberality, distributing half his winnings among the assistants. He then sallies forth well armed to perpetrate house-breaking, another of the accom­ plishments of princely education, but falls in with a young and beautiful woman, Kulapalika, the daugh­ ter of Kuveradatta, who has run away from home to avoid a marriage with Arthapati, a rich merchant , to whom her father has promised her, having previously betrothed her to Dhanamitra, also a merchant, but who has become impoverished by his munificence. He is still the object of Kulapalika’s affection, and she is on her way to her lover when encountered by Apa­ haravarma.</p>
+<p>He sympathizes with her distress, and conducts her to Dhanamitra, with whom he becomes united in most intimate friendship, and to whose union with Kulapalika he engages to obtain her father’s con­ sent. In furtherance of this scheme they take Kulapa­ lika home, and with her aid plunder her father’s house of every thing of value. They leave the damsel at home, and return to the house of Dhanamitra, plundering the residence of Arthapati on their w ay, and concealing their booty in a thicket.</p>
+<p>The loss of property has the effect of suspending Kulapalika’s marriage, and in the meantime Dhanamitra, by desire of his friend, takes an old leather purse to the Raja of Anga, and tells him that, having re­ paired to a forest to put an end to his life, in conse­ quence of her father’s refusing to grant Kulapalika to him, he was met by a holy man, who withheld him from self destruction, and presented him with a purse, which, he said, in the hands of a merchant or a cour­ tesan who should not have wrongfully appropriated the property of others, would prove a source of in­ exhaustible wealth— the purse, in fact, of Fortunatus. This he offers to the King, who not only declines to accept it, but promises to protect him in its safe pos­ session. The story spreads, and its truth is confirmed by the return of Dhanamitra to his former profuse liberality, the funds of which are derived from the stolen property. Among others,-Kuveradatta, hearing of Dhanamitra’s recovered affluence, grows cold to Arthapati, and gives his daughter to her former af­ fianced husband.</p>
+<p>Shortly afterwards, Ragamanjarf, the younger sister of Kamamanjarf, makes her appearance as a public performer, with great success and with unsullied re­ putation.</p>
+<p>She and Apaharavarma become mutually enamoured,'but their union is prevented by her mo­ ther and sister, who look upon Apaharavarma as a pauper. The objection is overcome by his undertaking to steal the “ inexhaustible purse” , and give it to Kamamanjari, provided she fulfil the condition of restor­ ing their property to those whom she had reduced to poverty. Accordingly the Buddhist Yinipaka recovers his wealth.</p>
+<p>Dhanamitra, acting in concert with Apaharavarma, complains to the Raja of the loss of his purse, and af­ ter a time Kamamanjan is called before the Raja and accused of the theft. At the suggestion of Apahara­ varma the crime is imputed to Arthapati, who is con­ sequently banished, and whose property is confiscated.</p>
+<p>Apaharavarma, in a fit of extravagant bravado, at­ tacks the patrol, and is taken prisoner. The charge of the gaol has lately devolved on Kantaka, a vain young man, who threatens the prisoner with eighteen kinds of torture and final death, unless he restores all the wealth he has stolen, and particularly the inex­ haustible purse, which he is said to have carried off. The Raja, at Dhanamitra’s request, promises him li­ berty if he will restore it. In the meantime Ragamanjari and the Raja’s daughter Ambalika have become intimate friends, and the latter is prepared to share the affections of Apaharavarma. The latter has a rival in Kantaka, who flatters himself that the Princess loves him. He is encouraged in this belief by Sfigalika, the nurse of Ragamanjarl, and emissary of Apaharavarma, who also persuades him that th’e lines in his hand an­ nounce his elevation to the kingdom, and that if he could make his way into the interior of the palace, which adjoins the gaol, Ambalika would wed him. Kan- .w^feka applies to Apaharavarma, as a skilful house­ breaker, to help him, promising to set him free, but secretly purposing, as he informs Srigalika, to con­ fine him again and put him to death. Apaharavarma consents, and makes an excavation under the prison walls, by which he and Kantaka might pass into the palace; but he takes an opportunity of killing Kan­ taka, in anticipation of the deadly project entertained by the latter, and proceeds alone into tile apartments of the Princess. He finds her asleep, delineates his portrait on the wall, with a verse imparting a hope that she may not suffer the pangs of love by which he is afflicted, and returns to the prison.</p>
+<p>He then liberates the former governor, who was also in deten­ tion there, and, with his consent, makes his escape.</p>
+<p>Ambalika, on waking, beholds the drawing, and reads the verse, and is enamoured of the author. Her union with him is accomplished, when Chandavarma besieges Champa, and, after the capture of the Raja, seizes the person of the Princess, and compels her submission to a public celebration of their nuptials. Apaharavarma, having directed his friend Dhanamitra privately to assemble a party of citizens round the palace, passes into it in the garb of one of the atten­ dants, and, as Chaiidavarma attempts to take the shrinking hand of Ambalika, approaches and stabs him. In the confusion he snatches up Ambalika, and carries hei to his fiiends, under whose protection he gains the inneimost chambers, and prepares to defend himself, when he hears of the arrival of Rajavahana, whom he joins in the manner above described. This closes the second section, constituting a large proper­ tion of the whole.</p>
+<p>In the third chapter the other son of the king of Mithila, Upaharavarma, narrates his adventures. He had repaired to his own country, Mithila, in search .of the Prince, and thus met with a female ascetic, who proved to have been his nurse who lost him in the woods in the manner related in the Introduction. His father, Praharavarma, on returning, found his king­ dom occupied by the sons of his elder brother, with Vikatavarma at their head, and has been defeated by them and thrown into prison, together with his queen. Upaharavarma determines to effect their rescue, and, through the agency of his nurse’s daughter, contrives to win the affections of Vikatavarma’s queen, offended by the dissolute manners of her husband. At the sug­ gestion of Upaharavarma she persuades the Raja, who is remarkable for his ugliness and deformity, that a mystical rite has been communicated to her, by which he may be transformed into perfect symmetry and beauty. He falls into the snare, and is murdered by Upaharavarma, who then openly assumes his throne as the metamorphosed Raja. The intended change had been made the subject of previous report, and its pos­ sibility, through the power of magic, was not doubted —a probable illustration of the credulous superstition of the author’s times.</p>
+<p>The belief of the ministers is confirmed, also, by Upaharavarma’s acquaintance with certain secret projects of his predecessors, which he }iad revealed to the Rani as a preliminary condition of his transformation. They are all of an iniquitous tenor, and are reversed by Upaharavarma, with the applause of his counsellors. Among these was the in­ tention of defrauding a Yavana merchant of the fail price of a very valuable diamond which he has for sale— a notice which is interesting as a proof of the intercourse of foreign traders, Arabs or Persians, with India before the Mohammedan conquest. Another was, the purpose of taking off the Raja Praharavarma by poison—a crime which justifies UpahAravarma s pioceedings. He sets his parents at liberty, and places his father on the throne, receiving from him the of­ fice of Yuvaraja, in which capacity he commands the army sent by the Raja of Mithila to the aid of the Raja of Anga, and, consequently, meets with Rajavahana,</p>
+<p>The fourth chapter contains the story of Arthapala’s adventures, comprising those also of his father, Kamapala, the son of one of Rajahansa’s ministers, who had early disappeared from court, and who is now King of Kasf, or Benares, which city Arthapala visits. We find the celebrated ghat Mahikarhika nam­ ed; but instead of Visveswara, the form of Siva now worshipped there, we have an older appellation, one found in several of the PurAhas, or Avimukteswara*. Arthapala encounters a man in deep affliction, and,<sup id="fnref:p378-1"><a class="footnote-ref" href="#fn:p378-1">6</a></sup><sup id="fnref:p378-2"><a class="footnote-ref" href="#fn:p378-2">7</a></sup> \~ count of the danger of Kamapala, late minister of the King of Kasi, who had been his benefactor. Havingbeen struck by the strength and resolution of this man, named Purnabhadra, in baffling and putting to flight an elephant by whom he was to be put to death for thieving, Kamapala pardoned him, took him into his confidence, and told him his adventures. Having quitt­ ed Pushpapura he came to Benares, where he beheld the Princess Kantimatl, the daughter of Ohahdasinha. A love match takes place between them, the result of which is the birth of Arthapala, who is secretly re­ moved and exposed in a cemetery, where he is found by TaravaK, aYakshim, who carries him to the Queen of Rajahansa, as mentioned in the Introduction. The intrigue is discovered by the Raja , and Kamapala is seized, and is to be put to death. He makes his escape, and hides in the forests, where TaravaK, who had been his wife in two preceding births, when he bore the names ofSaunaka andSiidraka, comes to his succour, and again becomes his bride. With her aid he gains unperceived admission into the sleeping apartments of Chandasinha, wakes him from his sleep, and intim­ idates him into acknowledging him as his son-in-law, and as Yuvaraja. On his death his son Chaiidaghosha becomes Raja, with Kamapala’s assent, and on his dying early the latter inaugurates Sinhaghosha, the son of Chaiidaghosha, as king. A faction is formed against the minister, and the prince is persuaded that he has caused the death of his predecessors, and will attempt his life if not anticipated. Kamapala is therefore seized, and ordered for execution. Purnabhadra, in despair, is about to put an end to himself.</p>
+<p>While Arthapala considers how he may rescue his father, a poisonous snake shews itself, which he, safe in his knowledge of mantras or charms, secures. With this he departs to where his father is led to his fate, and in the crowd throws the snake upon him, which bites him, and he falls apparently lifeless, the fatal operation of the venom being counteracted by Arthapitla’s magical powers.</p>
+<p>He is supposed to be dead, and is carried to his dwelling. His wife Kantimati, privily apprised, through Purnabhadra, of her son’s device, obtains permission to burn herself with the body, and a pile is constructed in the court-yard of Kamapala’s house within an enclosure, into which Kantimati enters alone— peculiarities in the perfor­ mance of the Sati unknown to the practice of later years. Kamapala, resuscitated and reunited to his wife and son, collects his friends, and puts his dwelling into an attitude of defence. The Raja, hearing of his recovery, besieges him. Arthapala constructs a tun­ nel leading to the royal palace, with the intention of carrying off Chaiidaghosha: when half way through he comes upon a spacious subterranean chamber, where Mahikarhika, the daughter of Chandaghosha, had been secreted by her grandfather, who destined her to be the bride of Darpasara, the son of Manasara, king of Malava, and had shut her up that she might not make a different election for herself. Chahdasinha had died, however, without accomplishing his object, and Mahikarnika, with her nurse and attendants, had continued in their hiding-place, well supplied with all necessaries, but in other respects unnoticed, until she had attained a marriageable age. Arthapala, although he admires the princess, pursues his purpose, and, by the com­ munication with the subterranean chambers, enters into the Raja’s sleeping apartment, and carries him a prisoner back to the dwelling of Kamapala, who then administers the kingdom. The Princess is married to Arthapala, who becomes Yuvaraja, and leads an army to the assistance of the King of Anga.</p>
+<p>The fifth section relates the adventures of Pramati, who is here represented as the son of Kamapala by the Yakshim Taravali, and not, as in the Introduction, the son of Sumati. Arthapala is there also called the son of Taravali, while, as we have seen in the preced­ ing narrative, he is described as the son of Kantimati. Either the author has been nodding, or the Introduc­ tion is the work of a different writer, who has been heedless or forgetful of the narrative of his predeces­ sor. While on his journey Pramati is benighted in a forest on the Vindhya mountains, and, recommending himself to the protection of the local divinities, goes to sleep beneath a tree. While asleep he fancies him­ self transported to the interior of a palace, where a princess is sleeping among her attendant damsels; that he reclines beside her; that she awakes, and they ex­ change looks, but fall asleep again: when he wakes he finds himself still in the forest. There presently ap­ pears to him a nymph, who declares herself to be faravalf, the bride of Kamapala, who had left his house in anger, and had consequently become an evil spirit for a twelvemonth. The term of her penance had ex­ pired on the preceding evening, and she wTas on her way to the neighbouring city of Sravasti, when she was arrested by Pramati’s invocation, and conveyed him to the chamber of Navamalika, daughter ofDharmavarddhana, Raja of Sravasti. In the morning, be­ fore dawn, she brings him back to the forest, and then recognises him as her own son by Kamapala. She leaves him to seek his fortune, and he repairs to Srdvasti to endeavour to obtain the hand of the princess. On the way he stops at a cock-fight, and there con­ tracts a friendship with an old Brahman. He then pro­ ceeds to Sravasti, where, in a garden in the suburbs, he is noticed by one of the attendants of the princess, who has a portrait in her hand, which proves to be his own. It is the work of Navamalika, who has deline­ ated it in the hope of discovering-the original, whom she has seen, as she supposes, in a dream. A plan is devised to effect their union. The old Brahman takes Pramati, in the dress of a female, to the Raja, and in­ troduces him as his daughter, who has been betrothed some time, but whose bridegroom is absent. The pre­ tended father therefore professes to go in search of him, and asks to leave his daughter in the care of the Raja, to which the latter consents. Pramati thus ob­ tains access to his mistress. After a short time he con­ trives to make his escape and assume his own sem­ blance, and returns with the Brahman as his son-in-law to claim liis bride. The bride, however, is not forthcoming, and the Raja, to divert the dreaded im­ precation of the Brahman, consents to give his own daughter as a substitute for the missing damsel. Pramati thus becomes the son-in-law of the Raja, and leads his troops to Anga, where he finds his prince.</p>
+<p>Mitragupta next narrates his proceedings, in the sixth section, at Damalipta, in the Suhma country, the king of which is Tungadhanwa. By propitiating indhyavasim he obtains two children, a son and a daugh­ ter , on condition that the former shall be subordinate to the husband of the latter, and that the daughter shall annually exhibit her skill in playing at ball, in honour of the goddess, until she meets with her des­ tined husband, of whom she is to be allowed the free choice. She is called Kandukavatf, her brother, Blnlnadhanwa. Mitragupta beholds the pastime of the princess, which is described with singular minuteness of detail, and they become mutually enamoured, car­ rying on a communication through Chandrasena, the foster-sister of the princess, who is the1 object of the young prince’s affection, but who is attached to a dif­ ferent person, one Koshadasa.</p>
+<p>Mitragupta forms an intimate friendship with him, and devises schemes for their joint success, when he is seized by order of Blumadhanwa, and thrown, fettered, into the sea. With the aid of a strong plank he floats until he is picked up by a Yavana vessel, apparently intimating an Arab ship. He has not changed his lot to advantage, and is about to be maltreated, when the vessel is attacked by another ship from the shore. Mitragupta encourages the crew to resist, and, being let loose, animates them to board and capture their assailant, the captain of which proves to be Bhhnadhanwa. He is taken on board the Yavana vessel and confined, when a con­ trary wind rises, and carries the ship out of her course to a distant island, abounding with fruit and fresh wa­ ter. They anchor, and Mitragupta goes on shore. He meets with a Rakshas, who threatens to kill him un­ less he answers correctly to the questions, What is that which is naturally cruel? What is the great wish of a householder? What is Jove? What overcomes difficulties? To which he replies severally, The heart of a woman; A virtuous wife; Determination to pos­ sess; Intelligence; and illustrates his replies by four narratives, of each of which a woman is the heroine. These narratives present some curious pictures of man­ ners, and several incidents which are to be found in other compilations, particularly -the third story, in which the wife of a merchant is made to appear, in the estimation of her husband and the Panchayat, or Council of the city, a Dakihf, or woman who obtains supernatural powers by an impure intercourse with the spirits of ill, who haunt the ground where the dead are .buried. The point of the story is found in the first narrative of the Baital Pachsff. The Rakshas is pleased by the stories he hears, and promises Mitragupta his friendship. He is pre­ sently called upon to prove it. A brother Rakshas is seen in the sky, carrying off a female, evidently against ^ ;I'-her will.</p>
+<p>Mitragupta’s friend ascends to t-lie rescue, and the ravisher drops the damsel, who proves to be Kandukavatb Mitragupta sets sail with her, and ar­ rives at Damalipta in time to save the lives of the King and Queen and all the chief citizens, who had vowed to starve themselves to death on the banks of the Ganges. He restores the Princess and her brother to their parents, and is gladly accepted by them as their son-in-law. Tungadhanwa is one of the allies of Anga, and Mitragupta has come to Champa in com­ mand of his troops.</p>
+<p>The adventures of Mantragupta form the subject of the seventh chapter. He arrives at Kalinga, and goes to sleep on the edge of a lake bordered by a thicket contiguous to the burning-ground of the dead. He is wakened by a conversation between two goblins relat­ ing to a Siddha, an ascetic, who has acquired magical powers; and, curious to know what it means, follows them privily to where their master is seated, deco­ rated with ornaments of human bones, smeared with ashes, wearing braided hair, and feeding afire by drop­ ping into it, with his left hand, seeds of mustard and sesamum. At his command the Princess of Kalinga, Karnalekha, is brought by one of his ministering de­ mons before him. The ascetic seizes her by the hair, and is about to cut off her head, when Mantragupta rushes upon him, and decapitates him with his own sword. He hides the head and hair in the hollow of a tree. The spirits present, wearied of the tyranny and cruelty of the magician, praise the youth for his courage, and declare themselves his servants. He desires them to convey the Princess to her apartments, but she implores him to accompany her, and they are both carried into the palace, where Mantragupta leinains undiscovered.</p>
+<p>The King of Kalinga, Kardana, moves in the hot season with his family and suite to the sea-shore, to spend a few days encamped upon the sand.</p>
+<p>While amusing himself with songs and music and m enymaking he is suddenly attacked by the flotilla of the King of Andhra, and, with his wife and daughter, carried prisoner to Andhra, leaving Mantragupta over­ whelmed with despair. He hears, after a short time, that Jayasinha, the King of Andhra, wooes Karhalekha to become his queen. A report, however, prevails that a Yaksha loves the Princess, and that unless he can be put to flight by a powerful sorcerer, the Ra­ ja's suit cannot be safely prosecuted. Mantragupta avails himself of the hint, and sets off for Andhra in the character of a magician, dressed in the tangled hair of the Siddha whom he had decapitated, and accompanied by disciples who spread his reputation through the country. The King soon hears of his fame, and applies to him for aid. After some pretended he­ sitation, he desires the Raja to plunge at midnight into a neighbouring pond, having previously had it dragged to remove all its living creatures, and surrounded it at some little distance by guards to prevent any one’s approach. By doing this, and in consequence of the -magic rites which he, the pretended sorcerer, has prac­ tised , he will issue forth with a person entirely meta­ morphosed, and such as the Yaksha will be unable to resist. With these instructions the pretended ascetic takes his leave of the Raja, professing that he has tar­ ried longer than was consistent with his religious' ob­ servances in the same place, He accordingly sends off his followers, but secretes himself in a hollow which he has previously dug in the bank of the pond. The King conforms to the directions he has received, but, when he is under water, is seized by Mantragupta, and stifled. His body is concealed in the hollow, and his enemy comes forth from the water as representing the Raja. The guards, deeming it impossible that any other person could have issued from the pond, ac­ quiesce quietly in the substitution, and escort Mantra­ gupta to the palace, where he privately communicates the truth to the princess and her parents, and, with their concurrence, marries Karhalekha according to the ritual. Her father, Ivardana, becomes King of both Andhra and Kalinga, and sends his son-in-law to suc­ cour his ally the Raja of Anga.</p>
+<p>One incident of this story, the transformation of the person, is repeated from the story of Upaharavarma; but the narrative is peculiar in the locality of the in­ cidents, the sea-coast of Kalinga, and in making An­ dhra, the ancient Telingana, a maritime power. There is also an allusion to the predominance of heretical opinions, either Buddhist or Jain, in Andhra; as Man- Hragupta, when Raja, orders the temples of Siva, Yama, Vishnu, and other gods, to be reverenced, to the dis­ comfiture and shame of the infidels or Nastikas.</p>
+<p>The last of the narratives is attributed to Visruta, who, while wandering in the Yindhya forest, meets with the young Prince of Vidarbha, or Berar, and ex­ tricates his solitary attendant from a well into which he had fallen while seeking to procure water for the boy, who is exhausted with hunger and thirst. The Prince is of the family of Bhoja: his grand-father, Puhyavarma, is described as a Prince of superior merit; but his father, Anantavarma, is led by vicious com­ panions into habits of dissipation. which end in the loss of his kingdom and life. The arguments which are urged by one of his favourites in behalf of idle pleasures, and in detraction of grave advisers and ministers, while they speak the language of the pro­ fligate in all ages, afford some curious insight into the abuses of official authority which'prevailed in Indian Governments at the time of the composition. There is also, in the account of the feudatories of Anantavarma, whose disaffection is the cause of his death, an inter­ esting enumeration of the principalities bordering on Berar, to the north and west. Some of them must be identical in topographical situation with the provinces of the Mahratta principality, but the name Mahratta does not occur. It is found in older writings as Maha­ rashtra; but the kingdom appears to have been broken up in the middle ages into a number of petty states, among whom the ancient name was forgotten, or it was applied to the people, not to the territory; a cir­ cumstance which is equally applicable to modern times, in which we have “ theMarhattas” , the people of Khandesh, Poona, and the Konkan, not of Maharashtra.</p>
+<p>After the death of Anantavarma, his Queen, Vasundhara, with her daughter, Manjuvadini, and her son, Bhaskaravarma , take refuge with the half-brother of her husband, Mitravarma, Prince of Mhishmatf. Her plots against his nephew’s life, and the Rain sends her son into the thickets with one of her attendants. They are suffering greatly from hunger and thirst, when Visruta encounters them, and relieves their necessities. He proves to be a kinsman of the Prince’s mother, and engages to replace him in his father’s kingdom. Her therefore sends her servant back to Vasundhara, to inform her of what has chanced, and desires her to spread a report that the Prince has been devoured by a tiger. He sends her also a poisoned chaplet, with which he directs her to strike Mitravarma on the heart, exclaiming that it will prove fatal only if she has been a faithful wife; and then, washing the garland, she is to apply it to her daughter’s person, when it will prove innocuous.</p>
+<p>The death of Mitravarma is accordingly considered by the people to be the consequence of his guilt, not of any treacherous practice. The principality is taken possession of by Prachahdavarma, who de­ mands Manjuvadini in marriage; a demand with which the Queen, by Visruta’s advice, feigns to comply. Visruta and his charge, in the disguise of Saiva ascetics, then repair to Vidarbha, where the former attires him­ self as a juggler, and mixing with a crowd of dancers and posture-masters, by whom Prachandavarma is surrounded, exhibits various feats of sleight of hand and activity: among other things, he plays with knives, and tossing one of them in the direction of Prachandavarma, it penetrates his breast and kills him. In the confusion Visruta escapes, resumes his garb, and hides himself with the young Prince in an old temple of Durga, where he contrives the means of entering it unobserved, and concealing himself underneath the pedestal of the image. The Rani, in obedience to a pretended vision, repairs to the temple, attended by all the chief people of Mahishmatf, in whose presence she has the interior examined and the doors closed. After an interval the doors are opened from within, and Visruta and the Prince appear. The former tells the people that he is the minister of the goddess, and is commanded by her to announce to them that she was pleased, in the form of a tigress, to carry off the Prince, in order more effectually to save him from his enemies; but as they are now removed, she restores him to their homage. He is accordingly recognised as R&ja; and Visruta marrying Manjuvadinf, he becomes the chief manager of the principality. The last incident may be regarded as evidence of the profane uses to which the divinities of the Hindus were sometimes made subservient. The new Minister proceeds to take ^measures for recovering Yiclarbha, which has been seized by the King of the Asmakas, and we may con­ clude that he is victorious; but the work terminates abruptly, and leaves the denouement to the imagina­ tion.</p>
+<p>The deficiency is supplied by Gopmatha, who not only carries on the story of Visruta to the end, but takes the united Princes to Pataliputra, and re­ establishes liajahansa in his kingdom. We might have annexed his supplement, but the narrative is not of great interest, and the only copy of the work available is far from accurate. It has been thought better, there­ fore, to close with Dahdfis own composition.</p>
+<p>III</p>
+<p>(Continued from p. 276.)*</p>
+<p>MEDICAL AND SURGICAL SCIENCES</p>
+<p>OF THE HINDUS.</p>
+<p>From the Oriental Magazine, Vol. I (1823), p. 349—5G.</p>
+<p>H aving established the fact of Surgical Science being known, as a distinct branch of Medicine, to the early writers of the Hindus, we come to the consider­ ation of the extent and manner, in which it was practised.</p>
+<p>According to our own system, and to all correct principle, we should for this purpose ascertain, in the first instance, what degree'of acquaintance they possessed with Anatomy, on which alone rational Surgery is founded. Such however is not their mode of conducting the enquiry, and as we are endeavour­ ing to trace their systems, and not those of a more enlightened period, w'e may be satisfied to wave this topic for the present, and adopt the course their own authorities pursue.</p>
+<p>The practical part of the subject of Surgery is pre-<sup id="fnref:p392-1"><a class="footnote-ref" href="#fn:p392-1">8</a></sup> ceded ]jy ^ few general remarks) in 11id i. amidst many erroneous notions, we trace some justness oi classification, and soundness of principle.</p>
+<p>Liing bodies are composed,' it is said", “ of the five elements, with action or life superadded: they are pioduced from vapour, vegetation, incubation, and partuiitiort, as insects, plants, birds, fishes, reptiles, and animals. All the Hindu systems consider vegetable bodies as endowed with life.</p>
+<p>Of animals, man is the chief, and in proportion to his complicated structure is his liability to disease, the disorders oi the human flame are of four kinds, accidental, organic, intellectual, and natural.</p>
+<p>The injuries arising from external causes form the first class.</p>
+<p>The second comprehends the effects of the vitiated humours, or derangements of the blood, bile, wind, and phlegm.</p>
+<p>The third class is occasioned by the operation of the passions, or the effects on the constitution of rage, fear, sorrow, joy, and others; and the last is referable to the necessary and innate condition of our being, as thirst, hunger, sleep, old age, and decay.</p>
+<p>“ The judicious alleviation of human infirmities, the means of which were compassionately revealed by the gods, can only be effected by the knowledge that is to be gained from study and practice conjoined. who is only versed in books will be alarmed and con­ fused, like a cow’ard in the field of battle, when he is called upon to encounter active disease.</p>
+<p>He who<sup id="fnref:p393-1"><a class="footnote-ref" href="#fn:p393-1">9</a></sup> .-stfAy'' rashly engages in practice, without previous conversancy with written science, will be entitled to no respect from mankind, and merits punishment from the king.</p>
+<p>Those men who, in ignorance of the structure of the human frame, venture to make it the subject of their experiments, are the murderers of their species. He alone, who is endowed with both theory and experience, proceeds with safety and stability, like a chariot on two wheels.” — It is much to be regretted that these aphorisms have so little in­ fluenced Hindu practitioners.</p>
+<p>The instrumental part of Medical treatment was, according to the best authorities, of eight kinds— Chhedana, cutting or scission; Bhedana, division or excision; Lekhana, which means drawing lines, ap­ pears to be applied to scarification and inoculation; Vyadhana, puncturing; Eshya, probing, or sounding; Ahdrya, extraction of solid bodies,</p>
+<p>Visrdvana, extraction of fluids, including venesection; and Sevana, or sewing: and the mechanical means, by which these operations were performed, seem to have been suffi­ ciently numerous.</p>
+<p>Of these the principal are the following:—</p>
+<p>Yantrn.s, properly machines, in the present, case instruments; but to distinguish them from the next class, to which that title more particularly applies, we may call them implements; Sastras, weapons, or in­ struments; Kshdra, alkaline solutions, or caustics; Agni, fire, the actual cautery; Saldka, pins, or tents; Bring a, horns, the horns of animals open at the extremities, and, as well as Alabu or gourds, used as our cupping glasses; the removal of the atmospheric pres­ sure through the first being effected by suction, and in the second by ratifying the air by the application of a lamp.</p>
+<p>The next subsidiary means are Jalaukd, or leeches.</p>
+<p>Besides these, we have thread, leaves, bandages, pledgets, heated metallic plates for erubescents, and a variety of astringent or emollient applications.</p>
+<p>The enumeration is tolerably full, and the details are curious, if not instructive.</p>
+<p>The detailed descriptions of the Hindu instruments we have been able to meet with are not very minute or precise.</p>
+<p>As also they are not illustrated by drawings or plates,* we are deprived of any thing like ocular verification of them construction.</p>
+<p>A few in­ struments, and some of neat and ingenious fabric, are in the hands of native operators, particularly those for depressing cataracts; but they are not very common, and we know not how far they may correspond with those designated by early writers.</p>
+<p>We can only therefore conjecture what the instruments might have been, by adding to the imperfect description given of them the purport of their names, and the objects to which they were applied.</p>
+<p>The Yantras, or implements, known to the author of the Sausruta were one hundred and one, and are<sup id="fnref:p395-1"><a class="footnote-ref" href="#fn:p395-1">10</a></sup> classed as Swastikas, Sandansas, Talayantras, Nafllyantras, Salakas, and Upayantras.</p>
+<p>The Swastikas are twenty four in number— they are metallic, usually eighteen inches long, having heads or points fancifully shaped like the heads of animals the beaks of birds, &amp;c. They are secured with small pins, and are curved or hooked at the points, and are used to extract splinters of bone or foreign bodies lodged in the bones — they were therefore pincers, nippers, or forcipes.</p>
+<p>The Sandansas, which in usual import mean tongs, were of that description. There were in the time ot Susruta but two sorts, one with and one without a ligature or noose (Nigraha?) attached.</p>
+<p>They weie smaller than the preceding, being but sixteen inches in length; and were used to remove extraneous sub­ stances from the soft parts, as the flesh, skin, vessels,</p>
+<p>The work of Vagbhatta adds another sort, only six inches long, which were employed preferably for the soft parts and for fleshy excrescences.</p>
+<p>The Talayantras must have been something of the same kind, only smaller, their length being but twelve inches.</p>
+<p>They were but tw o, and were employed to bring away foreign matters lodged in the outer canals, as the ears, &amp;c.</p>
+<p>The Na&amp;iyantras were, as the name implies, tubular instruments.</p>
+<p>There were twenty sorts, varying in *<sup id="fnref:p396-1"><a class="footnote-ref" href="#fn:p396-1">11</a></sup> \~ size and shape according to their intended use. They were employed for removing extraneous bodies from - . - ‘ deep seated canals, as the intestines, urethra, &amp;c. for examining affections of parts similarly removed from inspection; for the introduction of other instruments, so as to enable them to be applied; and for drawing off fluids by suction, &amp;c.</p>
+<p>The work of Vagbhatta specifies the number of perforations in each of these tubes, as they varied in this respect as well as others: the descriptions are however very indistinct, and we can only conclude generally, that they bore an ana­ logy to our canulae catheters, syringes, &amp;c.</p>
+<p>The Salakds were rods, and sounds, &amp;c. They were of twenty-eight kinds, varying in size and shape, for extracting foreign matters, lodged in parts of difficult access;</p>
+<p>for cleansing or clearing internal canals, especially the urethra; for applying collyria, caustic solutions, and the actual cautery; and for eradicating nasal polypi, the complaint called Nakra so common and so troublesome in India, and to be alleviated by no other means than the forcible extraction of the ir­ ritating excrescence.</p>
+<p>The Upciyantras were, as their appellation signifies, merely accessory implements, such as twine, leather, bark skin cloth, &amp;c.</p>
+<p>The first, best, and most important of all implements, however, is declared to be the Hand.</p>
+<p>The next division of our apparatus consists of the Bastras, the instruments, of which twenty different sorts are enumerated by Susruta," twenty-six by Vagbhatta. They were of metal, and should be always bright, handsome, polished, and sharp; sufficiently so indeed to divide a hair longitudinally. Ihe latter authority adds, they were in general not above six inches in length, and that the blade forms about a half or quarter of that length. They are less fully described than the preceding in the Sausruta, and we can only partially, and perhaps not very accurately, notice a few of them, as detailed in the twro works re­ ferred to.</p>
+<p>The M a n d a la g r a appears to be a round pointed lancet; the V rid dh ipa tra a knife with a broad blade; the A rdd liad h drd s are perhaps knives with one edge; the T rikurch aka is a lancet with three prongs or blades; the V rittd gra may be a sort of canular trochar, having a guarded point. The V rihim ukha is a per­ forating instrument, and when used is held in the hollow of the hand, whilst the point is steadied between the thumb and forefinger. The Ku'tharika appears to be a kind of Bistouri, as it is a cutting instrument to be held in the left hand, whilst it is conducted by the thumb and middle finger of the right. The V a d isa is a hooked or curved instrument, for extracting foreign substances, and the D a n ta sa n k u appears to be an instrument for drawing teeth. The A r a and K a ra p a tr a are saws for cutting through bones. The E s h a n i is a blunt straight instrument, * * [I, ch. 8.J six or eight inches long, for examining abscesses, sinuses, &amp;c. or, in fact, a probe. The Suchi is a needle.</p>
+<p>Ahusastras are supplements, or substitutes; such as rough leaves, that draw blood, as those of the Sephalika, Gojl, &amp;c. crystal, or glass; the pith of some trees, skin, leeches, caustics, &amp;c. With these therefore, and the Yantras, the Hindu Chirurgeon was not in­ effectively armed.</p>
+<p>The means by which the young practitioner is to obtain dexterity in the use of his instruments are of a mixed character; and whilst some are striking spe­ cimens of the lame contrivances to which the want of the only effective vehicle of instruction, human dis­ section, compelled the Hindus to have recourse, others surprise us by their supposed incompatibility with what we have been hitherto disposed to consider as insurmountable prejudices. Thus the different kinds of scission, longitudinal, transverse, inverted, and circular, are directed to be practised on flowers, bulbs, and gourds. Incision on skins, or bladders, filled with paste and mire;—scarification on the fresh hides of animals from which the hair has not been removed; —puncturing, or lancing, on the hollow stalks of plants, or the vessels of dead animals;—extraction on the cavaties of the same, or fruits with many large seeds, as the Jack and Bel; — sutures, on skin and leather, and ligatures and bandages on well-made models of the human limbs. The employment of leather, skin, and even of dead carcases, thus enjoined, proves an ! ^'exemption from notions of impurity we were little to expect when adverting to their actual prevalence. Of course, their use implies the absence of any objections to the similar employment of human subjects; and although they are not specified, they may possibly be implied, in the general direction which the author of the Sausruta gives, that the teacher shall seek to per­ feet his pupil by the application of all expedients which he may think calculated to effect his proficiency.</p>
+<p>Of the supplementary articles of Hindu surgery the first is E sh a r a , alkaline or alkalescent salts.'"' This is obtained by burning different vegetable substances, and boiling the ashes with five or six times their measure of water. In some cases the concentrated solution is used after straining, and is administered internally, as well as applied externally. For the latter purpose, however, the Sarngadhara directs the solu­ tion, after straining, to be boiled to dryness; by which, of course, a carbonate of potash will be ob­ tained, more or less caustic according to its purity. It is not unlikely that some of the vegetable substances employed will yield a tolerably pure alkali, and in that case will afford an active caustic. Care is enjoined in them use, and emollient applications are to be ap­ plied, if the caustic occasions very great pain. At the same time these and the other substitutes for instru­ mental agents are only to be had recourse to, where it is necessary to humour the weakness of the patient. *<sup id="fnref:p400-1"><a class="footnote-ref" href="#fn:p400-1">12</a></sup> They are especially found serviceable, where the surgeon has to deal with princes and persons of rank, old men, women and children, and individuals of a timid and effeminate character.</p>
+<p>We need not advert particularly to the nature and use of the horns and gourds, as, however rude the substitute, the principle is sufficiently obvious and correct. With respect to the bandages, also, of which fourteen kinds are described by Vagbhatta, it would be useless to attempt so unintelligible a detail. We shall therefore close this account of the Hindu ap­ paratus, with a selection of some of the circumstances our authorities specify, regarding the actual cautery and leeches.</p>
+<p>The c a u te r y * is applied by hot seeds, combustible substances inflamed, boiling fluids of a gelatinous or mucous consistence, and heated metallic bars, plates, and probes. The application is useful in many cases, as to the temples and forehead for headaches; to the eyelids for diseases of the eyes; to the part affected for indurations in the skin; to the sides for spleen and liver; and to the abdomen for mesenteric enlarge­ ments. As amongst the Greeks, however, the chief use of the cautery was in the case of hemorrhages, bleeding being stopped by searing the wounded vessels.</p>
+<p>Much pains, and perhaps to but little good purpose, were bestowed upon the subject of leeches* **. It is<sup id="fnref:p401-1"><a class="footnote-ref" href="#fn:p401-1">13</a></sup><sup id="fnref:p401-2"><a class="footnote-ref" href="#fn:p401-2">14</a></sup> said that there ai‘e twelve sorts, of which six are venomous: — they are thus enumerated. The six poisonous leeches are the Krishna, or black and two headed; the Karburd, the large bellied leech with a scaly hide: the Alagarda, the hairy leech; the Indrayudhd, which is variegated like a rain-bow, whence its name; the Sdmudrikd, which is striped yellow and black; and the Gochandand. The bites of these produce excessive irritation; great itching, heat, and pain; spasms, sickness, and syncope; and that of the Indrayudha even death. The six sorts that are lit for use are the Kapild, or tawny leech, with a smooth back and glossy sides; the Ping aid, a similar animal, but with a redder tinge; the Sankumukht, which is of a yellow colour, and has along sharp head; the Mitshika, of a dun colour; the Pundarikamukhi, which is of the hue of the Mudga (Phaseolus Moong); and the Sdvarikd, which resembles the leaf of the lotus in its colour. The first six are bred in foul, stagnant, and putrescent waters, whilst the latter are met with in the vicinity of clear and deep pools:—they are all amphibious. Very minute instructions are laid down for their preservation and training; but we need not pause to extract them, as they are not very important. If the leeches, when applied, are slow and sluggish, a little blood may be drawn from the part by a lancet, to excite their vivacity; when they fall off, the bleed­ ing may be maintained by the use of the horns and gourds, or the substitutes already mentioned, for the cupping glasses of our own practice. "" The details thus concisely noticed prepare us to ex­ pect an active practice amongst those to whom they were familiar; and accordingly we find that, in the practical treatment of diseases, many of the great operations of the chiropoietic art are enjoined, such as extraction of the stone in the bladder, and even the removal of the foetus</p>
+<p>Jilt? tterus. The operations are rude, and very imperfectly described. They were evidently bold, and must have been hazardous:— their being attempted at all is however most extra­ ordinary, unless their obliteration from the knowledge, not to say the practice, of later times be considered as a still more remarkable circumstance. It would be an enquiry of some interest, to trace the period and causes of the disappearance of Surgery from amongst the Hindus: it is evidently of comparatively modern occurrence, as operative and instrumental practice forms so principal a part of those writings, which are undeniably most ancient; and which, being regarded as the composition of inspired writers, are held of the highest authority. It is an enquiry connected with the progress of manners, for the persons whoever they were, who wrote in the character of Munis, or deified sages, would, not have compromised that character by imparting precepts utterly contrary to the ritual or the law, or at variance with the prin­ ciples and prejudices of their countrymen. In what has been already quoted from Susruta and Vagbhatta, however, there is much that is utterly irreconcilable with present notions, and in other parts of their treatises that disregard is equally evinced. We must therefore infer, that the existing sentiments of the Hindus are of modern date, growing out ot an altered state of society, and unsupported by their oldest and most authentic civil and moral, as well as medical, institutes.</p>
+<p>25399</p>
+<p>Berlin, printed by Unger Brothers, Printers to the King.</p>
+<p>ENGLISH PHILOLOGY. A DICTIONARY OF ENGLISH ETYMOLOGY. By HenbqUgh Wedgwood</p>
+<p>M. A., late Fellow of Christ’s College, Cambridge. In 3 volumes. Vol. 1,<sup id="fnref:p405-1"><a class="footnote-ref" href="#fn:p405-1">15</a></sup><sup id="fnref:p405-2"><a class="footnote-ref" href="#fn:p405-2">16</a></sup></p>
+<p>)_S FILOLOGICOS 6 sea Examen razonado de las dificul^w&amp;A^ ripales en la Lengua Espanola.</p>
+<p>Por Manuel M. de Morentin.</p>
+<p>en tomo en 8vo. mayor, de 576 paginas.</p>
+<p>12s A SKETCH ON THE COMPARATIVE BEAUTIES of the French and Spanish</p>
+<p>Languages. By M. de Morentin. Parti. 8vo. pp. 38, sewed, Is 6d.</p>
+<p>Part H. 8vo. pp. 60, sewed, 2s.</p>
+<p>GREEK PHILOLOGY.<sup id="fnref:p406-1"><a class="footnote-ref" href="#fn:p406-1">17</a></sup><sup id="fnref:p406-2"><a class="footnote-ref" href="#fn:p406-2">18</a></sup><sup id="fnref:p406-3"><a class="footnote-ref" href="#fn:p406-3">19</a></sup> X^SM^A-KALPA-SUTRA; being a portion of this ancient work on Vaidik</p>
+<p>Mutes, together with the Commentary of Kumarila-Swamin.</p>
+<p>A Fac­ simile of the MS. No II in the Library of Her Majesty’s Home Govern­ ment for India.</p>
+<p>With a Preface by Theodor GoldstCcker.</p>
+<p>Oblong</p>
+<p>Folio, pp. 268 of letterpress, and 121 leaves of Facsimiles. Cloth. 4/ 4s PANINl: His Place in Sanskrit Literature. An investigation of some Literary and Chronological Questions which may be settled by a Study of his work.</p>
+<p>A separate impression of the Preface to the Facsimile of MS.</p>
+<p>No. 17 in the Library of Her Majesty’s Home Government for India, which contains a portion of the Manava-Kalpa-Sutra with the Com­ mentary of Ivumarila-Swamin. By Tiieodor Goldstucker.</p>
+<p>Imp. 8vo.</p>
+<p>pp. xvi, 268. cloth.</p>
+<p>12s SELECT WORKS of H. H. Wilson, M.A., F.R.S., late Boden Professor of Sanskrit in the University of Oxford. Volume I. 8vo.</p>
+<p>Also under the separate Title: SKETCH OF THE RELIGIOUS SECTS OF THE</p>
+<p>HINDUS. Reprinted from the Asiatic Researches, Vols. XVI and XVII, and edited by R. Rost, Pii. D.</p>
+<p>8vo. (A detailed Prospectus may be had on application to Trilbner &lt;fc Co.) SELECT SPECIMENS OF THE THEATRE OF THE HINDUS, translated from the Original Sanskrit. By Horace Hayman W ilson, M.A.. F.R.S.</p>
+<p>Second edition.<sup id="fnref:p407-1"><a class="footnote-ref" href="#fn:p407-1">20</a></sup> g « ) , K . C . B . , Her Majesty’s H ig h Com m ission er of the C a p e c J c ^ y T T X ^ 2 - ^ XVo 1. I. Part 1.—South Africa, 8vo. pp. 186. Vol. I. Part 2.—Africa (North of the Tropic of Capricorn), 8vo. pp. 70. 2s. Vol. I. Part 3.—Madagascar, 8vo. pp. 24. Yol. II. Part 1.—Australia, 8vo. pp. iv, 44.</p>
+<p>Is- Crf- Vol. II. Part 2.—Papuan Languages of the Loyalty Islands and New Hebrides, comprising those of the Islands of Nengone, Lifu, Aneiteum,</p>
+<p>Tana, and others, 8vo. pp. 12. Gd. Vol. II. Part 3.—Fiji Islands and Rotuma (with Supplement to 1 art 2, Papuan</p>
+<p>Languages, and Part 1, Australia). 8vo. pp. 34.<sup id="fnref:p408-1"><a class="footnote-ref" href="#fn:p408-1">21</a></sup><sup id="fnref:p408-2"><a class="footnote-ref" href="#fn:p408-2">22</a></sup><sup id="fnref:p408-3"><a class="footnote-ref" href="#fn:p408-3">23</a></sup> Scolifdnts. Then follow Dr. Ludewig’s Bibliotheca Glottica. aiphabeaifc'| N ^ H T a ’/ged, with additions by the Editor, pp. 1— 209; l^fessor T u rk eJ l-i .«uii«tions. with those of the Editor to the same, a»&gt; alphabetically arranged pp. 210— 246; Index, pp. 247 — 256; amt list of Errata, pp. 257, 258.</p>
+<p>One volume, handsomely bound in cloth, price 10s 6rf This work is intended to supply a great want, now that the study of Ethnology has proved that exotic languages are not mere curiosities, but essential and inter­ esting parts of the natural history of man, forming one of the most curious links in the ere at chain of national affinities, defining as they do the reciprocity existing between man and the soil he lives upon. Mo one can venture to write the history<sup id="fnref:p409-1"><a class="footnote-ref" href="#fn:p409-1">24</a></sup><sup id="fnref:p409-2"><a class="footnote-ref" href="#fn:p409-2">25</a></sup><sup id="fnref:p409-3"><a class="footnote-ref" href="#fn:p409-3">26</a></sup><sup id="fnref:p409-4"><a class="footnote-ref" href="#fn:p409-4">27</a></sup><sup id="fnref:p409-5"><a class="footnote-ref" href="#fn:p409-5">28</a></sup><sup id="fnref:p409-6"><a class="footnote-ref" href="#fn:p409-6">29</a></sup></p>
+<p>and under each dialect is an 1 to the bibliography of American lanffnaf® x^^^SSotw^f any grammars or other works has been executed, botU by the antnOTy J ^J^ltagtrdtive of'it.”— Tie Bookseller, Jan.</p>
+<p>Mr. Ludewig, and the able writers who 1858.</p>
+<p>have edited the work since his death, is “ We have here the list of monuments spoken of in the highest terms by gentlestill existing of an almost innumerable iuen niost conyeisan the subject, series of languages and dialects of the j —American Hie orica , agaitne, A of. II, American Continent.</p>
+<p>The greater part : h.o. 5, May, iso-. of Indian grammars and vocabularies exist</p>
+<p>“ Je terminerai en anon^ant le premier only in MS., and were compiled chiefly volume d’uno publication appelee a rendro<sup id="fnref:p410-1"><a class="footnote-ref" href="#fn:p410-1">30</a></sup><sup id="fnref:p410-2"><a class="footnote-ref" href="#fn:p410-2">31</a></sup><sup id="fnref:p410-3"><a class="footnote-ref" href="#fn:p410-3">32</a></sup><sup id="fnref:p410-4"><a class="footnote-ref" href="#fn:p410-4">33</a></sup><sup id="fnref:p410-5"><a class="footnote-ref" href="#fn:p410-5">34</a></sup><sup id="fnref:p410-6"><a class="footnote-ref" href="#fn:p410-6">35</a></sup><sup id="fnref:p410-7"><a class="footnote-ref" href="#fn:p410-7">36</a></sup><sup id="fnref:p410-8"><a class="footnote-ref" href="#fn:p410-8">37</a></sup> iMth6J % »jrs of Vater, Bartou, Dupou- est un (les livros les plus utiles also of the MS. sources left by the missionde la philologio comparee.</p>
+<p>Le premier ^-am syand of many books of which even ‘ tome de cette grande bibliographie linfhe library of the British Museum is deguistique comprend la liste toxtuelle de ncient, and furnish the fullest account of toutes les grammaires, de tous les dictho literature of no less than 525 lantionnaires et des vocabulaires meme les gnages. The value of the work, so nemoins etendus qui ont etc imprimes dans cessary to the study of ethnology, is les differents dialectes des deux Ameriques • greatly enhanced by the addition of a en outre, il fait connaitre les ouvrages good Index.”—Berliner Nalionat-Zeitung, manuscrits do la meme nature rent'ermes<sup id="fnref:p411-1"><a class="footnote-ref" href="#fn:p411-1">38</a></sup><sup id="fnref:p411-2"><a class="footnote-ref" href="#fn:p411-2">39</a></sup><sup id="fnref:p411-3"><a class="footnote-ref" href="#fn:p411-3">40</a></sup><sup id="fnref:p411-4"><a class="footnote-ref" href="#fn:p411-4">41</a></sup><sup id="fnref:p411-5"><a class="footnote-ref" href="#fn:p411-5">42</a></sup><sup id="fnref:p411-6"><a class="footnote-ref" href="#fn:p411-6">43</a></sup><sup id="fnref:p411-7"><a class="footnote-ref" href="#fn:p411-7">44</a></sup><sup id="fnref:p411-8"><a class="footnote-ref" href="#fn:p411-8">45</a></sup><sup id="fnref:p411-9"><a class="footnote-ref" href="#fn:p411-9">46</a></sup></p>
+<p>8vo. pp. 188. Cloth. Price 5s. Ill Two Volumes 8vo, pp. 1950 of Letter-press, Seven Chrouio-Lithographic Plates of Dinding-Specimens, Sixteen fac-simile Plates of I apyri an&lt;L £ arL</p>
+<p>TP68’</p>
+<p>numerous Woodcuts, etc.</p>
+<p>Price ,£2:8; Large 1 aper, £ 4 :4.</p>
+<p>MEMOIRS OF LIBRARIES:</p>
+<p>INCLUDING</p>
+<p>A PRACTICAL HANDBOOK OF LIBRARY ECONOMY.</p>
+<p>By EDWARD EDWARDS.</p>
+<p>Important Work on English and American Literary History.</p>
+<p>% ®riliral fitiioirarg of ftijlialt literature,</p>
+<p>AND BRITISH AND AMERICAN AUTHORS, LIVING AND DECEASED, FROM THE EARLIEST ACCOUNTS TO THE MIDDLE</p>
+<p>OF THE NINETEENTH CENTURY.</p>
+<p>Containing 31,000 Biographies and Literary Notices.</p>
+<p>With an Index of Subject-Matter.</p>
+<p>By S. AUSTIN ALLIBONE.</p>
+<p>Vol. I.</p>
+<p>21s.</p>
+<p>In one Volume 8vo, of 750 pages, half-bound, price 18s. TRUBNER’S BIBLIOGRAPHICAL GUIDE TO</p>
+<p>AMERICAN LITERATURE: A Ctusseb £ist of #oeks publioljcb in % ^initcb Stntcs of Aiinmo.</p>
+<p>prom 1817 to 1857.</p>
+<p>With Bibliographical Introduction, Notes, &amp; Alphabetical Index.</p>
+<p>Compiled and Edited by NICOLAS TRUBNER. MAPOTECA COLOMBIANA: CATALOGO DE TODOS LOS</p>
+<p>MAPAS, PLANOS, VISTAS, ETC., RELATIVOS A LA AME-</p>
+<p>RICA-ESPANOLA, BRASIL, E ISLAS ADYACENTES.</p>
+<p>Arreelada cronologicamente i precedida de una introduccion sobre In iiistoria cartografica de America.</p>
+<p>Por el Dr. E z e q m e i Ur c o e c h e a , de Bogota, Nueva Granada.<sup id="fnref:p412-1"><a class="footnote-ref" href="#fn:p412-1">47</a></sup></p>
+<p><em>Scan pages 357–412 of the <a href="https://www.indianculture.gov.in/rare-books/title=Works_by_the_Late_Horace_Hayman_Wilson:_Essays_.../nid=243671">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p359-1">
+<p>[See F.-E. Hall, 1. 1., p. 19.]&#160;<a class="footnote-backref" href="#fnref:p359-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p359-2">
+<p>[A. Weber, 1. 1., p- 19- 22d&#160;<a class="footnote-backref" href="#fnref:p359-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p360-1">
+<p>[Lassen, IV , P' 822d&#160;<a class="footnote-backref" href="#fnref:p360-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p364-1">
+<p>[Prof. F .-E . Hall, 1. 1., p. 35 f. and in the Journal As. Soc. Bengal 1862, p. 6.]&#160;<a class="footnote-backref" href="#fnref:p364-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p367-1">
+<p>[Lassen, Ind. Alt., Ill, 170 ff.]&#160;<a class="footnote-backref" href="#fnref:p367-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p378-1">
+<p>inquiring the cause, learns that he is in despair on ae-&#160;<a class="footnote-backref" href="#fnref:p378-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p378-2">
+<p>[e. g. Siva Pur. II, c. 43. Matsya Pur., c. 167.</p>
+<p>A. Weber, Ind. Stud., II, 73 fl.]&#160;<a class="footnote-backref" href="#fnref:p378-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p392-1">
+<p>[We regret that the second portion of this Essay came too late to hand for insertion in the proper place.]&#160;<a class="footnote-backref" href="#fnref:p392-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p393-1">
+<p>[Susr., Yol. I, p. 4.]&#160;<a class="footnote-backref" href="#fnref:p393-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p395-1">
+<p>[A plate containing drawings of the 20 Sastras is inserted in Wise's Hindu System of Medicine. Calcutta: 1845, facing p.&#160;<a class="footnote-backref" href="#fnref:p395-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p396-1">
+<p>[Susruta I, ch. 7.]&#160;<a class="footnote-backref" href="#fnref:p396-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p400-1">
+<p>[Suer. J, ch. 11.]&#160;<a class="footnote-backref" href="#fnref:p400-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p401-1">
+<p>[Susr. I, ch. 12.]&#160;<a class="footnote-backref" href="#fnref:p401-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p401-2">
+<p>[ib. ch. 13.]&#160;<a class="footnote-backref" href="#fnref:p401-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p405-1">
+<p>embracing letters A to D. 3vo. pp. xxiv, 508. cloth.</p>
+<p>14s</p>
+<p>Dictionaries ere a class of Jairks n..t usually esteemed light rending; but no Intelligent mau&#160;<a class="footnote-backref" href="#fnref:p405-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p405-2">
+<p>tre to be pi led who should fmu himself shut up on a rainy day, in a lonely house, in the dreariest part of Salisbury Plain, with no other means of recreation than that which Mr. Wedgwood’s Dic­ tionary of English Etymology could afford him. lie would read It through from cover to cover at a sitting, and only legret that he had not the second volume to begin upon forthwith It is a very [Skt.] &gt;fX «r.rP“ M-&lt;:1&gt;’ fU" 0f d0liehtfl” 61,rP™s ’ » repertory of the ftdry hides of U n p S [Skt.] for the ,...Plication of a New English Dictionary. By the</p>
+<p>Philological Society.</p>
+<p>8vo. pp. 32. sewed. [Skt.] LEXICOGRAPHIC!; or Riles to be observed in editing the</p>
+<p>New English Dictionary of the Philological Society, prepared by a</p>
+<p>Committee of the Society.</p>
+<p>Svo. pp. 12. sewed THE PHILOLOGICAL SOCIETY’S NEW ENGLISH DICTIONARY.</p>
+<p>Basis</p>
+<p>of Comparison.</p>
+<p>Third Period.</p>
+<p>Eighteenth and Nineteenth Centuries.</p>
+<p>Part I.</p>
+<p>A to D.</p>
+<p>Svo. pp. 24, sewed. A [Skt.] INDEX to the printed English Literature of the Thirteenth</p>
+<p>By Herbert Coleridge, Esq., of Lincoln’s Inn, Banister-</p>
+<p>Century.</p>
+<p>at-law.</p>
+<p>In 1 vol. Svo. cloth, pp. 103. AN ETYMOLOGICAL ANALYSIS OF ALL ENGLISH [Skt.] being a</p>
+<p>list of all the Prefixes, Roots, and Suffixes in English, with all the</p>
+<p>words containing each Prefix, Root, and Suffix under it.</p>
+<p>Made by</p>
+<p>Dr. C. Lottner, of the Fniversity of Berlin, and edited by F. J.</p>
+<p>Im hm vall, Esq., M.A., Thin Hall, Cambridge, Editor of the' Philo­</p>
+<p>logical Society - Proposed New English Dictionary. 8vo. fin the Pre-- ) A CONCISE EARLY ENGLISH DICTIONARY for the period 1250— 1526 the Beginning of Early English to the Date of the First English - Testament. Edited by F. J. Ft rniyali., Esq., M.A., Trin Hall</p>
+<p>Cam bridge.</p>
+<p>Svo.</p>
+<p>(In the Press.) A CONCISE MIDDLE-ENGLISH DICTIONARY for the period 1526-1674 the date of the First English New Testament to Milton’s death</p>
+<p>Edited by F. J. Furnivai.l , Esq., M.A.</p>
+<p>Svo.</p>
+<p>(In the Press.) ON THE STUDY OF MODERN [Skt.] in general,</p>
+<p>and m the English Language in particular. An Essay.</p>
+<p>By David A shfj; Ph. D. 12mo. cloth, pp. viii, 80. .nVihfnk " ad</p>
+<p>paoy uu the Study of the Modem Languages with proof and pleasure,</p>
+<p>[Skt.] 1 e</p>
+<p>“"i -’e pile ted here. It would open to many English students of their own</p>
+<p>W 10 interesting points from which to regard it, and suggest to them works hearing upon ih.'nn lh, v"ITi 80 ,ey D'‘sht, ni,t hnvli heard of. Any weakness which It has in respr.-t of the</p>
+<p>ftuthora 11068 not materIatly [Skt.] its Yfiiao.-Rtcri.vi i&gt; 1 Turn- DICTIONARY OF</p>
+<p>UIERICAN1SMS: A Glossary of Words and Phrase, colloquially used in the United States.</p>
+<p>By John R ussell Bartlett. Second Edition, considerably enlarged and improved,</p>
+<p>lvo l.</p>
+<p>Svo. pp. xxxn, 524. cloth. SUFFOLK [Skt.] By N. I. Bowditch. Third Edition. Svo. pp. xxvi,</p>
+<p>i 58 7o8</p>
+<p>cloth. A GLOSSARY of later and Byzantine Greek. By E. A. Sophocles. 4to.&#160;<a class="footnote-backref" href="#fnref:p405-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p406-1">
+<p>2s</p>
+<p>pp. iv, 624. cloth.</p>
+<p>AFRICAN PHILOLOGY. THE MONUMENTAL HISTORY OF EGYPT, as recorded on the Ruins</p>
+<p>By William Osburn, R. S. L. of her Temples, Pe'aces, and Tombs.</p>
+<p>Vol 1.—From the Colonization o f the Valley to the Visit o f the Patriarch Abram.</p>
+<p>Vol. 2. -F rom the Visit o f Abram to the Exodus.&#160;<a class="footnote-backref" href="#fnref:p406-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p406-2">
+<p>2s Illustrated with maps, plates, etc. 8vo. pp. xii, 461; vii, 643. THE [Skt.]</p>
+<p>A Grammar of the Zulu Language; accompanied with a historical introduction, also with an Appendix.</p>
+<p>By the Rev. Lewis Grout, Missionary of the American Board; and Corresponding Mem­ ber of the American Oriental Society.</p>
+<p>8vo. pp. i.ii, 432. cloth.</p>
+<p>2lx</p>
+<p>JAPANESE PHILOLOGY. A PRACTICAL GRAMMAR of the Japanese Language.</p>
+<p>By Rutherford Alcock, Resident British Minister at Jeddo. 4to. pp. 120. cloth</p>
+<p>21s SHOPPING [Skt.] in Japanese, Dutch, and English.</p>
+<p>By J. Hoff­ mann, Japanese Interpreter to the Government of the Dutch East Indies.</p>
+<p>Oblong 8vo. sewed.</p>
+<p>CHINESE PHILOLOGY. A GUIDE TO CONVERSATION in the English and Chinese Languages, for the use of Americans and Chinese, in California and elsewhere. By Stanislas Hernisz, M.D., Attache to the U, S. Legation at Paris; fate Attache to the U. S. Legation in China; Member of the American Oriental Society, etc. etc. square 8vo. pp. 274. sewed. Boston.</p>
+<p>18s Tlio* ( hincs*- ciinrnclers contained in this work are from the collection o f Chinese groups, engraved on steel, and c;i«t into m oveable types, by Mr. Marcellin Lograud, Engraver o f the Imperial Printingoffice at Paris: they are used by m ost o f the Missions to China. THE CHINESE CLASSICS; with a translation, critical and exegetical notes,</p>
+<p>By James Legge, D.D., of the Prolegomena, and copious indexes. London Missionary Society.</p>
+<p>In Seven Volumes</p>
+<p>Vol. I., containing Confucian Analects, the great learning, and the Doctrine of the Mean.&#160;<a class="footnote-backref" href="#fnref:p406-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p406-3">
+<p>2s Roy. 8vo. pp. 14, 136, 376. cloth bds.</p>
+<p>INDIAN PHILOLOGY. A DICTIONARY, SANSkRIJ AND ENGLISH, extended and improved from the second edition of the Dictionary of Professor H. H. Wilson, with his sanction and concurrence; together with a Supplement, Grammatical Appendices, and an Index, serving as a Sansknt-English Vocabulary. By Theodor Goldstuckeb, Ph. D., Professor of the Sanskrit Language&#160;<a class="footnote-backref" href="#fnref:p406-3" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p407-1">
+<p>vols. 8vo. cloth, pp. lxxi, 384, 415.</p>
+<p>15s</p>
+<p>[Skt.] Vol. 1.— Preface. — Treatise on the Dramatic System of the Hindus.— Dramas translated from the</p>
+<p>Original Sanskrit.— The M richchakati, or the Toy-Cart.— Vikram a imd Urvasf, or the</p>
+<p>Hero and the N ym ph.-U ttara Rarad Cheritrn, or continuation of the History o f Rdma. Vol. 2. - Dramas translated from the Original Sanskrit:—Nlahitf and Mddhavn, or the Stolen M ar­</p>
+<p>riage— Mudrd Rakshasa, or the Signet o f the Minister.— Retmivali, or the Necklace.—</p>
+<p>Appendix, containing short Accounts o f different Dramas. COMMENTARY on the Hindu System of Medicine. By T. A. Wise, M.D.,</p>
+<p>7s 6d Bengal Medical Service. 8vo. pp. xx, 432. cloth. GUJARATI [Skt.] or a new mode of learning to read, write or ■speak the Gujarati language, on the Ollendorffian System. By R o b e r t Toung, F.E.S.L. 8vo. pp. 500, sewed.</p>
+<p>12s</p>
+<p>RUSSIAN PHILOLOGY. A NEW RUSSIAN GRAMMAR, based upon the phonetic lav s of the Rus­ sian language.</p>
+<p>By Basil Kelsyeff.</p>
+<p>8vo. (In the Press.)</p>
+<p>[Skt.] A Manual of Reference to the Alphabets of Ancient Balliiorn.</p>
+<p>Imp. 8vo. pp. 80. cloth.</p>
+<p>7s 6rf and Modern languages.</p>
+<p>Based on the German Compilation of F. A LATIN, ENGLISH, ITALIAN, AND POLYGLOT ANTHOLOGY, with a variety of translations and illustrations. To be published once a year: designed to contribute to the cause of classical learning, as well as to forward the cultivation of the English language and literature in Italy, and that of the Italian in Great Britain, America,</p>
+<p>and Australia.</p>
+<p>2s 6d Edited by John Spaoliari.</p>
+<p>Oct, 1861.</p>
+<p>No. 1 oblong 4to.</p>
+<p>OF AFRICAN, A HANDBOOK</p>
+<p>AUSTRALIAN,</p>
+<p>AND POLYNESIAN Philology, as represented in the Library of His Excellency Sir George Vol. II. Part 4.—New Zealand, the Chatham Islands, and Auckland Islands, 8vo. pp. 76. Vol. II. Part 4 (Continuation).—Polynesia and Borneo, 8vo. pp.77 to 154. 3s. 6rf. Tho above is, without exception, the most important addition yet made jo African Philology. The amount of materials brought together by Sir beorge, with a view to elucidate the subject, is stupendous; and the labour bestowed on them, and the results arrived at, incontestably establish the claim of the Author to be called the father of African and Polynesian Philology. O pinions op the P hess.&#160;<a class="footnote-backref" href="#fnref:p407-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p408-1">
+<p>We congratulate the Governor of the j&#160;<a class="footnote-backref" href="#fnref:p408-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p408-2">
+<p>It is for these substantial reasons that Cape on the production of a most impor-</p>
+<p>we deemed it worth a brief notice to call taut aid to the study of the twin sciences</p>
+<p>attention to these excellently arranged of philology and ethnology, and look for-</p>
+<p>Catalogues (with important notes), describward to the completion of the Catalogue</p>
+<p>ing the various works in the library of itself as agreat andperi inentstep towards ' Sir George Grey, and by which this great civilization of the barbarous races whose</p>
+<p>philanthropist will greatly aid in civilizing formation, habits, language, religion, and the numerous peoples within the limit, of food, are all, more or less, most carefully</p>
+<p>the colony of the Cape of Good Hope, noted in its p a g e s Lender.</p>
+<p>, Brighton Gatetle.</p>
+<p>AMERICAN PHILOLOGY. C O L L E C C A O 1)E V O C A B U L O S E E R A S E S usatlos na P roviftcia de S.</p>
+<p>P e d r o d e R io G ra n d e do Sul no B razil.</p>
+<p>16m o. pp. 32. sew ed.</p>
+<p>2s 6r2 E V A N G E L I A R 1 U M , E P I S T O L A R I U M E T L E C T I 0 N A R 1 U M A Z T E C U M .. sive</p>
+<p>M exicanura, e x A n tiq u o C o d ic e M cxicaiio, n up er reperto, d e p ro m p tu m</p>
+<p>c a m p ra e fa tio n e in te rp retatio ne ad n o tatio n ib us G lo ssario ed id it Ber­</p>
+<p>nardino's Biondei.li. F o lio , pp. l, 574. 1858. (Only 400 copies prin ted,</p>
+<p>on sto u t w ritin gp aper.</p>
+<p>B o u n d h a lf M o r o c c o , g ilt t o p , u n c u t e d g e s )</p>
+<p>p rice 6/ 6s The very interesting Codex of w hich the above Is a careful reprint, w as discovered in M exico by</p>
+<p>arau into the hand* of the present editor .b y purchase from the Beltrami iu the yen- 18iC. and heirs.</p>
+<p>It is eompt t-e'.l in the purest and most elegant Nahuail, that was ever written, by Bernardino Sahngun, u. Spanish monk of the Franciscan order, with the assistant;-* «.f tw o Scions o f royalty in A nahuac, ouo the .son o f M ntezum a. the other the son of the Prince of Tezcueo— and purports to he a ‘“postilla” ( p- -t ilia, scilicet texfua v e rb a ) on the Gospels and Epistles.</p>
+<p>Sahngun arrived at M exico in the year 1520, and lived and laboured with great suc&lt; ess in that country for fully sixty years.</p>
+<p>O f his many works In and on the Nahuatl language the above is the only one w hich has been saved from perdition.</p>
+<p>Mr. Biondelli has accom panied Sahngun’s text by n Latin version, has added .. copious Vocabulary, Nahuatl and L a tin , and, by his introductory observations, has thrown considerable light not alone upon the Nahuatl language, its affinity to other families of languages, , - gram m atical peculiarities, hut also noon the trad It R nc. institutions, and monuments of the Aztecs thus form ing a com plete treasury o f everything appertaining to the ancient Aztecs.</p>
+<p>Altogether this work is probably one</p>
+<p>f the most important contributions ever made to American philology, and cannot henceforth be dispensed with by the Student o f this branch of linguistics. T H E L I T E R A T U R E</p>
+<p>A M E R I C A N</p>
+<p>A B O R I G I N A L L A N G U A G E S.</p>
+<p>H e r m a n n E. L u d e w k l</p>
+<p>W ith A d d itio n s an d C o r r e c tio n s b y P ro fesso r</p>
+<p>V, ir v. l ' n t s r a.</p>
+<p>E d i te d by N i c o l a s T r C b x e h.&#160;<a class="footnote-backref" href="#fnref:p408-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p408-3">
+<p>v o .; fly a n d gen eral</p>
+<p>T i t le , 2 l e a v e s ; U r. L u d e w i g ’s P r e f a c e , pp. v — v iii; E d i to r s ’ P r e fa ce,</p>
+<p>p p ,x — x ii; B io g r a p h ic a l M em oir of Dr. L u d e w ig , pp. xiii. x i v ; an d I n ­</p>
+<p>tr o d u c to r y B ib lio g r a p h ic a l N o tice s, pp; x i v - x x i v , fo llo w e d b y L ist of of America without a knowledge of her aboriginal languages; and unimportant as such researches may seem to men engaged in the mere bustling, occupations of life, they will at least acknowledge that these records of the past, like the sternlights of a departing ship, are the last glimmers of savage life, as it becomes ab­ sorbed or recedes before the tide of civilization. Dr. Ludewig and Professor Turner have made most diligent use of the public and private collections in America, ac­ cess to all of which was most liberally granted to them, this has placed at their disposal the labours of the American Missionaries, so little known on this side of the Atlantic that they may be looked upon almost in the light of untrodden ground. But English and Continental libraries have also been ransacked; and I'r Ludewig kept up a constant and active correspondence with scholars of “ the Fatherland’, as well as with men of similar tastes and pursuits in France, Spain, and Holland, determined to-leave no stone unturned to render his labours as complete as pos­ sible. The volume, perfect in itself, is the first of an enlarged edition of Aater’s '■ Linguarum tolius orbis Index". The work lias been noticed by the press of both Continents, and we may be permitted to refer particularly to the following: Opinions op thr Press.&#160;<a class="footnote-backref" href="#fnref:p408-3" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p409-1">
+<p>This work, mainly the production of</p>
+<p>fidence to persevere in his arduous and</p>
+<p>most honourable task.”—The Critic, 15th the late Herr’ Ludewig, a German naturalized in America, is devoted to an</p>
+<p>Dec. 1857. account of the literature of the aboriginal</p>
+<p>would believe that a good octavo languages of that country.</p>
+<p>I t w e s a„</p>
+<p>bto exhaust alphabetical list of the various tribes of</p>
+<p>a' d this handwhose languages any record remains, and</p>
+<p>l sef„l. and curious volume, oare-</p>
+<p>iled b Mr. Ludcwig, assisted refers to the works papers, or manuscripts, in which shod information may be found. The work has evidently been l labour of</p>
+<p>'&gt;7 ‘ '“lessor rumor, and edited by the</p>
+<p>faraful **nA ot Mr Trubner, the well-love; and as no pains seems to have been spared by the editors, Prof. Turner and</p>
+<p>known publisher</p>
+<p>will be sure to find a Mr. Trubnfcr, in rendering the work as P ^ ™</p>
+<p>- B e n i , A d v eraccurate and complete as possible, those I l,ser&gt; 6th f,ov- 1857' who are most interested in its contents&#160;<a class="footnote-backref" href="#fnref:p409-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p409-2">
+<p>The lovers of American linguistics will be best able to judge of the labour</p>
+<p>will find jn the work of Mr. Trubuer and assiduity bestowed upon it by author,</p>
+<p>scarcely any point omitted calculated to editors, and publisher.’— Alhemeum, 5th . ajd the comparative philologer in tracing April, 1858.</p>
+<p>the various languages of the great Western&#160;<a class="footnote-backref" href="#fnref:p409-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p409-3">
+<p>Continent."-(lahray llemiry, 30th Jan.&#160;<a class="footnote-backref" href="#fnref:p409-3" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p409-4">
+<p>This is the first instalment of a work which will bo of the greatest value to</p>
+<ol>
+<li>philologists; and is a compendium ot the</li>
+</ol>
+<p><a class="footnote-backref" href="#fnref:p409-4" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p409-5">
+<p>Only those deeply versed in philologiaboriginal languages of the American con- : cal sludies can appreciate this book at its tinents, and a digest of all the known</p>
+<p>[Skt.] vaUl0</p>
+<p>jt sf10ws that there are upliterature bearing upon those languages.</p>
+<p>wards 0f seven hundred</p>
+<p>and</p>
+<p>fifty » -</p>
+<p>ori,riua, American languages.” - Oentl, ■ Mr. Trubner’s hand has been engaged passim, and m his preface he lays claim</p>
+<p>Hia“ -S</p>
+<p>Feb. 1858. to about one-sixth of the whole; and we I have no doubt that the encouragement&#160;<a class="footnote-backref" href="#fnref:p409-5" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p409-6">
+<p>The work contains an account ot no with which this portion of the work will</p>
+<p>fewer than seven hundred dmerent .»• • be received by scholars, will be such as</p>
+<p>original dialects of America, with an in­ to inspire Mr. Trubner with sufficient con-</p>
+<p>trodnetory chapter of bibliographical inby Missionaries of the Chri.-tian Church; de grands services a la philologie comand to I)r. Ludewig and Mr. Trubner, we paree et a la linguistique generate. Je are, therefore, the more indebted for the veux parler de la Bibliotheca Glottica, great care with which they have pointed onvrage decant renfermer la liste de tous out where such are to be found, as well , les dictionnaires et de toutes les gram­ as for enumerating those which have been ; maires des langues connues, tant imprijrrinted, either in a separate shape, in , mes que manuscrits. L’editeur de cette collections, or in voyages and travels, and precieuse bibliographic est M. Nicolas elsewhere.”—Leader, 11th Sept. 1858. ; Trubner, dont le nom est honorablcment&#160;<a class="footnote-backref" href="#fnref:p409-6" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p410-1">
+<p>I have not time, nor is it my purpose, . co.nnu aans</p>
+<p>monde oriental. Le pre-to go into a review of this admirable work, j niter volume est consacre aux ldiomes or to attempt to indicate the extent and</p>
+<p>Amencaines; le second doit trader des value of its contents.</p>
+<p>It is, perhaps,</p>
+<p>langttes de 1 Jnde.</p>
+<p>Le travail est fait enough to say, that apart from a concise</p>
+<p>;lvec 'e s0'n J0 plus consctencienx, et fera lint clear enumeration and notice of the</p>
+<p>honneur a M. Nicolas Trubner, surtout various general philological works which</p>
+<p>S’R poursuit son oeuvre avec le memo</p>
+<p>ardeur quit mise a le commoncer. —L. treat with greater or less fulness of Ame-</p>
+<p>Leon de ilosny, lletue ac l Orient, terrier, rican languages, or which incidentally touch upon their bibliography, it contains 1 1858. not less than 256 closely-printed octavo I&#160;<a class="footnote-backref" href="#fnref:p410-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p410-2">
+<p>Mr. Triibner’s most important work pages of bibliographical notices of gram- on the bibliography of the aboriginal lanmars, vocabularies, etc., of the aboriginal guages of America is deserving of all languages of America. It is a peculiar</p>
+<p>praise, as eminently useful to those who and valuable feature of the work that not</p>
+<p>study that branch of literature. The value, only the titles of printed or published ! too, of the book, and of the pains which grammars or vocabularies are given, but j its compilation must have cost, will not also that unpublished or MS. works of</p>
+<p>be lessened by the consideration that it these kinds are noticed in all cases where</p>
+<p>is first fn this held of linguistic literature.”</p>
+<p>—Pelermann’s Geographxsche Mitlheilunthey are known to exist, but which have disappeared among the debris of the sup- I gen, p. 79, Feb. 1858. pressed convents and religious establish- j&#160;<a class="footnote-backref" href="#fnref:p410-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p410-3">
+<p>Undoubtedly this volume of Trubner’s nients of Spanish America. —E.</p>
+<p>br/uier, , jjjbljotheca Glottica ranks amongst the&#160;<a class="footnote-backref" href="#fnref:p410-3" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p410-4">
+<p>a paper read before the American</p>
+<p>most valuable additions which of late years Ethnological Society, 12th Jan. 1868.</p>
+<p>j have enriched our bibliographical literature.&#160;<a class="footnote-backref" href="#fnref:p410-4" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p410-5">
+<p>Ill consequence of the death of the j To us Germans it is most gratifying that author before he had finished the revisal ' the initiative lias been taken by a German of the work, it has been carefully examined 1 bookseller himself, one of the most inby competent scholars, who have also made</p>
+<p>telligent and active of our countrymen</p>
+<p>American many valuable</p>
+<p>addition.-.</p>
+<p>abroad, to produce a work which has Publishers' Circular, 30th Jan. 1858.</p>
+<p>j higher aims than mere pecuniary profit,&#160;<a class="footnote-backref" href="#fnref:p410-5" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p410-6">
+<p>It contains 256 closely-printed pages and that he, too, has laboured at. its pro­ of titles of printed books and manuscripts, I duetion with his own hands; because daily ,mfj notices of American aboriginal Ian-</p>
+<p>it is becoming a circumstance of rarer f,U(..es and embraces references to nearly</p>
+<p>occurrence that, as in this case, it is a Jill that has been written or published</p>
+<p>booksellers primary object to serve the rcsuectinjf them, whether ill special works</p>
+<p>cause of literature rather than to enrich</p>
+<p>himself. — P, Triimel, Biirsenblatt, 4th , incidentally in books of travel, period!- cals, or proceedings of learned societies.”</p>
+<p>Jan. 1858. —Neir fork Herald, -’Jth ■Liu. 18-&gt;8-&#160;<a class="footnote-backref" href="#fnref:p410-6" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p410-7">
+<p>In the compilation of the work the&#160;<a class="footnote-backref" href="#fnref:p410-7" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p410-8">
+<p>The manner in which this contribution</p>
+<p>editors have availed themselves not only 22nd Nov. 1857. dans les principals bibiiotheqnes pu-&#160;<a class="footnote-backref" href="#fnref:p410-8" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p411-1">
+<p>The name of the author, to all those</p>
+<p>nicesslter d^'loneues" et^nati™!1 &amp; who are acquainted with Ms former works,</p>
+<p>cherches- aussi merite-f-il ,rA,e-nteS, rej</p>
+<p>narticulihrementr-ittentinndr-i h'e *°Ut and who know the thoroughness and pro- . sufhcieiit guarantee that this work will</p>
+<p>bliotheque etre rediges avec le meme soin flL ^ „ / i f t f ard a(u.thoJity&gt; and °"e</p>
+<p>et se tronver bientSt ontre les mains de ureLnt if&#160;<a class="footnote-backref" href="#fnref:p411-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p411-2">
+<p>aDpST ,r [Skt.] ofTtbe</p>
+<p>tons les savants auxquels ils peuvent</p>
+<p>Petz-holdl s Atneiger, Jan.</p>
+<p>rendre des services inappreciables.”__ Re-p csent lime.</p>
+<p>eue Americaine el Orientate, No. I, Oct.&#160;<a class="footnote-backref" href="#fnref:p411-2" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p411-3">
+<p>The chief merit of the editor and</p>
+<p>18b8‘&#160;<a class="footnote-backref" href="#fnref:p411-3" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p411-4">
+<p>unv r 25 editor requires the assistance of all those</p>
+<p>h0M</p>
+<p>[Skt.] satlsfactI011 and who are acquainted with this new branch</p>
+<p>lint Mr Ni,-of« TrSkr., u„ Literalvr des Auslandes. No 38 1858</p>
+<p>service of all to tho pinlologer by the</p>
+<p>publication of ‘1 he Literature of American&#160;<a class="footnote-backref" href="#fnref:p411-4" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p411-5">
+<p>As the general title of the book in-</p>
+<p>Aboriginal Languages”.</p>
+<p>He has, with dicates, it will he extended to the lan-&#160;<a class="footnote-backref" href="#fnref:p411-5" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p411-6">
+<p>,Pr0/ e3S0r lHmar, greatly enguages of the other Continents in case</p>
+<p>at,,the</p>
+<p>most skilit meet with a favourable reception, which</p>
+<p>valuable materials ac we most cordially wish it.”- H . F. Poll,</p>
+<p>, by b!s dec,eased friend II. Ludewig. Preuuische Jakrbiicher. Yol. II, part 1.&#160;<a class="footnote-backref" href="#fnref:p411-6" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p411-7">
+<p>e ‘ . nat lndecd&gt; at this moment, know</p>
+<p>any similar work deserving of full com-&#160;<a class="footnote-backref" href="#fnref:p411-7" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p411-8">
+<p>Cette compilation savante est sans</p>
+<p>parison with it.</p>
+<p>In its ample enuineralontredit, le travail bibliographique lc plus</p>
+<p>tion ,°f important works of reference, and important, qua notre epoque ait vii surgir</p>
+<p>calePd record of the most recent facts in mr les nations indigenes de I’Ainerique.”</p>
+<p>the literature of its subject, it, as might [Skt.] Antiales des Voyages. Avril</p>
+<p>been expected, greatly surpasses 859.</p>
+<p>Julg’s “ ater”, valuable and trustworthy&#160;<a class="footnote-backref" href="#fnref:p411-8" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p411-9">
+<p>in m iv (i</p>
+<p>though that learned German's work uh-</p>
+<p>doubtedly is.” — North British Review olJrt - bhotboca Glottica, dontil. Nioias irubner a commence la publication,</p>
+<p>No. 59 (February 1S59).</p>
+<p>[Skt.] has also received most kind and encouraging letters respecting tin</p>
+<p>„ S,r [Skt.] Groj- the Chevalier Bunsen, Dr. Th. Goldstricker. Mr. Watts</p>
+<p>I'rofessor A. Fr. Pott (of Halle), Dr. Julius Petzholt (of Dresden), uotrath Dr. Grasse (of Dresden), M. R. F. do la Figaniere (of Lisbon), E. Edwards ■°‘ Manchester), Dr. Max Muller (of Oxford), Dr. Buschmann (of Berlin), Dr. Julg ot Oracow), and other linguistic scholars.&#160;<a class="footnote-backref" href="#fnref:p411-9" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p412-1">
+<p>vol. Svo. o f‘232 [Skt.]</p>
+<p>price Berlin, printed by Unger Brothers, Printers to tbo King.&#160;<a class="footnote-backref" href="#fnref:p412-1" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction-to-the-dasakumaracharita.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION TO THE DASAKUMARACHARITA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION TO THE DASAKUMARACHARITA
+</div>
+</div>
+</a>
+<a href="../lib-ic-243700-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
