@@ -1,0 +1,932 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-in-ernet-dli-2015-196042-text/book-vi-introduction.html">
+<link rel="prev" href="selections-from-the-upanishads.html">
+<link rel="next" href="the-katha-upanishad.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2ead9771f8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>Book VI · Introduction - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#book-vi-introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+Book VI · Introduction
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Vishnu Purana (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vishnu-purana.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Vishnu Purana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Book I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Book II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Book III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Book IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Book V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Book VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="selections-from-the-upanishads.html" class="md-nav__link">
+<span class="md-ellipsis">
+Selections from the Upanishads
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+Book VI · Introduction
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="book-vi-introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+Book VI · Introduction
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#book-vi-introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+Book VI · Introduction
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-katha-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. The Katha Upanishad
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="svetasvatara-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Svetasvatara Upanishad
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brihad-aranyaka-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Brihad Aranyaka Upanishad
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chhandogya-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Chhandogya Upanishad
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="papers-on-indian-religious-reform-for-thoughtful-hindus.html" class="md-nav__link">
+<span class="md-ellipsis">
+Papers on Indian Religious Reform for Thoughtful Hindus
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-temple-of-jagannath.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. The Temple of Jagannath
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-vi-introduction-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Book VI · Introduction (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="festivals.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Festivals
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pilgrims.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Pilgrims
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-evils-connected-with-the-worship-of-jagannath.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. The Evils Connected with the Worship of Jagannath
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dyaus-pita-the-heaven-father-etc.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Dyaus Pita, The Heaven Father, Etc
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appeal-to-educated-hindus-on-religious-reform.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Appeal to Educated Hindus on Religious Reform
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="history-of-christianity-in-india-a-sketch.html" class="md-nav__link">
+<span class="md-ellipsis">
+History of Christianity in India; A Sketch
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-vi-introduction-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+Book VI · Introduction (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-syrian-christians-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. The Syrian Christians in India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="roman-catholic-missions-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Roman Catholic Missions in India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-protestant-missionaries-to-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. First Protestant Missionaries to India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="c-f-schwartz.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. C. F. Schwartz
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="protestant-missions-according-to-nationalities.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Protestant Missions According to Nationalities
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="christianity-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. Christianity in India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="early-missions.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. Early Missions
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="william-carey.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. William Carey
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="english-chaplains-and-bishops.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. English Chaplains and Bishops
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="missions-now-at-work.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. Missions Now at Work
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rev-m-alexander-duff.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. Rev. M. Alexander Duff
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-brahmo-samaj.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. The Brahmo Samaj
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-nagas.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. The Nagas
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="khasis.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. Khasis
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="turabas.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. Turabas
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-orisias.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. The Orisias
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-santals.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. The Santals
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-tribes-of-chota-nagpore.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. The Tribes of Chota Nagpore
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hindustanis.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. Hindustanis
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rajputana.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. Rajputana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="punjabis.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. Punjabis
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tibetans.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. Tibetans
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kashmiris.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. Kashmiris
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="afghans-or-pathans.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. Afghans or Pathans
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sindis.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. Sindis
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gujranatis.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. Gujranatis
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mahrattas.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. Mahrattas
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gonds.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. Gonds
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="telugus.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. Telugus
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-tamils.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. The Tamils
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canarese.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. Canarese
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nilgiri-tribes.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. Nilgiri Tribes
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="malayalis.html" class="md-nav__link">
+<span class="md-ellipsis">
+49. Malayalis
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bible-translations-and-societies.html" class="md-nav__link">
+<span class="md-ellipsis">
+50. Bible Translations and Societies
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="summary-view-of-the-progress-of-christianity-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+51. Summary View of the Progress of Christianity in India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-christian-government-has-effected-important-reforms.html" class="md-nav__link">
+<span class="md-ellipsis">
+52. A Christian Government Has Effected Important Reforms
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="social-and-moral-reforms-have-been-promoted.html" class="md-nav__link">
+<span class="md-ellipsis">
+53. Social and Moral Reforms Have Been Promoted
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-prospects-of-christianity-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+54. The Prospects of Christianity in India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="politically-ancient-europe-and-modern-india-etc.html" class="md-nav__link">
+<span class="md-ellipsis">
+55. Politically Ancient Europe and Modern India, Etc
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-change-which-took-place-in-europe.html" class="md-nav__link">
+<span class="md-ellipsis">
+56. The Change Which Took Place in Europe
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-change-which-will-take-place-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+57. The Change Which Will Take Place in India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-india-would-be-benefited-by-the-adoption-of-christianity.html" class="md-nav__link">
+<span class="md-ellipsis">
+58. How India Would Be Benefited by the Adoption of Christianity
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="moral-and-religious-advantages.html" class="md-nav__link">
+<span class="md-ellipsis">
+59. Moral and Religious Advantages
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Index
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#book-vi-introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+Book VI · Introduction
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="book-vi-introduction">Book VI · Introduction<a class="headerlink" href="#book-vi-introduction" title="Permanent link">&para;</a></h1>
+<h2 id="book-vi-introduction_1">Book VI · Introduction<a class="headerlink" href="#book-vi-introduction_1" title="Permanent link">&para;</a></h2>
+<p>Course of Hindu Thought. — India was first occupied by non- /Vryan races, general ly like the wild tribes still found in various parts of the country, although some had attained an elementary civilisation. Their religion apparently c^Dnsisted in propitiating the ilemons and tutelary gods which, to the present day, forms the ^ctual cult of the masses.</p>
+<p>The Aryans poured in from Central Asia through the western lasses, and spread over the great river basins of the Indus and ranges, where they gradually became mingled with the pre-existing lopulation, the two races mutually acting upon each other.</p>
+<p>In later Vedic times the Indian tribes were gathered together in arms, in huts of sun-dried mud, in houses of stone, in hamlets and n fenced towns, under village chiefs and rajas. The outward (Spects of their life were not unlike those of rural India of to-day. Phe Indians of the Vedic age tilled their rice and barley, irrigated heir fields with water courses, watched the increase of their flocks nd herds, and made a hard or easy livelihood as blacksmiths, wheelmghts, boat-builders, weavers, doctors, soldiers, poets, priests, ^hey lived upon the produce of their cattle and their fields, drank irie and soma juice, and exercised their leisure in sacrificial feasts, I games, and spectacles.</p>
+<p>The powers of nature present themselves to them as so many srsonal objects. The child personifies the stone that hurts him; le child of superstition personifies the laws of nature as gods. Sky Qd Earth are the 'father and mother of gods and men. Mitra, residing over the day, wakes men, and bids them bestir themselves etimes, and stands watching all things with unwinking eye. '^aruna, ruling the night, prepares a cool jflace of rest for all that love, fashions a pathway for the sun, knows every wink of men^s J^es, cherishes truth, seizes the evil-doer with his noose, and is rayed to have mercy on the sinful. Agni, the fire- god, bears the blation aloft to the gods. Indra, ruling the firmament, overhrows Vritra ; Soma invigorates the gods, and cheers mankind. I The gods require to be flattered with hymns, to be fed with utter, to be refreshed with soma juice, that they may send rain, )od, cattle, children, and length of days to their worshippers,<sup id="fnref:p110-1"><a class="footnote-ref" href="#fn:p110-1">1</a></sup> every form of sentient life. Pleasures are looked for in this world their harvests are enough for the wants of all ; their flocks anc herds are many ; and pleasures are looked for again in the after- lih in the body in the kingdom of Yama.</p>
+<p>This worship of the personified powers of nature with a viev to material benefits gradually hardened into a series of rites to b&lt; performed by the priesthood. In course of time it came to b( held that the sacrifices performed without knowledge of theii import produced their desired effect, — some material good, th( birth of children, long life or future happiness. This later forn of Vedic religion received the name of the Karmakanda, or ritua department of the Vedas.</p>
+<p>But in the midst of this life of the primitive Hindu, there an discernible the first stirrings of reflection. They will be describee in the next chapter.</p>
+<p>The period of the hymns was followed by that of the ritua and legendary compilations known as the Brahmanas. Of thesi Brahmanas, particular portions, to be repeated only by the hermits of the forests, were styled Aranyakas, and to the Aranyakas wert attached the treatises setting forth as a hidden wisdom the fic' titious nature of the religion of rites, and the sole reality of the all pervading and all-animating self, or Brahman. This bidder wisdom, the philosophy of the Upanishads, in contradistinction from the Karmakanda, or ritual portion, received the name of Jnanakanda, or knowledge portion of the Sruti, or everlasting salvation. There were now virtually two religions, the Karma' marga, or path of rites, for the people of the villages, living as ii life with its pleasures were real, and the Jnanamarga, or path oi knowledge, for the sages that had quitted the world, and sought the quiet of the jungle, renouncing the false ends and empty fictions of common life, and intent upon reunion with the sole reality, the Self that is one in all things living.*</p>
+<p>Meaning of Title. — Sankara Acharya explains Upanishad as meaning the setting to rest’^ (or destruction) of ignorance. The term,^^ says Gough, imports mystic teaching, and the synonymous term Vedanta means a final instalment of the Veda. The UpU' nishads are also called Vedantas, and the philosophy of the UpU' nishads, in its developed form, is known as the Vedantic system/’</p>
+<p>According to Professor Max Muller</p>
+<p>All we can say for the present is that Upanishad, besides<sup id="fnref:p111-1"><a class="footnote-ref" href="#fn:p111-1">2</a></sup> also in the sense of doctrine and of secret doctrine, and that it seems to have assumed this meaning from having been used originally in the sense of session or assembly in which one or more pupils receive instruction from a teacher.^^* place among Hindu Sacred Books. — There are two great classes, Sruti and Smriti. The Sruti, the higher, means heard. It is equivalent to direct revelation, and is believed to have no human author. Smriti^ ' that which is remembered,’ though believed to be founded on direct revelation, is thought to have been delivered by human authors.</p>
+<p>Sruti includes the three portions of the Vedas, viz. the Mantras or Hymns, the Brahmanas, directions about sacrifices, &amp;c., and the Upanishads.</p>
+<p>Smriti may be held to include all the other sacred books, the Darsanas, Dharma Sastras, Itihasas, Puranas, Tantras, &amp;o.</p>
+<p>The Upanishads, as stated above, belong to the Sruti class. Max Muller says that the recognized place for the ancient Upanishads is in the Aranyakas, or forest books, which, as a rule, form an appendix to the Brahmanas, but are sometimes included also under the general name of Brahmana.”t The Chhandogya Upanishad gives the following account of its own origin : Brahma told this to Prajapati, Prajapati to Manu (his son), and Manu to mankind.” o</p>
+<p>Humber. — Weber, some years ago, reckoned the number of the Upanishads, as 235; but some of them seem to have been quoted twice under different names. A later estimate makes them 170. New names, however, are being added to the list.</p>
+<p>Max Muller says in his History of Ancient Sanskrit Literature</p>
+<p>“During the latter ages of Indian history, when none of the ancient Upanishads could be found to suit the purpose, the founders of new sects had no scruple and no difficulty in composing new Upanishads of their own. This accounts ‘for the large and evergrowing number of these treatises. Every new collection of MSS., every new list of Upanishads given by native writers,, adds to the number of those which were known before; and the most modern compilations seeisi now to enjoy the same authority as the really genuine treatises,”</p>
+<p>Most of the Upanishads are small and unimportant. The two longest are the Chhandogya, attached to the Sama-Veda, and the ^nhad-aranyaka, attached to the Satapatha-Brahmana. Among others may be mentioned the Isa, attached to the White Yajur-Veda; t-he Kena, of the Sama-Veda ; the Katha, Prasna, Mundaka, Maninky a, of the Atharva-Veda ; and the Taittiriya, of the Black Yajur- V^eda. The Svetasvatara, attached to the Black Yajur-Veda, is considered one of the most modern of the Upanishads.<sup id="fnref:p112-1"><a class="footnote-ref" href="#fn:p112-1">3</a></sup></p>
+<p>TEE nPANlBHADS.</p>
+<p>Dat«.-^Maa: Muller says</p>
+<p>** Though it is easy to see that these Upanishads belong to very dif. ferent periods of Indian thought, any attempt, to fix their relative age seems to me for the present almost hopeless. No one can doubt that the Upanishads which have had a place assigned to them in the Sanhitas, Brahmanas, and Aranyakas are the oldest. Next to these we can draw a line to include the Upanishads clearly referred to in the Vedanta-Sutraa, or explained and quoted by Sankara, by Sayana, and other more modern commentators. We can distinguish Upanishads in prose from Upanii^hads in mixed prose and verse, and again Upanishads in archaic verse from Upanishads in regular and continuous anushtubh slokas. We can also class them according to their subjects, and, at last, according to the sects to which they belong. But beyond this it is hardly safe to venture at present.”*</p>
+<p>Sir Monier Williams considers some of the more ancient probably as old as the sixth century B. C.</p>
+<p>Orthodox Hindus believe the Upanishads to be part of the Vedas;</p>
+<p>but their quotations from the Rig- Veda Sanbita, as well as their language, prove them to belong to a much later age than that of the Rig-Veda.</p>
+<p>Text, &amp;c. — Several of the Upanishads, in the original Sanskrit, have been published by the Bengal Asiatic Society. Sankara Acharya, the great Hindu controversialist, who flourished about the eighth century of the Qhristiau era, wrote commentaries on eleven of the Upanishads, There are also commentaries by othei Hindu writers. About fifty of the Upanishads were translated into Persian by, or, it may be, for Prince Dara, the eldest son of Shah Jahan, He seems to have heard of. them during his stay in Kashmir in 1640. He afterwards invited several pandits from Benares to Delhi, who were to assist him in the work of translation. The translation was finished in 1657. Persian being at that time widely read, they became accessible to many. In 1775 Anquetil Duperron, the famous traveller and discoverer of the Zendavesta, received a copy of the Persian translation. A Latin translation by him was published in 1801 under the title of ‘ Oupnek’hat.’t Ranimohun Roy translated four of them into English. Drs. Rajendralal Mitra and Roer have translated others. The most recent Translation is by Max Muller, forming part of the Sacred Books oj the East, But only a few of them have yet been translated or evei printed. The Philoso'phy of the Upanishads, by Mr. Hough, Priu' cipal of the Muir College, Allahabad, gives an admirable revie^i with copious extracts, of some of the most important of them.</p>
+<p>Progress of fiindti Philosophic Thought. — It has been mefl' tioned that even in the Vedas the first stirrings of Hindu speculaj tion are discernible.,</p>
+<p>Questions begin to be asked in the hymn^</p>
+<p>* Introduction to Translation, p. Ixix. t</p>
+<p>Ibid, pp. Ivii, Iviii.</p>
+<p>IKTBODOOMON. the Rishis in regard to the origin of earth and sky. Sometimes they said that they were made by the gods, or by one or other of the gods, working after the fashion of a human artificer. At other times they said the gods begot them. One of the Rishis asks about the earth and sky, ‘ Which of them was first, and which was later ? Ye wise, which of you knows Another asks, '' What was the forest, what the tree, they cut the sky and earth out of, that abide and wear not out, while the days and many dawns have worn away In one hymn earth and sky are the works of Yisvakarma. In another it is Hiranya-Garbha, the golden germ, that arose in the beginning j in another it is Varuna. Agni is sometimes the son of earth and sky ; at other times he is said to have stretched out the earth and sky.</p>
+<p>In Rig Veda X. 72, 2 it is said: “Those (generations of the gods) Brahmanaspiiti produced with blast and smelting like a smith. Existence, in an earlier age of gods, from non-existence sprang.^’</p>
+<p>In Rig Veda X. 90, the world, the three Vedas, the four orders of people, are produced out of Purusha, the highest deity, the personality that pervades all living things, offered up by the gods, the Sadhyas and the Rishis as a sacrificial thing. Here the idea of the emanation of the world from a divine spirit is presented in a gross form. “A thousand heads had Purusha, a thousand eyes, a thousand feet. . . This Purusha is all that yet bath been, and all that is to be : the lord of immortality which waxes greater still by food.'^</p>
+<p>The highest point of Vedic thought is reached in Rig Veda X. 129, which claims to be written by Prajapati, the Supreme. “ Here, says Max Miiller,^^ we find the conception of a beginning of all things, and of a state previous even to all existenoe.^^* It is thus translated by Griffith : —</p>
+<p>1. There was not non-existent nor existent: there was no realm of air, no sky beyond it.</p>
+<p>What covered in, and where ? and what gave shelter ? Was water there, unfathomed depth of water i'</p>
+<p>2. Death was not then, nor was there aught immortal : no sign was there, the day’s and night’s divider.</p>
+<p>That One Thing, t breathless, breathed by its own nature : apart from it was nothing whatsoever.</p>
+<p>3. Darkness there was : at first concealed in darkness this All was iudiscriminated chaos.</p>
+<p>All that existed then was void and formless : by the great power of Warmth was born that Unit.<sup id="fnref:p114-1"><a class="footnote-ref" href="#fn:p114-1">4</a></sup><sup id="fnref:p114-2"><a class="footnote-ref" href="#fn:p114-2">5</a></sup></p>
+<p>Sages who searched with their heart’s thought discovered the existent’s kinship in the non-existent.</p>
+<p>5. Transversely was their severing line extended : what was above it then, and what below it ?</p>
+<p>There were begetters, there were mighty forces, free action here and energy up yonder.</p>
+<p>6, Who verily knows and who can here declare it, whence it was born and whence comes this creation ?</p>
+<p>The gods are later than this world’s production. Who knows then whence it first come into being ?</p>
+<p>7- He, the first origin of this creation, whether he formed it all Oi did not form it.</p>
+<p>Whose eye controls this world in highest heaven, he verily knows it, or perhaps he knows not.</p>
+<p>Monier Williams says : “ It is interesting to trace the rudiments of the later philosophy amid the labyrinth of mystic language, fanciful etymologies, far-fetched analogies, and puerile conceits which bewilder the reader of the Upanishads.^^*</p>
+<p>It is held by Max Miiller that the doctrine of Miy^, illusion, is not taught in the principal Upanishads. It begins to show itself in the Svetasvatara Upanishad, and is more clearly taught in the later Upanishads.t On the other hand, Gough holds that it appears earlier.</p>
+<p>“ Liberation ” the Aim of the Upanishads. — As already mentioned, in Vedic times a cheerful view was taken of life ; but with the Upanishads, says Dr. Mitchell, commences that great wail of sorrow which, for countless ages, has in India been rising up to heaven, and which, as time goes on, will deepen into the darkness of despair. In modern Europe the evils that still afflict both the individual and society have suggested the question — ' Is life worth living V If this be the case we cannot wonder that those ancient hermits were overwhelmed by the deep mysteries of existence and the manifold trials of life.^’J</p>
+<p>The doctrine of transmigration, probably developed about the time of the Upanishads, bad doubtless a great influence in producing this tone of sadness. Solomon, the richest and wisest king in ancient times, after try,ing every sensual pleasure, characterised them all as vanity and vexation of spirit.” Buddha, the son of an Indian Raja, with similar experience, came to the same conclusion. His first noble truth” is that Existence is suffering.^' As a devout Buddhist counts his beads, he mutters Anitya, Dukha, Anatta, Transience, Sorrow, Unreality,” Life is a curse, and the great aim ought to be to get rid of it.</p>
+<p>Hinduism has been powerfully affected by Buddhism. “ Transmigration is the great bugbear, the terrible nightmare and daymf<sup id="fnref:p115-1"><a class="footnote-ref" href="#fn:p115-1">6</a></sup> of Indian philosophers and metaphysicians. All their efforts are directed to getting rid of this oppressive scare. The question is not, What is truth ? Nor is it the sours desire to be released from the burden of sin. The one engrossing problem is, How is a man to break this iron chain of repeated existences ? How is he to shake off all personality</p>
+<p>Ask a Hindu/^ says Dr. Robson, what is the chief end of man^s existence ? and he will answ-er, Liberation imukti)J^ This ‘s the answer which will be given alike by the peasant and the philosopher of any of the Schools. Ask him what he means by Liberation, and he will say that it is^^to out short the eiffhtyfour.^^t</p>
+<p>^^The Upanishads express the desire of the personal soul or spirit {jiva or jivdtman) for deliverance from a long series of separate existences and from liability to pass through an infinite variety of bodies — gods, men, animals, plants, stones — and its longing for final union with the supremo soul or spirit of the Universe {Atman afterwards called Brahman) Max Mliller, in his Hibhert Lectures, thus points out the object of the Upanishads<sup id="fnref:p116-1"><a class="footnote-ref" href="#fn:p116-1">7</a></sup><sup id="fnref:p116-2"><a class="footnote-ref" href="#fn:p116-2">8</a></sup><sup id="fnref:p116-3"><a class="footnote-ref" href="#fn:p116-3">9</a></sup><sup id="fnref:p116-4"><a class="footnote-ref" href="#fn:p116-4">10</a></sup></p>
+<p>THI UPANZSHABS. nal with the external spirit till their oneness be realized, is the ‘ way of salvation’ prescribed by the higher Hinduism. Sanliaracharya, one of the principal authorities, says: ‘The recluse, pondering the teacher's words, “ Thou art the Supreme Being,” and receiving the text of the Vedas, “ I am God,” having thus in three several ways — by the teacher's precepts, by the Word of God, by his own contemplation— persuaded himself ” 1 am God,” obtains liberation. This is the Hindu philosophical answer to the question, ‘ What must I do to be saved ?’ It is called the ‘ way of knowledge,’ and is said to be the highest and only infallible way; the other ways being suppose to conduce to it,”*</p>
+<p>Character of the Upanishads. — The larger Upanishads contain dialogues and mythical stories ; the shorter are more abstract and observe more order. The images pressed into service are of the simplest order. The fire produced from the attrition of two pieces of wood, the spokes issuing from the nave of a wheel, the athlete running a race, cows suckling their calves, leaves attached to the branches and the stocks, a bowstring, an arrow let fly, a flaming fire, a rolling car, a bellowing ox, 'a drop of water on a lotus-leafsuch are the images which flit across our mind a^ we turn page after page of tl^^se ancient books. A favourite storehouse of figures is the beehive and the honey squeezed from it, which is now the best of gods, then the best of sacred writings, and anon the best of ceremonial obaervances.”t</p>
+<p>The gods of the Upanishads are those of the Vedas. Their number varies from three and three thousand to one, but as in the Rig-Ve da, a partiality is shown to /Hhirty-three'^ or ‘Hhrice eleven.^^ These gods are invoked in the Upanishads. The Taittiriya begins ; “ May Mitra be auspicious to us, may Varuna be auspicious, may Indra, . , may the wide-striding Vishnu be auspicious to us.''</p>
+<p>The ceremonies referred to are Vedic. The Aswamedha, or horse sacrifice, is graphically described and referred to again and again. The Brihad Aranyaka thus sets forth its greatness;<sup id="fnref:p117-1"><a class="footnote-ref" href="#fn:p117-1">11</a></sup><sup id="fnref:p117-2"><a class="footnote-ref" href="#fn:p117-2">12</a></sup></p>
+<p>INTROBtrCTTON.</p>
+<p>The Soma-yajna, the Pasu-medha,, or inferior animal sacrifices, ind the ^reat saf?rifices, called Purnsha-medha, or the sacrifice of bhe Lord of creatures, have also references.</p>
+<p>“ The most essential teaching of the Upanishads, is, and has been so understood by the great expounders of them from ancient times, that ?very thing is Brahma. That our dhnd, or soul, is itself Brahma and the hic^hest worship according to them is self-worship, and that consists in meditating that my own self is Brahma, that it is every thing.”*</p>
+<p>Dr. Murray Mitchell says of the Upanishads;</p>
+<p>“ These are by no means either systematic or homogeneous. They guesses at truth ; for they present no formal have well been called ‘ solution of great problems. They contradict one another ; the same writer sometimes contradicts himself, they are often exceedingly obscure, and to Western minds repellent— vague, mystical, incomprehensible. A few rise to sublimity ; others are nonsensical— * wild end whirling words,’ and nothing more. Yet there is frequently earnestness —a groping after something felt to be needful ; there is the yearning r,f hearts dissatisfied and empty. In this lies the value of the Upani- ;»}iads.”t</p>
+<p>The Cambridge Professor of Sanskrit thus describes them</p>
+<p>*‘Th0 Upanishads arc usually in the form of dialogue; they are generally written in prose with occasional snatches of verse, but sometimes they are in verse altogether. They have no system or method; the authors are poets, who throw out their unconnected and often contradictory rhapsodies on the impulse of the moment, and have no thought of harmonizing to-day’s feeling with those of yesterday or to-morrow. Through them all runs an unmistakeable spirit of Pantheism, often in its most offensive form, as avowedly overriding all moral considerations; and it is this which has produced the general impression that the religion of the Veda is monotheistic.”!​<sup id="fnref:p118-1"><a class="footnote-ref" href="#fn:p118-1">13</a></sup><sup id="fnref:p118-2"><a class="footnote-ref" href="#fn:p118-2">14</a></sup></p>
+<p><em>Scan pages 110–118 of the <a href="https://archive.org/details/in.ernet.dli.2015.196042">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p110-1">
+<p>ife is as yet no burden ; there is nothing of the blank despair that ‘'Uie in lat^r with the tenet of transmigration, and the misery of being the recognized title of certain philosophical treatises, occurs&#160;<a class="footnote-backref" href="#fnref:p110-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p111-1">
+<p>♦ Abridged from Gough’s Philosophy of the Upanishads, pp. 7-17.&#160;<a class="footnote-backref" href="#fnref:p111-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-1">
+<p>Introduction to Translation, p. Ixxxii. t Hid, Ixvi,&#160;<a class="footnote-backref" href="#fnref:p112-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p114-1">
+<p>4. Thereafter rose Desire in the beginning, Desire, the primal seed</p>
+<p>and germ of Spirit.&#160;<a class="footnote-backref" href="#fnref:p114-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p114-2">
+<p>Ancient Sanskrit Literature, p. 559. t The unit out of which the universe was developed.&#160;<a class="footnote-backref" href="#fnref:p114-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p115-1">
+<p>Indian Wisdom, p. 34. Lectures on the Vedanta Philosophy, p. 129. Abridged from Hinduism Past and Present, pp, 49, 50.&#160;<a class="footnote-backref" href="#fnref:p115-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p116-1">
+<p>To show the utter uselessness, nay, the mischievousness of all ritual performances, to condemn every sacrificial act which has for its motive a desire or hope of rowaud ; to deny, if not the existence, at least the exceptional and exalted character of the Devas, and to teach that there is no hope of salvation and deliverance except by the iudividnal Self recognizing the true and universal Self, and finding rest there, where alone rest can be found.” pp. 340, 341. Way of Liberation. — How is liberation to be obtained ? How are the 84 lakhs of births to be cut short ? It is not to be gained by a irirtuous life or by works of any kind. The following illustration s used, and with the Hindus an illustration has all, the force of an irgument : —&#160;<a class="footnote-backref" href="#fnref:p116-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p116-2">
+<p>We are bound to our existence by two chains, the one a golden jhain and the other an iron chain. The golden chain is virtue, and the ron chain is vice. We perform virtuous actions and we must exist in )rder to receive their reward ; we perform vicious actions, and we must )xist in order to receive their punishment* The golden chain is pleasanter han the iron one, but both are fetters, and from both should we seek to ree our spirit.&#160;<a class="footnote-backref" href="#fnref:p116-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p116-3">
+<p>We must seek a higher end — deliverance from pain and pleasure like — and look for it by nobler means, by being free from works alto- ;ether. Knowledge is the instrument, meditation the means, by which Qr spirit is to be freed. To avoid all contact with the world, to avoid istraction, to avoid works, and to meditate on the identity of the inter-&#160;<a class="footnote-backref" href="#fnref:p116-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p116-4">
+<p>Sir Monier Williams.</p>
+<p>t The 84,lakhs of births through which a person may pass.</p>
+<p>Beligioua Thought and Life in India.&#160;<a class="footnote-backref" href="#fnref:p116-4" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-1">
+<p>The dawn is verily the head of the saorificial horse ; the sun is the eye ; the wind the breath ; the fire, under the name Visvanara, the open mouth ; the year, the body of the saorificial horse ; the heaven is the back : the atmosphere, the belly ; the earth, the footstool (hoof) ; the quarters, the aides ; the seasons, the members ; the months, the half months, the joints ; day and night, the feet ; the constellations, the bones; the sky, the muscles ; the half-digested food, the sand ; the rivers, arteries and veins ; the liver and spleen, the mountains ; the herbs and trees, the various kinds of hair. The sun as long as he rises, the forepart of the body ; the sun as long as he descends, the hind part of the bodj« The lightning is like yawning ; the shaking of the members is like the rolling of the thunder.”&#160;<a class="footnote-backref" href="#fnref:p117-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-2">
+<p>Robson’s Hinduism, pm 104, 109, 110,</p>
+<p>Hind^ Philoso'phy, by Ram Chandra Bose, A, M.&#160;<a class="footnote-backref" href="#fnref:p117-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p118-1">
+<p>Thmani and Christianity, by Rev. Nehemiah Goreh. t Hindnim Past and Present, p. 49.&#160;<a class="footnote-backref" href="#fnref:p118-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p118-2">
+<p>Quoted bv Colonel Jacob, Vedanta Sara, p. 15,&#160;<a class="footnote-backref" href="#fnref:p118-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="selections-from-the-upanishads.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Selections from the Upanishads">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+Selections from the Upanishads
+</div>
+</div>
+</a>
+<a href="the-katha-upanishad.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. The Katha Upanishad">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. The Katha Upanishad
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

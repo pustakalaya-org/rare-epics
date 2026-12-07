@@ -1,0 +1,972 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-in-ernet-dli-2015-196042-text/book-v.html">
+<link rel="prev" href="book-iv.html">
+<link rel="next" href="book-vi.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2ead9771f8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. Book V - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-book-v" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. Book V
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Vishnu Purana (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vishnu-purana.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Vishnu Purana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Book I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Book II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Book III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Book IV
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. Book V
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="book-v.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. Book V
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-book-v" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 Book V
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="book-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Book VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="selections-from-the-upanishads.html" class="md-nav__link">
+<span class="md-ellipsis">
+Selections from the Upanishads
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-vi-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+Book VI · Introduction
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-katha-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. The Katha Upanishad
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="svetasvatara-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Svetasvatara Upanishad
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brihad-aranyaka-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Brihad Aranyaka Upanishad
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chhandogya-upanishad.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Chhandogya Upanishad
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="papers-on-indian-religious-reform-for-thoughtful-hindus.html" class="md-nav__link">
+<span class="md-ellipsis">
+Papers on Indian Religious Reform for Thoughtful Hindus
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-temple-of-jagannath.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. The Temple of Jagannath
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-vi-introduction-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Book VI · Introduction (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="festivals.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Festivals
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pilgrims.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Pilgrims
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-evils-connected-with-the-worship-of-jagannath.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. The Evils Connected with the Worship of Jagannath
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dyaus-pita-the-heaven-father-etc.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Dyaus Pita, The Heaven Father, Etc
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appeal-to-educated-hindus-on-religious-reform.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Appeal to Educated Hindus on Religious Reform
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="history-of-christianity-in-india-a-sketch.html" class="md-nav__link">
+<span class="md-ellipsis">
+History of Christianity in India; A Sketch
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-vi-introduction-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+Book VI · Introduction (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-syrian-christians-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. The Syrian Christians in India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="roman-catholic-missions-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Roman Catholic Missions in India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-protestant-missionaries-to-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. First Protestant Missionaries to India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="c-f-schwartz.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. C. F. Schwartz
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="protestant-missions-according-to-nationalities.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Protestant Missions According to Nationalities
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="christianity-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. Christianity in India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="early-missions.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. Early Missions
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="william-carey.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. William Carey
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="english-chaplains-and-bishops.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. English Chaplains and Bishops
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="missions-now-at-work.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. Missions Now at Work
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rev-m-alexander-duff.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. Rev. M. Alexander Duff
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-brahmo-samaj.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. The Brahmo Samaj
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-nagas.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. The Nagas
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="khasis.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. Khasis
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="turabas.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. Turabas
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-orisias.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. The Orisias
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-santals.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. The Santals
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-tribes-of-chota-nagpore.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. The Tribes of Chota Nagpore
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hindustanis.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. Hindustanis
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rajputana.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. Rajputana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="punjabis.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. Punjabis
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tibetans.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. Tibetans
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kashmiris.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. Kashmiris
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="afghans-or-pathans.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. Afghans or Pathans
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sindis.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. Sindis
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gujranatis.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. Gujranatis
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mahrattas.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. Mahrattas
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gonds.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. Gonds
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="telugus.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. Telugus
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-tamils.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. The Tamils
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canarese.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. Canarese
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nilgiri-tribes.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. Nilgiri Tribes
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="malayalis.html" class="md-nav__link">
+<span class="md-ellipsis">
+49. Malayalis
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bible-translations-and-societies.html" class="md-nav__link">
+<span class="md-ellipsis">
+50. Bible Translations and Societies
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="summary-view-of-the-progress-of-christianity-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+51. Summary View of the Progress of Christianity in India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-christian-government-has-effected-important-reforms.html" class="md-nav__link">
+<span class="md-ellipsis">
+52. A Christian Government Has Effected Important Reforms
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="social-and-moral-reforms-have-been-promoted.html" class="md-nav__link">
+<span class="md-ellipsis">
+53. Social and Moral Reforms Have Been Promoted
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-prospects-of-christianity-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+54. The Prospects of Christianity in India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="politically-ancient-europe-and-modern-india-etc.html" class="md-nav__link">
+<span class="md-ellipsis">
+55. Politically Ancient Europe and Modern India, Etc
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-change-which-took-place-in-europe.html" class="md-nav__link">
+<span class="md-ellipsis">
+56. The Change Which Took Place in Europe
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-change-which-will-take-place-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+57. The Change Which Will Take Place in India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-india-would-be-benefited-by-the-adoption-of-christianity.html" class="md-nav__link">
+<span class="md-ellipsis">
+58. How India Would Be Benefited by the Adoption of Christianity
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="moral-and-religious-advantages.html" class="md-nav__link">
+<span class="md-ellipsis">
+59. Moral and Religious Advantages
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Index
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-book-v" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 Book V
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-book-v">Chapter 5: Book V<a class="headerlink" href="#chapter-5-book-v" title="Permanent link">&para;</a></h1>
+<h2 id="51-book-v">5.1 Book V<a class="headerlink" href="#51-book-v" title="Permanent link">&para;</a></h2>
+<p>THE VISHNU PURANA. refuge amongst; the valleys of the mountains, and will be glad to feed upon wild honey, herbs, roots, fruits, flowers and leaves ; their only covering will be the bark of trees, and they will be exposed to the cold and wind and sun and rain. No man^s life will exceed 28 years. Thus in the Kali age shall decay constantly proceed, until the human race approaches its annihilation.</p>
+<p>When the close of the Kali age shall be nigh, a portion of the divine being shall descend on earth, and will be born as Kalki. By his irresistible might, he will destroy all the Mleohhas and thieves. He will then re-establish righteousness upon earth. The men who are thus changed shall give birth to a race who shall follow the laws of the Krita age, or age of purity.</p>
+<p>The day that Krishna shall have departed from the earth will be the first of the Kali age, the duration of which you shall hear; it will continue for 360,000 years of mortals. A.fter 1,200 divine years shall have elapsed, the Krita age shall be renewed.</p>
+<p>He who has heard of the races of the sun and moon ; of kings of great might, and resistless valour, and unbounded wealth, who are now only a tale; he will learn wisdom, and forbear to call either children, wife, or house, or lands, or wealth, his own.</p>
+<p>BOOK‘ V.</p>
+<p>This Book is chiefly devoted to the History of Krishna. The Kali Age is represented as commencing with his death.</p>
+<p>Chap, 1. The Earth oppressed by the Daityas.</p>
+<p>Vasudeva married the beautiful Devaki. Kansa drove their car as charioteer. A voice told Kansa that the 8th child of the damsel he was driving would take away his life. Kansa then drew his sword to kill Devaki ; but Vasudeva promised to deliver to him every child she should bring forth.</p>
+<p>At this time Earth, overburdened with the load of mighty demons, went to an assembly of the gods at Mount Meru to pomplain. Br&amp;hma told her to go with them to the milky sea to Vishnu.</p>
+<p>Brahma praised Vishnu as the smallest of the least, and the largest of the large ; the Rich, Yajush, the Saman, and the Atharva Vedas ; as astronomy, history, grammar, logic, law; the protector of the world, in whom all beings exist ; and with many other words.</p>
+<p>Hari, pleased with these praises, said, Tell me, Brahma, what the gods desire.^^ Brahma replied, Behold, lord, this earth, oppressed by mighty Asuras, comes to th6e to be relieved of her burden,” j</p>
+<p>When Brahma had ended, the supreme lord plucked off two hairs, one white and one black, and said to the gods, These my hairs shall descend upon earth, and shall relieve her of the burden of her distress. This my (black) hair shall be impersonated in the 8th conception of the wife of Vasudeva, Devaki, and shall slay* Kansa, who is the demon Kalanemi.^^^</p>
+<p>Yishnu said to Yoganidra (Maya, the Sakti of Vishnu) *'Go to the nether regions and conduct successively six children of the demon Hiranyakasipu to be conceived of Devaki. When these shall have been put to death by Kansa, the 7th conception shall be formed of a portion of Sesha, and this you shall transfer before the time of birth to Eohini, another wife of Vasudeva, who resides at Gokula. I will myself become incarnate in the 8th conception of Devaki ; and you shall immediately take a similar character as the embryo offspring of Yasoda. Jn the night of the 8th lunation of the month Nabhas, I shall be born. You shall receive birth on the 9th. Impelled by my power Vasudeva shall bear me to the bed of Yasoda, and you to that of Devaki. •Having slain numerous demons, you shall sanctify the earth in many places. Go, goddess, and execute my commands.^^</p>
+<p>Chap. 2. Conception op Devaki.</p>
+<p>The nurse of the universe, thus enjoined by the god of gods, conveyed the six several embryos, into the womb of Devaki, and transferred the 7th after a season to that of Rohini. After which Hari became incarnate as the conception of the former princess, and Yoganidra as that of Yasoda. When the portion of Vishnu became incarnate upon earth, no one could bear to look upon Devaki, from the light that invested her. The gods, invisible to mortals, celebrated her praises continually from the time that Vishnu was contained in her person.</p>
+<p>Chivp. 3. Bibth op Krishna.</p>
+<p>On the day orf the birth of Krishna, the strong winds were hushed; the gods showered down flowers upon earth; and at midnight the clouds emitted low pleasing’sounds.</p>
+<p>•As the child born was dark and with fCtur arms, Vasudeva was afraid of Kansa. Both he and Devaki implored Krishna to forego his four-armed shape. Vasudeva, taking the babe, went out the same night, for the guards were all charmed by Yoganidra, as were the warders at the gates of Mathura, To protect the infant from the heavy Tain that fell, Sesha, the many-headed serpent, followed V^asudeva, and spread his hood over their heads. When the prince ^ith the child in his arms crossed the deep Yamuna, the waters rose not above his knee. That night Yasoda, the wife of Nanda, a cowherd of Gokula, had brought forth a daughter. Vasudeva, taking up the female child, placed his son in her place by the side of the mother, and then quickly returned home. When Yasoda</p>
+<p>THE VISHNU PURANA. awoke, she found that she had been delivered of a boy as black as the dark leaves of the lotus, and she was greatly rg oiced.</p>
+<p>Vasudeva, bearing off the female infant of Yasoda, reached his mansion unobserved, and entering placed the child in the bed of Devaki. The guards were |i.wakened by the cry of a new-born babe, and starting up, they sent word to Kansa that Devaki had borne a child. Kansa immediately repaired to the residence of Vasudeva, where he seized upon the infant and dashed it against a stone ; but it rose into the sky and expanded into a gigantic figure having 8 arms. This terrific being said to Kansa, He is born who shall kill thee,*^ and then Vanished.”</p>
+<p>Chap. 4. Kansa orders male children to be destroyed.</p>
+<p>Kansa, much troubled in mind, summoned his principal Asuras. He then told them that the gods were plotting against his life. They were therefoi;e to put to death every man remarkable foi his celebration of sacrifices, that thus the gods may be deprived oi the means by which they subsist. Let active search be made foi young children, and let every boy in whom there are signs of unusual vigour be slain.</p>
+<p>Kansa then set free Vasudeva and Devaki, saying, It is vain that 1 have slain all your children, since, after all, he who is destined to kill me has escaped.”</p>
+<p>Chap. « 5. Putana killed by Krishna.</p>
+<p>When Vasudeva was set at liberty, he went to Na^nda, the cowherd, whom he found rejoicing that a son was born to him. He gave Balarama his son by Rohini to Nanda to be brought up by him as his own son.</p>
+<p>Some time after they were settled at Gokula, one night, the female fiend Putana, the child-killer, finding the little Krishna asleep, took him up and gave him her breaSt to suck. Now whatever child is suckled iu the night by Putana instantly dies ; but Krishna, laying hold of her breast with both hands, sucked it with such violence that he drained it of the life, and the hideous Putftna, roaring aloud, fell on the ground expiring. The inhabitants, awoke iu alarm at the cries of the fiend, ran to the spot, and found Putana lying on the earth, and Krishna in her arms. Yasoda, snatching up Krishna, waved over him a cow-tail brush to guard him from harm, while Nanda placed dried. cow-dung powdered upon his head, giving him at the same time an amulet saying, May Hiiri protect thee ; may all ghosts and demons fly from thee.” Having pronounced this prayer to avert all evil, Yasoda put the child to sleep underneath the waggon. Beholding the vast carcase of Putana, the cowherds were .filled with terror.</p>
+<p>Chap. 6. Krishna overturns two Trees, etc.</p>
+<p>On one occasion, whilst Krishna was asleep underneath the family waggon, he cried for the breast, and kicking up his feet he overturned the vehicle, and all the pots and pans were broken. The cowherds and their wives, hearing the noise, came exclaiming, Ah 1 ah !” and then they found the child sleeping on his back. Who could have upset the waggon V* said the cowherds. “This child replied some boys, who witnessed the circumstances ; “ we saw him,^^ said they, “ crying and kicking the waggon with his feet, and so it was overturned.'^ Nanda, nob knowing what to think, took up the boy ; whilst Yasoda offered worship to the broken pieces of pots and to the waggcm, with curds, flowers, fruits, and unbruised grain.</p>
+<p>The two boys, Rama and Krishna, went about everywhere. Neither Rohini nor Yasoda was able bo prevent them from getting into the cowpens, or amongst the calves, where they amused themselves by pulling their tails. As they disregarded the prohibition of Yasoda, she became angry, and taking a stick threatened Krishna with a whipping. Fastening a cord round his waist, she tied him to a wooden mortar, saying, “ Now, you naughty boy, get away if you can." She then went about her domestic affairs. As soon as she had left, Krishngb trying to extricate himself, pulled the mortar after him to the space where two large trees grew near each other. Having dragged the mo*rtar between the trees, Krishna pulled it through, dragging down the trees. From the binding of the rope (ddma) round his belly (udara) Krishna is called D^modara.</p>
+<p>The inhabitants of Gokula, amazed at what happened, said, ^^Let us go to Vrindavan where prodigies may no more disturb us."</p>
+<p>Krishna at Vrindavan. — Balaramaand Krishna grew up together, engaged in the same boyish sports. They made themselves crests of the peacock’s plumes, and garlands of fdrest flowers, and musical instruments leaves and reeds, or played upon the pipes used by the cowherds. They were robust, and they roamed about, always laughing and playing, sometimes with each other, sometimes with other boys. At evenings tide the two immortals having come to the cowpens, joined heartily in whatever sports the sons of the herdsmen.</p>
+<p>Chap. 7. Krishna and the Serpent Kaliya.</p>
+<p>Krishna going to V rindavan came to the Yamuna, fb bed was the fearful pool of the serpent Kaliya, boiling Arith t e</p>
+<p>Krishna determined to dislodge the Naga, .a . j enable people to frequent the vicinage without</p>
+<p>. pAwas the special purpose of his descent on earth to reduce to all such violators of law. Climbing a Kadamba tree on the river, he leaped boldly into the pool of the</p>
+<p>THE VISHNU PURANA. serpent king. Kaliya then came forth, attended by many other powerful and poisonous snakes, and by hundreds of serpent-,, nymphs. Coiling themselves around Krishna, they all bit him with teeth from which fiery poison was emitted. Krishna’s companions, beholding him in the pool, encompassed by the snakes, ran off to Gokula, lamenting his fate. The cowherds and their wives and Yasoda hearing the news ran to the pool, frightened out of their senses. The Gopis, overcome with sorrow, said, “ Let us plunge with Yasoda into the fearful pool of the serpent-king.”</p>
+<p>Balarama then told Krishna to assume his celestial character, upon which he Speedily extricated himself from the coils of the snakes. Laying hold of the middle hood of their chief with both hands, he bent it down, and set his foot upon the hitherto unbended head, and danced upon it,, in triumph. Whenever the snake attempted to raise his he^d, it was again trodden down. Trampled upon by the feet of Krishna, as they changed position in the dance, the snake fainted, and vomited forth much bloodot, 'anci females of the snake-king then implored the clemency of hr arms. The snake-king also feebly begged for mercy, acknowledgdl brush pre-eminence of Krishna. The snake-king was set at libe^ow-dung told to depart with his family to the Ocean. Praised by tl{n amulet and Gopis, Krishna returned to Vrajra. emons fly</p>
+<p>Chap. 8. The Demon Dhenuka nssTEoyBD by Raj gehoW-</p>
+<p>One day Krishna and Balarama came to a grove with where dwelt the fierce demon Dhenuka, feeding upon th deer. Beholding the trees covered with fruits, the cowherds asked ^Krishna and Balarama to throw some down. They therefore shook the treesj and brought down the fruit. The demon Dhenuka, hearing the noise of the falling fruit, hastened to the spot in the form of an ass, and began to kick Rama with his hind legs. Rama seized him by both hind * legs, and whirled him round till he expired, and tossed his .carcase to the top of a palm, from the branches of which fruits fell in abundance. The animals that were akin to Dhenuka came running to his aid ; but they were treated in the same manner, until the trees were laden with dead asses, and the ground was strewed with ripe fruits.</p>
+<p>Chap. 9. The Asura Pealambu destroyed.</p>
+<p>The Asura Pralambu observing Krishna and Balarama playing with the cow boys, came among them in the shape of one of themselves. He thought he might kill first Krishna and then Balarama. They played at the game of leaping like deer, two and two. Pralamba was beaten by his opponent Balarama, and by the rules of the game had to carry the victor back on his shoulders to the starting place. He took up Balarama and then expanded his form and was making off with his rider, who cried to Krishna for help.</p>
+<p>Krishna made a long speech, telling Balarama his greatness. Dost thou not know that 340U and I are alike the origin of the whole world, who have come down^to lighten its load ? Destroy, of thyself, the demon.</p>
+<p>Balarama then squeezed Pralambu with his knees, and with his fiats beat out both his eyes. The demon vomiting blood from his mouth, and having his brain forced through the skull, expired.</p>
+<p>Chap. X. Krishna dissuades prom the worship op Indra.</p>
+<p>One day Krishna found all the cowherds husily preparing a sacrifice to Indra. Inquiring the reason, he was told that it was because Indra sent raih by which all living beings subsist. To this Krishna replied, We are sojurners in forests, and cows are our support. The object that is cultivated by any one should be to him his chief divinity. The spirits of these mountains walk the’ forests. If they should be displeased with those who inhabit the they will kill the offenders. We, then, are bound to</p>
+<p>^p the mountains, to offer sacrifices to cattle. What have we</p>
+<p>With Indra ? Cattle and mountains are our gods. Let prayer</p>
+<p>9^%ring8 then be addressed to the mountain Govarddhana, and yVithiu form. When the oblations have been presented, with the jj^ye been fed, let the Gopis walk round the Kaga, i^^'3orated with garlands.^^ fear. yji Nanda and the other shepherds heard these words of to subject spoken well, and performed the on the 8. enjoined.</p>
+<p>THIS VI8HND FUBANA.</p>
+<p>Upon the sammit of Gorarddhana Krishna presented himself^ saying, I am the mouatain,” and partook of much food presented., by the Gopis ; whilst in his own form as Krishna he ascended the hill along with the cowherds.</p>
+<p>Chap. 11. Krishna holds up 'thb Mountain.</p>
+<p>Indra, disappointed of his offerings, was exceedingly angry. Addressing the clouds, he said : The insensate cowherd Nanda, assisted by his fellows, has withheld the usual offerings to us, relying upon the protection of Krishna. Now, therefore, afflict the cattle with rain and wind.** When Indra ceased, the clouds, obedient to his commands, came down in a fearful storm of rain and wind, to destroy the cattle.</p>
+<p>Krishna, after saying that this is the work of Indra, plucked bp the mountain Govarddhana, and held it aloft with one hand in sport, saying to the herdmen, ‘^Lo, the mountain is on high; enter beneath it quickly, and it will shelter you from the storm.** Upon this, all the people, with their herds and their waggons and the Gopis, repaired to the shelter of the mountain. For 7 days and nights did the vast clouds sent by Indra rain upon Gokula to destroy its inhabitants, but they were protected by the elevation of the mountain; and Indra, being foiled in his purpose, commanded the clouds to cease. Krishna then. restored the great mountain to its original site.</p>
+<p>Chap. 12. Indra propitiates Krishna,</p>
+<p>Indra, desirous of seeing Krishna, mounted his elephant Airavata, and came to Govarddhana, where he saw Krishna tending cattle. Descending from his elephant, he thus addressed Krishna: ** Thou, by raising the mountain, hast preserved the cattle, and I am much pleased with thy wondrous deed. I have now come by desire of the cattle, grateful for their preservation, in order to install thee as Upendra; and as the Indra of cows, thou shall be called Govinda.** With that he sprinkled holy water, and the cattle, as the rite was celebrating, deluged the earth with milk. . Before leaving, Ind^a asked Krishna to befriend Arjuna, the sou of Prithu, who was a portion of himself. Thus Krishna promised to do. After embracing each other, Indra returned to heaven on his elephant Airavata.</p>
+<p>Chap. 13. Krishna sports with the Gopis.</p>
+<p>Krishna, observing the clear sky bright with the autumnal moon, felt inclined to join with the Gopis in sport. Accordingly he commenced singing sweet strains such as the women loved ; so they, as soon as they heard the melody, quitted their homes, and hastened to meet Krishna. Then Madhava, coming amongst them, conciliated some with soft speeches, some with gentle looks, and sotne he took by the hfcnd ; and the illastrious deity sported with them in the stations of the dance. Then proceeded the dance to the lunsic of their clashing bracelets. At times, one of the nymphs, wearied by the revolving dance, threw her arrbs, ornamented with tinkling bracelets, round the neck of the destroyer of Madhu; another skilled in the art of singing his praises, embraced him. When leading, they followed him ; when returning they encounter*, ed him J and, whether he went forwards oi^ backwards they evet attended on his steps. Whilst frolicking thus with the Gopis, they considered every instant without him a myriad of years ; and, prohibited in vain by husbands, fathers, brothers, they went forth at night to sport with Krishna, the objec^ of their affection.</p>
+<p>Chap. 14. Krishna kills Arishta.</p>
+<p>One evening whilst Krishna and the Gopis were amusing them^ selves in the dance, the demon Arishta, disguised as a savage bull, came to the spot, after having spread alarm through the station. He had vast horns, and his eyes were like two fiery suns : as he moved, he ploughed up the ground with his hoofs ; his tail was erect. Terrifying all the kine, the demon advanced. The herdsmen and their women were exceedingly frightened, and called aloud ou Krishna, who came to their succour, shouting and slapping his arm in defiance. The demon, pointing his horns at the belly of Kesava, ran furiously upon i}he youth. Krishna, smiling, stirred not, but on the approach of the bull held him firmly by the horns, and wrung his throat as if it had been a piece of wet cloth; and then tearing off one of the horns, he beat the fierce demon with it until he died, vomiting blood from his mouth.</p>
+<p>Chap. 15. Kansa seeks to kill Krishna.</p>
+<p>The Rishi Naruda told Kansa all that had happened frota the transfetence of the child from Devakl to Yasoda to Krishna's killing Putaua, and oth^i" demons, Kausa determined to destroy both Krishna and Rama, whilst they Were yet young. For this purpose he resolved to intite them to Mathdra to witness athletic sports, when he would engage them in a trial oP strength with his chief boxers, by whom they would assuredly be killed. The invitation was to be sent to them by Akrura, one of the few good men in his kingdom. On the way he '^ould order the fierce demon Kesin, who haunts the woods of Vrindavan, to attack them.</p>
+<p>Chap. 16. Krishna slays Kesin.</p>
+<p>Kesin came in the shape of a steed, spurning the earth with his hoofs, and springing in his paOes beyond the orbits of the sun and moon. The Gopas and Gopis fled in terror to Krishna for protection.* Krishna, addressing Kesin, said, ^^Oome on, ^etoh; The demon ran upon him with his mouth opened wide ; but Krishna</p>
+<p>THE VISHNH PURANA. enlarging the bulk of his arm, thrust it into his mouth, and wrenched out his teeth. The arm of Krishna in the throat of the demon' continuing to enlargre, he was torn asunder, and lay separated into two portions. Krishna stood unharmed and smiling after the destruction of the demon.</p>
+<p>Narada had come down from heaven to witness the fight. Before leaving, he said to Krishna, For this, that thou hast slain the impious Kesin, thou shalt be known by the name of Kesava. Farewell, I now depart.^’</p>
+<p>Chap. 17. Akrura and Krishna.</p>
+<p>Akrura proceeded to visit Krishna, congratulating himself on his good fortune in having an opportunity of beholding a descended portion of the deity. He arrived at Gokula, a little before sunset, at the time of the milking of the cows. There he saw Krishna among the cattle, dark as the leaf of the full-blown lotus, clad in yelloW garments, and Balabhadra, white as a swan, dressed in bine raiment. When Akrura saw these two youths, his countenance expanded with delight, and he thus thought of Krishna; ** With a heart wholly devoted to him, I will Rpproaoh the lord of all lords, the de&gt;«cended portion of Purushottama, who is without beginning, middle or end.’^</p>
+<p>Chap. 18. Krishna leaves Gokula.</p>
+<p>Akrura was kindly received by Krishna and Kama, who gave him food to eat, and treated him with proper hospitality. After Akrura had delivered his message, Krishna said : Kama and I will go to-morrow to Mathura along with you. Best here to-night. Within three days I will slay Kansa and all his adherents.”</p>
+<p>The Gopis were inconsolable, thinking that after seeing the graceful women, of Mathura, Krishna would not return to them Travelling in a car drawn by fleet horses, they arrived at noon at the banks of the Yamuna. Then Akrura requested them to halt a little, whilst he performed the usual daily ceremonies in the river. Entering the stream, he beheld mehtally Krishna and Bala bhadra, hymned by the Gandharbas, saints, sages, and serpents Akrura then praised the eternal deity.</p>
+<p>Chap. 19, Krishna kills Kansa's Washerman.</p>
+<p>When they came in sight of Mathura after sunset, Akrura said to Krishna and Rama, '‘You must now journey on foot, whilsl I proceed alone in the car.” Krishna and Balarama entered Mathura, dressed like country people. As they walked about the) saw a washerman colouring clothes, and with smiling countenances they went and threw down some of hi.s fine linen. Th^ washerman was the servant of Kansa, made insolent by his master^s favour j so he provoked the two lads with loud and scurrilous abuse, until Krishna struck him down, with his head to the ground, ^and killed him. Then taking the clothes, they went their way, *clad in yellow and J?lue raiment, until they came to a tiower- seller's shop. The flower-seller presenting to them some of liis choicest flowers, Krishna proipised the greatest blessing to him and his posterity. Chap. 20. Kubja Stbaightened ; the Games; Kansa slain.</p>
+<p>As Krishna and Rama went along the high road, they saw a crooked girl, named Kubja, carrying a pot of ointment to the palace. At their request she gave them some of the fragrant ointment, which they rubbed over their bodies. Krishna lifting up her head with his thumbs and twd fingers, and pressing down her feet with hia feet, straightened her, and made her a beautiful woman. In gratitude she invited them to her house.</p>
+<p>Enteiing the hall of arms, Krishna asked which bow he was to try. When shown it, he drew it with violence, and snapped it in two. When Kansa knew that Krishna and Baladeva had come, he said to Chanura and Mushtika, hia boxers : “ Two youths, cowherd boys, have arrived ; these two foes of mine must be killed by you, fairly or unfairly.'’ Next he sent for bis elephant driver, and told him to station his great elephant near the gate of the arena, and, drive him upon the two boys when they should attempt to enter.</p>
+<p>In the morning the citizens assembled on the platforms set apart for them, and the pwnces, with the ministers and courtiers, occupied the royal seats. Near the centre of the circle, judges of the games were stationed by Kansa, while he himself sat apart close by upon a lofty throne. {Separate platforms were erected for the ladies of the palace, tor the courtesans, and for the wives of the citizens. Nanda and the cowherds had places appropriated to them, at the end of which sat Akrura and Vasudeva. Amongst the wives of the citizens appeareifl Devaki, the mother of Krishna.</p>
+<p>When Krishna and Balarama tried to enter the arena, Kansa's great elephant sought to keep them* out. Krishna and Balarama sported with it as they used to play with calves in their infancy. At length Krishna seized it by the tail, and whirling it round, dashed it on the ground, and killed it with blows. He pulled out the elephant's tusks, and blood streamed like a river from its mouth.</p>
+<p>When the music sounded, Chanura sprang forth, and the people cried Alas !" and Mushtika slapped his arms in defiance. Covered with must and blood from the elephant, whom, when goaded upon them by his driver, they had slain, and armed with his tusks, Balarama and Krishna confidently entered the arena. Exclamations of pity, mingled with astonishment, arose from all the spectators. " This, then," said the people, “ is Krishna 1 This</p>
+<p>THB VISHBO FUBANA.</p>
+<p>by whom the waggon was over-* is he by whom Putana was slain j turned, &amp;c.” The women complained that it was a great sin, in the judges of the games to sufEer a contest between boys and strong men.</p>
+<p>Krishna having tightened his girdle, danced in the ring, shaking the ground on which he trod. Balarama also danced, slapping his arms in defiance. Krishna contended with Chanura, mutually entwining and pulling and boating each other with fists, arms and elbows, pressing each other with their knees, and kicking with their feet. At last Krishna having whirled Chanura round a hundred times dashed him on the ground with such violence as to smash his body into a hundred fragments, and strew the earth with a hundred pools of blood, Iti like manner, Balarama threw Mushtika on the ground, and beat him till he was dead.</p>
+<p>Kansa, in fierce anger, said to the people, Drive these two cowboys out of the assembly; seize Nanda; put Vasudeva to death with torture</p>
+<p>' Upon this Krishna sprang up to the place where Kansa was seated, seized him by the hair of his head, and crushed him to death by his weight. Krishna then dragged the dead body by the hair of the head into the arena, which made a deep furrow. A cry of grief arose from the assembly.</p>
+<p>Chap. 21. Panchajana killed, etc.</p>
+<p>After Krishna and Balarama had embraced the feet of Vasudeva and Devaki, Krishna liberated Ugrasena from confinement, and placed him on the throne. -The chief of the Yadavas being crowned, performed the funeral rites of Kansa, and of the rest of the slain.</p>
+<p>After Ugrasena had been raised to the throne, the two youths repaired to Avanti, to study under Sandipani. In the course ot: 64 days they had gone through the elements of military science, with the treatises on the use of arms, and directions tor the mystic incantations which secure the aid of supernatural weapons. Sandipani, astonished at such proficiency, imagined that the sun and moon had* become his scholars. When asked what present he should* receive ae his fee, he requested them to give him his dead son, drowned in the sea of Prabhasa. Taking up their arms they marched against the ocean ; but were told that a demon, named Panchajana, who lived in the form of a conch shell, had seized the boy and still had him. Krishna plunged into the sea, sjew the demon, and took the conch shell as his horn, the sound of which fills the demon hosts with dismay. He also restored the boy to his father.</p>
+<p>Chap. 22. Mathdba bssisoed.</p>
+<p>Kansa had jn^vvied. the two daughters of Jarasandha, king of jktagadha; a very powerful prince. When he heard that Krishna had killed hia aonTinplaw, lie collected a large army, determining to put the Yadavas and Krishna to the sword. He invested the city with 5 lakhs of chariots, as many elephants, 14 lakhs of horses, and 25 lakhs of infantry armed with heavenly weapons. Krishna and Balarama, with a small but resolute force, went out and defeated the armies of Magadha. Eighteen times did the haughty prince renew his attack, but was as often defeated.</p>
+<p>Chap. 23. Krishna builds Dwabaka; Destruction</p>
+<p>OP Kalayavana.</p>
+<p>Notwithstanding the repeated defeats of Jarasandha, Kalayavana, the king of the Yavanas, with«inyriads of Mlechchas and barbarians, and a vast army of elephants, cavalry, chariots and foot, advanced against Mathura. Krishna thinking that the force of the people had already been reduced, resolved to construct a citadel for the Yadu tribes so strong that it might be defended even by the women.</p>
+<p>Krishna solicited a space of 12 furlongs from the ocean, and there he built Dwaraka, defended by high ramparts, and beautified with gardens and reservoirs of water, crowded with houses, and buildings, and splendid as Amaravati, the capital of Indra. Thither Krishna conducted the inhabitants of Mathura, and there waited at that city the approach of the king of the Yavanas.</p>
+<p>Destruction of Kalayavana,~When the Yadavas had been removed to Dwaraka, Kri3h;ia went forth unarmed and alone, and attracted the attention of the king of the Yavanas, whose army still surrounded Mathura. Krishna led the king to follow him into a large cave. Seeing a man lying there, and thinking it must be Krishna, the king kicked him, and in an instant became a heap of ashes. A man, named Muchukunda, had received as a boon from the gods, the power to sleep for a long period with this condition attached, that whoever should awake him should be instantly consumed by fire issuing from his body. Thus the king of the Yavanas perished, while Krishna escaped, and seized the army and treasures thus left, without an owner. Kr^bna conducted them to Dvyaraka, and delivered them to Ugrasena.</p>
+<p>Chap, 24, Promise to Muchukunda, etc.</p>
+<p>After Krishna had been praised by Muchukunda, he said to him, Go to whatever heaven you wish. When you have fully enjoyed its pleasures, you shall be born in a distinguished family, retaining the recollection of your former births ; and you shall finally obtain liberation.” MuchukuDda having beard this promise prostrated himself and left the cave. Beholding men of diminutive stature, he now first knew that the Kali age had arrived.</p>
+<p>Krishna having destroyed Kalayavana, took captive his army,</p>
+<p>THE VISHNU rUBlNA. rich on horses, elephants, and cars which he conducted to Dwaraka, and delivered to Ugrasena. As the Yadu race was bow delivered from fear of invasion, Balarama went to Gokula to see again the cowherds and their wives. The Gopis inquired, Is all well with the fickle Krishna ? Does he amuse the women of the city by laughing at us ? Does he ever think of us</p>
+<p>Chap. 25. The Drunkenness op Balarama.</p>
+<p>Whilst Balarama was wandering about Vrindavana, he smelled the pleasant fragrance of liquor in the hollow of a Kadamba tree, and resumed his ancient passion for strong drink. When intoxicated, not knowing what ho said, he called out, Come hither, Yamuna river, I want to bathe.^' The river disregarding the words of a drunken man, came not at his bidding. Balarama, in a rage, took up his ploughshare which he plunged into her bank, and dragged her to him, calling out, Will you not come, you jade ? Now go where you please (if you can).’’ Thus saying, he compelled the dark river to follow him whithersoever he wandered. Assuming a mortal form, the Yamuna besought Balarama to pardon her, after which he let her go.</p>
+<p>Lakshmi afterwards gave Balarama a beautiful dress, and when he returned to Dwaraka he married Revati.</p>
+<p>HAP. 26. Krishna carries off Rukmani.</p>
+<p>Bhishmaka, king of Vidarbha, had a son named Rukmin, and a beautiful daughter named Rukmini, Krishna fell in love with the latter, and solicited her in marriage;</p>
+<p>but her brother who hated Krishna, would not assent to the espousals. With the coucurrenci of his son, Bhishmaka affianced Rukmini to Sisupala. Krishna, hii brother and other Yadavas went to the capital of Vidarbha to wit ness the wedding. Krishna contrived on the eve of the nuptials to carry off the princess, leaving Balarama and bis kinsmen to beai the attack of his enemies. When pursued by Rukmin with a vasi army, Krishna, with his discps, destroyed them all, and would havt killed Rukmin but for t*be intercession of his sister. Krishna after wards married Rukmini in due form, having first made her in his own by the Rakshasa ritual or by force.</p>
+<p>Krishna had a son by Rukmini, called Pradyumna. While at infant, he was carried off by the demon Sambara, but afterwarde he slew the demon.</p>
+<p>Chap. 27. Pradyumna kills Sambara.</p>
+<p>When Pradyumna was but 6 days old, he was stolen by the demon Sambara, for he knew that if Pradyumna lived, he would he his destroyer. Sambara threw the infant into the ocean, where be was swallowed by a fish, but he died not* When the fish was cut open, Mayadevi, the wife of Sambara, saw the child, and pleased with his beauty, brought him up carefully. Pradyumna thought that Mayadevi was his mother, but when she explained to him that he was the son of Krishna, he slew Sambara and all his host. Flying through the air with the Mayavati, he alighted in the inner apartments of his father’s house. When Rukmini saw him she said, Such would be the age of my son Pradyumna if alive.” Krishna then told her, to her great joy, This is thine own son.”</p>
+<p>Chap. 28. Wives op Krishna; Balabama kills Rdkmin.</p>
+<p>Besides Rukmini, Krishna had seven other beautiful wives, Kalindi, Mitravrinda, Nagnijiti, JambfiPvati, Rohini, Madri, Satyabhama, and Lakshmana. Besides these he had 16,000 other wives.</p>
+<p>Pradyumna was chosen for her husband at a public choice, by the daughter of Rukmin, and he had by her a son, the prince Aniruddha. Krishna demanded in marriage for him the granddaughter of Rukmin. Krishna, Balarama, and the other Yadavas went to the city of Rukmin for the marriage. After it was over, some of the princes said to Rukmin, This wielder of the ploughshare is ignorant of the dice ; why may we not beat him in play?” Rukmin said, So let it be,” and engaged Balarama at a game of dice. Rukmin, who was well^skilled in gambling, won game after game, at which the Kalinga prince laughed. In a quarrel which took place, Balarama killed Rukmin’ with the dice board. Taking hold of the trembling king of Kalinga, we knocked out the teeth which he had shewn when he laughed. Krishna made no remark, being afraid of Rukmini on the one hand, and of Bala on the other.</p>
+<p>Chap. 29. Keishna kills Naraka, and goes to Swabga.</p>
+<p>Indra came on his elephant to Dwaraka and reported to Krishna the tyranny of the demon Naraka. He had carried off the maidens of gods, Saints, demons and kings, and shut them up in his palace. He had taken the umbrella of Varuna, the earrings of Aditi, Indra’s mother, and now demaAded his elephant Airavati.</p>
+<p>Krishna having called Garuda and hSving first placed Satyabhama on his back, then mounted himself, and the bird flew to the capital of Naraka. Then Krishna destroyed thousands of demons, and when Naraka came into the field showering upon the deity all manner of weapons, he cut him in two with his discus. Earth then presented the two earrings of Aditi. In the apartments of the women he found 16,100 damsels; in the palace 6,000 large elephants, each having 4 tusks, and 21 lakhs of excellent horses. ^All these Krishna sent to Dwaraka. Then taking the umbrella of Yaruua, and the jewel mountain, he mounted Cttruda with Satyabhama, and set off to the heaven of the gods to restore the earrings of Aditi.</p>
+<p>THE mvm PtJBANA.</p>
+<p>Chap. 30. Battle poe the Pabijata Tebe.</p>
+<p>Garuda went lightly with his burden as if in sporfc* On arrival at the gates of Swarga, Hari blew his shell, and the gods advanced to meet him with respectful offerings. When he presented the earrings to Aditi, she praised him : Thou art the eternal, universal and living soul ; thou art the origin of all beings. Thou art gods, Yakshas, Daityas, Rakahasas, Siddhas, Pisachas, Gandharbas, men, animals, deer, elephants, reptiles, trees, shrubs, and grasses;</p>
+<p>thou art all bodies whatsoever, composed of aggregated atoms.”</p>
+<p>Indra afterwards tookc Krishna and Satyabhama round the gardens of Swarga. There they saw the Parijata tree, produced when the ocean was churned for ambrosia. The bark was of gold, its fruit-stalks bore numerous clusters of fragrant fruit. When Satyabhama noticed the tree, she said to her lord, Why should not this divine tree be transported to Dwaraka ? You have often said to me, ^Neither Jambavati nor Rukmani is so dear to me, Satya as you are.^ If you have spoken the truth, let this Parijata tree be the ornament of my mansion. I long to shine amidst my fellow queens, wearing the flowers of this tree in the braids of my hair.^’</p>
+<p>Thus solicited by Satyabhama,' Krishna took the Parijata tree, .and put it upon Garuda.- The keepers of the garden remonstrated and said, This Parijata tree belongs to Sachi, the queen of Indra;</p>
+<p>it is not proper for you to remove it.” Satyabhamra then sent this contemptuous message to Sachi : If you are the beloved wife of your lord, let him prevent my husband from carrying off this tree.”</p>
+<p>Sachi excited her husband to resent this affront, and Indra, attended by the ‘army of the celestials, marched to attack Krishna in defence of the Parijata tree. A terrible^battle ensued, in which arrows flew like rain-drops from two heavy clouds. The gods were defeated, and only Indra and his elephant, Airavati were left to contend with KrisHna and Garnda. Indra threw his thnuderbolt at Krishna^, but he caught it, and Garuda disabled Airavati. When Indra was going to run away, Satyabhama, called him and said, Take the Parijata tree, 1 do not wish to take that which is another's property.” Upon this Indra said that it was no disgrace to be overcome by him who is the cause of creation, continuance, and dissolution.</p>
+<p>Chap. 31. The Paeijata Tebe taken to Dwaeaka, btc.</p>
+<p>Krishna smiled when praised by the king of the gods am said, Let this Parijata tree be taken to its appropriate’situation. removed it in compliance with the words of Satya. Receive bad also this your thunderbolt.” Indra then said, " Let this Parijah tree be transported to Dwaraka, and it shall remain upon earth as Jong as thou abidest in the world of mortals/^</p>
+<p>The Parijata tree was planted in the garden of Satyabhama, the smell of which perfumed the yearth for three furlongs.</p>
+<p>All the wealth, elephants, horses, and women of Naraka were taken to Dwaraga. “ At an auspicious season Krishna espoused all the maidens whom Naraka had carried off from their friends. At one and the same moment be received the hands of all of them, according to the ritual, in separate mansions. The number of the maidens was 16,100, and with so many different forms did the foe of Madhu multiply himself. Every one of the damsels thought that he had wedded her in his single peyson ; and the creator of the world, Hari, the assumerof universal shape, abode severally in the dwelling of each of these his wives.''</p>
+<p>Chap. 32. Children op Krishna, etc.</p>
+<p>Krishna had in all 180,000 sons. The eldest was Pradyumna; his son was Aniruddha.</p>
+<p>Usha, the daughter of Bana, a thousand-hundred Asura, wished to have a husband. Parvati said to her, You shall have a husband. He shall appear to you, princess, in a dream." As the goddess foretold, a youth appeared to her in a dream, of whom she became enamoured. She toW this to her companion, Chitralekha, who drew pictures of the most eminent gods, demons, spirits, and mortals, and showed them to Usha. When she saw the picture of Aniruddha, she exclaimed, '^This is he ! This is he !" Chitralekha, who was endowed with magic power, set off to Dwaraka.</p>
+<p>Chap. 33. Fight between Krishna and Siva.</p>
+<p>Bana was a worshipper of Siva. He said to Siva, Without war, what is the use of these thousand arms ? They are but a burden to me." Sankara promised that he should have war, at which Bana rejoiced.</p>
+<p>Chitralekha returned from Dwaraka, and by her magic power brought Aniruddha along with her. *The guards discovering him with Usha, reported it to Bana, who sent nien to seize Aniruddha; but taking up an iron club he slew his assailants. Bana then by magic bound Aniruddha in serpent bonds.</p>
+<p>When this was reported to Krishna, mounting Garuda along with Balarama and Pradyumna, he setoff for the city of Bana. On nearing the city, Fever emanating from Siva, having 3 feet and 3 heads, fought desperately with Krishna, but was overcome by Fever which Krishna had engendered. The former then departed, saying to Krishna, Those who call to memory the combat between us shall be exempt from febrile diseases."</p>
+<p>A battle then took place, in which Bana and the whole of the Asuras, assisted by Siva and Kartikeya, fought with Krishna.</p>
+<p>THS VISHNU PDBANA* After a terrible battle, Siva, no longer able to fight, sat down in his car, while Kartikeya took to flight. Krishna, with his discus^, lopped off the arms of Bana. When about to launch it a second time to destroy Bana, Siva interceded for the life of his worshipper. Krishna, granting his request, said: '^You are fit to apprehend that you are not distinct from me ; that which I am, thou art.^^</p>
+<p>Chap. 34. Krishna destroys Paundbaka and burns Kasi.</p>
+<p>A man, called Paundraka, fancying himself to be Vishnu who had come down upon earth, sent the following message to Krishna ** Relinquish, thou foolish fellow, the discus ; come and do me homage; and I will give Jihee means of subsistence.^^ Krishna replied that he would come with his discus. Mounting Garuda, he set off for the city of Paundraka,</p>
+<p>The king of Kasi sent his army to assist that of Paundraka. Krishna showering upon the enemy shafts from his bow, and hurling at them his mace and discus, quickly destroyed both armies. Paundraka was cut in pieces by the discus ; the king of Kasims head was struck off and thrown into the city, after which Krishna returned to Dwaraka.</p>
+<p>When the people of Kasi sought the help of Siva to destroy 'Krishna, a fierce female form was sent for this purpose. She came to Dwaraka when Krishna was engaged in sportive amusements and playing at dice, He said, to the discus, Kill this fierce creature.^^ The demon attacked fled to Kasi. The army of Kasi and Siva^s demi-gods came out to oppose the discus. Not only were they destroyed by the discus, but the whole city with its inhabitants was consumed by fire, after which the discus returned to the hand of Vishnu.</p>
+<p>Chap. 35. Balarama drags the city op Hastinapur.</p>
+<p>At the choice of a husband by the daughter of Duryodhana, the princess was carried off by Samba, the son of Jambavati. Samba, pursued by Duryodhana, Drona, and other chiefs, was taken prisoner. The Yada'^as, when they heard this, wished to take up arms, but Balai^ma said, I will go alone to the sons of Kuril ; they will liberate Samba at my request.^' When Balarama reached Hastinapur, he said to the Kurus, “ Ugrasena commands you to set Samba at liberty.^' The Kurus said angrily, What Yadava shall give orders to the chiefs of the family of Kuru? Depart, therefore, Balarama.^'</p>
+<p>Balarama, rolling about with intoxication, struck the ground furiously with his heel, and said, I will not return to Dwaraka until I have rid the world wholly of the sons of Kuru. I will take this capital of the Kauravas, with all the sons of Kuru, and cast the city of the elephant into the Bhagirathi.” *</p>
+<p>So saying, Baladeva, his eyes red with rage, plunged the blade of his ploughshare beneath the ramparts of the city, and jdrew them towards him. The Kurus greatly alarmed, cried out, Hold, hold ! Here is Samba and his wife delivered up to thee.'^ Upon this Balarama desisted.</p>
+<p>Chap. 36. Balaeama destroys Dwivida,</p>
+<p>An Asura, yarned Dwivida, in the form of an ape, sought to be revenged against the deities on account of the destruction of Naraka by Krishna. He interrupted all religious rites, set fire to forests, to villages, and towns ; sometimes he overwhelmed cities by falling rocks. Dwivida, who could assume any shape he pleased and swell himself to immense size^ also trampled down the harvests.</p>
+<p>On one occasion when Balarama was amusing himself with Revati and other beautiful females, the monkey Dwivida came and stole his ploughshare, and broke the cups filled with wine. Balarama becoming angry seized his club, while the monkey laid hold of a large rock which he hurled at the hero. Balarama casting hia club at it, as it neared him, broke it into a thousand fragments, which, together with the club, fell upon the ground. The monkey then sprang upon Balarama, and struck him with his paws. Balarama replied by a blow of his feet upon the forehead of Dwividai which felled him, vomiting blood, lifeless to the earth. The gods, threw down a shower of flowers upon Balarama, and praised him for the glorious feat he had performed.</p>
+<p>Chap, 37. Destruction op the Yadavas.</p>
+<p>The Curse on the Yadavas. — At the holy place Pindaraka, Visvamitra, Kanwa, and the great sage Narada, were observed by some boys of the Yadu tribe. Giddy with youth, they dressed and adorned Samba, a son of Krishna by Jambawati, as a damsel, and conducting her to the sages, they addressed them with the usual marks of reverence, and said ; What child will this female, the wife of Babhru, who is anxious to have a son, give birth to V* The sages very angry at being thurf tricked by the boys, said, She will bring forth a club, that shall cfrush the whole of the Yadava raoe.^'</p>
+<p>The boys told all that had occurred to Ugrasena, and, as foretold, a club was produced from the belly of Samba. Ugrasena had the club, which was of iron, ground to dust, and thrown into the sea ; but the particles of dust then became rushes. One part of the club which could not be broken when thrown into the sea, was swallowed by a fish. The fish was caught, the iron spike was extracted from its belly, and was taken by a hunter, named Jara.</p>
+<p>The Message to Krishna. — Then there came a messenger from the gods td Krishna, saying, The demons have been slain, and the burden of the earth has been removed ; now let the immortals</p>
+<p>THE VISHNU PUEANA. once again behold their monarch in heaven/^ To this Krishna replied, The burdens of the earth are not removed until the, Yadavas are extirpated. When I have restored the land .of Dwaraka to the Ocean, and annihilated the race of Yadu, 1 will proceed to the mansions of the immortals.’^</p>
+<p>Krishna observing the ^gns and portents prognosticating the ruin of Dwaraka, said to the Yadavas, ‘^Behofi these fearful phenomena; let us hasten to Prabhasa to avert th^e omens/^</p>
+<p>The Fight at Prabhasa. — The Yadavas ascended their rapid cars and drove to Prabhasa, along with Krishna, Rama,, and the rest of their chiefs. They bathed there. Excited by Yasudeva, they indulged in liquor.</p>
+<p>As the Yadavas drank, the destructive flame of dissension was kindled amongst them by mutual collision, and fed with the fuel of abuse. Infuriated by the divine influence, they fell upon one another with missile weapons, and when these were expended, they had recourse to the rushes growing nigh. The rushes in their hands became like thunderbolts, and they struck one another with them fatal blows. Kesava interposed to prevent them ; but they thought that he was taking part with each severally, and continued the tight. Krishna then enraged took up a handful of rushes to destroy them, and the rushes became a club of iron, and with them he slew many of the murderous Yadavas ; whilst others, lighting fiercely, put an end to one another. In a short time there was not a single Yadava left alive, except the mighty Krishna and Daruka,</p>
+<p>Balarama assuming the form of Sesba, and the Message to Dwaraka. — Krishna and Daruka going towards Balarama, who was sitting at the root of a tree, beheld a large serpent coming out of his mouth. The mighty serpent then proceeded to the Ocean, and, adored by attendant snakes, entered into the waters of the deep. Daruka was told to go to Dwaraka to relate what had happened ; to tell the people that the sea would inundate the town, and bid them depart with Arjuna.</p>
+<p>Krishna killed by a hunter. — On one occasion, the rishi Durvasa was hospitably entertained by Krishna; but the latter omitted to wipe away tfie fragments of food which had fallen on the foot of the irascible sage, who thereupon foretold that Krishna was to die by a wound in the foot. After Daruka left, Krishna sat engaged in thought. Assuming one of the postures in which abstraction (yoga) is practised, he had laid his left leg across his right thigh, by which the sole of the foot was turned outward. ^</p>
+<p>A hunter, named Jara, whose arrow was tipped with ^ blade made of the piece of iron of the club which had not been reduced to powder, beholding from a distance the foot of Krishna, m^took it for part of a deer, and shooting his arrow, lodged it in the sole. Jara, aeeiug his mistake, fell at Krishna^s feet and asked forgive*</p>
+<p><em>Scan pages 55–73 of the <a href="https://archive.org/details/in.ernet.dli.2015.196042">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="book-iv.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. Book IV">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. Book IV
+</div>
+</div>
+</a>
+<a href="book-vi.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. Book VI">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. Book VI
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

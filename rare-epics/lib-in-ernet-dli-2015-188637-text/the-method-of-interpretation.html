@@ -1,0 +1,986 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-in-ernet-dli-2015-188637-text/the-method-of-interpretation.html">
+<link rel="prev" href="the-origin-and-character-of-sanskrit.html">
+<link rel="next" href="the-hymns-of-the-vedas.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2ead9771f8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>7. THE METHOD OF INTERPRETATION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#71-the-method-of-interpretation" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+7. THE METHOD OF INTERPRETATION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Mystery Of The Mahabharata (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mystery-of-the-mahabharata.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE MYSTERY OF THE MAHABHARATA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-meaning-of-the-mahabharata.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE MEANING OF THE MAHABHARATA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-new-language.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. A NEW LANGUAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-systems-of-hindu-thought.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE SYSTEMS OF HINDU THOUGHT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-golden-egg-and-the-universe.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE GOLDEN EGG AND THE UNIVERSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="theories-and-their-application.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THEORIES AND THEIR APPLICATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-origin-and-character-of-sanskrit.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE ORIGIN AND CHARACTER OF SANSKRIT
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+7. THE METHOD OF INTERPRETATION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-method-of-interpretation.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+7. THE METHOD OF INTERPRETATION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-the-method-of-interpretation" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 THE METHOD OF INTERPRETATION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-hymns-of-the-vedas.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE HYMNS OF THE VEDAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-gods-of-the-vedas.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE GODS OF THE VEDAS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-the-method-of-interpretation" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 THE METHOD OF INTERPRETATION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-7-the-method-of-interpretation">Chapter 7: THE METHOD OF INTERPRETATION<a class="headerlink" href="#chapter-7-the-method-of-interpretation" title="Permanent link">&para;</a></h1>
+<h2 id="71-the-method-of-interpretation">7.1 THE METHOD OF INTERPRETATION<a class="headerlink" href="#71-the-method-of-interpretation" title="Permanent link">&para;</a></h2>
+<p>It need hardly be repeated of interpreting ideas in Sanskrit. that, according to the theory discussed in these pages, Sanskrit is a of man, designed creation of the genius deliberate express in a systematic and scientific manner and by means of a pictorial form, where every letter of the alphabet represents -an idea or an energy of life, the speculations and theories and</p>
+<p>Hindus of the ancient regarding the conclusions creation, manifestation and end of life</p>
+<p>Here a question might be asked,—If Sanskrit is a new invention of the human the ordinary meanings would mind, to each word and also be expression:</p>
+<p>deliberately assigned What then is the relation of these meanings to their original</p>
+<p>The two cannot be in conflict or contradictory, interpretation ?</p>
+<p>will have been the whole purpose of the language for then</p>
+<p>There should, if possible, be a certain connection vitiated. between them might lines, each they run parallel its own conflict would be trend of thought; but a following</p>
+<p>An examination following pages of the inconceivable.</p>
+<p>willshow how far this condition is satisfied.</p>
+<p>A further question might be asked. What was the object of the ancients in inventing a new language and giving to each word a number of meanings, result of which the the day present confusion?</p>
+<p>they understood the least, and were<sup id="fnref:p325-1"><a class="footnote-ref" href="#fn:p325-1">1</a></sup></p>
+<p>THE METHOD OP INTERPBITATIOK</p>
+<p>249 disguise them in this way ?</p>
+<p>have we not, rather than</p>
+<p>Again, in the sacred works of the Hindus themselves, a great body of unambiguous philosophical thought, expressed simple, manner, without the accretion of this pictorial form ?</p>
+<p>The chief reason for the creation of Sanskrit lies in its</p>
+<p>Once the scientific accuracy, brevity, and perfection of form. system is grasped and its implications understood, nothing can</p>
+<p>The be more all knowledge simple and object of definite. is either the world of the or the unmanifest</p>
+<p>; and manifest since both are expressed by the idea and image of Brahm««^a more the</p>
+<p>Universal nothing could simple</p>
+<p>Cell, scientific in a study of the fundamental problems of life than to mirror in each letter of the alphabet an energy of creation, so that each word may coincide with the object it represents, and all be a picture of the working of the Universe.</p>
+<p>Interpreted more language can this pictorially exact, light, accurate and brief than Sansknt.</p>
+<p>the reasons, we have before us</p>
+<p>Whatever the great fact</p>
+<p>Sansk^-it language, and a vast and ancient literature of the of the world—a great the most ancient of the record part of inspired and divine which is regarded</p>
+<p>; but which, sacred, taken in the mass, can hardly satisfy the religious impulse of the human heart. But if there were a method of interpretation, of which what is regarded as sacred could also be in the light is obscure made clear, and what has shown true, what to be never been understood given a simple, consistent and coherent it may not be rejected merely because it appears to meaning, be new and generally known.</p>
+<p>this method of</p>
+<p>Indeed, not is as old as the sacred works themselves</p>
+<p>; only interpretation it has been forgotten and lost. through the lapse of time Different Methods of Interpretation.</p>
+<p>There are a number of ways in which a word or a name</p>
+<p>; and in this connection we should bear in may be interpreted mind the following points</p>
+<p>Our chief method of interpretation, ^ecially in connection with Vedic names, relates to the places of the letters of a name along their ellipses of the alphabet, which gives us</p>
+<p>THE MYSTERY OP THE MAHABHARATA 250 also their Gu«a-Une. We refer each letter to the energy and combination expresses, the gives the all principal forces of life indicated by a name. This method, in with the character fitting essential</p>
+<p>Sansk^-it, originally conceived, of general application the interpretation of Vedic names</p>
+<p>; but inasmuch as a number in subsequent works, down to the of these are repeated epics of Ramaya«a and great</p>
+<p>Mah^rbharata, will be found to serve throughout the range of sacred literature. In a number of cases the usually accepted meaning of a word conveys the idea clearly enough.</p>
+<p>This is specially the case with the purely philosophical portions of the sacred works. When word number has of meanings, one applied, may throw them, not light on generally its interpretation. The meaning of a word may depend on its letters its syllables instead of letters or more its one principal letters or syllables instead of all of them its letters and syllables combined. (rtf) The meaning of a name may depend on its associations, such as place of birth, father’s name, etc.</p>
+<p>of a word we must remember that a 1. In analysing the letters consonant, at the end of a word, except cannot' be pronounced without the aid of a meaning</p>
+<p>Accordingly the of a without a vowel, vowel.</p>
+<p>consonant,</p>
+<p>The reason identical with that of a consonant with a vowel.</p>
+<p>for this is obvious ; for if a consonant cannot be pronounced without a vowel, it cannot Jose its value merely because it comes at the end of a word or is joined to its meaning must be the same throughout ; hence it another consonant; is like a consonant with a vowel. This is illustrated by the sacred syllable Om, which is always analysed into letter, A, U, M;</p>
+<p>and the last is a consonant without a vowel; but its its meaning is the same that ofM (a), that is, a consonant with a vowel.</p>
+<p>THE METHOD OP INTERPRETATIOH</p>
+<p>251</p>
+<p>The meaning of a word may depend on its interpretation some given work other sacred regarded authoritative. Illustrations.</p>
+<p>The following illustrations will explain the various methods of interpretation -</p>
+<p>The meafdng of a nmne may be indicated 'by the places occtipied by its letters in the diagram of the alphabet.</p>
+<p>This is the principal method of interpretation in connection with the names of Vedic gods*. A few instances, however, may be given here. The word K«la, meaning Time, is composed of first, K (No. 1), K, a, la</p>
+<p>; of which the is assigned to the region</p>
+<p>; so is ^</p>
+<p>; while L (a). No. 23, the last of the region of Buddhi to which represents PrakHtic Ether.</p>
+<p>Hence is assigned, Kala or Time denotes the cycle of Buddhi or the Sun completed in Prakntic and</p>
+<p>Ether, agrees with the this idea alreadyexplained®.</p>
+<p>word meaning</p>
+<p>Gaja,</p>
+<p>Similarly, the elephant, composed of Ga, ja; and the former is assigned to Purushic, and the latter (No. 21)</p>
+<p>to Prakntic Ether.</p>
+<p>Gaja. therefore, denotes the relation of Purushic to Prakritic Ether and we have seen that this is the identical idea of Gawe^a and Hastin (elephant)®.</p>
+<p>Om of the several meanings of a name, not generally applied, may lead to a netv interpretation.</p>
+<p>Karna.</p>
+<p>of the Mahabharata the</p>
+<p>“story”</p>
+<p>Kar^^a is supposed to be a great warrior, the son of Kuntz'</p>
+<p>born of the Sun, prior to her marriage with Yandxx.</p>
+<p>But one of the dictionary meanings of Kar«a is “grain with chaffs, in the light of which he would represent all Seed,</p>
+<p>1. See Chap. IX.</p>
+<p>2. See p. 123, note 4; p. 151, note 1.</p>
+<p>3. See pp. 214-215.</p>
+<p>4. Monier William’s Dictionary, p. 256.</p>
+<p>THl MYSTERY OF THE MAHABHARATA 252 kingdom, the the vegetable the vegetable essence kingdom itself.</p>
+<p>TJie nteaning of a name may depend on its component letters.</p>
+<p>The classic example is the sacred of this syllable Om, always analysed into its component letters, A, U, and the name inasmuch</p>
+<p>Supreme each of these the our method Purusha, interpretation they used are signs of personiBcatlon^</p>
+<p>On the analogy of Om we should analyse the word into G, A. U Go (meaning Cow)</p>
+<p>; and its meaning would be “A personification (A) of motion (G) in Ether (U).” The usuallyaccepted meaning of the word Go (Cow) would thus be altered</p>
+<p>; ” hence the religious into “ Motion in Ether or Ether in Motion significance of the Cow in Hinduism depends not so much on the animal of that name as on the whole conception of Ether and we have seen that the three Gu?2as well as the three main systems of philosophy and religion are connected with</p>
+<p>This would explain the common idea of the orthodox, Ether®. that Hinduism depends on the Cow if we eliminate the for Cow or the idea of Ether, the whole ancient system of science,</p>
+<p>; and from this we shall be philosophy and religion must perish able to understand the reference to the Cow in sacred literature, specially in connection with KHshwa, made manifest in Ether himselH.</p>
+<p>of a word may</p>
+<p>The meaning depend on component its syllables instead of letters.</p>
+<p>There are many instances of this in sacred literature for instance, “ Udg/tha”</p>
+<p>tha, and each is analysed into Ut, syllable is given a meaning of its own®.</p>
+<p>Similarly,</p>
+<p>Siaima is 1. Prasna Up. V, 5-6 ; Mait. Br. Up. VI, 8 ; SBE. Vol. XV, pp. 282</p>
+<p>; 307. Cf. Agni P. CCCLIII, 21-25, p. 1302. 3. See p. 215, note 4.</p>
+<p>Cf. Fig. 16, p. 80. 4. See p. 128. Cf. Gopa;la, Govinda, Goknla, Gorardhana, etc. in connection with Krishna. 5. Chh. Up. I, iii, 6-7 ; SBE. Vol. I, p. 8.</p>
+<p>THE METHOD OP INTIRPBETATIO^T</p>
+<p>255</p>
+<p>VII.</p>
+<p>Satyam and analysed ama*;</p>
+<p>yam®, into into Hndayam into Hri, da, yam®.</p>
+<p>On the analogy of this, we may analyse Kunt/</p>
+<p>Kunti.</p>
+<p>ti, the letter m of Kum (or Kunti, its masculine form) into Kum, into n when followed by being changed according the rules of grammar.</p>
+<p>Now, Kum in Sansknt means Earth, and is a form of</p>
+<p>“ that is to say^.”</p>
+<p>Hence Kuntz means</p>
+<p>“ that is iti, meaning, to say. Earth,” or more simply, our planet Earth.</p>
+<p>In the light of this we can understand Kuntz’s other name,</p>
+<p>Pura?za® we Prithiz, the daughter of P^ithu for in the Vishzzu is the father of Earth, whence she got the are told that Pzdthu</p>
+<p>(/.e. daughter of Prithu). patronymic PHthvz"®</p>
+<p>From this we shall be able to understand the idea of the of the Mahzzbharata more clearly.</p>
+<p>Kuntz “story”</p>
+<p>represents the vegetable kingdom our planet Earth</p>
+<p>; and the</p>
+<p>Kar«a, in due explained Fafzdava brothers, course, the will animal kingdom and as our planet consists of the all five is characterised by the energy of the Sun and the elements and Moon®, both the kingdoms of life are conceived as born of her is often spoken of in the sacred works as the and the Earth common mother of all, the mobile and the immobile'.</p>
+<p>Tlie meaning of a name may depend on its principal syllable.</p>
+<p>The names of Hindu gods are usually interpreted in this though the method adopted in this volume way, different. Thus Brahman is usually derived from</p>
+<p>Brih, increase or 1. Chh. Up. I, vi. 1 ; SEE. Tol.</p>
+<p>I, p. 13 2. Brih. Up. V, t,1 ; SEE. Vol. XV, p. 191. Ibid. V, iii, 1 ; SEE. Vol. XV, p. 1 90. 4. See Monier William’s Dictionary, p. 446. 5. VishMu P. I, xiii, p. 68.</p>
+<p>See Chap. IX for interpretation of Prithv* as onr planet Earth.</p>
+<p>Cf. p. 50, note 1. 7. SBr. IV, i, 8-9; SEE. Vol. XXVI, p. 260. Vishnu P. II. iv,p. 127. MBh.</p>
+<p>Stmti P. XII, CSC, 15.</p>
+<p>THE MYSTERY OP THE MAHABHARATA and Knsh«a grow</p>
+<p>Vishwu from</p>
+<p>Vish, active interpreted in a number of ways in a similar manner.</p>
+<p>may</p>
+<p>The of a name meaning depend some special it in a sacred work, regarded as significance attaching anthoi'itative.</p>
+<p>many</p>
+<p>Bharata.</p>
+<p>There</p>
+<p>For are instances this. example, the name Bharata often occurs in the sacred works of</p>
+<p>Hindus.</p>
+<p>for a king, believed to be an the usually stands ancestor of the Yand2.v2&amp;, and is generally applied to them.</p>
+<p>whole applied the also country, often</p>
+<p>India, called Bh^ratavarsha or the land of the Bh(2;rata race.</p>
+<p>Bharata is the name of the son of Dushmanta or Dushyanta and ^akuntala and also of one of the four sons of Dasaratha, the king of Ayodhya *</p>
+<p>But the name is interpreted in the ^atapatha Brahma;za different manner, where in a very is said to signify</p>
+<p>Fire®, and</p>
+<p>Agni</p>
+<p>Air</p>
+<p>Breath®,</p>
+<p>Indeed, conceived also and believed to be its very cause and moving force*. Breath®,</p>
+<p>Now if we understand Bharata of Breath the light the whole idea undergoes a radical change</p>
+<p>; and the or Pra«a, Maha-bharata becomes a great treatise on the subject-matter</p>
+<p>Action, and of Breath</p>
+<p>Heart-energy</p>
+<p>Pra«a, that all they imply®.</p>
+<p>Similarly, Indra is interpreted in a special manner</p>
+<p>Indra.</p>
+<p>Sometimes he is spoken of as Idaw-dra®, in the</p>
+<p>Upanishads. and again is identified with Prawa or self-conscious Breath®.</p>
+<p>See p. 201, note 1.</p>
+<p>I, iv, 2, 2 ; SBE. Yol. XII, p. Ho.</p>
+<p>2. SBr.</p>
+<p>I, v, 1, 8; SBE. VoL XH, p. 133.</p>
+<p>8. SBt.</p>
+<p>; SBE. Yol. XII, p. 121.</p>
+<p>4. SBr. I, iT, 3, 8</p>
+<p>5. See p. 152. Cf. p, 200, note 2.</p>
+<p>6. Ait. Ar. Up. II, iv, 3, 10-11 ; SBE. Yol. I, p. 242.</p>
+<p>; 8 ; SBE. Yol. I, pp. 294 ; 299-300.</p>
+<p>7. Kaush. Up. Ill, 2</p>
+<p>THE METHOD OF INTERPRETATION</p>
+<p>255</p>
+<p>Arjuna.</p>
+<p>the “son”</p>
+<p>Accordingly, Arjuna,</p>
+<p>Indra the Mahabharata, would represent</p>
+<p>Prana, self-conscious Breath</p>
+<p>Heart-energy, the son with the identified -father^.</p>
+<p>Horse.</p>
+<p>manner same the special significance attaches to of Horse the idea sacred literature; and sometimes compared to Breath or Pr««a®, and sometimes said to represent the senses®.</p>
+<p>Twin</p>
+<p>Horsemen,</p>
+<p>Accordingly,</p>
+<p>A-svins.</p>
+<p>the twin the Alvins, refer to the twin senses of knowledge and action, or the twin aspects of Ether, Purushic and Prakritic.</p>
+<p>Nakula and Sahadeva.</p>
+<p>Nakula and the twins, Sahadeva, in the “story” of the Mah^aibharata are born of the twin Ayvins, they refer to the twofold character ofEther, motion .and action, and represent arms and legs respectively.</p>
+<p>Twins in Sacred Literature,</p>
+<p>The idea of all twins in similar, and corresponds sacred the twin literature</p>
+<p>Purushic and with twofold character of Ether,</p>
+<p>Prakritic, its twin senses of knowledge and action</p>
+<p>; and it is in the light of that we have to understand the significance of the twins this YamaandYamz; Lakshma?2a and 5‘atrughna; Dhnsh^adyumna</p>
+<p>; Knpa and Kripz and Draupad?</p>
+<p>; the two Aivins</p>
+<p>; and Nakula and Sahadeva.</p>
+<p>Significance Attaching to Letters.</p>
+<p>In the Aitareya- ^ra«yaka Upanishad* a special significance attach is said to the letters Sh and JV, the former signifying Breath or Pr^aa,</p>
+<p>Further, the change of S into Sh, and -and the latter strength. of N into the same Upanishad^.</p>
+<p>is also referred to in</p>
+<p>It is light of this that we must interpret the names Knshaa, in the</p>
+<p>1. S66 p. 214, not6 3.</p>
+<p>2. Chh. Up. VIII, xii, 3; SEE. VoL</p>
+<p>I, p. 142.</p>
+<p>3. Kaiha Up. I, iii, 4; SEE. Vol. XV, p. 12.</p>
+<p>Ait. Av. Up. III. iii, 6, 3-6</p>
+<p>; SEE, Vol.</p>
+<p>I, p. 263.</p>
+<p>THE MYSTERY OF THE MAHABHARATA -256 will be and they etc. having the letter</p>
+<p>Varu«a, Vish«u, examined in detail in Chapter IX.</p>
+<p>utay be vnteTpreted by jneuns of a ceTtuin nuinbeT name in the light of the significance attaching associated with it, to that number. The significance attaching to certain numbers has already it has Vedic authority to support and been explainedS meaning assigned</p>
+<p>Yajur Veda® the White special and again to odd numbers from</p>
+<p>1 to from 1 to 17 numerals, i?ig Veda we have a similar idea attaching 33®; and in the</p>
+<p>For work.</p>
+<p>throughout that to certain numbers referred instance, we have One</p>
+<p>The Supreme.</p>
+<p>; Heaven and Earth, Two</p>
+<p>Night and day creatures;</p>
+<p>purifiers; Three</p>
+<p>Gods;</p>
+<p>goddesses;</p>
+<p>worlds;</p>
+<p>; Times or Ages; Vedas;</p>
+<p>thrice steps of Vish«u eleven, etc.</p>
+<p>; quarters of the sky. Four</p>
+<p>Goddesses</p>
+<p>; creatures sacrifice</p>
+<p>Races divisions Five floods tribes</p>
+<p>; regions of the world.</p>
+<p>elements Six</p>
+<p>Regions; seasons; directions.</p>
+<p>Streams; mothers; flames of Agni</p>
+<p>; horses germs Seven sages the Sun singers regions i?ishis races of men,</p>
+<p>; sons of Aditi etc.</p>
+<p>; oceans tones</p>
+<p>Points of the Earth</p>
+<p>; sons of Aditi, etc. Eight Nine</p>
+<p>Ninefold Gaurf.</p>
+<p>; the region of the Heart</p>
+<p>; S^^rya’s horses Ten</p>
+<p>Fingers months of human gestation. Eleven</p>
+<p>Gods, Twelve</p>
+<p>Months</p>
+<p>; .^dityas, etc. 1. See pp. 196-203. 2. WYV. IX, 31-34:. 8. WYV. XrV, 28-,31.</p>
+<p>THE METHOD OF INTBEPJRBTATION</p>
+<p>257 (8) A nmm may be vnterp^'ctedwith reference to certain notes of music, or months of the year, etc.</p>
+<p>Thus, the letters Sa, i?i, Ga, Ma, Pa, Dha,</p>
+<p>Xi, referring to the seven notes of music, would represent the serial numbers from one to seven, to be interpreted in the light of the meanings attaching to them.</p>
+<p>Similarly, a name may be understood light of a in the month of the year^.</p>
+<p>obscure, may</p>
+<p>The meaiiing of a name, token be gathered from its patrcmytnic syfwnym, place of or father's name, birth, ccniiztry of rule, etc.</p>
+<p>Drupada.</p>
+<p>“ story ”</p>
+<p>For instance, the the</p>
+<p>Drupada Mahabharata, is the king and is called of Panchala, Yajna-sena or lord of sacrifice.</p>
+<p>The word Pafichda may be analysed into Pa, Anusvara (n)</p>
+<p>; and Pa, being the fifth note in the gamut of Hindu and chala music and the letter of the</p>
+<p>(Labial) class, refers to first fifth as the letter belongs to as already explained-; Ether, further, the Air-class of consonants (Labials), it also refers to Air, the</p>
+<p>Accordingly Pa element with associated action.</p>
+<p>refers characterised by five senses of action Prakritic</p>
+<p>Ether, the union already explained®, represents the Anusvizra, Purusha and which takes</p>
+<p>Purushic Ether place in</p>
+<p>Prakriti, and ch«la means motion,</p>
+<p>Purushic and characteristic of both</p>
+<p>From all this we may conclude that Drupada* Prakritic Ether,</p>
+<p>Ether</p>
+<p>Ether</p>
+<p>PrakHtic</p>
+<p>Purushic signifies and energy (Anusvara)</p>
+<p>union</p>
+<p>Purushic</p>
+<p>Prakritic</p>
+<p>; and both (Anusvara)</p>
+<p>motion characteristic</p>
+<p>(ch«la),</p>
+<p>As we shall see, this idea .agrees Purushic and Prakritic Ether. with that of his twin-children, Dhrish^adyumna and Draupadf, who represent the twin-senses of knowledge and action, related to the twofold character of Ether.<sup id="fnref:p334-1"><a class="footnote-ref" href="#fn:p334-1">2</a></sup></p>
+<p>THE MYSTERY OP THE MAHABHARATA 258</p>
+<p>This idea of Drupada agrees also with his other name,</p>
+<p>According to the Bhagavad Yajna-sena or the lord of sacrifice.</p>
+<p>Drupada represents sacrifice is born of action and as Giifl^, the union of Purushic and Prakntic Ether, and the senses of action are related to the latter, he is the born lord of sacrifice</p>
+<p>The idea of sacrifice of them.</p>
+<p>action has as creative alreadybeen explained®.</p>
+<p>Draupadi</p>
+<p>Krishna.</p>
+<p>Ether has twofold and character,</p>
+<p>Prakntic,</p>
+<p>Purushic</p>
+<p>Puru.shic part its represented by a man, and Prak;'itic by a woman, in the twin-</p>
+<p>Drupada,</p>
+<p>Dh?-ish/adyumna and children</p>
+<p>Draupadz. Accordingly the former repre.sents the five senses of knowledge and the latter of action®.</p>
+<p>Draupadf</p>
+<p>Now, been has also called</p>
+<p>KrishwiZ.</p>
+<p>Heart-energy made pointed out,</p>
+<p>Krish^^a represents manifest in Purushic Ether^; and as Krishna is a female counterpart of Knsh^za, she would refer to Prakntic Ether, as he to Purushic.</p>
+<p>interesting name of Draupadf is the name Another</p>
+<p>Parvatf®, consort of Lord Siva</p>
+<p>; and has been observed of the that P«rvatz refers to Ether®. From this we may infer that P^rvatz, like Draupadz, refers to Prakzdtic Ether 1. BhG. Ill, 14; IV, 32. See pp. i73-74. 3. As both the aspects of Ethei* are really Pamshic, Ether itself being Purushic in character, and it is only for convenience’ sake that we have called the one</p>
+<p>Purushic and the other</p>
+<p>Prakntic, they are often</p>
+<p>1-35), represented by of twin and twin sons instead son daughter, the case of Lakshmawa and Satrughna, Haknla and Sahadeva.</p>
+<p>It is only when of them the character' of one sought creative that we have and emphasised son the always daughter, son as the Purushic aspect is followed by Prakritic.</p>
+<p>preceding the daughter, See pp. 128, 1 32. 5. See Monier William’s Dictionary, p. G22. 7. This</p>
+<p>Parvatt of Ga«esa idea further the will elucidate idea</p>
+<p>C£ pp. 214-15.</p>
+<p>representing Prakntic Ether.</p>
+<p>THE METHOD OF INTEKPJRETATIOlS'</p>
+<p>259</p>
+<p>Th£ meaning of a word may be gathered from certain signs, symbols, and rtdes ofgrammar.</p>
+<p>the letter T represents Prakritic Ether and</p>
+<p>For instance, the base pronominal meaning, which;</p>
+<p>the that tad,</p>
+<p>Similarly the letter S is hence it represents all manifest life. a pronominal modification of tad, and means, he.</p>
+<p>Accordingly, a distinction between T and if we make former the will represent life in general the latter human life in particular.</p>
+<p>In the same manner Anusvara represents the union of Purusha and Prakriti in Purushic Ether, and is conceived as a symbol</p>
+<p>Visarga, on the other hand, creation.</p>
+<p>signifies Purushic energy in a state of rest ‘</p>
+<p>This method may be applied</p>
+<p>Application of Method. in many</p>
+<p>Thus Hasta in Sanskrit means, a hand, ways.</p>
+<p>the the word may</p>
+<p>But analysed instrument action.</p>
+<p>into where Ha means</p>
+<p>{a) Water or s, ta</p>
+<p>Prakriti, or the Supreme manifest Purusha; and S represents Buddhi human and T</p>
+<p>The new idea of Hasta other forms of life. would thus</p>
+<p>Purusha,</p>
+<p>Prakriti relation human and other forms of life</p>
+<p>; in other words, action is related</p>
+<p>Prakriti when examined</p>
+<p>Purusha and in connection to both</p>
+<p>Further, Hasta, as a measure of length, with all forms of life®.</p>
+<p>; and this would connect is said to consist of 24 Angulas or parts the idea of Hasta with the philosophy of the number 24, or the according to which Sankhya is born of system®, action all Prakriti, and nothing is gained by considering the question of the existence of the Supreme Purusha*.</p>
+<p>From</p>
+<p>Hastinapura.</p>
+<p>should able this of the city of</p>
+<p>Hastinapura, the understand the significance birthplace of both the Kauravas and Pa^idavas.</p>
+<p>In connection</p>
+<p>Ganesa been has pointed with out® that the idea</p>
+<p>2. C£ p. 200, note 2 ; p. 21.5, note 4.</p>
+<p>8. See pp. 72, 100.</p>
+<p>Cf. p. 90, note 1 ; p. 97, note 3.</p>
+<p>6. See p. 215, note 4,</p>
+<p>THE MYSTERY OF THE MAHABHARATA 260 refers to the problem of Ether, Hastinapura with its Purushic and Prakntic character, related to the senses of knowledge and of philosophy*; and now we action, and the Sahkhya system chief problem is one round which see that the action,</p>
+<p>Kauravas and the Famh.vas of both the centres the contest is, Is action Purushic or PrakHtic, for the question of questions and should it be performed-?</p>
+<p>meaning of a word may turn otd to be something very ustial interpretaiioti when examined in different from its the light of our metJzod, andyet retain a definite conmction with its ordinary, commcnily 7inderstood sense.</p>
+<p>of a new</p>
+<p>This is very necessary our</p>
+<p>Sansknt idea are many and language there correct;</p>
+<p>instances this common meaning of a word, connection between the old, and</p>
+<p>Vadha</p>
+<p>For example, means interpretation.</p>
+<p>original its may but analysed dha where into killing Va means Water or Ptaknti; and dha, keeping or consigning.</p>
+<p>therefore, means consigning Va-dha, and it has</p>
+<p>Prakriti been pointed out that Death, or Kala (Time) is associated with Prakriti, which is also called K«U’ (black or dark)®.</p>
+<p>means and assigning</p>
+<p>Prakriti^;</p>
+<p>therefore,</p>
+<p>Killincr.</p>
+<p>literature Man inasmuch as is often conceived as a in sacred personification of ideas®, when a person is said to be killed, the real meaning is that he is assigned to Prakriti is, he that</p>
+<p>Prakriti more partake of the character than said or that he holds Praknti and not</p>
+<p>Purusha to be the Purusha, supreme creative energy of life.</p>
+<p>that we have light of this meaning of killing</p>
+<p>It is in the all wars literature where millions of to understand sacred</p>
+<p>They persons are said killed either side.</p>
+<p>are, Cf. p. 96. 2. See p. 200, note 2</p>
+<p>; p. 215, note 4. S. Cf. p. 124, note 1. All death takes place in the Prakritic half of the Golden</p>
+<p>Egg. See Pig, 20, p. 121. Cf. p. 115, note 1. 5. See p. 155, note 8.</p>
+<p>THE METHOD OP INTEBPEETATION</p>
+<p>261 an array of Purushic and Prafadtic energies on either in fact, of arguments marshalled with regard in the light side, to Prak/dti on</p>
+<p>; and those that belong different theories of life either side are said to be</p>
+<p>; while Purushic alone killed forces survive.</p>
+<p>Rama</p>
+<p>This</p>
+<p>Rdrvawa the idea killed</p>
+<p>Yands^zs-, of Kansa by Knshwa</p>
+<p>; of V;'itra by all Kauravas by from the Vedas down</p>
+<p>Thus, the gods of the Vedas.</p>
+<p>the throughout;</p>
+<p>one idea applies great single killing epics, and the ordinary and original meanings agree. Authority for this Interpretation.</p>
+<p>It has been observed that a new method of interpretation, however ingenious, must the usage of ancient writers follow if it is to meet with acceptance. But it has been remarked that the method adopted in these pages is as old as the sacred works and merely of the ancients, repeats the practice themselves, in this connection a</p>
+<p>; and through the lapse of time forgotten works of the Hindus have number of references to the sacred syllable Om</p>
+<p>For instance, the sacred already been given.</p>
+<p>A, U, M, into its component letters, each of always analysed which is the name of a god*’ hence these letters are regarded as signs of personification in our system of interpretation.</p>
+<p>Similarly, Udgftha is analysed into Ut, gz, tha^, each of which is given a</p>
+<p>Again, number of meanings and understood in several ways.</p>
+<p>Satyam yam*; Sama</p>
+<p>Sa, ama»;</p>
+<p>broken into into Hridayam into Hn, da, yam*.</p>
+<p>sleep, or Svapiti, he sleeps, is derived</p>
+<p>Similarly, Svapna,</p>
+<p>Purusha going apzta®, meaning, one’s from Sva, self. made equal to Puri meaning, a dweller in the city</p>
+<p>5aya, sqeezed from derived body)^</p>
+<p>Sun, the</p>
+<p>Szzrya,</p>
+<p>1. See p. 252, note 1.</p>
+<p>2. See p* 252, note 5.</p>
+<p>See p. 253, note 1.</p>
+<p>4. See p. 253, note 2.</p>
+<p>5. See p. 253, note 3.</p>
+<p>G. Chh. Up. VI, viii, 1 ; SBE. Vol. I, p. 99.</p>
+<p>7. Brih. Up. II, v, 18; SBE. Vol. XV, p. 117.</p>
+<p>THE MYSTBEY OP THE MAHABHAEATA -262</p>
+<p>Pm’ana is derived from</p>
+<p>Sun. out^;</p>
+<p>to purify^;</p>
+<p>-j^ditya.</p>
+<p>of man*; from Ada, vapour, water, or the</p>
+<p>.^pas, fromi life Pya, he nourishes*.</p>
+<p>Then we have Indra made equal to and again'</p>
+<p>Ida7;2-dra, identified with Vxaita. or Breath®.</p>
+<p>Then we have special meanings assigned to certain letters;</p>
+<p>i, u, e®; or to consonants, sh, »*; or to a semi-vowel, to vowels, again hau, hai, syllables, atha, auhoi, iha, hin, hun, V«g®, etc.</p>
+<p>There are a number of examples of this kind scattered</p>
+<p>Upanishads and other sacred works throughout the the- Hindus. The Vedas themselves are founded upon this system and the of a word etymological</p>
+<p>(Nirukta)</p>
+<p>interpretation believed to be a fundamentm part of Vedic literature.</p>
+<p>There of Vedic words,</p>
+<p>Nigha«/a, interpreted called list in different ways</p>
+<p>; and an examination of thedifferent writers commentary of Yaska (Nigha?2;^u) will show that the method, though differently applied in these pages, is an ancient one.</p>
+<p>The question whether words eternal or non-eternal are was a very important subject of discussion among the ancient</p>
+<p>Yoga Hindus®;</p>
+<p>and author the the</p>
+<p>Sutras,</p>
+<p>Patanjali, came and grammarian, the celebrated the</p>
+<p>Fanlni, conclusion that they were</p>
+<p>Again, a question often both.</p>
+<p>meaning whether asked the ancient writers, itself and depends in word has any connection with the word way</p>
+<p>Whatever any composing the the letters it cannot be opinion of an individual writer in this connection, denied that the very fact that a question of this kind is raised indicates that such a view was held even in ancient times, vis.,</p>
+<p>1. Mait Br. Up. YI, 7; SBE. Yol. XY. p. SIO.</p>
+<p>2. See p. 254, notes 6 and</p>
+<p>3. CUi. Up. I, sdii; SBE. Yol. I, p. 22.</p>
+<p>Ait. At. Up. HI. u, 6, 3 ; SBE. Yol.</p>
+<p>I, p. 265.</p>
+<p>0 . See Nigha&lt;j/n and Nirnkta, p. 204.</p>
+<p>Ibid. pp. 216-17.</p>
+<p>THE METHOD OP HTTEHPRBTATIOX</p>
+<p>263that the meaning of a word is connected with the word itself and composing</p>
+<p>Nyi?ya that the the true letters Darjana* rejects the view of certain grammarians that a word or sound or letter (literally, 5abda) undergoes a change correspondbut, even if we ing to a change in the idea forget that this it only proves that some grammarians did work is later in origin, in these pages hold this view even at</p>
+<p>Indeed, that time.</p>
+<p>it is or name, when used maintained that the meaning of a word and depend does in a philosophical pictorial sense, sacred, on the letters forming it, and the idea conveyed is intended^ to</p>
+<p>Nor can it be denied refer to certain energies and truths of life. that there is ample ancient authority for holding such a view.</p>
+<p>Reference has been made to the Upanishads in connection</p>
+<p>The 5atapatha Brahma«a with this system of interpretation. is full of interpretations according to letter and syllable analysis. The meanings attaching to the word Bhoratahave already wide application and as this word is of very been referred to sacred literature, a proper understanding throughout ancient</p>
+<p>Indeed, the very •of its significance is of the utmost importance.</p>
+<p>depend proper</p>
+<p>Mahabharata said idea of the</p>
+<p>The Puroiwas understanding of the etymology of the word®.</p>
+<p>method one-letter of interpretation, have special too their meanings and attaching syllables lexicons special names®.</p>
+<p>The method adopted in these pages only follows the line of thought already indicated in the sacred works of the Hindus, of interpreting •and is ljut a continuation of the ancient system on a placing any, names and ideas.</p>
+<p>Its merit, lies the</p>
+<p>Sanskrit connecting and basis, systematic scientific</p>
+<p>Universal Ovum</p>
+<p>But_ its</p>
+<p>'Qr&amp;hxnanda.. alphabet with the a mere theory or speculation.</p>
+<p>not on depend must value</p>
+<p>1. Nya. Dar. II, ii, 41—1.5 ; .56-59.</p>
+<p>.3. See pp. 4-5.</p>
+<p>4. Agni P. Vol. I, p. 210.</p>
+<p>o. Agni P. Vol. II, pp. 1279-30.</p>
+<p>the mystery of the mahabharata -264 however but over application the ingenious, practical its and range the sacred works, the great result</p>
+<p>A few errors ideas achieved thereby. re-interpreting ancient and discrepancies may easily be ignored, for at this distance of it may have system of time not possible perfect the main of the ancient works;</p>
+<p>but interpretation outlines must remain clear, definite, and conclusive</p>
+<p>; and it is only then that it can be accepted.</p>
+<p>are now ancient works the threshold the most of the</p>
+<p>Hindus, beginning with the Vedas, the sacred and the connection should extant.</p>
+<p>earliest this remembered even the</p>
+<p>Vedas, that present their form, could not have been the first attempt in the direction of</p>
+<p>They must have representing ideas in the manner explained. been preceded by many cruder attempts, now lost</p>
+<p>; for the form even when we of the</p>
+<p>Vedas, take into consideration their</p>
+<p>; and a new language ancient character, is very far from primitive must have taken long time degree attain that</p>
+<p>But the Vedas are the earliest work excellence and perfection.</p>
+<p>this day</p>
+<p>; and bur system available to us at of interpretation must first and foremost apply to them.</p>
+<p>A New Illustration.</p>
+<p>however,</p>
+<p>Before proceeding, it may be to consider yet one more the Vedas, interest example of our method in connection with of interpretation the names of the to which reference was made in an planets,</p>
+<p>It has been observed that the seven planets, earlier chapter^. after whom we get the days of the week, represent the seven</p>
+<p>“ Earth energies of life, from Buddhi to great the element in the body of a living they hax’-e each a place that further,</p>
+<p>;—the place of the Sun being in the upper part of the being of Moon head, down head the</p>
+<p>Iov.!-er part of the to the</p>
+<p>; of Mars in the face and the throat eyebrows</p>
+<p>; of Mercury in the</p>
+<p>; of Venus</p>
+<p>; of Jupiter in the digestive organ lungs or the chest and organ of Saturn the creation the organ</p>
+<p>These complete the of a excretion.</p>
+<p>parts essential living</p>
+<p>The the loss of any portion of which causes death. creature, remaining limbs, vis., arms (or fore-legs) and legs (or hind-legs)</p>
+<p>THE METHOD OF INTERPHETATIOir</p>
+<p>265 however to the mere life as the useful, are not so essential without them a for even others can continue creature</p>
+<p>In this connection we have obsen'ed that the relation exist*.</p>
+<p>body could of the parts of the planets to the different established by examining them in light of our method of the to see how this can interpretation, and it would be interesting be done. Sun: Sunday.</p>
+<p>It has been pointed out that the Sun is Buddhi personified it must and as Buddhi is the highest manifest energy of life, of Man, the have highest manifest part place the its the Sun characterised topmost part of the head.</p>
+<p>Further, is centred in the head-; hence the place of the by heat, which Sun is in the uppermost part of the head in a living creature. Moon: Moon-day or Monday,</p>
+<p>It has been observed that the Moon is Mind personified®.</p>
+<p>that the Mind usually considered It has been pointed out in connection with the five senses, and spoken of as the sixth^; and its relation to Buddhi has been explained, as when Buddhi</p>
+<p>The</p>
+<p>Mind®.</p>
+<p>question anything the desires called in a man ?</p>
+<p>place of Mind is obvious that where is the comes after Buddhi, and before the five senses.</p>
+<p>We find in the human body, which may be regarded of knowledge, that the five senses typical of the viviparous, ears, skin, eyes, tongue as the sense of taste, and nose,—are all is situated in the upper if Buddhi</p>
+<p>Thus, situated in the face.</p>
+<p>of the Mahabharata, Naknla and It is fOT this reason that in the storj</p>
+<p>Sahadeva, who represent arms and legs respectirelv, are said to be bom of a different mother, Madri, and not Kanti. Cf. p. 48, note 1. 3. See p. 48, note 2. 4. See p. 197, note 1. 5. See p. 68, note 3.</p>
+<p>THE MYSTERY OF THE MAHABHARATA 266 of the Mind must be the lower part of the head, the place part immediately above of the head, the the place five</p>
+<p>; and that reaches down to the eyebrows. senses</p>
+<p>This place of the Mind, as situated the forehead, made and between significant reference the place two eyebrows</p>
+<p>Bhagavad the the</p>
+<p>Further,</p>
+<p>Gitai^. we have abstract ideas of philosophy and observed that the science have been given a form by the Hindus concrete it is a common their systems of religion and social life^; and salutation among them to raise the hand to the forehead and utter the name of R-asma.</p>
+<p>Now, it has been pointed out that Rama</p>
+<p>Mind-energy®;</p>
+<p>hence with represents connection his</p>
+<p>It may be of interest to note the salutation of the forehead -i. that this is the place of the tilaka mark by the Hindus and the explanation is obvious®. Mangala or Mars- Tuesday.</p>
+<p>The word Mangala may be analysed into Man, gala and Man means, to think, from which we have Manas or Mind and gala means,</p>
+<p>Man-gala, therefore, implies throat or neck. the connection of the Mind with the throat</p>
+<p>; and so represents the region from the Mind down is, from to the throat that below the forehead, or from the face, to the throat. 1. BhG. V, 27. 2. See p. 171, note 3. Similarly, when the name of Krishna is uttered in salutation, the palms are signifying that he represents together and placed on the Heart, joined</p>
+<p>The idea of joined palms in connection with the Supreme</p>
+<p>Heart energy.</p>
+<p>Pumsha will be explained in a subsequent chapter. The Mnd is to reside in the Heart (Yed. Swt. SBE. VoL sometimes said</p>
+<p>XXXIV, p. ITS), and that is because the two are akin (See pp. 42-4-3).</p>
+<p>THE METHOD OP INTERPBBTATIOK</p>
+<p>267 Budha or Mercury: Wednesday.</p>
+<p>The word Budha may be analysed udha; and into B, udha and with udhas, the latter with identified</p>
+<p>?^dhas*, which means the udder of any female, breast, bosom while letter B means the</p>
+<p>B-udha, implies the</p>
+<p>Prakriti.</p>
+<p>therefore, connection of</p>
+<p>Prak;'iti with the breast</p>
+<p>; or, in other words, the Prakritic aspect of breast, lungs, or the place ofbreathing. Thus the place of Budha is the chest or breast in man. Brihaspati or Jupiter: Thursday.</p>
+<p>Brihaspati may be analysed into Brihat?, pati^"', meaning lord of speech. Now, Agni or Fire, is also the lord of speech*; hence Fire and Brihaspati are identified; and the place of Fire in a living being is the organ of digestion®.</p>
+<p>This is the place of Brihaspati or Jupiter. 6'ukra or Venus: Friday.</p>
+<p>SuKRA has several dictionary meanings, the most relevant being</p>
+<p>Any seed animals, clear liquid juice seineti virile both male and female.</p>
+<p>It is obvious that Sukra refers to the organ of creation,</p>
+<p>; and that semen virile or the seed of both the male and female</p>
+<p>1. Monier William’s Dictionary, p. 193.</p>
+<p>2. JHd, p. 221.</p>
+<p>3. Chh. Up. I, ii, 11 ; SBB. Vol. I, p. 6.</p>
+<p>4. See p. 70. Tongne is the instrument of speech.</p>
+<p>6. Bnh. Up. V, ix: SBE. Vol. XV, p. 193. BhG. XV, 14.</p>
+<p>THE MYSTERY OF THE MAHABHARATA 268 is connected with the element Water the symbol of Praknti, the universal female creative energy of life®. SAm OR Saturn: Saturday.</p>
+<p>The word</p>
+<p>5‘ani may be analysed</p>
+<p>; and the into ^a, former means a place, and the is the seventh resting latter the gamut of Hindu</p>
+<p>Now, note in music.</p>
+<p>the seventh place starting from Buddhi as the first, belongs in order of creation, to the element “ Earth,” and that place of Sa.m is the resting</p>
+<p>As has been pointed out, the element “Earth” in or Saturn. a living being is connected with the organ of excretion and that is the abode of Saturn.</p>
+<p>Thus we see that the idea of the seven planets agrees with the places assigned to them in the human body. It may be planet Venus, connection, that the of interest to note, in this with whom Snkra divinity and conceived female identified, refei’red to as a goddess ofLove. Again, the Greek goddess Aphrodite, mth whom Venus is identified, is spoken of as born from the foam of the Sea after whom we get Friday,</p>
+<p>(Water); and Frigg, the Teutonic goddess sacred to Venus, is conceived as the wife of Odin and mother of the gods, and has her abode in the Halls of the Sea ; and Freyja, with whom Frigg is the goddess of Love, and corresponds to Venus.</p>
+<p>IS identified,</p>
+<p>Indeed, only day called divinity, who is invariably</p>
+<p>Friday after a female is the associated with Water (Prakriti) or Love (Einma), the creative energy of life. The inference from this would be that the idea of Sukra, identified with</p>
+<p>Prakriti or Water, and located in the organ is repeated in of creation,</p>
+<p>Frigg, and that of Aphrodite, Venus,</p>
+<p>This would imply that</p>
+<p>Freyja.</p>
+<p>is a fundamental connection between the ideas of Hindu systems of there and mythology and thought the systems religio-philosophioal olden times.</p>
+<p>CHAPTER Vni.</p>
+<p>THE HYMNS OF THE VEDAS</p>
+<p>The Vedas are believed by the orthodox Hindus to be of origin,—the word unchanging, eternal of the ••divine Supreme—expressive first,</p>
+<p>Law the</p>
+<p>Life, origin, its</p>
+<p><em>Scan pages 325–345 of the <a href="https://archive.org/details/in.ernet.dli.2015.188637">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p325-1">
+<p>different systems of thought outlined in these pages,</p>
+<p>theories of life and death, able to construct great and scientific and build upon them their systems of philosophy and religion, &lt;ouId they not have expressed them in a clear and definite form&#160;<a class="footnote-backref" href="#fnref:p325-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p334-1">
+<p>1. C£ months of birth of Vishfra’s incarnations, pp. 130-132. 2. See p. 226. 3. See p. 212.&#160;<a class="footnote-backref" href="#fnref:p334-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-origin-and-character-of-sanskrit.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 6. THE ORIGIN AND CHARACTER OF SANSKRIT">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+6. THE ORIGIN AND CHARACTER OF SANSKRIT
+</div>
+</div>
+</a>
+<a href="the-hymns-of-the-vedas.html" class="md-footer__link md-footer__link--next" aria-label="Next: 8. THE HYMNS OF THE VEDAS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+8. THE HYMNS OF THE VEDAS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
