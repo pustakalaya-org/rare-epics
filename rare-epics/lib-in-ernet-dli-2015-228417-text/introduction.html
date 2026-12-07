@@ -1,0 +1,718 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-in-ernet-dli-2015-228417-text/introduction.html">
+<link rel="prev" href="the-great-epics-of-ancient-india.html">
+<link rel="next" href="contents.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2ead9771f8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Great Epics Of Ancient India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-great-epics-of-ancient-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE GREAT EPICS OF ANCIENT INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-illustrations.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF ILLUSTRATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-epic-of-rama-prince-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE EPIC OF RAMA. PRINCE OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. BOOK I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. BOOK II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. BOOK III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. BOOK IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. BOOK V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. BOOK VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. BOOK VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. BOOK VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. BOOK IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. BOOK X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. BOOK XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. BOOK XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-xii-conclusion.html" class="md-nav__link">
+<span class="md-ellipsis">
+BOOK XII · CONCLUSION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="epilogue-by-the-translator.html" class="md-nav__link">
+<span class="md-ellipsis">
+EPILOGUE BY THE TRANSLATOR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-epic-of-the-bharatas.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE EPIC OF THE BHARATAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-i-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. BOOK I (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. BOOK II (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-iii-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. BOOK III (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-iv-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. BOOK IV (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-v-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. BOOK V (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-vi-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. BOOK VI (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-vii-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. BOOK VII (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-viii-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. BOOK VIII (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ix-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. BOOK IX (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-x-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. BOOK X (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-xi-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. BOOK XI (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-xii-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. BOOK XII (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-xii-conclusion-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+BOOK XII · CONCLUSION (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="translators-epilogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLATOR’S EPILOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="glossary.html" class="md-nav__link">
+<span class="md-ellipsis">
+GLOSSARY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>we define an epic as a poem which in the form, of continuous or more the achievements of one ^ narrative celebrates heroic tradition, any poet may write an epos. personages of history or a,Tfi meant early unwritten narrative poems cele- But iP by epos incidents of heroic flire can easily understand brating tradition, why their number should be 8o»small as it is.</p>
+<p>Strictly speaking, I know of one true epic poem only, the Kalewala of the</p>
+<p>Fins,</p>
+<p>These were and</p>
+<p>Kalewipoeg possibly the of the</p>
+<p>Estonians. preserved to the present day, and are living in the mouths still</p>
+<p>They were never written down till they were of the people. lately collected and together, without any additions, by fitted such men as Von Becker, Lonnrot, Castr^n, and others.</p>
+<p>Lonnrot’s first edition of the Kalewala in Finnish appeared in 1835,</p>
+<p>This was comprising about 12,000 verses in thirty-two songs.</p>
+<p>In 1849, howinto Swedish by Castrdn in 1841. translated a new consisting of 22,793 ever, Lonnrot published edition, a German translation by Schiefner and songs, verses fifty</p>
+<p>More songs even, all forming integral parts appeared in 1857. of a large epic poem, have been discovered since the death of</p>
+<p>While we may and</p>
+<p>Lonnrot. Castr^n the perfectly trust painstaking scholarship and conscientious accuracy of Castr^n, Lqnnrot, and other Finnish students in their treatment of these ancient popular poems of Finland, some doubt has been thrown</p>
+<p>Estonian poems of Kaleon the perfect of the authenticity collected by Kreutzwald and translated into German wipoeg</p>
+<p>They were found a much more by Reinthal^ ^^57* to be fragmentary state, and is supposed that they were largely re* in the case of the Kalewalaiwe possess the trusts stored, while worthy copy of poems exactly as they were, and .ate still recited</p>
+<p>Finland by old men and women the presence of their Swedish auditors.</p>
+<p>for an unknown length</p>
+<p>All other epic poems, after existing of time in the tradition of popular poets, have passed through what called a</p>
+<p>Dtasleue^ order, dressing setting</p>
+<p>The hands most recension the poets.</p>
+<p>perfect* later in the two Homedc specimen of this kind of epic poetry exists</p>
+<p>How</p>
+<p>Iliad and Odyssey. poems, the the compoitent parts of story of the wooden these poems, such as the</p>
+<p>Cy/:lj)peia, the horse at Troy, the</p>
+<p>Nekyia, the</p>
+<p>Dol/&gt;neia, the</p>
+<p>Patrokleia, &amp;c., had existed they formed part of an Odyssey and Iliad, before we can case of Demodokos and other Aoidoi who the see public and private.</p>
+<p>But festivals, both sang these Aristeias to how^ these poems have trustworthy information came to be dialect and metre were w'hether collected, their in the schools of the Homeridar, and at what time the changed copies of them were prepared and first written circulated. doubt whether in Greece the very idea of a written literature existed much before 500 or 600 b.c., that is, before the first contact</p>
+<p>There is the Greek alphabet, which between West and</p>
+<p>East.</p>
+<p>clearest way that the Greeks in the tells us learnt their letters from the Phoenicians a long distance between but there knowledge of the ABC and its employment for inscriptions, and even and for use for coins, official treaties, literary its</p>
+<p>1 confess that the well-known passage at the end of purposes.</p>
+<p>gives me the impression as if even Plato had the Phsedrus still recollection of the time when literature was ninenfonic only, and not yet written</p>
+<p>And if we look nations, we literature of other the epic</p>
+<p>The poem of the Nibelunge, such find much the same.</p>
+<p>as we it, was com{^sed and written down about a.d.</p>
+<p>1 200; possess but we see from. the short ballads recording the fates of Sigurd and Brynhild, as pre^'erved to us in the Edda, what the poems may have been like which were used materials by the</p>
+<p>• his unknown German Homer of the twelfth century.</p>
+<p>the author of the the Shah</p>
+<p>Persian national</p>
+<p>Firdusi, epic, JNameh, Book of Kings, about a.d. 1000, tells us himself what sources he consulted, and how he travelled about from village to village lo collect the materials for his great poem.</p>
+<p>the constituent elements of the epic see, therefore, that poems which we possess—the If^d, the Odyssey, the Nibelunge, and the Shah Nameh—existed in oral tradition long before the that they were elaborated during what invention of writing; called the Mnemonic</p>
+<p>Period of literature ; and that they were reduced to their present form at a time when the art of alphabetic writing had been discovered, and had been applied, not only to inscriptions, but to poetry and other literary compositions when, fact, there were not only a few sculptors to engrave official documents, but a large public that could both read and write.</p>
+<p>We must therefore, between two kinds of epic distinguish, poetry—one, the Mnemonic^ as preserved intact in the Kalewala, and in the Kalewipoeg;</p>
+<p>another, the Literary^ slightly recast which has passed through hands the such poets, later</p>
+<p>Nibelungenlied, and the Shah Nameh. Iliad and Odyssey, the There is a third class of purely jirtificial epic poems, written in jEneid, Wolfram imitation of these models, such</p>
+<p>VirgiPs of Camoens, von</p>
+<p>Eschenbach’s</p>
+<p>Lusiads the and,</p>
+<p>Parzival, lastly, poems</p>
+<p>But</p>
+<p>Voltaire^s Henriade.</p>
+<p>these belong to like quite a different sphere of poetry. It is not likely that the numter of true epic poems will ever be increased, and the discovery of two epic poems in India was therefore great event the comparative study ancient</p>
+<p>These two</p>
+<p>Sanskrit poems Wfere the Mahabha^’ata literature. and</p>
+<p>Leaving</p>
+<p>Ramaya/ia.</p>
+<p>here the out consideration the Ramayana, the author of which, Valmfki, seems to have been</p>
+<p>Diaskeuastes, we have the Mahabharata, an more than a mere ancient Sanskrit poem, which; in its present form,*’s said to consist of no less th^vi 90,000 couplets, and was published at Calcutta in its present form 1834-39 in four large quarto volumes.</p>
+<p>poem.</p>
+<p>enormous can hardly called poetical treasury, in which everything was thrown th^f. could po^ibly^be brought into connection with first the original story.</p>
+<p>its story •of the Great War Mahabharata was h'^d been the that waged but the popular songs ancient times</p>
+<p>India, after about that “ Eighteen Days^ War had been collected, not only ancient stories, but ancient laws, customs, and philosophies were</p>
+<p>The date all incorporated into copiposition its first of course, unknown, as much as the age of the single Aristeias of Iliad and Odyssey, or of the various Kvidhas of the Edda. All we poem, can say collected not only that called the great story of the war of the Bharata, but Mahabharata, is mentioned the Ajvalayana Bharatas,</p>
+<p>Sfitras, that clearly rise of Buddhism in the sixth century b.c.</p>
+<p>But before the what the Mahabharata was then, we shall of course never know. All we can say is that, when it must have been a first collected, mnemonic poem, composed before the art of writing was known it had been applied to literary in India, or, at all events, before it may seem to us'</p>
+<p>Extraordinary as country. purposes in that that so enormous a poem should have been composed and handed down by memory only, the fact itself can hardly be doubted. is in India, of all countries in the world, where We must study the facts about the;extraordinary, and to us almost incredible, powers of memoryt before the art of writing was known and practised. There is, no doubt, an introductory chapter of our poem which tells us how, with help of Gane/a, the Mahabharata was</p>
+<p>But the absence of that chapter in a large number of written* MSS., more particulr«’*ly, as Dr. Winternitz has shown, in the MSS. of the south of India, speaks for itself, and proves that the idea of the poeir having been composed on paper was an after-the time when thought, and may, in to determine serve fact,</p>
+<p>The writing for literary purposes became the custom in India.</p>
+<p>or Kr/shwa Dvaipayana, a name which called VyAsa, poet means ^•arranger,^!^from v/ and asy to distribute, to extend ; and whatever his Sate may have been, we may "be certain that his work, the Mahdbharata, was a genuine product of the Mnemonic Period of Indian literature.</p>
+<p>Life seems too short to read such a gigantic poem as a whole, been made from and have time to time various attempts</p>
+<p>The most promising was reduce its original dimensions.</p>
+<p>it to or AnukramamkA, old Index indications of an follow the</p>
+<p>But if we add the number of in the poem inegrporated itself. couplets of each book, as stated in that preface, we are left still with a poem of no less than 85,000 couplets.</p>
+<p>is impossible it may be to enjoy such a poem, l^wever beautiful in some of nor can we imagine that the original poet, or the stories; its Original collector even, contemplated such a monstrous produc-</p>
+<p>The subject was the war between two branches original tion.</p>
+<p>same</p>
+<p>These</p>
+<p>Bharata the royal family, the princes. Bharatas are mentioned as an ancient and most powerful race in the north of India as early as the Brahmana period, for in the</p>
+<p>4, we</p>
+<p>*^The ^atapathabrahmana, read, greatness xiii. the Bharatas neither the men before nor those afjer them have tribes of men, even as mortal nor did the seven ever attaineH; man does not touch the sky with his flanks.^’</p>
+<p>It it easy to see how round the nucleus of this war an imartificial, was accumumense mass of poetry, both popular and this enormous mass, it was not so easy a task lated, but sifc it what may have been the original story* and to extract from This task has been boldly undertaken and carried through, as far as I can judge, with great success by Mr* Romesh Dutt in his</p>
+<p>He has him- “ Mahabharata condensed into English Verse/J self given an account of the principles by which he was guided</p>
+<p>He has, as much in his work.</p>
+<p>possible, taken a number of verses of the original and rendered them faithfully into English. He has left out on the very largest scale, bu| he has nof added and the impression which undertaking leaves on bold the his son^t;|iing like what we here read reader certainly that English may have been recited in India when the war between the Kurus and the sons of PaWu was first sung by the ancient</p>
+<p>If Vyasa, the collector, was in any sense bards of the country* author of some parts of the poem, the is important to obthe poem itself he serve that in is represented as the kinsman, though under peculiar circumstances, of the royal family of the Bharatas.</p>
+<p>Mr* Romesh Dutt exaggeration two without that tells hundred millions of Hindus cherish to the present day the story</p>
+<p>‘‘The Hindu, of their ancient writes, “scarcely epics. lives, man or woman, high or low, educated or ignorant, whdsd earliest recollections do not cling round the story and the characters of the Mahabharata,’’ listening to it either in the original, or to a translation into one of the many vernaculars.</p>
+<p>Considering how many people there are now in India who know</p>
+<p>English better than</p>
+<p>Sanskrit, there can be little doubt that this English translation and condensation by Mr. Romesh Dutt will be most to his own compatriots* welcome</p>
+<p>It will be* equally welcome to many English students of literature who wish to gain an idea</p>
+<p>The of that wonderful epic.</p>
+<p>its colossal bulk, can original^ in consulted by</p>
+<p>Sanskrit scholars only.</p>
+<p>It is true it has been translated from beginning to end into English by my late friend Protap Chandra Roy and his assistants, but even that translation will hardly meet with many patient</p>
+<p>England.</p>
+<p>readers the student of Sanskrit literature the Mah^bh&amp;rata, so far as reflects the anciept life of India, will always remain an invaluable</p>
+<p>Quite apart from the story of the ancient heroic war, treasury.</p>
+<p>of the full of interest bulk the great accretions also later always one course there exists great a15d instruction. difScultjb; we cannot tell which period of Indian history is repreiif each^of its various component parts.</p>
+<p>Every race sented to us in the north, the south, the east, and west of India wished to see its own some account of heroes the inserted national epic. Philosophers claimed some mention of their doctrines as a proof of their antiquity, and as a kind of brief of nobility.</p>
+<p>Moral and legal authorities clamoured naturally for the same mention</p>
+<p>; and even mere customs, rules about caste, marriage, and inheritance</p>
+<p>The had to be placed under shield of the the ancient epic. geography, the ethnology, the migrations races</p>
+<p>India,</p>
+<p>The may</p>
+<p>MahabhArata.</p>
+<p>dominating studied the all religious cult, not at the time of the Great War itself, but at the time of the final redaction of the poem, was clearly the worship of Krish/ia, and a time after the generally referred this disappearance of Buddhism from soil of India, so that the the can hardly be redaction the epic</p>
+<p>, placed before the final Renaissance of Indian period the that before literature,</p>
+<p>But much of this is still uncertain, and we fourth century a.d. must carefully guard against premature and positive assertions when we treat of the chronology of Indian literature, and of</p>
+<p>Every generation of scholars epic literature, in particular. its builds up its own system of chronology, and the next generation pulls it down again.</p>
+<p>Unfortunately there are no ancient temples,</p>
+<p>The or palaces, or works of art in</p>
+<p>India serve guides. very idea of stone buildings does not go^back beyond the time</p>
+<p>The of the invasion of</p>
+<p>Alexander.</p>
+<p>most</p>
+<p>India ancient buildings dating from Ajoka^s time in stone buildings are the century, and though many of them the third contain relics the shape of jewels and gol^ ornaments, they have not yielded as yet any real works of art, not even weapons, armour,</p>
+<p>The Mahabhdrata warlike ornaments.</p>
+<p>weapons, tells which remind us of some of the weapons found by SchliemaLn at Mycensc. We find descriptions of golden bosses on ^he wood of a bow, tipped with igold at either end, afid of golden insects</p>
+<p>We read of brilliant suns worked on the staff of another bow.</p>
+<p>other weapons, and of golden fireflies glinting in the yellow light of day. A sword called toad-engraven, and all these things seem to testify to an early cultivation of arts and^ crafts of</p>
+<p>Again, we read of mimes which no remnants have survived. and actors, and of the of bards ancient but reciting songEf;</p>
+<p>themselves which they plays which poems or of the recited, their names and they acted, nothing remains to us, not even titles. As a mine of information the Mahdbh^rata is inexhaustible, and</p>
+<p>We are all the more will for a long time remain unexhausted.</p>
+<p>to Mr. Romesh Dutt kind pf for having given grateful it were, of the old photographic representation, a snap-shot, as the whole world—and poem—the longest poem, I believe, having enabled students of literature to form for themselves some kind of idea of what our Aryan brothers in India admired and still admire in the epic poetry of their country.</p>
+<p>F. MAX MtJLLER. Oxford, January</p>
+<p>1S99.</p>
+<p>•gJMArANA</p>
+<p>Booh</p>
+<p>Pafrf</p>
+<p><em>Scan pages 12–19 of the <a href="https://archive.org/details/in.ernet.dli.2015.228417">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-great-epics-of-ancient-india.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: THE GREAT EPICS OF ANCIENT INDIA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+THE GREAT EPICS OF ANCIENT INDIA
+</div>
+</div>
+</a>
+<a href="contents.html" class="md-footer__link md-footer__link--next" aria-label="Next: CONTENTS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

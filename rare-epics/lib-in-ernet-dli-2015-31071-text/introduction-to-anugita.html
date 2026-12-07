@@ -1,0 +1,1677 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-in-ernet-dli-2015-31071-text/introduction-to-anugita.html">
+<link rel="prev" href="chapter-xix.html">
+<link rel="next" href="chapter-i-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2ead9771f8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION TO ANUGITA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#anugita" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION TO ANUGITA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Bhagavad Gita (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-bhagavadgita.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO BHAGAVADGITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bhagavadgita.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. BHAGAVADGITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CHAPTER XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CHAPTER XVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. CHAPTER XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-sanatsugatiya.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO SANATSUGATIYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. CHAPTER II (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. CHAPTER III (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. CHAPTER IV (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. CHAPTER V (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. CHAPTER VI (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. CHAPTER VII (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. CHAPTER VIII (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. CHAPTER IX (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. CHAPTER X (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. CHAPTER XI (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. CHAPTER XII (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. CHAPTER XIII (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. CHAPTER XIV (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. CHAPTER XV (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. CHAPTER XVI (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvii-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. CHAPTER XVII (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xviii-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. CHAPTER XVIII (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xix.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. CHAPTER XIX
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION TO ANUGITA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction-to-anugita.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION TO ANUGITA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#anugita" class="md-nav__link">
+<span class="md-ellipsis">
+ANUGITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#introduction-to-anugita_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO ANUGITA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. CHAPTER I (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. CHAPTER II (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. CHAPTER III (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. CHAPTER IV (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. CHAPTER V (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. CHAPTER VI (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. CHAPTER VII (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. CHAPTER VIII (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. CHAPTER IX (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. CHAPTER X (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. CHAPTER XI (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+49. CHAPTER XII (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+50. CHAPTER XIII (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+51. CHAPTER XIV (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+52. CHAPTER XV (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+53. CHAPTER XVI (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvii-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+54. CHAPTER XVII (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xviii-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+55. CHAPTER XVIII (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xix-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+56. CHAPTER XIX (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xx.html" class="md-nav__link">
+<span class="md-ellipsis">
+57. CHAPTER XX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxi.html" class="md-nav__link">
+<span class="md-ellipsis">
+58. CHAPTER XXI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+59. CHAPTER XXII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+60. CHAPTER XXIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+61. CHAPTER XXIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxv.html" class="md-nav__link">
+<span class="md-ellipsis">
+62. CHAPTER XXV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+63. CHAPTER XXVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+64. CHAPTER XXVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+65. CHAPTER XXVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxix.html" class="md-nav__link">
+<span class="md-ellipsis">
+66. CHAPTER XXIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxx.html" class="md-nav__link">
+<span class="md-ellipsis">
+67. CHAPTER XXX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxi.html" class="md-nav__link">
+<span class="md-ellipsis">
+68. CHAPTER XXXI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+69. CHAPTER XXXII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+70. CHAPTER XXXIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+71. CHAPTER XXXIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxv.html" class="md-nav__link">
+<span class="md-ellipsis">
+72. CHAPTER XXXV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+73. CHAPTER XXXVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-principal-matters.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF PRINCIPAL MATTERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sanskrit-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+SANSKRIT INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#anugita" class="md-nav__link">
+<span class="md-ellipsis">
+ANUGITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#introduction-to-anugita_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO ANUGITA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction-to-anugita">INTRODUCTION TO ANUGITA<a class="headerlink" href="#introduction-to-anugita" title="Permanent link">&para;</a></h1>
+<h2 id="anugita">ANUGITA<a class="headerlink" href="#anugita" title="Permanent link">&para;</a></h2>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0206.jpg" alt="Page 206 of the scan: a picture, a plate or a page with little text." loading="lazy" width="534" height="882">
+<figcaption><strong>Scan page 206.</strong> Page 206 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0207.jpg" alt="Page 207 of the scan: a picture, a plate or a page with little text." loading="lazy" width="534" height="882">
+<figcaption><strong>Scan page 207.</strong> Page 207 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 206–207 of the <a href="https://archive.org/details/in.ernet.dli.2015.31071">original scan</a>.</em></p>
+<h2 id="introduction-to-anugita_1">INTRODUCTION TO ANUGITA<a class="headerlink" href="#introduction-to-anugita_1" title="Permanent link">&para;</a></h2>
+<p>Like the Bhagavadgita and the Sanatsu^^tiya, the Anuis one of the numerous episodes of the Mah^bh^rata. g^itd And like the Sanatsu^^tiya, it appears here for the first time in an English, or, indeed, it is believed, in any European</p>
+<p>It forms part of the A.fvamedha Parvan of the Mahagarb.</p>
+<p>and bharata, contained chapters thirty-six that</p>
+<p>These chapters—being chapters XVI to LI— to- Parvan. gether with all the subsequent chapters of the Aj*vamedha Parvan, form by themselves what in some of our copies called the Anugita Parvan—a title which affords a parallel title Bhagavadgita Parvan, which we have already to the</p>
+<p>The Anugita is not now a work of any very referred</p>
+<p>But we do find some few great or extensive reputation.</p>
+<p>in the Bhashyas of Sahkara/^arya, and quotations from one or two in the Sahkhya-s^ra ofVi^^ana Bhikshu, to which</p>
+<p>And reference will be made hereafter.</p>
+<p>is included in the volume, because present partly affords interesting glimpse of sundry old passages of the Upanishad literature in a somewhat modified, and presumably later, form</p>
+<p>; and</p>
+<p>I may say more especially, because partly, perhaps it professes to be a sort of continuation, or rather recapitulation,</p>
+<p>At the very outset of the work, we of the Bhagavadgita. read, that after the great fratricidal war of the Mahabhdrata was over, and the PdWavas had become sole and complete masters of their ancestral kingdom, Krishua. and Ar^na the Bhagavadgita—happened the two interlocutors take a stroll together in the great magical palace built for the Pa;/^avas by the demon Maya.</p>
+<p>In the course of the conversation which they held the occasion,</p>
+<p>Kr^'sh^/a to Ar^na his own communicated his wish return people at Dvdrak^, now that the business which had called him away from them was happily terminated.</p>
+<p>Ar^una^ of course^ was unable to resist the execution of this wish</p>
+<p>; but he requested Krishnsi, before leaving for Dvdrakd, to repeat the instruction which had been already conveyed to him on ‘ the holy field of Kurukshetra/ but which had gone out of</p>
+<p>‘ degenerate mind.’</p>
+<p>Kr/sh/^a thereupon protests that he his is not equal to a verbatim recapitulation of the Bhagavadlieu of that, to impart to Ar^una the gitd, but agrees, in same other words, through the medium instruction</p>
+<p>’—or puratana</p>
+<p>And the</p>
+<p>‘ ancient certain story itihdsa.</p>
+<p>constitutes what thus conveyed instruction the called Anugit^, a name which itself an embodiment of this is in anecdote.</p>
+<p>Now the question which challenges investigation first if we may so with this work reference it, the call fundamental one—how much is properly included under the name?</p>
+<p>The question is not one quite easy of settlement, as our authorities upon it are not all reconcilable with one another.</p>
+<p>In the general list of contents of the A^'vamedha Parvan, which is given at the end of that Parvan in the edition printed at Bombay, we read that the first section is the Vyasa Vdkya, and the second the Sa?;2vartamaruttiya. With neither of these have we aught to do here.</p>
+<p>The list</p>
+<p>‘ Anugitd, Vdsudevagamana, Brihma;^a then goes on thus Gitd, Gurujishyasa/z/vada, Uttankopdkhy^na,’ and so forth. With the later sections, again, we are not here concerned. Now let us compare list which may be list with the this obtained from the titles of the chapters in the body of the work itself</p>
+<p>With the sixteenth chapter, then, of the Ajvamedha begins what</p>
+<p>Parvan, the Anugit^ here called Parvan</p>
+<p>; and that chapter and the three following chapters are described as the sixteenth, seventeenth, eighteenth, and nineteenth chapters respectively</p>
+<p>Anugiti of the</p>
+<p>Parvan, which forms part of the Ai'vamedha Parvan.</p>
+<p>The title of the twentieth chapter contains a small, but important,</p>
+<p>* Such addition.</p>
+<p>runs thus, the twentieth chapter of the Anugit^ Parvan, forming of the Axvamedha part Parvan—being the Brahma</p>
+<p>This form</p>
+<p>Git^.’</p>
+<p>con^ tinued down to the thirty-fourth chapter, only Br4hma«a Gita being substituted for Brahma Gita.</p>
+<p>At the close of the is another alteration caused by thirty-fifth chapter, there the substitution of Guru.?ishyasa?OTdda for Brahma;^a Giti and this continues down to the fifty-first chapter, where the thread of the narrative is again taken up—the philosophical parenthesis, if I may so say, having come to an end.</p>
+<p>With the fifty-first chapter our piesent translation also ends. Now it appears from the above comparison, that the list of contents set out above is accurate, save in so far as it mentions Vasudev^gamana as a distinct section of the A^-vamedha</p>
+<p>No such section seems to be in</p>
+<p>And Parvan.</p>
+<p>existence. there appears to be nothing in the A^rvamedha Parvan</p>
+<p>The which that could appropriately title allotted. edition printed at Madras agrees in all essential particulars with the Bombay edition</p>
+<p>; with this difference, that even at close of the twentieth chapter, the name is Br^hma/^a the Git^, and not Brahma Gitd as in the Bombay edition. The Calcutta edition also agrees in these readings.</p>
+<p>Turning now to a MS. procured for me by my excellent friend Professor Ab^^i Vish;m Kathava^e at Ahmedabad, and bearing</p>
+<p>15th of Phalguna Vadya</p>
+<p>1823, Sunday, we date the find there at the end of the A.yvamedha Parvan a list of contents</p>
+<p>The like that which we have seen in the printed edition.</p>
+<p>‘ Sa/;2vartamarutrelevant portion of that list is as follows tiya, Anugitd, Guruj-ishyasa/z/vada, and Uttankopakhy4na.' Here we neither the erroneous entry of Vasudev^gafind mana, nor the correct entry of Brahma Git^, which are both</p>
+<p>In another MS. which</p>
+<p>I have contained in the other list. now before me, and which has been lent me by Professor Bhazz^i^rkar, who purchased it in Piiz/a for the Government of Bombay—in this MS., which contains the commentary earlier chapters are described not as of Ar^una Mijra, the chapters of the Anugita Parvan, but of the Anugitd conin the A.fvamedha Parvan, and they are numbered tained there as they are numbered our translation, not continuously with the numbering of the previous chapters of</p>
+<p>At the close of chapter IV, we the A.rvamedha Parvan.</p>
+<p>that the Anugiti ends have an statement there.</p>
+<p>explicit</p>
+<p>And the Then the Brahma Giti begins.</p>
+<p>first chapter described as a chapter of the Brahma GM in the A^vamedha</p>
+<p>The numbering of each of these chapters of the Parvan.</p>
+<p>is not given in the copy before us—the titles Brahma Gitd and descriptions of the various chapters being throughout</p>
+<p>Some of the later chapters are described as incomplete. chapters of the Brahma Git4 , and some as chapters of the</p>
+<p>; but this discrepancy is probably to be put Br^hma;^a GitH to the account of the particular copyist who wrote out the is chapter XX in our num-</p>
+<p>With what copy used by us.</p>
+<p>This MS. omits all bering the Gurui'ishyasa^/zvada begins.</p>
+<p>fails to number the reference to any Anugiti Parvan, and of sections agrees with various chapters.</p>
+<p>that</p>
+<p>Its list the Bombay edition.</p>
+<p>It bears no date.</p>
+<p>for what may be So much our primary described</p>
+<p>Let us now glance sources of information on this subject.</p>
+<p>And, in comthe secondary sources.</p>
+<p>first, Nilaka/^//^a meriting on what numbering, chapter is, according to his XV, stanza 43, apparently distinguishes that chapter from what he speaks of as the Brahma;^a Gita and Guru.yishyasa;?/v4da, which, as he implies, follow after that chapter thus indicating that he accepted in substance the tradition recorded in the passages we have already set forth, viz. that first four chapters of our translation form the Anugita, the the next fifteen the Brahma;/a Gita, and the last seventeen</p>
+<p>This is also the view of Ar^^una the GurLuishyasa;;2vada.</p>
+<p>At the close of his gloss on chapter IV, he distinctly Mi.yra. states that the Anugita ends at that chapter</p>
+<p>; and again at gloss on chapter XIX, he explicitly says the close of the that the Brahma;/a Gita ends also adds the there.</p>
+<p>‘ The feminine form (Gita, following interesting observation namely)</p>
+<p>is used in consequence of (the word) Upanishad</p>
+<p>The title of that part of the Mahabeing feminine.’</p>
+<p>full bhArata would then be, according to this remark of Ai^una MLra,</p>
+<p>Upanishads sung by the</p>
+<p>Br^hma^a,’</p>
+<p>‘the title parallel to that of the Bhagavadgitd, ‘the Upanishads sung by the Deity.’</p>
+<p>is to be further remarked, that the last chapter of the this com-</p>
+<p>Gurui*ishyasa;//vada called mentary the eighteenth chapter of the Gurujishyasa/;^v^da, fact which seems to indicate that Ar^una MLra either in the MS. which found or himself established, used, numbering separate the chapters the several for sections^ of which the A^vamedha Parvan is made up. ^Although the information here set out from these various is not easily to be harmonised sources its parts, the all preponderance of testimony seems to be in favour of regarding the portion of th»^ A.rvamedha Parvan embraced in our translation containing three sections, distinct viz. the Anugita, the Brahma;/a Gita, and the Gurmishyasa;;/-</p>
+<p>And some indirect support for this conclusion may vada. be derived from one or two other circumstances.</p>
+<p>In the Sahkhya-sdra of Vi^/^aha Bhikshu— a work which, as we shall see in the sequel, expressly mentions the Anugita</p>
+<p>’ which</p>
+<p>‘ Bliarata ^ we have as from the a passage cited passage almost with occurring coincides precisely</p>
+<p>And in the chapter XXVII of our translation (see p. 335)* Bhashya of 5ahkaraMrya on the Bhagavadgita, chapter XV,</p>
+<p>’ of a passage i, we have a citation as from a 'Pura/^a stanza closely with one which occurs which coincides pretty chapter XX of our translation</p>
+<p>(see p. 313 )'</p>
+<p>given by Vi^«dna crepancies between quotations the in our Bhikshu and</p>
+<p>5ahkara, and the passages occurring readings—and text, may merely various treated being the is nothing inherently improbable this there case—it may be fairly contended^ that neither wSahkara nor the vague expressions, Vi^^ana Bhikshu would have used</p>
+<p>‘ the Bh^rata,’</p>
+<p>if they could have cor-</p>
+<p>Pura/ifa/ or even specific name Anulieu of them the rectly substituted of some</p>
+<p>And it may be is a contention said, this, gita.</p>
+<p>Sankara and is remembered, that both weight, when Vi^^ana show, in other parts of their writings, an acquaint-</p>
+<p>If this reasoning this very Anugita.<sup id="fnref:p212-1"><a class="footnote-ref" href="#fn:p212-1">1</a></sup> the conclusion to be derived from it must be, that Sankara must and have</p>
+<p>Vlgnkndi considered the chapters of the A^vamedha Parvan from which their respective quotations are taken as not forming part of the Anugiti. The testimony we have thus collected is apparently of it, however, we have to weigh considerable weight.</p>
+<p>Against some testimony which appears to me to be entitled, upon the whole, to even greater weight.</p>
+<p>the Sihkhya-s^ra of Vi^^ana Bhikshu, to which we have already referred, we have two from the Anugit4 quotations ^ which are distinctly stated to be taken from</p>
+<p>The that work.</p>
+<p>first occurs in our translation at p. 332, the second at p. 313. Now, if we adopt the conclusion above referred to, regarding titles of the thirty-six chapters which we have the correct translated, it is a mistake to attribute the passages in ques-</p>
+<p>They would, on that view, form part tion to the Anugita.</p>
+<p>in his commentary on of the Guru,5‘ishyasa;«vada.</p>
+<p>Again, the Sanatsu^dtiya, vSankara refers to sundry passages which he expressly says are taken from the Anugita, but which are not contained in the Anugita as limited by the evidence we have considered above.</p>
+<p>One of the passages referred to is taken from chapter XI of our translation, and others are in the comments on Sanatsu^dtiya contained</p>
+<p>I, 6, and on I, 20 and</p>
+<p>I, 41 difficult to resist the conclusion to which positive evidence</p>
+<p>One cannot possibly this leads.</p>
+<p>this evidence upon the view which we have explain first while, on stated the other hand, the points which apparently support that view are capable of some explanation on the theory that the Anugitd includes all the chapters</p>
+<p>And here</p>
+<p>The translated.</p>
+<p>that this wise.</p>
+<p>passages which we have referred to as cited by Sankara and Vi^;2^na from a Pura;/a and from the Bh^rata may have been actually taken from some other work than the Anugitd.</p>
+<p>Even waivdifferent,—though ing the fact that the readings are regard especially to the quotation given by Sankara not one to be entirely lost sight of,—there is this fact which is of great and almost conclusive weight on such a point as ^ Pp* 15? 2 1.</p>
+<p>The latter corresponds to .Sankara’s quotation above referred to.<sup id="fnref:p213-1"><a class="footnote-ref" href="#fn:p213-1">2</a></sup> this, namely, that we have many instances of passages common, almost verbatim et literatim, to the Mah^bhdrata and other works.</p>
+<p>For one instance, take the very passage on which a chronological argument has been founded by us</p>
+<p>It ought to the</p>
+<p>Introduction to the</p>
+<p>Sanatsu^dtiya have been there pointed out, that the stanza about a young man being bound to rise receive an elderly person, occurs in the Manu Smr/ti ^ also in exactly the same words.</p>
+<p>The omission to note this circumstance in its proper place in the Introduction to the Sanatsu^atiya was due to a mere inad-</p>
+<p>But the conclusion there hinted at was expressed vertence.</p>
+<p>language, and with many in very cautious qualifications, out of regard to circumstances such as those which we are</p>
+<p>Similar repetitions may be pointed out now considering.</p>
+<p>The passage about the Kshetra^^a and in other places. Sattva and their mutual occurs, relations</p>
+<p>(see p. 374)</p>
+<p>in the note there, in at least two other places pointed out</p>
+<p>The passage likewise which occurs the Mah^bh^rata.</p>
+<p>feet, &amp;c., on p. T03, about the ‘hands, all sides,’ in Gitd, one which may be seen, to my own knowledge, in about half</p>
+<p>Such cases, a dozen places in the Mahibhdrata.</p>
+<p>I believe,</p>
+<p>; and they illustrate and are illusmay be easily multiplied trated by Mr. Freeman's proposition respecting the epic age in Greece, to which we have already alluded.</p>
+<p>follows,</p>
+<p>Sankara and from quotations the consequently, that Vi^^ana, to which we have referred above, do not militate at which we conclusion the very strongly against final</p>
+<p>The testimony of the MSS. and the comhave arrived.</p>
+<p>But Ni]aka«///a, mentators is of considerably greater force. whatever his merits as an exegete—and even these are often marred by a persistent effort to read his own foregone con-</p>
+<p>Nilakaw/^a is but into the text he comments on clusions an indifferent authority in the domain of historical criticism. In his commentary on the Sanatsu^dtiya, for instance, he tells us that he has admitted into his text sundry verses which were not in the copy used by ^Sankara, and for which he had none but a very modern voucher, and he very naively adds that he has done so on the principle of collecting all<sup id="fnref:p214-1"><a class="footnote-ref" href="#fn:p214-1">3</a></sup><sup id="fnref:p214-2"><a class="footnote-ref" href="#fn:p214-2">4</a></sup></p>
+<p>Ar^na Mijra a very much good things focus. more satisfactory commentator.</p>
+<p>But he is not likely to</p>
+<p>I assume, that he must be a writer of a very remote date. be more recent than</p>
+<p>5ahkara^arya, though</p>
+<p>I cannot say</p>
+<p>I have any very tenable ground for the assumption. that it more satisfactory to adopt But assuming</p>
+<p>I think that, 5ahkardMrya’s nomenclature, and the treat thirty-six chapters here translated as constituting the Anugita.</p>
+<p>if our assumption correct, that the is not improbable, in the manner we have division of the thirty-six chapters seen may have come into vogue after the date of Vi^^ana Bhikshu, who, according to</p>
+<p>Hall,</p>
+<p>‘lived all century, and or seventeenth probability in the sixteenth whom there is some for carrying back slight reason still further form one these integral thirty-six chapters, then,</p>
+<p>Are they all the work of one and the same author ? work ? These are the questions which next present themselves for</p>
+<p>The evidence bearing upon them, however, consideration.</p>
+<p>Of external is, as might be expected, excessively scanty. evidence, indeed, we have really none, barring</p>
+<p>.Sankara’s commentary statement the</p>
+<p>Br/hadara;?yakahis verse which from upanishad quotes that the there the Anugita has Vyasa</p>
+<p>That statement author.</p>
+<p>for its indicates that Sankara accepted the current tradition Vyasa’s authorship of the Anugita</p>
+<p>; and such acceptance, presumably, followed from his acceptance of the tradition of the entire Mahabh^rata. of Vydsa’s authorship</p>
+<p>If that incorrect, and Vyasa is not the author of the tradition Anugitd, we have no means of ascertaining who the</p>
+<p>And as to the tradition in question, author.</p>
+<p>it is difficult, to form any in the present state of our materials, satisfactory judgment.</p>
+<p>proceed once therefore</p>
+<p>And consider whether the AnugitA really one work. I must admit at the outset that I find it difficult to answer</p>
+<p>There certainly some question. this are circumstances connected with the work which might be regarded as indicating a different authorship of different parts of it.</p>
+<p>Thus</p>
+<p>See Preface, Sahkhya-sara, p. 37.</p>
+<p>* P. 234iti an early portion of the woirk, we find the first personal pronoun used, where the Supreme Being is evidently to be intended signified, and yet the passage is not put into the mouth of Krishm, but of the Br^hma^^a. A similar</p>
+<p>Now it must be taken passage occurs a little later on also. to be a somewhat strained interpretation of the words used the passages question to suppose that the speaker there used the first personal pronoun, identifying himself for the nonce with the Supreme Being</p>
+<p>Again, in a passage still further on, we have the vocative O Partha</p>
+<p>! where the is not Ar^na at all, but the Br^hmawa’s person addressed</p>
+<p>Now these lapses susceptible of two are explanawife. tions— either we so many in them are see cases ‘ Homer nodding,’ or we may suppose that they are errors occasioned by one writer making additions to the work of a previous writer, without a vivid recollection of the framework of the original composition into which his own work had to be set</p>
+<p>I own, that on balancing the probabilities on the one side and the other, my mind rather leans to the hypothesis of one author making a the plexus of slip his own story within story, rather than the hypothesis of a deliberate interpolator forgetting the actual scheme of the his own original work into which he was about foist</p>
+<p>And that we the find a rather, similar additions ^ this work, where we the very beginning of the slip towards have the Brihmawa Kd^-yapa addressed as Parantapa, destroyer of foes—an epithet which, I think, is exclusively in any case, a very inapfor Kshatriyas, and reserved a humble seeker to apply propriate one for spiritual</p>
+<p>This slip appears to me to be incapable of explanalight.</p>
+<p>And hence the other tion on any theory of interpolation hardly be regarded as supporting slips above noted can</p>
+<p>Another circumstance, not indeed bearing any such theory.<sup id="fnref:p216-1"><a class="footnote-ref" href="#fn:p216-1">5</a></sup><sup id="fnref:p216-2"><a class="footnote-ref" href="#fn:p216-2">6</a></sup><sup id="fnref:p216-3"><a class="footnote-ref" href="#fn:p216-3">7</a></sup> out that theory, but rendering interpolations possible, de-</p>
+<p>'Hie scheme of the Anugita certainly serves to be noted. lends itself to interpolations. A story might without much difficulty be added to the series of story joined to story must</p>
+<p>Against however, not which contains.</p>
+<p>this,</p>
+<p>S^nti Parvan of the Mahabharata be forgotten, that the and the Yogavisish//^a exhibit a precisely similar framework of contents, and that the Paw^atantra and the Kathdsaritsdgara, among the same model.</p>
+<p>works, follow other And from may be argued, while that this fact fairly doubtless, room for suspecting interpolations there remembered, with such that there this cases, respect to any particular one of these cases, such suspicion</p>
+<p>And can carry us but a very short way.</p>
+<p>further, is to be observed, val eat quantum, that the connexion of the several chapters of the Anugita one with the other is not or two at one altogether a one, save points only, loose the main body they of the while are linked all narrative, only in what we have treated as the last chapter of the Anugitd, without any trace of any other connecting</p>
+<p>Upon the whole, therefore, we here link anywhere else. conclude, though not without doubt, that the whole of the Anugit^ is the work of one author. The next question to be discussed is the important one</p>
+<p>The of the age the work.</p>
+<p>quotations already given above from 5ahkara^drya’s works, and one other which suffice to show that the in the note below is referred to Anugiti must have been some few old the centuries</p>
+<p>For whether we treat the Anutime of ^'ahkara^arya.</p>
+<p>original Mahabharata as a part gitd of the not,</p>
+<p>Sankara would not that such have likely scholar accepted the book as a genuine part of the Mahibh^rata, and as a work of Vyisa, if it had not been in his day of some respectable antiquity, of antiquity sufficient to have thrown the oblivion, and to have substireal author into<sup id="fnref:p217-1"><a class="footnote-ref" href="#fn:p217-1">8</a></sup></p>
+<p>place Vy^sa, who the junction his lived tilted the Dvapara and Kali ages upwajrds of thirty centuries</p>
+<p>The avowedly before the</p>
+<p>Christian calculation era.</p>
+<p>I think we may, as the result of a very rough one, but century of the the *third</p>
+<p>Christian era the safely fix latest date at which the Anugiti can have been composed. Let us now endeavour to find out whether we can fix the any within defined date lying better period.</p>
+<p>the Anugitd dates from a needful say, that scarcely period considerably subsequent to the age of the Upani-</p>
+<p>The</p>
+<p>Pr^;/asa;wvada and passages the shads.</p>
+<p>relating</p>
+<p>Upanishads, which occur the are originally forth,</p>
+<p>’—an indica-</p>
+<p>‘ ancient stories in the Anugita as referred to tion that the Upanishads had already come to be esteemed as ancient compositions at the date of the latter work.</p>
+<p>through elaborate is not necessary, therefore, examination of the versions of the ancient stories alluded</p>
+<p>Upanishads and the the contained above, for us to Anugita, more especially because possible</p>
+<p>Bhagavadgit^, the show the Anugita than that later latter work, as we have seen, is later than the Upawhich</p>
+<p>And to this point we shall now address ourselves. nishads. We have already observed upon the story referred to at the opening of this Introduction, which, historically interpriority of the Bhagavadgita to the preted, indicates the is confirmed by sundry other</p>
+<p>This conclusion circumstances, which we must now discuss in some detail, as they are also of use in helping to fix the position of the in the history of Sanskrit literature and philosophy. work First, then, it seems to me, that the state of society mirrored in the Anugiti indicates a greater advance in social evolu^ is disclosed in the Bhagation than we have already seen of houses and to mention decorations</p>
+<p>Not vadgit^. forth, which are alluded to in one passage of the Anugitd, we are here told of royal oppressions, of losses of wealth difficulty, and of fierce captivities accumulated with great we are told, to adapt the language of a modern English poet, of laws grinding the "weak, for strong men rule the</p>
+<p>LCt i'drlraka Bh^shya, p. 913.</p>
+<p>we have of images with law to the casting references iron, and to the use of elephants as vehicles ^ liquefied and we m«et with protests agains| the amusements of music</p>
+<p>True and dancing, and against the occupation of artisans^. is, that all these indications put together, fail to constitute what, according to the standard of modern times, would be it seems to</p>
+<p>Rut called a highly artificial state of society. me to mark a very perceptible and distinct advance beyond condition when mankind was divided into four the social castes or classes, with such a division of duties, to put for a future world, governbriefly, as that of preparation ment and and world, service this agriculture trade, it will be observed, are not even respectively</p>
+<p>Artisans, is there any trace of in the Bhagavadgita, nor referred to</p>
+<p>Then unequal regards royal oppressions, laws.</p>
+<p>it may be noted, that there are references to music, it in the Brdiaddra;/yaka and Kaushitaki-upanishads ^ without</p>
+<p>The any of disapprobation.</p>
+<p>against indications protest music, therefore, and the sister art of dancing, is probably to be explained as evoked by some abuses of the two arts which must have come into prevalence about the time of the composition of the Anugitfi. A similar protest is found in the Dharmajdstras of Manu and Apastamba recorded</p>
+<p>We shall consider in the sequel the chronoand Gautama of the Anugiti with logical positions reference those</p>
+<p>But we have already pointed out that the Dharmajastras. Gitei stands prior to them both Look again at the views on caste which are embodied</p>
+<p>The in the Anugita and the Bhagavadgit^ respectively.</p>
+<p>to the Kshatriya as representing the quality of reference passion, while the Brdhma«a represents the quality of goodseems to place a considerably larger distance between ness the Brdhma^^a and the Kshatriya than is suggested by the Bhagavadgitd, and thus marks an advance in the direction</p>
+<p>And of the later doctrine on in connexion the subject.<sup id="fnref:p219-1"><a class="footnote-ref" href="#fn:p219-1">9</a></sup><sup id="fnref:p219-2"><a class="footnote-ref" href="#fn:p219-2">10</a></sup><sup id="fnref:p219-3"><a class="footnote-ref" href="#fn:p219-3">11</a></sup><sup id="fnref:p219-4"><a class="footnote-ref" href="#fn:p219-4">12</a></sup><sup id="fnref:p219-5"><a class="footnote-ref" href="#fn:p219-5">13</a></sup> with this, perhaps, the discrepancy between the reading of the Bhagavadgitd at p. 85, and that of the Anugitd at p. 255, is not entirely without s^nificaiice,^ though rnimh weight would not be due to</p>
+<p>The expression if it stood alone.</p>
+<p>sages,’ which we ‘devoted royal one find the w6rk, makes way</p>
+<p>Kshatriyas who for</p>
+<p>‘well-read intent on are their own duties</p>
+<p>’ in the other.</p>
+<p>Again, although the passage undoubtedly p. 353 susceptible of a different it seems to me, that the word</p>
+<p>‘ twice-born interpretation, there employed, was meant to be interpreted as meaning the Brdhma;?as, and not the three twice-born castes; and correct, we have interpretation here very this the proposition upon the absence of which in the Bhagavadalready made some git^ we have</p>
+<p>That observations^.</p>
+<p>question means Brahma;/a twice-born the passage is, of course, not a proved</p>
+<p>But having regard Only, fact. to the passages noted above and to the passage at p. 320, where reference is made to disparagement of Brahma/zas there—and is not twice-born the same clause with it seems to me that the disparagement of gods and Vedas, interpretation we have suggested must be taken to be the</p>
+<p>And is to be further noted, that this conclusion true one. is corroborated by a comparison of the passage now under consideration with a passage occurring in the 6'anti Parvan it, where we read that</p>
+<p>‘ the in the Ra^^adharma section of quadrupeds, gold among first among cow is the metals, a mantra among words, and the Brahma;/a the first among bipeds.’</p>
+<p>The cow and gold occur in the passage in the Anugita also, very near the clause we are now dis-</p>
+<p>And it is allowable to argue, that reading the two cussing.</p>
+<p>the Anugita must be interpreted together, twice-born the R^^adharma.</p>
+<p>be synonymous</p>
+<p>Brahma;/a with is, to my mind, confirmed indi- And the same conclusion</p>
+<p>‘ the twice-born among rectly by comparing the clause</p>
+<p>‘ the ruler of men among men men</p>
+<p>’ of the Anugita with of which the former of that teaching</p>
+<p>Bhagavadgit^, the work professes recapitulate.<sup id="fnref:p220-1"><a class="footnote-ref" href="#fn:p220-1">14</a></sup> A similar inference seems to be derivable from a comspecific doctrines as to the duties of Brahparison of the ma;^as which are enui^ciated in the Gita and the Anugit^.</p>
+<p>the famous latter work, expressly the six duties are</p>
+<p>We have already argued in our Introduction mentioned. to the Gita, that a comparison of the teaching of that work upon this point with the teaching of Apastamba and Manu</p>
+<p>The shows the former to have been older than the latter. six duties mentioned in the Anugita are those also mentioned by Manu and Apastamba.</p>
+<p>therefore, that the follows,</p>
+<p>Whether the Anugita Gita is prior to the Anugita also. prior or subsequent to Manu ^nd Apastamba, is a question which will have to be discussed in the sequel. The net result of the whole of this comparison appears to me to clearly show the Anugita to be a work of considerably</p>
+<p>What more recent date than the Bhagavadgita.</p>
+<p>interval of time lay between the two, is a most interesting, but also</p>
+<p>The differences we have noted a most difficult, question. appear to me to indicate a pretty wide</p>
+<p>If I am interval. right in regarding the Gita as a work of what may be called, for practical purposes, the age of the older Upanishads, am inclined to think that the interval between the Gita and the Anugita must have been one of larger extent than even</p>
+<p>For as wc have already pointed three or four centuries. out, the description of the various ‘Itihdsas' mentioned as ‘puratana’—ancient—points the Anugitd at least three or four centuries having elapsed between the close of the Upanishad period and the composition of the Anugita.</p>
+<p>obvious, however, is not one with that this result which we can rest satisfied.</p>
+<p>Even if it were more precise and it would fix the age of the Anugita accurate, only with reference to the age of another work itself of unknown</p>
+<p>We must therefore endeavour to and unascertained date. compare the Anugita with some other work, the date of which is better known.</p>
+<p>For this purpose, it seems to be not of any great use to refer to the Sankhya and Yoga-sfitras, is not improbable that some materials might be although forthcoming for a useful comparison between them and the</p>
+<p>Neither the Sankhya nor the Yoga-sfitras can be said to have their ages fixed with even any approach to</p>
+<p>And in the case of the Sahkhya-sCltras, there is accuracy. ^ the difficulty presented by the circumstance, that further is room there for very serious doubts as to whether the current Sutras are really of the authorship of Kapila, or whoever else was the original founder of the system.</p>
+<p>With regard to the Yoga, one or two observations from a different point of view may not, however, be entirely out of place. At p. 248 the Yoga 5^stra is referred to eo nomine. What it Pata/^^ali’s, or some other wSastra is here alluded to? ^astra dealing with similar topics?</p>
+<p>again, entirely different matter that is alluded to, and are we not to see in the expression in question an allusion to any system formally propounded ?</p>
+<p>I own, as stated in the note on the passage, that my mind inclines to the last view.</p>
+<p>There is not very much to say on either side of the question, as</p>
+<p>I am able to understand</p>
+<p>But the view I incline to far as appears to have one small circumstance in its favour. p, 249 we have an allusion to persons who understand the illustration propounded by them. Yoga, and to a certain</p>
+<p>My limited knowledge of Now who arc these persons? Yoga literature has not enabled me to trace the illustration anywhere else than in the Ka///opanishad, and in the Sanat-</p>
+<p>It seems to me very unlikely, that the illustration su^dtiya.</p>
+<p>in any work have been put forward older than the can</p>
+<p>And we may,</p>
+<p>I think, assume it as most Ka///opani.shad. probable that the Sanatsu^atiya borrowed it from that work.</p>
+<p>it is not likely that the Anugita can have referred to If so, any other master of the Yoga than the author of the Ka//^o-</p>
+<p>And then seem it would that the panishad.</p>
+<p>follow, Anugita must have been composed at a time when, although the Upanishads were looked on with reverence and as works of authority, they were not yet regarded as part and parcel of the Vedic revelation k</p>
+<p>It is impossible not to perceive, that is at every stage hedged round the train of reasoning here</p>
+<p>And the inference therefore to with difficulties and doubts. which we are led by it must be accepted with proportionate<sup id="fnref:p222-1"><a class="footnote-ref" href="#fn:p222-1">15</a></sup></p>
+<p>But it seems to be if the reasoning correct, caution. certain, that the Anugitd belongs to some period prior to the it belongs to some period prior second, and probable, that</p>
+<p>For in the second cento the third century, before Christ.</p>
+<p>composed the Mah^bhashya was tury before</p>
+<p>Christ Pata^^ali, in which Rahasyas—which is another name for Upanishads—are mentioned as forming part of the Vedic</p>
+<p>And in Apastamba’s Dharma-siatras, which are literature. older than</p>
+<p>Pata^-ali, Upanishads^ are mentioned in the</p>
+<p>I am aware that it may be said, that because same way. Upanishads as a class of works are mentioned by Pataw^ali and Apastamba, it does not follow that any particular Upanishad, such as the KaZ/^a, for instance, also existed at that</p>
+<p>But without going now into the</p>
+<p>This time.</p>
+<p>is quite true. general question, it is sufficient to point out, that our argument here is concerned merely with the recognition of the Upanishads as a class of works forming part of the Vedic</p>
+<p>Such recognition" must have come canon.</p>
+<p>later than the at which the Anugita could speak of a passage period the</p>
+<p>Ka///a-upanishad of Yogavids, the utterance persons who understood the Yoga. Turning now to the materials available for ascertaining the chronological of the Anugita and relative positions rise of Buddhism, we have again to complain of their the unsatisfactory character. We briefly note the two or will three circumstances which appear to have a bearing upon place, we have the word this question.</p>
+<p>the</p>
+<p>Nirfirst vam used in one passage of the Anugita in the sense of tranquillity, and the highest there the simile of the exit may tinction of the is expressly adduced.</p>
+<p>fire this be argued, that if the term Nirvl^^a had become the well-as we understood property of Buddhism, such a use of it find here would probably not have</p>
+<p>Again, we occurred. have must the injunction that dwell ascetic town only for one day and no more, while he may stay at one place during the</p>
+<p>This is very similar to an rains. injunction prescribed by the Buddhistic teachers also.</p>
+<p>But</p>
+<p>^ They are also referred to in the Buddhistic Lalita Vistara, p. 65. this fact furnishes, I think, no safe ground for a chronological inference, more especially because, as pointed out by Dr. Biihler, the Buddhistic injunction is itself only borrowed from the Brahminical rules on the subject is impossay</p>
+<p>AnugitA borrowed sible, therefore, that the its doctrine from Buddhism.</p>
+<p>is, of cpurse, equally impossible on the other Land to say, that Buddhism borrowed therefore, we can build rule from the Anugita.</p>
+<p>And, its</p>
+<p>We have next the no safe inference upon this fact either. very remarkable passage at chapter XXXIV, where various contradictory and mutually exclusive views of piety are stated, or rather passingly and briefly indicated—a passage which one most devoutly wishes had been clearer than</p>
+<p>In that passage I can find no reference to Buddhism. True</p>
+<p>Nilaka;////a’s commentary refers some of that the doctrines there stated to Buddhistic schools</p>
+<p>But that commentary, unsatisfactory enough in other places, is par-</p>
+<p>And accuracy unsatisfactory ticularly here.</p>
+<p>critical its may be judged from its reference to Saugatas and Yogd- Mras apparently as two distinct schools, whereas in truth</p>
+<p>Yoga-^aras one the</p>
+<p>Saugatas</p>
+<p>Buddhists, and the are</p>
+<p>And principal Buddhist must four further sects. remembered, that the interpretations of Nilaka/^/Z^a, upon which his specifications of the different schools are based, are by no means such as necessarily claim acceptance. then we do find any reference to Buddhism not this becomes remarkable passage, that certainly a one.</p>
+<p>fact</p>
+<p>I am not prepared Still, on the other hand, to apply the here, and that inasmuch ‘negative argument’</p>
+<p>say so many Buddhism where not different referred have come</p>
+<p>Buddhism opinions cannot are referred</p>
+<p>It seems at the date of the Anugiti.</p>
+<p>existence into me that the argument will here be a very hazardous one, if the author of the Anugita was, as we may assume because he was, an orthodox Hindu, he might well have declined, although not unacquainted with Buddhism, to put into the mouths of the seven sages even as a possible view, that<sup id="fnref:p224-1"><a class="footnote-ref" href="#fn:p224-1">16</a></sup><sup id="fnref:p224-2"><a class="footnote-ref" href="#fn:p224-2">17</a></sup></p>
+<p>heretical by the which was the view of a school esteemed</p>
+<p>This and author passage, therefore, his co-religionists. also fails to furnish any tangible ground for a chronological inference, at all events in the present state of our knowledge. Lastly, we come to the allusion to those who indulge in constant talk in disparagement ofVedas and Brahma;^as, the two</p>
+<p>That seems, being thus bracketed together in the original.</p>
+<p>first blush, to be a somewhat more distinct allusion at the to Buddhism than any of those we have noted above.</p>
+<p>But</p>
+<p>If the stanzas quoted by Mdeven that is not unambiguous. dhava^^rya, in his Sarvadar^anasangraha in its first section, are the composition of the original founder of the A^arvaka if they even correctly represent the school, earliest likely that opinions of that school, least quite the A'^rv^kas were the denunciations the target for passage the the question that the</p>
+<p>To me, indeed, it appears to be more Buddhists were</p>
+<p>For Buddha’s opinion with regard to the Vedas likely. that they are inadequate; with regard to the Br^hma;^as, that they are in no sense the chosen of God as they claim</p>
+<p>The opinion of the ATarvakas, on the other hand, to be. a far more aggressive one, so to say.</p>
+<p>According to Madhathe Vedas were va/^drya, they taught that simple either imposture, and the Br^hma?/as were fatuity that to me much seems more postors.</p>
+<p>that likely, this, which I have called a comparatively aggressive attitude, was the one at which the remarks of the Anugita were levelled; and more especially does this appear to be correct when we remember, that the view taught by Gautama Buddha regarding the Vedas and the Brdhma;^as was propounded by him only its strongest form and that even before his time, the doctrine of the inadequacy of the Vedas for the the sum mum bonum purpose of securing of humanity had taught by been other teachers.</p>
+<p>is further to that we showing have evidence recollected, that other</p>
+<p>Buddha, or Bnbaspati, had thinkers than also early days attacked the authority of the Vedas.</p>
+<p>Kautsa is the name of one who was most probably the distinguished among them.</p>
+<p>is certainly possible that his followers</p>
+<p>* by the were the people branded</p>
+<p>‘ the dark quality as of</p>
+<p>We have, therefore, in the passage in question.</p>
+<p>least two of thinkers, and recognised bodies different to whom one the words individual under thinker, discussion may apply, and unsafe, under these is plainly circumstances, to draw any chronological inference based particular body the hypothesis out c le of those being one intended three the the author.</p>
+<p>Before this part of the investigation, it may be interesting closing</p>
+<p>‘ turning the wheel,’ a phrase now to note, that the phrase so familiar to us as one of the household words of Buddhism, is used in the AnugitA with respect to king Ganaka.</p>
+<p>I do not think, however, that either alone, or even coupled with the word Nirva/^a, that phrase can be made the basis of any legitimate deduction in favour of the priority ofthe Anugiti to Buddhism. At the outside, the only deduction admissible, if any deduction were admissible, would be, that the Anugita was composed prior to the recognition, of Nirva;/a and</p>
+<p>But words. jSTakrapravartana specially</p>
+<p>Buddhistic</p>
+<p>I apprehend, necessarily priority to such recognition is not, synonymous with priority to the rise of Buddhism. The net result of this part of the investigation appears to be, that we have pretty strong grounds for holding the Anugita to belong to a period very considerably removed from the period of the Upanishads and the Bhagavadgit^ but that we have no tangible grounds on which to base any deduction regarding its priority or otherwise to the Sahkhya and Yoga systems of philosophy, or to the great movement of Gautama Buddha.</p>
+<p>There is only one other point, which we can establish in a not entirely unsatisfactory way, and to draw limits within which which enables us the closer</p>
+<p>That point is the the Anugita must have been composed.</p>
+<p>to Apastamba’s with reference the position</p>
+<p>I need not say again, that Dharma-shtra.</p>
+<p>I accept here the proposition about the age of Apastamba which has been laid down by Dr. Biihler, as a sufficiently satisfactory work-</p>
+<p>And accepting that proposition, ing hypothesis.</p>
+<p>I venture to suggest the fourth century B.C.</p>
+<p>as a not unlikely date</p>
+<p>It appears to me, that a comparison of for the Anugita, the Anugita and the rules of Apastamba upon one important point which they both deal with shows the priority of rules and the former work.</p>
+<p>the regulations allude touching the four Airamas or orders contained in the Anu-</p>
+<p>One circumgitd and in the Dharma-siitra of Apastamba. stance strikes us at once on comparing the two works on</p>
+<p>Apastamba goes very great deal into point. this minute details more than the Anugiti, although the latter the topic in any very summary work does not deal with</p>
+<p>Taking all the differences between the two works mode. together, and the fact that the Anugita sets about the disin a manner which seems intended to cussion of the topic be—not, indeed, absolutely exhaustive^ but still—very full, I am very strongly inclined to attribute the differences to development and progress of doctrine.</p>
+<p>actual will endeavour to illustrate this view by means of a few detailed</p>
+<p>And let us first take the order of householders instances h the Anugitd which gives precedence over the others. One of the injunctions laid down by the Anugiti is that the householder should always be devoted to his wife.</p>
+<p>Against this simple precept, we have a very minute series of rules prescribed by Apastamba, which is not necessary to refer specifically, but which may be seen several of the Sfitras contained in the first Kha;/&lt;^a of the first Pa/ala of</p>
+<p>Compare again the excessive minutethe second Prama. ness of the rules regarding the Bali-offering or the reception of guests, as given by Apastamba, with the simple statement of the Anugitd that the five great sacrifices should be per-</p>
+<p>There again, I think, we are to sec in this difference formed. of treatment the result of a pretty long course of ceremonial</p>
+<p>Proceeding to the rules regarding the Brahmaprogress. ^drin or student, an analogous phenomenon meets us there. Taking the subject of food, we have a considerable first number of detailed injunctions in Apastamba, compared with the simple rule of the Anugitd, that the student should, with the leave of his preceptor, eat his food without decrying it. Again with regard to alms, whereas the Anugitd simply</p>
+<p>Cf. pp. 358, 360 infra with Apastamba, pp. 9 seq., 103 seq., 114 seq. says that the student should take his food out of the alms received by him, Apastamba has an catena of elaborate rules as to how the alms are to be collected, and from }^hom, and so forth.</p>
+<p>Take again the provisions in the two works regarding the description of the cloth, staff, and girdle of the</p>
+<p>Apastamba student.</p>
+<p>various opinions on refers this subject, of which there is not even a trace in the Anugitd It appears that even before Apastamba’s time, distinctions had been laid down as to the description of girdle staff and cloth to be used by the different castes— distinctions of which is no hint in the Anugita, where all students, of whatthere ever caste, are spoken of under the generic name.</p>
+<p>These distinctions appear to me to point very strongly to that ceremonial and doctrinal progress of which we have spoken</p>
+<p>The tendency is visible in them to sever the Brdhabove. ma«as from the other castes—by external marks. And that it seems to me, must have tendency, in, as the merits set which had given the Brahma;/a caste its original position at the head of Hindu society were ceasing to be a living reality, and that caste was intrenching itself, so to say, more behind the worth and work of the early founders of its greatness, than the worth and work of their degenerating representatives. These comparisons, taken together, appear to me to warrant the proposition we have already laid down with regard to</p>
+<p>If we have not the priority of the Anugita to Apastamba.</p>
+<p>to the two other orders the relating referred rules forester and ascetic, it is because the scope for a comparison</p>
+<p>Those rules alone would scarcely of those is very limited.</p>
+<p>inference drawn above but</p>
+<p>I can perceive authorise the nothing in them to countervail the effect of the comparisons</p>
+<p>And it must be remembered, that the rules already made.</p>
+<p>less apt to undergo as to foresters and ascetics would be change than those as to students and householders. It appears to me that the view we have now expressed may be also supported by a comparison of the doctrines of the Anugitd and Apastamba touching the duties of Brdh-</p>
+<p>According to Apastamba, the occupations lawful ma^^as.</p>
+<p>Cf. also Biihler’s Gautama, p. 175. to Br^hma^^as are the famous six referred to in our Introto the Bhagavadgita, and two duction others superadded, namely, inheritance and gleaning corn in the fields.</p>
+<p>These in the Anugita, or in Manu either, last are not mentioned are, even according to Apastamba, common to Brahand with</p>
+<p>Kshatriyas and</p>
+<p>But ma^/as</p>
+<p>Vaijyas.</p>
+<p>regards six above the is worthy of note, that the referred Anugita apparently groups them into two distinct sets of</p>
+<p>The first set of three consists of those which, in our three. Introduction to the Bhagavadgita, we have characterised as constituting rather the rights than the duties of Brahma/^as,</p>
+<p>‘ means of livelihood for and which the Anugita describes as Brahma;/as.’ The other set of three consists of real duties, and these the Anugitd speaks of as</p>
+<p>‘ pious duties.’</p>
+<p>This grouping appears to me to furnish powerful corroboration of the view put forward in our Introduction to the Bhagavadgita. would seem, that the possession of the moral and spiritual merits which, according to the Gita, constituted the duty of Brahma;/as, in the simple and archaic society there disclosed, was developed, in a more advanced and artificial state of</p>
+<p>’ of the Anusociety, into the performance of the ‘pious duties git^ and the duties which are</p>
+<p>‘ the means of livelihood.’</p>
+<p>Then in the further social evolution, in the course of which the old spiritual view began to be forgotten, and the actual facts of the past began to be transmuted into the dogmatic rules of the future, the occupations of receiving presents, imparting instruction^ and sacrifices, became the special officiating at occupations of the Brahma;/as, and the distinction between these occupations from their higher duties was thrown into the background</p>
+<p>; and accordingly we find no allusion to any such distinction in Apastamba or Manu, or, as far as I know, in any other later embodiment of the current ideas on the subject^.</p>
+<p>If all this has been correctly argued, the conclusion derivable from it is in entire accord with that which we have already drawn, namely, that the Bhagavadgita, the Anugita, and the Dharma-sfitra of Apastamba, belong to<sup id="fnref:p229-1"><a class="footnote-ref" href="#fn:p229-1">18</a></sup></p>
+<p>and stages ancient</p>
+<p>Indian the stage history, that which the Gita belongs earliest, and that to which is the Apastamba belongs, the latest cf such stages. I am unable to find anything else in the way of internal evidence bearing upon the date of the Anugita.</p>
+<p>’ It appears investigation we have to me, that the date to which the now gone through leads is one which, in the present information, may be fairly accepted as a prostate of our</p>
+<p>It does not appear to me to conflict visional hypothesis. with any ascertained is pointed to as prodates, while bable by the various lines of testimony which we have here</p>
+<p>We now proceed to discuss one or two other considered. points which may have a bearing upon this topic, but which us any positive guidance present cannot yield in our</p>
+<p>And first among these, search for the date of the Anugita.</p>
+<p>various names that occur consider the deities let of the work.</p>
+<p>different parts have, then, Vish;Ai, 5ambhu,</p>
+<p>Soma,</p>
+<p>Agni,</p>
+<p>Aditya,</p>
+<p>Surya,</p>
+<p>Mitra,</p>
+<p>6^ish;/u,</p>
+<p>Rudra,</p>
+<p>Maghavat, A^andra,</p>
+<p>Siva,</p>
+<p>Varu;/a,</p>
+<p>Pra^^apati, Purandara, Indra, Brahman, 5atakratu, Dharma, N^raya;^a, lastly Uma under Vayu, Yama, Tvashfri, Hari, isvara, and different names, namely, Uma, Mihei'vari, and</p>
+<p>Parthree</p>
+<p>Now, leaving aside for the moment the three names vati. of Uma, which from the passage where they are appear used to be all three the names of the same goddess, there is no doubt that in the list above set out, some of the names are merely used different passages, but still to indicate the same being.</p>
+<p>Indra, 5atakratu, Purandara, and</p>
+<p>Thus, Maghavat are really the names of one and the same deity. But when Soma is mentioned as the deity presiding over tongue, and ATandramas over as the deity presiding the names becomes doubtful whether the two mind, the really indicate the same later Sanskrit deity, albeit Soma and ATandramas both signify the moon.</p>
+<p>Similarly, when Arka is said to be the deity presiding over the eye, and Mitra over another organ, it seems open to question whether Arka and</p>
+<p>Mitra both signify the sun there, they undoubtedly do in classical Sanskrit.</p>
+<p>True is, that even in such a recent work as the SAnkhya-sdra, this mention of two of Arka and</p>
+<p>Mitra presiding several deities</p>
+<p>But is plain, that that circumstance organs does occur.</p>
+<p>have bearing inquiry before the can the for based on older is avowedly a compilation Sdhkhya-sara authorities, and in the particular part under consideration, really reproduces a passage from some older work.</p>
+<p>It cannot, therefore, be argued, that because Arka and Mitra were identified with one another at the time of the Sankhya-sara, deities of two separate organs, and yet are mentioned* as therefore, they must have as one been regarded also the older original work where they are also mentioned as</p>
+<p>And of two separate organs.</p>
+<p>it may, perhaps, be deities remarked here in passing, that the Vedanta Paribhasha has Mr/tyu instead of Mitra, which would of the get rid diffi-</p>
+<p>; while as regards Soma and A^andraculty here altogether mas, the passage in the Sankhya-sAra reads Pra/^'ctas instead of Soma, which would get difficulty above rid of the other</p>
+<p>Whether these discrepancies are owing to any pointed out.</p>
+<p>lists of organs and tampering with deities, at a time the when the later identifications between different deities took place, or whether they are to be explained on some other</p>
+<p>And, therefore, theory, is impossible at present to say. it is also unnecessary to pursue the inquiry here any further. It must for the present to have drawn attention to suffice the matter. Akin to this point, though quite distinct from is one which arises on a passage where the emancipated being identified with Vish«u, Mitra,. Agni, Varu;^a, and Pra^^- pati K Now it is reasonable to suppose, that the deities thus specified here must have been among those held in highest time, the whole significance of the passage repute at the where they are mentioned requiring that that should</p>
+<p>But in our Pantheon as disclosed by our later literature, Mitra and Agni and Varu;/a occupy but a very sub-</p>
+<p>Even ordinate position.</p>
+<p>in Kdlidasa^, the subordination of these deities to our celebrated Trinity seems to be quite<sup id="fnref:p231-1"><a class="footnote-ref" href="#fn:p231-1">19</a></sup></p>
+<p>But, on the other hand, in the Vedic fully established. theogony, they are among the most prominent deities. the Taittiriya-upanishad, we ha e in the very first sentence Mitra, Varu;/a, Vish;/u, and Brahman (who may be idenwith mentioned together, and</p>
+<p>Praj^pati) tified all their</p>
+<p>This does not help in fixing a date for blessings invoked. the Anugita it lends some support to the conclusion</p>
+<p>; but at on point, by showing already arrived that the that theogony of the Anugita is not yet very far removed from the theogony of the Vedic times, while is separated by a considerable interval from the theogony disclosed in the works of even such an early writer of the classical period as Kalidasa. Another point of similar bearing on our present investiis the mode in which the gation story of Parai-urama in the Anugitd.</p>
+<p>There first place no dealt with in the his being an incarnation of Vish;/u, nor to the '’allusion to him between and namesake, encounter the son his</p>
+<p>We have, on Da^aratha and the hero of the Rdmaya;^a. the contrary, an explicit statement, that after the advice entirely abandons the slaughter of the</p>
+<p>‘ Pitres of the and penance thereby Kshatriyas, resorting achieves</p>
+<p>We have elsewhere argued^, that the final emancipation. theory of Parai'urama being an incarnation of Vish;/u, must have probably originated prior to the time of Bhartr/hari,</p>
+<p>The but time of Kalidasa.</p>
+<p>than the allusion later Para.yurama in the work before us does not, however, enable us to judge of its chronological position with reference to</p>
+<p>But the last point discussed renders it unnecessary Kalidasa.</p>
+<p>It may be noted, by the to consider this question further.</p>
+<p>the AnugM</p>
+<p>Parnjurama, although way, represents that father, who was in the A^rama or hermitage of his living a Rtshi, as mounting a chariot for the purpose of sweeping</p>
+<p>Whence he obtained a away the kinsmen of Kartavirya. chariot in a hermitage, the Anugita does not explain. In connexion with the episode of Para.yurama, may be it, of list which the course the noted the occurs<sup id="fnref:p232-1"><a class="footnote-ref" href="#fn:p232-1">20</a></sup></p>
+<p>I am degraded Kshatriya tribes, of Dravi^as, v^abaras, &amp;c.</p>
+<p>give us any further unable to see that those names can far as they than in so help in our present investigation of the Anugita, there must have show the time that, been some information about the south of India available of the Anugiti districts where the author the lived. Some of the tribes mentioned appear to have been located</p>
+<p>But is a in the south of the</p>
+<p>Indian peninsula.</p>
+<p>this far point on which we shall have to say something more discussing the next item of internal evidence to which we is enough to point out that some of</p>
+<p>Here shall refer.</p>
+<p>in the Anugita mentioned are also referred to the tribes in no less a work than the Aitareya-brahma;m k We come enumeration next the the principal in one passage of the Anumountains which is contained</p>
+<p>Those mountains are the Himalaya, the</p>
+<p>Pariydtra, gitd.</p>
+<p>Sahya, the Vindhya, the</p>
+<p>Trikit/avat, the vSveta, the the Nila, the Bhasa, the KoshZ/mvat, the Mahendra, the M^lya-</p>
+<p>I am not sure whether vat, and perhaps the Guruskandha.</p>
+<p>last name is intended to be taken as a proper name, the</p>
+<p>Now compared with or only as an epithet of Mahendra. the mountains mentioned in the Bhagavadgiti, this is cer-</p>
+<p>The Gita mentions only Meru^ t^ily a remarkable list.</p>
+<p>here we have and Himalaya;</p>
+<p>the* Anugita while the Sahya, and Malaya, and Triku/avat, and Nila</p>
+<p>(the same, I presume, with the modern Nilgiri, the Sanatorium of the Madras west and</p>
+<p>Presidency), which take the far the Mahendra and and south of the</p>
+<p>Indian peninsula Mdlyavat, which, coupled with the mention of the river Ganges, cover a considerable part of the eastern distriets. The Pariyatra and Vindhya occupy the regions of Central</p>
+<p>The Anugita, therefore, seems to belong India.</p>
+<p>that period in the history of India^hen pretty nearly the whole, ^ Haug’s ed., p. 183. And see generally on these tribes, Wilson’s VishwuPurawa (Hall’s ed.% vol. ii, p. 170 seq., and 6’anti Parvan (Moksha), chap. 207, st. 42. ^ This is also mentioned in the Anugita, but in a different passage.</p>
+<p>The Nila is said by Professor Wilson to be a mountain in Orissa.</p>
+<p>But our suggestion has, I find, been already made by Dr. F. E. Hall also see on this, and generally, Wilson’s Vishwu Purawa, p. 141</p>
+<p>Hall).</p>
+<p>See</p>
+<p>Indian vol.</p>
+<p>seq.</p>
+<p>also Antiquary, VI, 133 seq. if not continent was absolutely the whole, of the Indian known to the Sanskrit-speaking population of the country. When was this knowledge reached ?</p>
+<p>difficult to fix the precise period</p>
+<p>; and even if it could be fixed, it would not help us to fix satisfactorily any point of time to whiqh it may be pointed the Anugita could be</p>
+<p>But attributed. out here, that in Pata^/;ah‘’s Mahdbh^shya we have evidence of such knowledge having been possessed by the Aryas in the second century truth, the evidence availabl-e the Mahabhashya in the Anuis even fuller than this</p>
+<p>For Pata^^^ali tells us of a town, or city in the south git^. named</p>
+<p>K^;Hnpura^;</p>
+<p>of the dominions speaks of the kings, and and</p>
+<p>Kerala the</p>
+<p>Kola, districts*'^;</p>
+<p>and he tanks south refers also the large of the makes allusions to linguistic usages current in the southern and</p>
+<p>Before time provinces</p>
+<p>Pata^^ali’s there othei' had of Ceylon, and the taken place Mahendra’s invasion invading army must have penetrated through the ^iithern</p>
+<p>And had put up been provinces.</p>
+<p>there also the great so much Inscriptions of Aj'oka, which have attracted terest, and are proving such prolific sources of information</p>
+<p>One of these inscripin various departments of knowledge. tions was at Ga^^am, which from not very the far Mahendra mountain alluded to in the Anugita^.</p>
+<p>All these facts support the conclusion drawn by General Cunningham from the correctness of the information given to Alexander</p>
+<p>‘ the the Great by the Hindus time, namely, that his Indians, even at that early date in their history, had a very accurate knowledge of the form and extent of. their native</p>
+<p>And only do they support that conclusion, not land^.’ they show that the knowledge covered oth^t facts regarding<sup id="fnref:p234-1"><a class="footnote-ref" href="#fn:p234-1">21</a></sup><sup id="fnref:p234-2"><a class="footnote-ref" href="#fn:p234-2">22</a></sup><sup id="fnref:p234-3"><a class="footnote-ref" href="#fn:p234-3">23</a></sup><sup id="fnref:p234-4"><a class="footnote-ref" href="#fn:p234-4">24</a></sup><sup id="fnref:p234-5"><a class="footnote-ref" href="#fn:p234-5">25</a></sup> their native land than its form and extent.</p>
+<p>follov^s conenumeration of mountains does not sequently that this to be brought down of the Anugitd the date require later period than the fourth century B.C., and leaves accept whatever open conclusion the therefore, available may seem other evidence the justify.' other hand, plain positive that affords also, to when the Anugitd was composed, and information therefore we need not dwell any further upon the point on the present occasion. There are a few other points which arise upon the contents of the Anugita, but which arc not, in the present condition of our knowledge, capable of affording any certain guidance</p>
+<p>Thus we have the story of in our present investigation. Dharma appearing before king 6^anaka disguised as a Brah-</p>
+<p>I am not aware of any case of such disguises occurma;?a. ring in any of the Upanishads, although there are numerous parallel instances throughout the Puranik literature however, difficult to draw any definite chronological infer-</p>
+<p>There ence from this fact.</p>
+<p>is further the reference to the attack of Rahu on the sun.</p>
+<p>in the present difficult, state of our knowledge, to say for certain, when the theory of eclipses there implied was prevalent.</p>
+<p>In the AV/andogya-upanishad ^ we have the emancipated self compared to the</p>
+<p>And a text of the moon escaped from the mouth of Rahu. Rig-veda, quoted by Mr. Ya^v^esvara J?astrin his Aryaspeaks of the demon Rahu attacking the vidy^sudhakara</p>
+<p>Here again we have another matter of sun with darkness. some interest but I cannot see that any safe deduction can without a more ample knowledge of derived from</p>
+<p>Take other relevant matters than is at present accessible.</p>
+<p>certain practices which look very again the references much like the practices of the G'ainas of the present day. Is the Anugita, then, earlier or later than the rise of the Caina system ?</p>
+<p>is not safe, I think, to found an answer to this question upon the very narrow basis afforded by the<sup id="fnref:p235-1"><a class="footnote-ref" href="#fn:p235-1">26</a></sup><sup id="fnref:p235-2"><a class="footnote-ref" href="#fn:p235-2">27</a></sup></p>
+<p>But it may be observed, that the pre-passage referred to. cepts laid down in the passage in question are laid down as precepts for orthodox Hindus, and not as the doctrines of</p>
+<p>They are also very general, and not so a heretical sect. minute as those which the (Jainas of the present day observe as binding upon them.</p>
+<p>If, therefore, any conclusion is to be drawn from these it must be that the Anugit^ precepts, must have been composed prior to the rise of (S^ainism</p>
+<p>; and that Gainism must have appropriated and developed this doctrine which it obtained from the current Brahmanism^.</p>
+<p>Anugita must be a very ancient work the this is not, however, necessary to further work out indeed. this line of argument, having regard to the opinions recently expressed by Mr. Thomas^, rehabilitating the views enunciated long ago by Colebrooke and others.</p>
+<p>If those views are correct, and if 6'ainism was a dominant system in this country prior even to the time of Gautama Buddha, and are right in the suggestion—for further, we is no more, it must be remembered—that the Anugitd dates from it would seem to period prior to the rise of G^ainism, then follow that the Anugita belongs to some period prior to the</p>
+<p>All this, however, at present very sixth century hypothetical, and we draw only that the attention question may be hereafter considered when fuller materials for expressing a final judgment upon it become accessible. Meanwhile, having regard to the views above alluded to as so elaborately put forward by Mr. Thomas, possible that, in the present state of our knowstill to hold for us century not too ledge, the fourth early third to the Anugita, even on the assumption a date to assign that the precepts contained in that work regarding the care to be taken of worms and insects were borrowed by it from</p>
+<p>With this negative result, we must for thi (7aina system. the present rest contented.</p>
+<p>fact of similar nature to those we have now<sup id="fnref:p236-1"><a class="footnote-ref" href="#fn:p236-1">28</a></sup><sup id="fnref:p236-2"><a class="footnote-ref" href="#fn:p236-2">29</a></sup><sup id="fnref:p236-3"><a class="footnote-ref" href="#fn:p236-3">30</a></sup></p>
+<p>We allude dealt with may, perhaps, be also noticed here. to the stanzas which we find in the Anugit^ and also in the 5anti Parvan of the Mahabharata and in the Manusmr/ti.</p>
+<p>is also one which the Anugita has in common with There the Parbish/a of Yaska’s Nirukta^.</p>
+<p>is not possible, conceive, to say finally whether one of these works borrowed these stanzas from the other of them while, on the other possible, as already argued by us in the hand, is quite Introduction to the Gita, that all these works were only reproducing from some entirely different work, or that the stanzas in question were the common property of the thinkers of the time. We have no means available for deciding between these conflicting hypotheses. We have thus noticed all the salient points in the evidence, external and internal, which is available for determining the</p>
+<p>Nobody position of the Anugita in our ancient literature. who has seen even a little of the history of that literature will be surprised at the quantity or quality of that evidence, or the nature of the conclusions legitimately yielded by have endeavoured express those conclusions language which should not indicate any greater certainty to them than can fairly be claimed attaching for them. The net result appears to be</p>
+<p>The Anugitd may be this. taken with historical certainty to have been some centuries in the time</p>
+<p>It was very old of the great</p>
+<p>.Sahkar^^arya. probably older than the Dharma-sfitras of Apastamba, but by what period of time we are not in a position at present was, perhaps, older than the define.</p>
+<p>also rise Buddhism and Cainism, and of the Yoga philosophy</p>
+<p>; but on this is impossible to say anything with any approach is, on the other hand, almost certain that to confidence. it belongs to a period very considerably removed from the older Upanishads</p>
+<p>; probably removed by a distance of some centuries, during which ‘stories’ not contained in the Upanishads had not only obtained currency, but also come to be</p>
+<p>And yet the period to regarded as belonging to antiquity which the work belongs was one in which the Upanishads were only reverenced as the authoritative opinions of eminent men, not as the words of God himself ^</p>
+<p>In this respect, it may be said that the Anugita seems rather to belong to an earlier stratum of thought than even the Sanatsu^tiya, in which</p>
+<p>G';/anak4«^a, as forming a part of the Vedic canon, seems to be recognised</p>
+<p>But it is abundantly clear, that the Anugita stands at a very considerable chronological distance from the Bhagavadgita.</p>
+<p>We have not Such are the results of our investigation. thought it necessary to discuss the verse or the language of</p>
+<p>But it must in fairness be pointed out, that upon the work. the whole, the verse and language are both pretty near the classical model.</p>
+<p>There are, it is true, a few instances of the metrical anomalies we have noticed elsewhere, but having to the extent of the work, those instances are regard far</p>
+<p>The language and from being very numerous.</p>
+<p>style, too, smooth and though, judging are not quite polished from them alone, I should rather be inclined to place the</p>
+<p>But that suggests a Sanatsu^atiya prior to the Anugita. question which we cannot now stop to discuss. One word, in conclusion, about the translation.</p>
+<p>The text in the commentary of used has been chiefly that adopted Ar^una Mura, a commentary which on the whole</p>
+<p>I prefer very much to that of Nilaka«//^a, which has been printed in the Bombay edition of the Mahibharata.</p>
+<p>Ar^una Mura, affords some explanation where explanation as a rule, wanted, and does not endeavour to suit his text to any fore-</p>
+<p>His comments have been of the greatest gone conclusion.</p>
+<p>; and my only regret possible help to me is that the only copy of his commentary which was available to me, and the use of which I owe to the kindness of my friend Professor Bhd;/^drkar,. was not as correct a one as could be desired.</p>
+<p>short work into the Vishama.yloki, a I have looked also containing notes on difficult passages of the Mahabharata. ^ See p. 211 supra.</p>
+<p>The Buddhists seem to have borrowed the division of<sup id="fnref:p238-1"><a class="footnote-ref" href="#fn:p238-1">31</a></sup> The MS.</p>
+<p>the Government it belonging</p>
+<p>Collection of MSS. deposited in Deccan College was lent me also by</p>
+<p>The principles adopted in the trans- Professor Bhd^^drkar. lation and notes have been the same as those followed the other pieces contained in this volume.</p>
+<p>I take this opportunity of stating that it is not at all certain that Ar^una Mii-ra is the name of the author of the commentary which</p>
+<p>I have used.</p>
+<p>in supfind that posing Ar^na Mura to be the author,</p>
+<p>I confounded that commentary, which does not mention author’s name, its the commentary on another with of the Mah^- section bharata which does give its author’s name as Ar^na Mura, is also among the MSS. purchased by Professor and which the Government of Bombay. Bha;/£3^rkar for with</p>
+<p>(See to these MSS. regard</p>
+<p>Professor</p>
+<p>Report on</p>
+<p>Bha;^^/4rkar’s the Search for Sanskrit MSS. of 7th July, 1880.)</p>
+<p>A N U G</p>
+<p>I T A.</p>
+<p>Chapter</p>
+<p>(raname^ya ’</p>
+<p>said conversation, O</p>
+<p>What one ^ twice-born took place between the high-souled Kejava and Ar^una, while they dwelt in that palace ® after slaying their enemies ?</p>
+<p>VawampAyana said</p>
+<p>The son of Pmhcl, after becoming possessed of kingdom undisturbed his enjoyetl</p>
+<p>(state), himself in the company of Krfshwa, full of delight once, O king! they</p>
+<p>And in that'heavenly palace.</p>
+<p>go, surrounded by happened people, and their of the palace which rejoicing, to a certain portion</p>
+<p>Then Ar^una, the son of V^ndw, resembled heaven. having surveyed wi|h delight that lovely palace, in the company of Krfsh»a, spoke these words whose you of mighty arms you mother</p>
+<p>! when the battle was about to commence, Devaki * I became aware of your greatness, and that divine to whom the MahSbhirata, as we have * This is the prince purports to have been related.</p>
+<p>I. e. ValratnpSyana, who</p>
+<p>Mahibbirata the</p>
+<p>(?anarelates me^ya. ” This appears</p>
+<p>Indraprastha, and to have been situated for the Pawrfa'fas by the demon'*May^ as have been the one built related in the Sabh^ Parvan.<sup id="fnref:p240-1"><a class="footnote-ref" href="#fn:p240-1">32</a></sup></p>
+<p>But that, O Ke^ava form of yours ^</p>
+<p>! which through affection (for me) you explained before has all disappeared, O from my tiger-like man!</p>
+<p>degenerate</p>
+<p>Again and again, however, feel a curiosity mind.</p>
+<p>(now), O MAdhava</p>
+<p>But</p>
+<p>I you about those topics. will be going at no distant date to DvArakd.’</p>
+<p>Vai^ampAyana said</p>
+<p>Thus addressed, that best of speakers, "Krishna., possessed of great glory, replied in these words after embracing Ar^na.</p>
+<p>VAsudeva said</p>
+<p>From me, O son of PrfthA! you heard a mystery, and about learnt the about eternal ^</p>
+<p>(principle), piety in (its true) form, and about all the everlasting worlds</p>
+<p>It is excessively disagreeable to me, that you should not have grasped it through want</p>
+<p>And the recollection (of it) now again intelligence.</p>
+<p>Really, O son of Vkndu is not possible</p>
+<p>(to me). you are devoid of faith and of a bad intellect.</p>
+<p>And, O Dhanaw^ya it is not possible for me to repeat in full (what</p>
+<p>For that doctrine was</p>
+<p>I said before).</p>
+<p>•' of the perfectly adequate for understanding the seat Brahman,</p>
+<p>It is not possible for me to state it again</p>
+<p>For then accompanied by my in that way.</p>
+<p>full mystic power ®, the Supreme you declared Brahman.</p>
+<p>But</p>
+<p>I shall relate an ancient story upon</p>
+<p>Cf. BhagavadgJta, chapters X and XI passim.</p>
+<p>I.e. in the Bhagavadgita.</p>
+<p>This may also be taken with piety thus<sup id="fnref:p241-1"><a class="footnote-ref" href="#fn:p241-1">33</a></sup><sup id="fnref:p241-2"><a class="footnote-ref" href="#fn:p241-2">34</a></sup><sup id="fnref:p241-3"><a class="footnote-ref" href="#fn:p241-3">35</a></sup><sup id="fnref:p241-4"><a class="footnote-ref" href="#fn:p241-4">36</a></sup><sup id="fnref:p241-5"><a class="footnote-ref" href="#fn:p241-5">37</a></sup><sup id="fnref:p241-6"><a class="footnote-ref" href="#fn:p241-6">38</a></sup></p>
+<p><em>Scan pages 208–241 of the <a href="https://archive.org/details/in.ernet.dli.2015.31071">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p212-1">
+<p>is correct, ance with ^ In the beginning of his gloss on the Anugita he says, that he proposes to</p>
+<p>And</p>
+<p>the Anugita, &amp;c.—Anugitadishu.</p>
+<p>the</p>
+<p>passages explain</p>
+<p>difficult outset of his gloss on the whole Parvan he says, that in the Anugita we have a statement of the miseries of birth, &amp;c. as a protest against worldly life</p>
+<p>in the</p>
+<p>; and in the Guru- Brahma Gltd we have a recommendation of Prawdyama, See. rishyasawvada we have a eulogium on the perception of the self as distinct from PrakrAi or nature, and incidentally a protest against Prav^Vtti or action.</p>
+<p>P . 21,&#160;<a class="footnote-backref" href="#fnref:p212-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p213-1">
+<p>See p. 206 note.&#160;<a class="footnote-backref" href="#fnref:p213-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p214-1">
+<p>See II, 120.&#160;<a class="footnote-backref" href="#fnref:p214-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p214-2">
+<p>39, and cf, p. 1 76 with Vishwu XXX, 44 seq.&#160;<a class="footnote-backref" href="#fnref:p214-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p216-1">
+<p>In fact the Brahmawa is not identified with the Supreme Being afterwards. But that fact has not much bearing on the question here.</p>
+<p>Cf. Wilson’s Dajakumara^arita, Introd. p. 22.&#160;<a class="footnote-backref" href="#fnref:p216-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p216-2">
+<p>The third</p>
+<p>that a work independently written was afterwards</p>
+<p>alternative,</p>
+<p>is one which in the circumstances here bodily thrown</p>
+<p>the MahSbharata,</p>
+<p>into seems to me improbable.&#160;<a class="footnote-backref" href="#fnref:p216-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p216-3">
+<p>See also pp. 235, 252, 299.&#160;<a class="footnote-backref" href="#fnref:p216-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p217-1">
+<p>See .SaAkara, 61lriraka Bhfishya, p. 736.</p>
+<p>That, however, may be a quotation from some other work.</p>
+<p>It may be noted thilt</p>
+<p>passages quoted in the Bh^shya on Sanatsq^tiya</p>
+<p>I, 20 and</p>
+<p>I, 41 are not to be traced in our copies, though expressly stated there to have been taken from the Ani^ltl&#160;<a class="footnote-backref" href="#fnref:p217-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p219-1">
+<p>See pp. 325-365. Cf. Lalita Vistara, p. 17.&#160;<a class="footnote-backref" href="#fnref:p219-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p219-2">
+<p>See Gita, p. 126.&#160;<a class="footnote-backref" href="#fnref:p219-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p219-3">
+<p>See Br/hadara«yaka, p. 454, and Kaushitaki, p. 68.&#160;<a class="footnote-backref" href="#fnref:p219-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p219-4">
+<p>See Biihler’s Apastamba I,</p>
+<p>i, 3, ii, Gautama II, 13, and Manu II, 178.&#160;<a class="footnote-backref" href="#fnref:p219-4" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p219-5">
+<p>P. 21 seq.</p>
+<p>T P. 329.&#160;<a class="footnote-backref" href="#fnref:p219-5" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p220-1">
+<p>See note at p. 353.</p>
+<p>P, 24 supra.&#160;<a class="footnote-backref" href="#fnref:p220-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p222-1">
+<p>This seems to be also the implication of the passage at p. 309, where the rules for 6nal emancipation are alluded to.&#160;<a class="footnote-backref" href="#fnref:p222-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p224-1">
+<p>See also the gloss on chap. XXXIV, st. 14.&#160;<a class="footnote-backref" href="#fnref:p224-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p224-2">
+<p>See Gautama, pp. Iv and 191.&#160;<a class="footnote-backref" href="#fnref:p224-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p229-1">
+<p>different ^ In Gautama X, 1-3, the ‘pious duties’ are called ‘obligatory,’ the</p>
+<p>others ‘additional for Brahiuawas.’</p>
+<p>See the note on the passage</p>
+<p>in BUhler’s edition, and cf. Gautama VIII, 9, 10.&#160;<a class="footnote-backref" href="#fnref:p229-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p231-1">
+<p>See p. 345. ^ See inter alia, Kumara II, 20 seq., and VII, 44 seq., and cf. our Bhart?'«hari (Bombay Sanskrit Classics), Introd. p. xix.&#160;<a class="footnote-backref" href="#fnref:p231-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p232-1">
+<p>Was the [Skt.] copied from Homer P pp. 56, 57. ^ See&#160;<a class="footnote-backref" href="#fnref:p232-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p234-1">
+<p>Banaras ed., p. 74 (IV, 2, 2). P. 60 (IV,</p>
+<p>See also p. 65.&#160;<a class="footnote-backref" href="#fnref:p234-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p234-2">
+<p>See Mahabhashya, p. 82</p>
+<p>and</p>
+<p>cf. Muir, Sanskrit</p>
+<p>p. 16 Texts, vol.</p>
+<p>ii, pp. 152, 355.&#160;<a class="footnote-backref" href="#fnref:p234-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p234-3">
+<p>See Cunningham’s Corpus Inscriptionum, I, p. 1,</p>
+<p>And compare also the information&#160;<a class="footnote-backref" href="#fnref:p234-3" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p234-4">
+<p>See Ancient Geography of India, p. 3. collected in the Periplus of the Eurythryaean Sea (translated by Mr. McRindle),&#160;<a class="footnote-backref" href="#fnref:p234-4" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p234-5">
+<p>1 2-1 36, where a largewumber of ports is mentioned as existing on the Indian</p>
+<p>The Perij^lus seems to date from about 90 a.d. (see ibid. p. 5). coasts.&#160;<a class="footnote-backref" href="#fnref:p234-5" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p235-1">
+<p>And see, too, Kalidasa Kumara V, st. 84,&#160;<a class="footnote-backref" href="#fnref:p235-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p235-2">
+<p>P. 622.</p>
+<p>Kalidasa’s</p>
+<p>the</p>
+<p>true explanation</p>
+<p>of eclipses</p>
+<p>Raghuva///jra</p>
+<p>See Canto XIV, 40. alluded to. One other ^ As the Buddhists did in sundry instances. Cf. inter alia BiihlerV Gautama,&#160;<a class="footnote-backref" href="#fnref:p235-2" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p236-1">
+<p>Was the Ramayawa copied from Homer ? pp. Iv and 1 91 . And cf. also&#160;<a class="footnote-backref" href="#fnref:p236-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p236-2">
+<p>pp. 48, 49.&#160;<a class="footnote-backref" href="#fnref:p236-2" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p236-3">
+<p>See Mr. Thomas’s very elaborate discussion of the whole subject</p>
+<p>in the Journal of the Royal Asiatic Society (New Series), vol. ix, p. 155 seq. Cf. Anugha I, 36 with Yaska (ed. Roth), p. 190. ^ Some of the Pnratana e. g, that of Narada and Devamata, are Itihdsas, not traceable in any Vedic work kno^ to us. Devamata’s name I do not find referred to anywhere else.&#160;<a class="footnote-backref" href="#fnref:p236-3" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p238-1">
+<p>See</p>
+<p>p. 146</p>
+<p>supra. Karma and Gwanak^w^as.</p>
+<p>See Dr. Ka^endralila Mitra’s Lalita Vistara (transl.),</p>
+<p>The division, therefore, was proHably older than the first century b. c. p. 2 j.&#160;<a class="footnote-backref" href="#fnref:p238-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p240-1">
+<p>This is a rather unusual form of address.&#160;<a class="footnote-backref" href="#fnref:p240-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p241-1">
+<p>and learnt about the eternal piety in (its true) form.’&#160;<a class="footnote-backref" href="#fnref:p241-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p241-2">
+<p>As to the plural, see A'ahkara on Mu«(/aka, p. 330.&#160;<a class="footnote-backref" href="#fnref:p241-2" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p241-3">
+<p>Cf. GitS, p. 78.&#160;<a class="footnote-backref" href="#fnref:p241-3" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p241-4">
+<p>understanding&#160;<a class="footnote-backref" href="#fnref:p241-4" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p241-5">
+<p>here we might, perhaps, For&#160;<a class="footnote-backref" href="#fnref:p241-5" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p241-6">
+<p>attaining.’ The original word means both understanding substitute and attaining.</p>
+<p>cf. GitS, p. 8a.&#160;<a class="footnote-backref" href="#fnref:p241-6" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-xix.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 37. CHAPTER XIX">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+37. CHAPTER XIX
+</div>
+</div>
+</a>
+<a href="chapter-i-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: 38. CHAPTER I (2)">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+38. CHAPTER I (2)
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
