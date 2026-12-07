@@ -1,0 +1,645 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-mahabharatakris00ganggoog-text/section-cli.html">
+<link rel="prev" href="section-cxlvii.html">
+<link rel="next" href="section-clx.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2ead9771f8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>23. Section CLI - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#231-section-cli" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+23. Section CLI
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Mahabharata of Krishna-Dwaipayana Vyasa translated into English prose (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mahabharata.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE MAHABHARATA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="anucasana-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+ANUCASANA PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mahabharata-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE MAHABHARATA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Section VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Section XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Section XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xix.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Section XIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Section XXII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xxvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Section XXVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xl.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Section XL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xli.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Section XLI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xliii.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Section XLIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-liii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Section LIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-lvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Section LVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-lxiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Section LXIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-lxvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Section LXVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-lxix.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Section LXIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-lxxiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Section LXXIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-cix.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Section CIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-cxxxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Section CXXXII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-cxxxvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Section CXXXVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-cxxxvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Section CXXXVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-cxli.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Section CXLI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-cxlvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. Section CXLVII
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+23. Section CLI
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="section-cli.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+23. Section CLI
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#231-section-cli" class="md-nav__link">
+<span class="md-ellipsis">
+23.1 Section CLI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="section-clx.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. Section CLX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-clxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. Section CLXII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-clxv.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. Section CLXV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appeal.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPEAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="advertisement.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADVERTISEMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notice.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTICE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mahabharata-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE MAHABHARATA (3)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#231-section-cli" class="md-nav__link">
+<span class="md-ellipsis">
+23.1 Section CLI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-23-section-cli">Chapter 23: Section CLI<a class="headerlink" href="#chapter-23-section-cli" title="Permanent link">&para;</a></h1>
+<h2 id="231-section-cli">23.1 Section CLI<a class="headerlink" href="#231-section-cli" title="Permanent link">&para;</a></h2>
+<p>Section CLI.</p>
+<p>"Yudhishthira said, — * Who deserve to be worshipped ? Who are they unto whom we should bow ? How, indeed, should WO behave towards whom ? Wh^ course of conduct, O grandsire, towards what classes of persons is regarded fisiultless ?'^</p>
+<p>^'Bbishma said, — ^'The humiliation of Brahmanas would humiliate the very deities. By bowing unto Brahmanas one does not, O Yudhishthira, incur any fault.* They, indeed, deserve to be worshipped* They deserve to have our bows. Thou shouldst behave towards them as if they are thy sons. Indeed, it is those men endued with great wisdom that uphold all the W'Orlds*^ The Brahmanas are the great caiise- •way3 o£ Righteousness in respect of all the worlds. Their happiness consists in renouncing all kinds of wealtL They cure devoted to the vow of restraining speech.^ They are agreeable to all creatures, and observant of diverse excellent vows. They are the refuge of all creatures in the universe. They are the authors of all the regulations which govern the worlds. They are possessed of great fame.* Penances are always their great wealth. Their power consists in speech. Their energy flows firom the-duties they observe. Conversant will all duties, they are possessed of minute vision, so that^ they ave cognizant of the subtlest considerations.*' They are of righteous desires. They live in the observance of well-performed duties. They are the cause- ways of Righteousness. The four kinds of living creatures exist, depending upon them as t^ir refuge.^ They are the path or road along which all should goi They are the guides of all. They are the eternal upholders of all the sacrifices. They always uphold the heavy burthens of sires and grandsires.^ They never droop under heavy weights even when passing along difficult roads, Uke strong cattle. They are attentive to the requirements of Pitris, and deities and guests. They are entitled to eat the first portions of Havya and Kavya.* By the very food they eat, they rescue the three worlds from great fear. They are, as it were, the Island (of refuge) for all worlds. They are the eyes of all persons endued with sight.^^ The wealth they possess consists of all the branches of knowledgje known by the name of Giksha, and all the Crutis. Endued with great skill, they are conversant with the most subtile relations of things. They are well acquainted with the ends of all things, and their thoughts are always employed upon the science of the soul.^^ They are endued with the knowledge of the beginning, the middle, and the end of all things, and they are persons in whom doubts no longer exist inconsequence of the certitude of their knowledge. They are fully aware of the distinctions between what is superior and what is inferior. They it is who attain to the highest end." Freed from all attachments, cleansed of all sins, transcending all pairs of opposites (such as heat and cold, happiness and misery, &amp;c.), they are unconnected with all wordly things. Deserving of every honor, they are always held in great esteem by persons endued with knowledge and high souls.^^ They cast equal eyes on sandal paste and filth or dirt, on what is food and what is not food. They see with an equal eye their brown vestments of coarse cloth and fabrics of silk and animal skins.^* They would live for many days together without eating any food, and dry up their limbs by such abstention from all -sustenance. They devote themselves earnestly to the study of the Vedas, restraining their senses.^^ They would make gods of those that are not gods, and not gods of those that are gods. Enraged, they can create other worlds and other Regents of the worlds than those that exist.** Through the curse of those high-souled ones, the ocean became so saline as to be undrinkable. The fire of their wrath yet bums in the forest of Dandaka, unquenched by time.*^ They are the gods of the gods, and the cause of all causes. They are the authority of all authorities. What man of intelligence and wisdom is there that would seek to humiliate them ?*® Amongst them the young and the old all deserve honors. They honor one another (not in consequence of distinctions of age but) in consequence of distinctions in respect of penances and knowledge.** Even the Brahmana that is destitute of knowledge is a god and is a high instrument for cleansing others. He amongst them, then, that ia possessed of knowledge is a much higher god and like unto the ocean when full (to the brim).^® Learned or unlearned, the Brahmana is always a high deity. Sanctified or unsanctified (with the aid of Mantras), Fire is ever a great deity.'^ A blazing fire, even when it burns on a crematorium, is not regarded as tainted in consequence of the character of the spot whereon it bums. Clarified butter looks beautiful whether kept on the sacrificial altar or in a chamber.^^ So if the Brahmana be always engaged in evil acts, he is still to be regarded as deserving of honors. Indeed, know that the Brahmana is always a high deity !'""</p>
+<p>Section CLII.</p>
+<p>"Yudhishthira said, — 'Tell us, O king, what is that reward at^sLched to the worship of Brahmanas, seeing which thou worshippest them, O thou of superior intelligence ! Indeed, what is that success, flowing from their worship, guided by which thou worshippest them ?'^</p>
+<p>"Bhishma said, — 'In this connection is cited this old narrafive of a conversation between Favana and Arjuna, O Bha^ rata !' Endued with a thousand arms and great beauty the mighty Kartavirya, in days of yore, became the lord of all the world. He had his capital in the city of MahishmatL' Of unbaffled prowess, that chief of the Haihaya race of Kshatriyas swayed the whole Earth with, her belt of seas, together wdth all her islands and all her precious mines of gold and gems.^ Keeping before him the duties of the Kshatriya order, as also humility and Vedic knowledge, the king made large gifts of wealth unto the Rishi Dattatreya.^ Indeed, the son of Kritavirya thus adored that great ascetic who, becoming gratified with him, asked him to solicit three boons.^ Thus requested by the Rishi in respect of boons, the king addressed him, saying, — Let me become endued with a thousand arms when I am in the midst of my troops. While, however, I remain at home let me have, as usual, only two arms -^ Indeed, let combatants, when engaged in battle, behold me possessed of a thousand artns. Obs^vant. . also of high vows, let D^ succeed in subjugating the whole Earth aid^d by my prowess.^ Having acquired the Earth righteoasly, lei; me swaj» her with vigilance. There is a fourth boon which, 0 foremost of regenerate persons, I solicit thee to grant !* 0 faultksi one, in consequence of thy. disposition to favor, me, it behooveth thee to grant it to me ! Dependent as I am on thee, whenever I may happen to-go wrong, let the righteous como forth to instruct and set me right !^^ Thus addressed, thai Brahman replied unto the king, saying, — So let it be ! — E?en thus were those boons acquised by that king of blazing effulgence.^^ Biding then on his car whose splendour, resembled that of fire or the Sun, the monarch, blinded by his great prowess, said, — Who, indeed, is there that can&gt; be regarded as my equaP^ in patience and energy, in fe^me and heroism, in prowess and strength ?— After he had uttered these words, an invisible voice in the welkin said,^* — 0 ignorant wretch, dost thou not know that the Brahmana is superior to the Kshatriya? The Eshatriya, assisted by the Brahmana, rules all creatures ! — ^*</p>
+<p>'' 'Aijuna said, — When gratified, I am able to&lt; create many creatures. When angry, I am able to destroy all. In thought, word, and deed, I am the foremost. The Brahmana is ce^ tainly not above me !^' The first proposition here is that the Brahmana is superior to the Kshatriya. The counter-propoation is that the Eshatriya is superior. Thou hast said, (0 invisible beings) that the two are united together (in the act upon which the Kshatriya's superiority is sought to be based). A distinction, however, is observable in this.^* It is seen that Brahmanas take refuge with EJshatriyas. The Kshatriyas never seek the refuge of Brahmanas. Indeed, throughout the Earth, the Brahmanas, accepting such refuge under the pretence of teaching the Yedas, draw their sustenance firom the Kshatriyas.^^ The duty of protectbg all creatures is vested in Elshatriyas. It is from the Kshatriyas that the Br&amp;hmanas derive their sustenance. How then can the Brahmana be superior to the Kshatriyas ?^® Well, I shall, from today, bring under my subjection, your Brahmanas who are superior to all creatures but who. have mendicancy for their occupation and who are so self-conceited I" .What the virgin GEyatri has said from the welkin is not true, Robed in skins, the Br&amp;hmanas meve about in independence. I shall bring those independent wights under my subjection.*® Deity or zoan^ there is none in the three worlds who can hurl me from ■the sovereignty I ^njoy. Hence, I am certainly superior to the Brahmanas.'^ This world that is now regarded as having -Brahmanas for^ts foremost denizens shall soon be made such as to have Eshatriyas for its foremost denizens. Th^re is none that is capable of hearing my might in battle P Hearing these words of Arjuna, the welkin-ranging goddess became agitated.*' Then the god of wind, addressing the king from the sky, said, — Cast off this sinful attitude. Bow unto the Brahmanas. By injuring them thou wilt bring about troubles *oii thy kingdom.*^ The Brahmanas will either slay thee, king though thou art, or, endued with great might as they are, they will drive thee away from thy kingdom, despoiling thee of thy energy !** — The king, hearing this speech, addressed the speaker, saying, — Who, indeed, wrt thou ? — The god of wind answered, — I am the god of wind and the messenger of the -deities ! I say unto thee what is for thy benefit ! — *^</p>
+<p>** 'Arjuna said, — Oh, I see that thou hast today shown thy ^devotion and attachment to the Brahmanas. Tell me now what kind of earthly creature is the Brahmana !*^ Tell me, 4oes a superior Brahmana resemble the Wind in any respect ? Or, is he like Water, or Fire, or the Sun, or the Firma*</p>
+<p>Section OLIIL</p>
+<p>•* 'The god of wind said, — Hear, O deluded man, what the attributes are that belong to Brahmanas all of whom are endued with high souls. The Brahmana is superior to all those which, O king, thou hast named !* In days of yore, the Earth, indulging in a spirit of rivalry with the king of the Angas, forsook her character as Earth. The regenerate Ka« 9yapa caused destruction to overtake her by actually paralysing her.' The Brahmanais are always unconquerable, 0 king, iu Heaven ^s also on EartL In days of yore, the great Bishi Angiras, through his energy, drank off all the waters.^ The high-souled Rishi, having drank off all the waters as if they were milk, did not feel yet his thirst to be slaked. He, therefore, once more caused the Earth to be filled with water by raising a mighty wave/ On another occasion, when Angiras became enraged with me, I fled away, leaving the world, and dwelt for a Jong time concealed in the Agnihotra of the Brahmanas, through fear of that Rishi.^ The illustrious Purandan, in consequence of his having coveted the body of Ahalya. was cursed by Gautama, yet, for the sake of Righteousness and wealth, the Rishi did not destroy outright the chief of the deities.* The Ocean, 0 king, that was iull in former days of crystal water, cursed by the Brahmanas, became saline in taste.*' Even Agni who is of the complexion of gold, and who blazes with effulgence when destitute of smoke, and whose flame&lt;) uniting together bum upwards, when cursed by the angry Angiras, became divested of all these attributes-t* Behold, the sixty thousand sons of Sagara, who came here to adore the Ocean, have all been pulverised by the Brahmana Kapila of golden complexion.* Thou art not equal to the Brahmanas. Do thou, O king, seek thy own good. The Kshatriya of even great puissance bows to Brahmana children that are still in their mothers' w,ombs.*® The large kingdom of the Djindakas was destroyed by a Brahmana. The mightj Kshatriya Talajangha was destroyed by a single Brahmana, viz,, Aurva.^^ JThou, too, hast acquired a large kingdom, great might, religious merit, and learning, which are all diflScult of attainment, through the grace of Dattatreya.^* Why dost thou, 0 Arjuna, worship Agni everyday who is a Brahmana? He is the bearer of sacrificial libations from every part of the universe. Art thou ignorant of this feet ?*• Why, indeed,<sup id="fnref:p757-1"><a class="footnote-ref" href="#fn:p757-1">1</a></sup><sup id="fnref:p757-2"><a class="footnote-ref" href="#fn:p757-2">2</a></sup> not ignoriint of the (gybt that a superior Brahmana is the protector of all creatures in the world and is, indeed, the creator of the living world ?^* The Lord of all creatures, Brahman, unmanifest, endued with puissance, and of unfading glory, who created this boundless universe with its mobile and immobile creatures, (is a Brahmana).^^ Some persons there are, destitute of wisdom, who say that Brahman was bom of an Egg. From the original Egg, when it burst forth, mountains and the points of the compass and the waters and the Earth and the Heavens all sprung forth into existence.^^ This birth of the creation was not seen by any one. How then can Brahman be said to have taken his birfch from the original egg, when especially he Is doolared as Unborn ? It is said that vast increate Space is the original Egg. It was from this increate Space (or Supreme Brahma) that the Grandsire was bom.*'' If thou askest — Whereon would the Grandsire, after his birth from increate Space, rest, for there was then nothing else ?— - the answer may be given in the following words. There is an existent Being of the name of Consciousness. That mighty Being is endued with great energy.*® There is no Egg. Brahman, however, is existent. He is the Creator of the universe and is its King ! — Thus addressed by the god of wind, king Aijuna remained silent/ "♦*•</p>
+<p>Section CLIV.</p>
+<p>" 'The god of wind said, — Once on a time, O king, a mler of the name of Anga desired to give away the whole Earth as sacrificial present unto the Brahmanas. At this, the Earth became filled with anxiety.* — I am the daughter of Brahman. I hold all creatures. Having obtained me, alas, why does this fi»remost of kings wish to give me away unto the Brahmanas?* Abandoning my character as the soil, I shall now repair to the presenoe of my sire. Let this king with all his kingdom meet with destruction ! — Arrived at this conclusion, she departed<sup id="fnref:p758-1"><a class="footnote-ref" href="#fn:p758-1">3</a></sup> for th« region of Brahman." The Rishi Ea9yirpa, beholding the goddess Earth on the point of departing, himself immediately entered the visible embodiment of the goddess, casting off his own body, by the aid of Toga.* The earth, thus penetrated by the spirit of Ka&lt;;yapa, grew in prosperity and became foil of all kinds of vegetable produce. Indeed, O king, for the time that Ea&lt;;yapa pervaded the earth, Right* eousness became foremost everywhere and all fears ceased.' In this way, O king, the earth remained penetrated by the spirit of Ka^yapa for thirty thousand celestial years, fiilly alive • to all those functions which it used to discharge while it was penetrated by the spirit of Brahman's daughter.* Upon ■ the expiration of this period, the goddess returned from the ' region of Brahman and arrived here bowed unto Ka^yapa and from that time became the daughter of that RishL^ Kagyapa ia a Brahmana. Even this was the feat, O king, that a Brah- ^ mana did. Tell me the name of the Kidiatriya who can be * held to be sqperior to Kafya^pa !® — Hearing these words, king Arjuna remained silent. Unto Mm the god of wind once more said, — Hear now, O king, the story of Utathya who was bom ^in the race of Angiras.^ The daughter of Soma, named Bhadra, came to be regarded as unrivalled in beauty. Her sire Soma regarded Utathya to be the fittest of husbands for her." The famous and highly blessed ntiaiden of faultless limbs, observing diverse vows, underwent the severest austerities from the desire of obtaining Utathya for her lord.^* After a while, Soma's father Atri, inviting Utathya to his house, bestowed vpon him the famous maiden. Utathya, who used to give away sacrificial presents* in copious measure, duly received the girl for his wife.^' It so happened, however, that the handsome Varuna had, from a long time before, coveted the girl. Coming to the woods where Utathya dwelt, Varuna stole away the girl when she had plunged into the Tamuna for a bath.^* Abducting her thus, the Lord of the waters took h^ to his own abode. That mansion was of wonderfol aspect. It was adorned with six hundred thousand lakes.^* There is no mansion that can be regarded more beautiful than that palace of Yaruna. It was adorned with mily piloses and by the presence of diverse tribes of Apsaras and of diverse excellent articles of enjojment.^^ There, within that palace, the Lord of waters, O king, sported with* the damsel. A little while after, the fact of the ravishment of his wife was reported to Utathya. Indeed, having heard alt the facts from Narada, Utathya addressed the celestial Kishi, saying," — Go, O Narada, unto Yaruna and speak with due severity unto l»m^ Ask him as to- why he has abducted my wife, and, indeed, tell him in my name that he should yield her up I^^ Thou mayst tell him further, — Thou art a protector of the worlds, 0 Yaruna, and not a destroyer ! Why then hast thou abducted my wife bestowed upon me^ by Soma ?*®-^Thus requested by Utathya, the celestial Rishi Narada repaired to • where Yaruna was and addressing him, said, — Do thou set free the wife of Utathya ! Indeed, why hast thou abducted her ?^* — Hearing these words of Narada, Yaruna replied unto him, saying, — This timid girl is . exceedingly dear to me. I dare not let her go !'^ — Receiving this reply, Narada repaired to Utathya and cheerlessly told him,** — O great ascetic, Yaruna has driven me from his house, seizing me by the throat. He is unwilling to restore to thee thy spouse. Do thou act as. thou pleasest I** — Hearing these words of Narada, Angiraa became inflamed with wrath. Endued with wealth of penanceSr he solidified the waters and drank them off, aided by his energy." When all the waters were thus drunk off, the Lord of that element became very cheerless with all his friends and kinsfolk. For all that, he did not still give up Utathya's, wife.** Then Utathya, that foremost of regenerate persons, filled with wrath, commanded Earth, saying, — 0 amiable one^ do thou show land where there are at present the six hundred thousand lake? 1*' — At these words ef the Rishi, the Ocean receded from the spot indicated, and land appeared which was exceedingly sterile. Unto the rivers that flowed through that region, Utathya said,'* — 0 Saraswati, do thou become invisible here. Indeed, O timid lady, leaving this region, go thou to the desert ! O auspicious goddess, let this region, destitute of thee, cease to become sacred.*^ When that r^on ^in which the lord of waters dwelt) became dry, he repaired to Angirasa, taking with him Utathya's spouse, and made her over to bim.^® Getting back his wife, Utathya became cheerful. Then, O chief of the Haihaya race, that great Brahmana rescued both the universe and the Lord of waters from the situation of distress into which he had brought them.'* Conversant with every duty, the Rishi Utathya of great energy, after getting back his spouse, 0 king, said unto Varuna,*®— I have recovered my wife, O Lord of waters, with the aid of my penances and after inflicting such distress on thee as made thee cry aloud in anguish t — Having said this, he went home, with that wife of his.*^ Even such, O king, was Utathya. that foremost of Brahmanas. Shall I go on ? Or, will you yet persist in thy opinion ? What, is there a Kshatriya that is auperiw to Utathya ?—' "»*</p>
+<p>Section CLV.</p>
+<p>**Bhishma said, — Thus addressed, king Arjuna remained silent. The god of wind once more spoke to him. — Listen now, O king, to the greatness of the Brahmana Agastya.* Once on a time, the gods were subjugated by the Asuras upon which they became very cheerless. The sacrifices of the deities were all robbed, and the Swadha of the Pitris was also misappropriated.' Indeed, O chief of the Haihayas, all the religious acts and observances of human beings also were suspended by the Danavas. Divested of their prosperity, the deities wandered over the Earth as we have heard.' One day, in course of their wanderings, they met Agastya of high vows; that Brahmana, O king, who was endued with great energy and splendour which was as blazing as that of the Sun.^ Saluting him duly, the deities made the usual enquiries of politeness. They then, O king, said these words unto that high-souled one,*^ — We have been defeated by the Danavas in battle, and have, therefore, fallen off from affluence and prosperity. Do thou, therefore, O foremost of ascetics, rescue us from this situation of great fear !^ — Thus informed of the plight to which the deities had been reduced, Agastya became highly incensed (with the D&amp;navas). Foase«ed of great energy, he at once blazed forth like the all-consuming fire at the time of the universal dissolution J With the blazing rays that then emanated from the Rishi, the Danavas began to be burnt. Indeed, O king, thousands of them began to drop down from the welkin.® Burning with the energy of Agastya, the Danavas, abandoning both Heaven and Earth, fled towards the southern direction.' At that time the Danava king Vali was performing a Horse-sacrifice in the nether regions. Those great Asuras who were with him in those regions or who were dwelling in the bowels of the Earth, were not burnt.** The deities, upon the destruction of their foes, then regained their own regions, their fears entirely dispelled. Encouraged by what he accomplished for them, they then solicited the Bishi to destroy those Asuras who had taken refuge within the bowels of the Earth or in the nether regions.** Thus solicited by the gods, Agastya replied unto them, saying, — ^Yes, I am fully competent to consume those Asuras that are dwelling underneath the Earth ; but if I achieve such a feat, my penances will suffer a diminution. Hence, I shall not exert my power I" — Even thus, 0 king, were the Danavas consumed by the illustrious Rishi with his o&#36;fn energy. Even thus did Agastya of cleansed soul, O monarch, accomplish that feat with the aid of his penances.*^ 0 sinless one, even so waa Agastya as described by me ! Shall I continue ? Or, will you say anything in reply ? la there any Eshatriya who is greater than Agastya ?— '**</p>
+<p>"Bhishma continued, — ^Thus addressed, king Arjuna remained sijent. The god of wind once more said, — Hear, O king, one of the great feats of the illustrious Yafishtha.*^ Once on a time the deities were engaged in performing a sacrifice on the shores of the lake Yaikhanasa. Knowing his puissance, the sacrificing gods thought of Yafishtha and made him their priest in imagination.** Meanwhile, seeing the gods reduced and emaciated in consequence of the Diksha they were undergoing, a race of Danavas, of the name of Ehalins, of statures as gigantic as mountains, desired to slay them.*^ Those amongst the Danavas that were either disabled or slain iu the fight were plunged into the waters of the Manasa lake and in consequence of the boon of the^Orandsire they instant^ ly came back to vigor and life;^* Taking up huge and terrible mountain summits and maces and trees, they agitated thewaters of the lake, causing them to swell up to the height (A a hundred Tojanas.^' They then ran against the deities numbering ten thousand. Afflicted by the Danavas, the gods then sought the protection of their chief, Yasava.'® Cakra, however, was soon afflicted by them. In his distress he sought the protection of Ya^ishtha. At this, the holy Rishi Ya^ishtha assured the deities, dispelling their fears.*^ Understanding that the gods had become- exceedingly cheerless, the ascetic did this through compassion. He put forth his energy and burnt, without any exertion, those Danavas called Khalins.*^ Possessed of wealth of penances,, the Rishi brought the River Ganga, who had gone to Kailasa, to that spot. Indeed, Gangft appeared, piercing through the "WAt&amp;rs of the lake.^^ The lake was penetrated by that river. And as that celestial stream, piercing through the waters of the lake, appeared, it flowed od, under the name of Sarayu. The place whereon those Danavas fell came to be called after them.'* Even thus were the denif zens of Heaven, with Indra at their head, rescued from great distress by Ya^ishtha. It was thus that those Danavas, who had rec^ved boons firom Brahman, were slain by that highsouled Rishi*' O sinless one, I have narrated to thee the fi^t which Yaf ishtha accomplished. Shall I go on ? Or^ will you say anything ? Was there a Elshatriya who could be said ta surpass the Brahmana Ya^ishtha ?— ' "*«</p>
+<p>Section CLYI.</p>
+<p>"Bhishma said, — ^'Thus addressed, Arjuna remained silent. The god of wind once more addressed him, saying, — Hear me, O foremost one of the Haihayas, as I narrate to thee the achievement of the high-souled Atri !^ Once on a time as the gods and Danavas were fighting each other in the dark, Rahu pierced both Surya and Soma with hia arrows.' The gods, overwhelmed by darkness, began to &amp;11 before the mighty Danavas, 0 foremost of kings !^ Repeatedly struck by- the Asoras, the denizens ef Heaven began to lose their strength. They then beheld the learned Brahmana Atri^ endued with wealth of penances, engaged in the observance of austerities/ Addressing that Rishi who had conquered all his senses and in whom wrath had been extinguished, they said, — Behold, O Rishi, these two, viz,y Soma and Surya, who have both been pierced l&gt;y the Asuras with their arrows!' In consequence of this, -darkness has overtaken us, and we are being struck down by the foe. We do not see the end of our troubles ! Do thou, -O lord of great puissance, rescue us from this great fear ! — ^</p>
+<p>«« • — ^The Rishi said, — How, indeed, shall I protect you ? — They answered, saying, — Do thou thyself become Chandramas I Do thou also become the Sun, and de thou begin to slay these ^robbers !^ — Thus solicited by them, Atri assumed the form of the darkness-destroying Soma. Indeed, in oensequence of his agreeable disposition, he began to look as haad^ome and de* •lightful as Soma himself.^ Beholding that the real Soma and the real Surya had become darkened by the shafts of the foe, Atri, a&amp;ituming the forms of these luminaries, began to shine forth in splendour over the field of batUe, aided by the puissance of his penances,' Vorily, Atci made the universe blaze forth in light, dispelling all its darkness. By putting forth his puissance, he also subjugated the vast multitudes of those enemies of the deities.^ Beholding those great Asuras burnt by Atri, the gods also, protected by Atri's eneigy, began to despatch them quickly .^^ Putting forth his prowess and mustering all his energy, it was even in this way that Atri illu* mined the god of day, rescued the deities, and slew the Asuras P' Even this was the feat that that regenerate one, aided by his sacred fire, — that silent reciter of Mantras, that one clad in deer-skins, — accomplished I Behold, O royal sage, the act achieved by that Rishi who subsisted upon firuits only !^' I have thus narrated to thee, in detail, the feat of the high* souled Atri. Shall I go on ? Or, will you say anything ? Is there a Kshatriya that is superior to this regenerate Rishi ?'^*</p>
+<p>" 'Thus addressed, Arjuna remained silent. The god of wind once more «poke unto him. — Hear, O king, the. feat achieved by the highs &gt;uled Chyavana (in diys ef old).^* Having passed liis promise to the twin Af wins, ChyavaMi addressed the chastiser of Paka, saying, — ^Do thou make the A9wins drinkers of Soma with all the other deities ! — ^*</p>
+<p>" * — Indra said, — The A^wins have been cast away by ua Haw» then, can the.&lt;^ be admitted into the sacrificial circle for drinking Soma with the others? They are not numbered with the deities. Do not, therefore, tell us so !^^ O thou of great vows, we do not wish to drink Soma in the company of the Afwins I Whatever other behest thou mayst be pleased to utter, O learned Brahmana, we are ready to accomplish ! — ^*</p>
+<p>" * — Chyavana said, — The twin A9wins shall drink Soma with all of you ! Both of them are gods, O chief of the deities, for they are the sons of Surya !^* Let the gods do what I have said. By acting according to those words, the gods will reap great advantage. By acting otherwise, evil will overtake them ! — *^</p>
+<p>'* * — Indra said, — ^I shall not, O foremost of regenerate persons, drink Soma with the A&lt;;wins ! Let others drink with them as they please 1 As regards myself, I dare not do it ! — ^</p>
+<p>" ' — Chyavana said, — If, O slayer of Vala, thou wilt not obey my words, thou shalt, this very day, drink Soma with them in sacrifice, compelled by me ? — "</p>
+<p>"'The god of wind said, — ^Then Chyavana, taking the A^iwns with him, commenced a great religious rite for their benefit. The gods all became atupified by Chyavana with the aid of his Mantras.'* Beholding that feat commenced by Chyavana, Indra became incensed with wrath. Taking up a huge mountain he ran against that Rishi.'* The chief of the deities was also armed with the Thunder-bolt. Then the illustrious Chyavana, endued with penances, cast an angry glance upon Indra as he advanced.'* Throwing a little water at him, he paralysed the chief of the deities with his Thunderbolt and mountain. As the result of the religious rite he had commenced, he created a terrible Asura hostile to Indra.** Made of the libations he had poured on the saci*ed fire, that A.sura was called Mada, of mouth gaping wide. Even such was the Asura that the great ascetic created with the aid of Man-<sup id="fnref:p765-1"><a class="footnote-ref" href="#fn:p765-1">4</a></sup> for a hundred Yojanas.*^ Of terrible mien, his fisings were two hundred Yojanas in length. One of his cheeks rested on the Earth and the other touched the Heavens.*® Indeed, all the gods with Vasava seemed to stand at the root of that great Asura's tongue, even as fishes when they enter into the wide open mouth of a leviathan.*' While standing within the mouth of Mada, the gods held a quick consultation and then addressing Indra, said, — ^Do thou soon bend thy head in reverence unto this regenerate personage !*® Freed from every scruple, we shall drink Soma with the A&lt;jwins in our company ! — Then Cakra, bowing down his head unto Ohyavana, obeyed his behest.'^ Even thus did Ohyavana make the A(jwins drinkers of Soma with the other gods. Calling back Mada, the Rishi then assigned him the acts he was to do.'' That Soma was commanded to take up his residence in dice, in hunting, in drinking, and in women. Hence, O king, those men that betake themselves to these, meet with destruction, without doubt.** Hence, one should always cast off these faults to a great distance. Thus, 0 king, I have narrated to thee the feat achieved by Ohyavana. Shall I go on ? Or, will you say anything in reply ? Is there a Kshatriya that is lier than the Brahmana Ohyavana ?— ' "**"*•</p>
+<p>Section OLVII.</p>
+<p>"Bhishma said, — ^*Hearing these words of the god of wind, Aquna remained silent. At this, the god of wind once more addressed him, saying, — When the denizens of Heaven, with Indra at their head, found themselves within the mouth of the Ajsura Mada, at that time, Ohyavana took away from them the Earth.*"* Deprived previously of Heaven and now shone of the Earth also, the gods became very cheerless. Indeed, those high-souled ones, afflicted with grief, then threw themselves unreservedly upon the Grandsire's protection.*</p>
+<p>" *The gods said, — O thou that art adored by all creatures of the universe, the Earth has been taken away from us by Ohyavana, while we have been deprived of Heavem by the Kapas, 0 puissant one I— *</p>
+<p>" ' — ^Brahmau said, — Te denizens of Heaven, do you, witk Indra at your head, repair quickly and seek the protection of the Brahmanas. By gratifying them you will succeed in regaining both the regions as before !* — Thus instructed by the Orandsire, the deities repaired to the Brahmanas and became suppliants for their protection. The Brahmanas replied, enquiring,— Whom shall we subjugate ? — ^Thus asked, the deities said Ainto them, — Do ye subjugate the Kapas !• — The Brahmanas then said, — Bringing them down on the Earth first, we shall speedily subjugate them ! — After this, the Brahmanas commenced a rite having for its object the destruction of the £apas. As soon as this was heard of by the Kapas, they immediately despatched a messenger of theirs, named Dhani, • unto those Brahmanas.^ Dhani, coming to them as they sat ' on the Earth, thus delivered to them the message of the Kapas, — The Kapas are even like you all ! (They are not in- • ferior to any of you). Hence, what will be the eflfect of these i rites which you seem to be bent upon achieving ?® All of ' them are well conversant with the Yedas and possessed of wisdom. All of them are mindful of sacrifices. AU of them ' have Truth for their vow, and for these reasons all of them are regarded as equal to great Bishis.^ The goddess of Prosperity sports among them, and they, in their turn, support her with reverence. They never indulge in acts of fruitless congress with their wives, and they never eat the flesh of such animals as have not been killed in sacrifices.^^ They pour libfttions on the blazing sacrificial fire (everyday) and ai« obedient to the behests of their preceptors and seniors. All of them are of souk under perfect control, and never take any food without dividing it duly among their children.*^ They always proceed on cars and other vehicles together {without any of them riding his own vehicle while others journey on foot). They never indulge in acts of congress with their spouses when the latter are in the midst of their functional period. They all act in such a way as to attain to regions of felicity hereafter. Indeed, they are always righteous in their deeds." When women quick with child, or oM men have not eaten, they never eat anything themselves. They never indulge in play or sports of any -kind in the forenoon. They nerer sleep during the day.^* When the Kapas have these and many other virtues and accomplishments, why, indeed, would you seek to subjugate them ? Tou should abstain from the endeavour ! Verily, by such abstention ye would achieve wha&lt;&gt; is for your good 1 — ^^</p>
+<p>" 'The Brahmanas said, — Oh, we shall subjugate the Kapas ' In this matter, we are at one with the deities. Hence, the Kapas deserve slaughter at our hands. As regards Dhanin, he should return whence-he came !** — ^After this, Dhanin, returning to the Kapas, said unto them, — The Brahmanas are not disposed to do you any good ^ — Hearing this, all the Kapas took up their weapons and proceeded towards the Brahmanas.^* The Brahmanas, beholding the Kapas advancing against them with the standards of their cars upraised, forth &lt; with created certain blazing fires for the destruction of the life-breaths of the Kapas.*^ Those eternal fires, created with the aid of Yedic Mantras, having effected the destruction of the Kapasi began to shine in the firmament like so many (golden) clouds." The gods, having assembled together in battle, slew many of the Danavas. They did not know at that time that it was the Brahmanas who had effected their destruction.** Then Narada of great energy, coming there, 0 king, informed the deities how their foes, the Kapas, had been really slain by the Brahmanas of mighty energy (and not by the deities themselves).*® Hearing these words of Narada, the denizens of Heaven became highly gratified. They also applauded those regenerate allies of theirs that were possessed of great flame.** The energy and prowess of the deities then began to increase, and worshipped in all the worlds, they acquired alsa the boon of immortality !** — ^After the god of wind had said these words, king Arjuna worshipped him duly and addressing him answered in these words. . Heari 0 mighty armed monarch^ what Arjuna said !*— *•</p>
+<p>"'Arjuna said, — 0 puissant god, always and by all means do 1 live for the Brahmanas ! Devoted to them, I worship them always !** Through the grace of Dattatreya I have obtained thb^ might of mine ! Through his grace I have been able to accomplish great fbats in the world and achieve high merit P Oh, I have, with attention, heard the achievements, 0 godcrf wind, of the Brahmanas with all their interesting details as recited by thee truly ! — *•</p>
+<p>" 'The god of wind said, — ^Do thou protect and cherish the Brahmanas, in the exercise of those EJshatriya duties which are thine by birth. Do thou protect them even as thou protected thy own senses ! There is danger to thee from the race of Bhrigu ! All that, however, will take place on a distui</p>
+<p>Section CLVIII.</p>
+<p>"Yudhishthira said, — ^'Thou always worshippest, 0 ki^ Brahmanas of praiseworthy vowa What, however, is tbt firuit seeing which thou worshippest them, O king ?^ 0 tkn of high vows, beholding what prosperity attaching to tte worship of the Brahmanas dost thou worship them ? Tali ne all this, 0 thou of mighty arms !''</p>
+<p>"Bhishma said, — ^Here is Ke^ava endued with great intelligence. He will tell thee everything. Of high vows aod «" dued with prosperity, even he will tell you what the fnsr perity is that attaches to the worship of Brahmanas.^ Xj strength, ears, speech, mind, eyes, and that clear undentuding of mine, (are all clouded today). I think the timeissoi distant when I shall have to cast off my body. The Sub seems to me to go very slowly.** Those high duties, 0 kitf* that are mentioned in the Puranas as observed by Brabnttos^ and Ejshatriyas and Yaifyas and Cudras, have all been recited by me. Do thou, 0 son of Pritha, learn firom Krishna wkss little remains to be learnt on that head !' I know Eiiskss truly. I know who he is and what his ancient might vl 0 chief of the Eauravas, Kef ava is of immeasurable souL Wbeeever doubts arise, it is he who upholds Righteousness thenf<sup id="fnref:p769-1"><a class="footnote-ref" href="#fn:p769-1">5</a></sup> It is Krisfhna who created the Erth. welkin, and Heaven. Indeed, the Earth has sprung from Krishna's body. Of terrible prowess and existing from the beginning of time, it is Krishna who became the mighty Boar and raised the submerged Earth. It is He who created all the points of the compass, together with all the mountains^ Below Him are the welkin, Heaven, the four cardinal points, and the four subsidiary poits. It is from Him that the entire creation has flowed. It is He who has created this ancient universe.^ In His navel appeared a Lotus. Within that Lotus sprang Brahman himself of immeasurable energy. It was Brahman, O son of Pritha, who rent that darkness which existed surpassing the very ocean (in depth and extent).^ In the Krita age, O Partha, Krishna existed (on the Earth) in the form of Righteousness. In the Treta age, he existed in the form of Knowledge. In the Dwapara age, he existed in the form of might. In the Kali age he came to the Earth in the form of nnrighteousness.^^ It is He who in days of yore slew the Daityas. It is He who is the Ancient Ood. It is He who ruled the Asuras in the form of their Emperor (Yalin). It is He who is the Creator of all beings. It is He who is also the future of all created Beings. It is He who is also the protector of this universe fraught with the seed of destruction.^^ When the cause of Righteousness languishes, this Krishna takes birth in the race of eithec the gods or among men. Staying on Righteousness, this Krishna of cleansed soul (on such occasions) protects both the higher and the lower worlds.^* Sparing those that deserve to be spared, Krishna sets himself to the slaughter of the Asuras, 0 Partha ! It is he who is all acts proper and improper and it is he who is the cause. It is Krishna who is the act done, the aot to be done, and the act that is being done. Know that that illustrious one is Rahu and Soma and Cakra.*' It is he that is yi9wakarman. It is He is of human form ; and He is oT terrible form. All creatures sing his praises, for he is known by his acts.^* Hundreds of Gandharvas and Apsaras and deities always accompany him. The very Rakshasas hymn his praises. He is the Enhancer of Wealth ; He is the one victorion Being in the universe.** In Sacrifices, eloquent men hymn His praises. The singers of Samans praise him by reciting the Bathantaras. The Brahmanas praise him with Yedic Mantras. It is unto him that the sacrificial priests pour their libations.** The deities with Indra at their head hymned his praises when he lifted up the Gobardhana mountains for protecting the cowherds of Brindavan against the incessant showers that Indra poured in rage. He is, 0 Bharata, the one Blessing unto all creatures. He, O Bharata, having entered the old Brahma-cave, beheld from that place the original cover of the world in the beginning of Time.*" Agitating all the Danavas and the Asuraa, this Krishna of foremost feats rescued the Earth. It is unto Him that people dedicate diverse kinds of food. It is unto Him that the warriors dedicate all kinds of their vehicles at the time of war." He is eternal, and it is under that illustrious one that the welkin. Earth, Heaven, all things exist and stay. He it was who caused the vital seed of the gods Mitra and Varuna to £ei11 within a jar, whence sprang the Rishi known by the name of Vacjishtha.*' It is Krishna who is the god of wind ; it is he who is the puissant A^wins ; it is he who is that first of gods, viz,, the Sun possessed of a thousand rays. Ifc is ho by whom the Asuras have been subjugated. It is he who cohered the three worlds with three steps of his.** He is the soul of the deities and human beings, and Pitris. It is he who is the Sacrifice performed by those persons that are conversant with the rituals of sacrifices. It is he who rises every day in the firmament (in the form of the Sun) and divides Time into day and night, and courses for half the year northwards and , for half the year southwards.'^ Innumerable rays of light emanate firom him upwards and downwards and transversely and illumine the Earth. Brahmanas conversant with the<sup id="fnref:p771-1"><a class="footnote-ref" href="#fn:p771-1">6</a></sup> Tedas adore him. Takfag a portion of his rajs the Sun shines in the firmament.^^ Month after month, the sacrificer ordains him as a sacrifice. Regenerate persons conversant with the Yedas sing his praises in sacrifices of all kinds. He it is that constitutes the wheel of the year, having three naves and seven horses to drag it. It is in this way that he supports the triple mansion (of the seasons).^* Endued with great energy, per- &lt;vading all things, the foremost of all creatures, it is Krishna who alone upholds all the worlds. He is the Sun, the dispeller of all darkness. He is the Creator of all. Do thou, O hero, approach that Krishna !^^ Once on a time, the high-souled and puissant Krishna dwelt, for a while, in the form of Agni in -the forest of Khandava among some straw or dry grass. Soon was he gratified (for he consumed all the medicinal herbs in that forest). Capable of going everywhere at will, it was Kxishna who, having subjugated the Rakshasas and Uragas, poured them as libations upon the blazing fire.^^ It is Krishna who gave unto Arjuna a number of white steeds. It is he who is the creator of all steeds. This world (or, human life) represents his car. He it is that yokes that car for setting it in motion. That car has three wheels -{viz., the three attributes of Sattwa, Rajas, and Tamas).** It ■has three kinds of motion (for it goes upwards or downwards or transversely, implying superior, inferior, and intermediate birth as brought about by acts). It has four steeds yoked to it, {viz,, Time, Predestiny, the will of the deities, and one'a own will). It has three naves, (white, black, and mixed, implying good acts, evil acts, and acts that are of a mixed character).*^ It is this Krishna who is the refuge of the five original elements with the sky among them. It is he who created the Earth and Heaven and the space between. Indeed, it is this Krishna of immeasurable and blazing energy who has created the forests and the mountains. It is this Krishna who, desirous of chastising Cakra who was about to Kurl his thunder at him, crossed the rivers and at once para* lysed him. He is the one great Indra that is adored by the Brahmanas in great sacrifices with the aid of a thousand old Eiohs,*' It was this Krishna, 0 king, who alone was able to kdep the Rishi Durrasas of great energy as a guest for someHme in his house. He is said to be the one ancient RiahL He is the Creator of the universe. Indeed, he creates everything from his own nature.** Superior to all the deities, it is he who teaches all the deities. He scrupulously obberves aU ancient ordinances. Know, 0 king, that this Krishna, who is called Yi^waksena, is the fruit of all acts that relate to pleasure, of all acts that are founded on the Yedas, and of all acts that appertain to the world.'® He i&amp; the white rays of light that are seen in all the worlds. He is the three worlds. He is the three Regents of all the worlds. He is the three sacrificial fires. He is the three Yyahritis; indeed, this son of Devaki is all the gods together.'^ He is the Year ; He is the Seasons ; He is the Fortnights ; He is the Day and the Night; He is those divisions of time which are called Kalas, and Kashthas, and Matras, and Muhurtas, and Lavas, and Kshanas. Know that this Yishwaksena is all these.'* The Moon and the Sun, the Planets, the Constellations, and the Stars, all the Parva days, including the day of the full moon, the conjunctions of the constellations, and the seasons, have, 0 son of Pritha, flowed from this BLrishna who is Yishwaksena.** The Rudras, the idityas, the Yasus, the A^wins, the Sadhyas the Yi(;wedevas, the diverse Maruts, Prajapati himself, the mother of the deities, viz., Aditi, and the seven Rishii, have all sprung from Krishna.'^ Transforming himself into the Wind, he scatters the universe. Of universal form, he becomes Fire that burns all things. Changing himself into Water, he drenches and submerges all, and assuming the form of Brahman, he creates all the diverse tribes of animate and inanimate creatures.** He is himself the Yeda, yet he learns all the Yedas. He is himself all the ordinances, yet he (observes all the ordinances that have been la,id down in matters connected with Righteousness and the Yedas and that force or might which rules the world. Indeed, know, 0 Yudhishthira, that this Ke(java is all the mobile and immobile universe.** He is of the form of the most resplendent light. Of universal form, this Elrishna is displayed in that blazing effulgence. The ori- &gt;al cause of the soul of all existent creatureS; he at first created th« waters. Afterwards he created this universe.*' Know that this Krishna is Vishnu. Know that he w the soul of all the universe. Know that he is all the seasons ; he is these diverse wonderftil visitations of Nature which we see ; he is the clouds that pour rain and the lightning that flashes in the sky. He is the elephant Airavata. In feet, he is all the itnmobiie and mobile universe.** The abode of the universe and transcending all attributes, this Krishna is Vasudeva. When he becomes Jiva he comes to be called Sankarshana. Next, he transforms himself into Pradyumna and then into Aniruddha. In this way, the high-souled Krishna, who has himself for his origin, divides (or displays) himself in fourfold form.** Desirous of creating thb universe which consists of the fivefold primal elements, he sets himself te his ttok, and causes it to go on in the fivefold form of animate existence consisting of deities and Asuras and human beings and beasts and birds. He it is that then creates the Earth and the Wind, the Sky, Light, and also Water, 0 son of Pritha !*^ Having created this universe of immobile and mobile objects distributed inte four orders of being {viz., viviparous, oviparous, vegetable, and filth-bom), he then created the Earth with her fivefold seed. He then Created the firma* merit for pouring copious showers of water on the Earth.*** Without doubt, 0 king, it is this Krishna who has created this universe. His origin in his own sdf ; it is he who causes all things te exist through his own puissance. He it is that has created the deities, the Asuras, the human beings, the worlds, the Bishis, the Pitris, and all creature. Desirous of creating, that Lord of all creatures duly created the whole universe of life. Know that good and evil, mobile and imnK&gt;- bile, have all flowed from this one who is Yishwaksena. Whatever exists, and whatever will spring inte existence, all is Ke^ava. This Krishna is also the death that overtakes all creatures when their end comes. He is eternal and it is be who upholds the cause of Righteousness. Whatever existed<sup id="fnref:p774-1"><a class="footnote-ref" href="#fn:p774-1">7</a></sup> in the past, and whatever we do net know, verily, all tha# al80 is this Yishwaksena/^^^ Whatever is noble and mentorious in the universe, indeed, whatever of good and of evil exists, all that is Ee9ava who is inoonceivable. Hence, it is absurd to think of anything that is superior to Ke^ava.^ Ke^ava is even such. More than this. He is Narayana, the highest of the high, immutable and un&amp;ding. He is the eternal and immutable cause of the entire mobile and immobile universe with its beginning, middle, and end, as also of all creatures whose birth foUows their wish !' "^</p>
+<p>"Section CLIX.</p>
+<p>'''Yudhishthira said, — ^'Do t^ou tell us, 0 dayer of Madhu, ^hat the prosperity is that attaches to the worship of the Brahmanas ! Thou art well conversant with this topic. Verily, our grandsire knows thee !**</p>
+<p>^Tasudeva said, — 'Hear, 0 king, with rapt attention, to me, ^O chief of Bharata's race, as I recite to thee what the merits of the Brahmanas are, in accordance with truth, O foremost one of Kuru's race !* Once on a time while I was seated at Dwaravati, 0 delighter of the Eurus, my son PradyumX^ enraged by certain Brahmanas, came to me and said,^ — O slayer *of Madhu, what merit attaches to the worship ef the Brahmanas ? Whence is their lordship derived both here and hereafber?^ O giver of honors, what rewards are won by tionstantly worshipping the Krahmanas ? Do thou kindly explain this clearly to me, for my mind is disturbed by doubti in respect of this I'^-^When these words were addressed to me i&gt;y Pradyumna, I answered him as follows. Do thou heac^ O king, with close attention, what those words were !*— 0 child of Bukmini, listen to me as I tell thee what the prosjperity is that one may win by worshipping the Brahmanas ! When one sets oneself to 4the acquiation of the well-knowm ^ggr^ate of three {viz., Righteousness, Wealth, and Pleasure), or to the acquisition of Emancipation, er te that of &amp;me and prosperity, or to the treatment and cure of disease, or to the worship of the deities and the Pitris, oni should take care to gratify the regenerate on es. They are each a king Soma (that sheds such agreable light in the firmament). They are the dispensers of happiness and misery/*® O child of Bukmini, whether in this or in the next woidd^ 0 son, everything agreeable has its origin in the Brahmanas. I have no doubt in this !^ From the worship- of the Brahmanas flow mightjr achievements and fame and strength. The denizens of all the worlds, and the Regents of the universe, are all worshippers of Brahmanas.^^ How then, O son, can^ we disregard them^. filled with the idea that we are lords of the Earth ? 0 mighty-armed one, do not suffer thy wrath to embrace the Brahmanaa as its object." In this as also the next world, Brahmanas are regarded as great Beings. They have direct knowledge of everything in the universe. Verily, they are capable o£ reducing everything into ashes, if angry .^' They are capable of creating other worlds and other Begents of worlds (than those that exist). Why then should not persons who are possessed of energy and correct knowledge behave with obedience and respect towards them ?^' Formerly in my house^ O son, dwelt the Brahmana DurvSeas whose complexion waa^ green and tawny. Clad in rags, he had a stick made of the Yilwa tree.* His beard was long and he was exceedingly emaciated^^^ He was taller in sta4^ure than the tallest man oa Earth. Wandering over all the worlds, viz., that wJiich be-^ longa to human beings and those that are for the deities and. other superior beings,^' even this was the verse which be sang constantly among assemblies and in public sqvares. — Who isthere that would cause the Brahmana Durvasas to dwell in his house, doing the duties of hospitality towards him?^* He becomes enraged with every one if he finds even the slightest transgression ! Hearing this regarding my di^)OsitM)n» who is thare that will give me refuge ?^^ Indeed, he that would give me shelter as a guest should not do anything to anger me !•— When I saw that no one ventured to give him shelter in his house, I invited him and caused him to take up his residence in my abode.^ On certain days he would eat the food suffi-<sup id="fnref:p776-1"><a class="footnote-ref" href="#fn:p776-1">8</a></sup> cisnt for the needs of thoasands of persons. On certain other days he would eat very little. On some days be would go out of my house and would not return.^* He would sometimes laugh without any ostensible reason and sometimes cry as cauaeleasly. At that time there was nobody on Earth that was equal to him in years.^^ One day, entering the quarters that were assigned to him, he burnt all the beds and coverl^ and all the well-adorned damsds that were there for serving hinL Doing thiFy he went out.^ Of highly praiseworthy vows, he met me shortly after this and addressing me, said, — O Krishna, I wish to eat frumenty without delay l^* — ^Having understood his mind previously, I had set my servants to prepare every kind of food and drink.^ Indeed, many excellent viands had been kept ready. As soon as I was asked, I caused hot frumenty to be brought and offered to the ascetic.*^ Having •aten some, he quickly said unto me, — Do thou, 0 Krishna, take Bome of this frumenty and smear all thy limbs with it P -^-Without uiy scruple I did as directed. Indeed, with the remnant of that frumenty I smeared my body and head.** The ascetic at that time saw thy motbw of sweet (bloo standing near. Laughing the while, he smeared her body also with that frumenty.*' The ascetic then caused thy mother, whose body was smeared over with frumenty, to be yoked unto a car without any delay. Ascending that car he set out of my house.** Endued with great intelligence, that Brahmaoa blazed with effulgence like fire, and struck, in my presence, tny Bukmini endued with youth, as if she were an animsl destined to drag the cars of human beings.^ BehoMing this, I did not feel the slightest grief bom of malice or the desire to injure the Rishi. Indeed, having yoked Rukmini to the car, he went out, desirous of proceeding along the high road of the city,*^ Seeing that extraordinary sight, some Da^arhaa, filled with wrath, addressed one another and began to converse in this way f^ — Who else is there on Earth that would draw breath after having yoked Rukmini to a car I Verily, let the world be filled with Brahmanas only ! Let no other orden take birth here !** The poison of a virulent snake is exceedingly keen. Keener than poison is a Brahmana. There is no physician for a person "that h%% been bib or burni bj the virulent snake of a Brahmana.** — As the irresistible Durvasaa proceeded on the car, Rukmini totered on the road and frequently fell down. At this the regenerate Rishi became angry and began to urge Rukmini on by striking her tirith the whip.** At last, filled with a towering passion, the Brahmana leapt down from the car, and fled towards the south, running on foot, over a pathless ground.*^ Beholding that foremost of Brahmanas flying along the pathless ground, we followed him, although we were smeared with frumenty, exclaiming behind him, — Be gratified with us, 0 holy one !*• — Endued with great energy, the Brahmana, seeing me, said, — 0 mighty-armed Ejrishna, thou hast subdued wrath by the strength of thy nature ^'^ O thou of excellent vows, I have not found the alightest &amp;ult in thee ! 0 Govinda, I have been highly gratified with thee. Do thou solicit the fruition of such wishes as ' thou pleasest !'* Behold duly, 0 son, what the puissance is of myself when I become gratified with any one. As long aa deities and human beings will continue to entertain a liking for food, so long will every one among them cherish the same liking for thee that they cherish for their food ! As long, again, as there will be Righteousness in the several worlds, so long will the fkme of thy achievements la^t !^^^^ Indeed, thy distinction will last so long in the three wcMrlds ! O Janarddana, agreeable thou shalt be to all persons !^ Whatever articles of thine have been broken or burnt or otherwise destroyed (by me), thou shalt see restored, 0 Janarddana, to their former state or they will reappear even in a better form !*•— As long again, 0 thou of unfitding glory, as thou wilt wish to live, so long wilt thou have no fear of death assailing thee through such parts of thy body as have been smeared with the frumenty I gave thee!** O son, why didst thou not smear that frumenty on the soles of thy feet as well ? By not doing it, then has acted in a way that is not approved by me ! — ^Even these were the words that he said, well pleased with me on that occasion. After he had ceased speaking, I saw that my body became endued with great beauty and splendour/* Unto Rukmini also^ the Bisiii, well pleased with her, said,— 0 beautiful lady, thou shalt be the foremost one of thy sex in &amp;me, and great glory and achievements will be thine. Decrepitude or disease or loss of complexion will never be thine !^ Every one will see thee e igaged in waiting upon Elrishna, possessed as thou already art with a fragrant odor which is always present in thee.** Thou shalt become the foremost of all spouses, numbering sixteen thousand, of Ke- 9ava. Id last, when the time comes for thy departure from the world, thou shalt attain to the inseparable companionabip of Krishna hereafter !*' — ^Having said these words unto thy mother, the Rishi once more addressed me and uttering the following words, left the spot. Indeed, the Rishi Durvasas, blazing like a fire, said,^^0 Ee&lt;;ava, let thy understanding be always disposed even thus towards the Brahmanas ! — ^Verily after uttering these words, that Brahmana disappeared there and then before my eyes.*' After his disappearance, I took to the observance of the vow of uttering certain Mantras silently without being heard by anybody. Verily, from that day I resolved to accomplish whatever behests I should receive from the Brahmanas.'^ Having adopted this vow, 0 son, along with thy mother, both of us, with hearts filled with joy re-entered our palace.'^ Entering our house I saw that everything whioh the Rishi had broken or burnt had re* appeared and become- new.'* Beholding those new articlesr which had besides become more durable, I became filled with wonder. Verily, O son of Rukmini, from that day forth I have always worshipped the Brahmanas in my mind !^' — Even this, 0 chief of Bharata's race, is what I said on that occasion regarding the greatness of those Brahmanas who are the foremost of their order.^* Do thou also, 0 son of Eunti, wo»- ship the highly blessed Brahmanas every day with gifts of wealth and kine, O puissan one !'' It was in this way that I acquired the prosperity I enjoy— the prosperity that is bom of the grace of Brahmanas. Whatever, again, Bhiahma has<sup id="fnref:p779-1"><a class="footnote-ref" href="#fn:p779-1">9</a></sup></p>
+<p><em>Scan pages 752–779 of the <a href="https://archive.org/details/mahabharatakris00ganggoog">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p757-1">
+<p>dost thou suffer thyself to be stupified by folly when thou art&#160;<a class="footnote-backref" href="#fnref:p757-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p757-2">
+<p>The Bengal reading *mrisht&amp;9cha v&amp;riu&amp;' is incorrect. The Bom* bay reading ^mrishtftsya v*rinah* in correct — ^T.</p>
+<p>f The word *k*vi,' used in this verse, means Agni or fire, as ei* plained by the Commentator. One ef the Yemacular translators wrongly takes it as implying the preceptor Cukra. — T.</p>
+<p>Digitized by Google&#160;<a class="footnote-backref" href="#fnref:p757-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p758-1">
+<p>The last Verse, as read in the Benp^al texts, is vicious. 'Ntotyan' dam a^titn Brahmft &amp;c.,' is the correct reading. — T.</p>
+<p>( 92 1</p>
+<p>Digitized by Google&#160;<a class="footnote-backref" href="#fnref:p758-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p765-1">
+<p>tras. There were a thousand teeth in his mouth, extending.</p>
+<p>Digitized by Google&#160;<a class="footnote-backref" href="#fnref:p765-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p769-1">
+<p>To an afflicted person the day seem long. — ^T. t The sense is that it is this Ee^va who upholds the cause of Big^ eooiuess when dangers overtake it, Comp. Tadft yadi hi Dl»«»»*?</p>
+<p>Digitized by Google he that is of universal form. He is the destroyer and he is the Creator of the universe. He is the wielder of the Cula (lanoe); &amp;C.' in the Git&amp;. It does not mean that when doubts are entertained by persons on quentiofis of morality, it is Ke^va who dispels them,— T« Digitized by Google&#160;<a class="footnote-backref" href="#fnref:p769-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p771-1">
+<p>Kefen to the existence of Brahma when all else is nought.— T»</p>
+<p>Digitized by LjOOQIC&#160;<a class="footnote-backref" href="#fnref:p771-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p774-1">
+<p>The fivefold seed consists of the four orders of creatures and acts which determine the conditions of all Beiiigi."T«</p>
+<p>I [Skt.] 1 Digitized by Google&#160;<a class="footnote-backref" href="#fnref:p774-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p776-1">
+<p>JSgh tmtrmcloti i»»ji,— T,</p>
+<p>Digitized by LjOOQIC&#160;<a class="footnote-backref" href="#fnref:p776-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p779-1">
+<p>said of me, 0 chief of the Bharatas, is all true T ' -^^</p>
+<p>Digitized by Google&#160;<a class="footnote-backref" href="#fnref:p779-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="section-cxlvii.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 22. Section CXLVII">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+22. Section CXLVII
+</div>
+</div>
+</a>
+<a href="section-clx.html" class="md-footer__link md-footer__link--next" aria-label="Next: 24. Section CLX">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+24. Section CLX
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
