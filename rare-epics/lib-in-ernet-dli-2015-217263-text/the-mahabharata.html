@@ -1,0 +1,909 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-in-ernet-dli-2015-217263-text/the-mahabharata.html">
+<link rel="prev" href="a-note-on-this-edition.html">
+<link rel="next" href="section-ccclxxi.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2ead9771f8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>THE MAHABHARATA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#the-mahabharata_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+THE MAHABHARATA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Mahabharata (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+THE MAHABHARATA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-mahabharata.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+THE MAHABHARATA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#the-mahabharata_1" class="md-nav__link">
+<span class="md-ellipsis">
+THE MAHABHARATA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="section-ccclxxi.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Section CCCLXXI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-ccclxxxi.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Section CCCLXXXI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#the-mahabharata_1" class="md-nav__link">
+<span class="md-ellipsis">
+THE MAHABHARATA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="the-mahabharata">THE MAHABHARATA<a class="headerlink" href="#the-mahabharata" title="Permanent link">&para;</a></h1>
+<h2 id="the-mahabharata_1">THE MAHABHARATA<a class="headerlink" href="#the-mahabharata_1" title="Permanent link">&para;</a></h2>
+<p>rliE mahabharAtJI</p>
+<p>KMAHN&amp;^QfVAtrATAIlA 'frM&#36;</p>
+<p>ttLAK&amp;tAtSD tii*o</p>
+<p>CWm.lRII FROHK. »R ATiPA CHANDRA RA Y. c</p>
+<p>^ ANTI r ARV A.</p>
+<p>VAIAJUTTA</p>
+<p>BH^KAYA PRKSS</p>
+<p>I, Raja Uoumou Oaim’ iSI««n;</p>
+<p>iftm.</p>
+<p>( mm r*0iu a nwrijiMA The king of Mithila will tell thee everything for thy Eman« cipatioa.®—Bearing the command sire, 0 king, Cuka of his proceeded to Mithila for enquiring of its king about the truth of duties and the Refuge of Euiancipation.'</p>
+<p>Before set his sire further told him,—Do thou thither by out, that path which ordinary human have beings take.</p>
+<p>not</p>
+<p>Yoga- puissance course to thy for •proceeding through the skies.—At this Cuka was was not at surprised all</p>
+<p>(for humble by nature).® was that should further told proceed thither with simplicity and not from of pleadesire sure.—Along your way do not seek for and friends spouses, since friends and spouses of attachment are causes the</p>
+<p>Although the ruler of Mithila is one in whose world.® sacrithou any fices shouldst not indulge officiate, still feeling of superiority while living with</p>
+<p>Thou him.</p>
+<p>shouldst live under his direction and in</p>
+<p>Even obedience him. will dispel all thy</p>
+<p>That king doubts.*^® well versed in all duties and well acquainted with the scriptures on Eman-</p>
+<p>He is one for whom I cipation, officiate in</p>
+<p>Thou, sacrifices. shouldst, without any what scruple, bids.^^—Thus instructed, the righteous-souled Cuka proceeded</p>
+<p>Mithila on foot although he was able to traverse through the skies over the whole Earth with</p>
+<p>Crossing many her seas.^* hills mountains, many and rivers, many and lakes, and waters many woods and forests abounding with of prey and beasts other animals,^® crossing the two</p>
+<p>Varshas of Meru and Hari successively and next the Varsha of Himavat, he came at last to the Vamka known name the</p>
+<p>Having of Bharata.^* many seen countries inhabited and</p>
+<p>Chins</p>
+<p>Huns, the great ascetic at last reached</p>
+<p>Aryavarta.^® obedience the commands of his and them sire bearing constantly in his mind, he gradually passed along his way</p>
+<p>Earth the<sup id="fnref:p6-1"><a class="footnote-ref" href="#fn:p6-1">1</a></sup></p>
+<p>Passing through many like a bird passing through the air.’* delightful towns and populous saw cities, he diverse kinds his way of wealth without waiting to observe them.^’ he passed through many delightful gardens and planes and many n^ch had</p>
+<p>Before time passed sacred waters.^ reached the country of the Videhas was that protected virtuous and high-&amp;uled</p>
+<p>There</p>
+<p>Janaka.’® beheld the many populous villages, and many of food and kinds drink with men and viands and habitations of cowherds swelling</p>
+<p>He beheld many and many herds of cattle.®® fields abounding with paddy and barley and other grain, and many lakes and waters inhabited by swans and cranes and adorned with</p>
+<p>Videha</p>
+<p>Passing through country the beautiful lotuses.®^ teeming with well-to-do people, he arrived at the delightful many with gardens</p>
+<p>Mithila rich species trees.®* Abounding with elephants and horses and cars, and peopled by men and women, he passed through them without waiting to observe any of the things that were presented his mind and</p>
+<p>Bearing that burthen his ceaselessly eye.®* dwelling upon of mastering the desire the religion of Emancipation), Cuka of cheerful soul and taking delight</p>
+<p>Mithila in internal survey only, reached</p>
+<p>Arrived last.®*</p>
+<p>Endued with at the gate, he sent wurd through the keepers.</p>
+<p>and</p>
+<p>Yoga, of mind, devoted contemplation tranquillity having obtained</p>
+<p>Proceedhe entered the city, permission.®* abounding with ing along the principal street well-to-do men, king s palace and entered without he reached the</p>
+<p>The porters any scruples.®* forbade him with rough words. Thereat, Guka, any and without stopped anger, waited.®^ had Neither the sun nor the long had walked distance fatigued him in the</p>
+<p>Neither thirst, nor hunger, nor least. the exertion he had made, had weakened him.</p>
+<p>The heat the Sun had not scorched ot pained or distressed him in any</p>
+<p>Among those porters there was one who comdegree.*® felt for him, beholding him staying there like the midday passion Sun</p>
+<p>Worshipping him duo and form ill his effulgence.*® saluting him properly, with joined hands he led him the there, Cuka, 0 chamber</p>
+<p>Seated of the son, first palace.®* began to think of Emancipation</p>
+<p>Possessed of equable only.</p>
+<p>upon shaded splendour he looked with an equal eye spot</p>
+<p>Very and one exposed to the</p>
+<p>Sun’s soon after, the rays.*^ king’s minister, coming to that place with joined hands, led</p>
+<p>That chamber him to the second chamber&gt; of the palace,** garden which formed spacious portion of the led inner apartments looked second of the palace.</p>
+<p>like pieces of water occurred and</p>
+<p>Beautiful here Chaitraratha.</p>
+<p>of which regular</p>
+<p>Delightful there intervals.</p>
+<p>trees, all were in their flowering season, stood that garden.** were in attendance. vies of damsels, of transcendent beauty, The minister led Cuka chamber from second the that</p>
+<p>Ordering those damsels to give delightful spot.</p>
+<p>the ascetic him</p>
+<p>Those scat, the minister well-dressed left there.** damsels were of beautiful possessed of excellent features, hips, young in ears, clad in texture, and red robes of fine with many</p>
+<p>They decked ornaments of burnished gold.“ maddening were well skilled in and agreeable conversation revelry, and thorough mistresses of the of dancing and arts</p>
+<p>Always opening their lips smiles, they were with singing. equal to the very Apsaras</p>
+<p>Well-skilled all beauty.*^’ the of dalliance, competent thoughts acts read the men upon whom they wait, possessed of every accomplishment, order and of easy damsels, of a very fifty superior virtue, surrounded the ascetic.*’'</p>
+<p>Presenting him with water for washing his feet, and worshipping him with respectfully gratified him the offer of the usual articles, they with cellent viands agreeable to the season.**</p>
+<p>After he had eaten, those damsels then, one after another, singly led him through of interest, 0 the grounds, showing him every</p>
+<p>Bhaobject</p>
+<p>Sporting and laughing and singing, those damsels, rata.*® conversant with the thoughts men, entertained of all tha4»</p>
+<p>The auspicious ascetic of noble pure-souled ascetic soul.*® of any born in the fire-sticks, abservant without scruples kind under complete duties, having of his senses his all control, and a wrath, was thorough neither master of his</p>
+<p>Then pleased nor angered at foremost those all this.®^ women</p>
+<p>Washing.</p>
+<p>him an beautiful gave excellent seat.®* liis feet and other limbs, Cuka said his evening prayers, sat on that excellent seat, and began to think of the object for which he had come there.^®</p>
+<p>In the part of the night, first</p>
+<p>The</p>
+<p>Yoga. he devoted himself to puissant passed ascetic,</p>
+<p>Very wakthe middle portion of the night i« sleep.** soon went ing up slumber, he through necessary from the his rites of cleansing his body, and though surrounded by those beautiful women, ho once again devoted himself to</p>
+<p>Yoga.** It was in this way, 0 Bharata, that the son of the</p>
+<p>Islandpart day and born Krishna passed the of that latter the whole of that night in the palace of king Janaka.’ ”**</p>
+<p>Section CCCXXVII.</p>
+<p>•*Bhishma said,—‘The next morning, king Janaka, 0 Bharata, accompanied by his minister and the whole household, came to Cuka, placing his priest in the van.^</p>
+<p>Bringing with him costly seats and diverse kinds of Jewells and gems, and bearing the ingredients of the Arghya on his own head, the monarch approached the son reverend his preceptor.* The king, taking with his own hands, from the hands of his adorned with many gems, overlaid with an priest, that seat parts, and excellent sheet, beautiful in all exceedingly its costly, presented it with great reverence preceptor s his Bon Cuka.^</p>
+<p>After the son of (the Island-born)</p>
+<p>Krishna had him taken his seat on it, the king worshipped according</p>
+<p>At first offering him water to wash his feet, prescribed rites. he then presented him the Arghya and</p>
+<p>The kine.* ascetic accepted that worship offered with due and mantras.</p>
+<p>rites That foremost of regenerate persons, having thus accepted king,* and the worship offered by the taking the kine also that were then presented him, saluted the monarch. Possessed of great energy, he next enquired after the king a</p>
+<p>Indeed, 0 king, Cuka welfare and prosperity.^ embraced in his enquiry the welfare of the monarch s followers and officers</p>
+<p>Receiving Ouka’s permission, Janaka sat down also.</p>
+<p>with</p>
+<p>Endued with a high and all his followers.* soul possessed cf high monarch, with sat down birth, the joined hands, on the bare ground and enquired welfare and after the</p>
+<p>The monarch abated prosperity of Vyasa’a son.* then asked his guest the object of his visit.^*'</p>
+<p>‘Ouka said,—Blessed be thou, my sire said unto me that his Yajamana, the ruler of^the Videhas, known all over the world by the name of Janaka, is well versed in the religion of</p>
+<p>He commanded me to come Emancipation.“ to him without if 1 had any doubts requiring matter solution in the delay, gave me of the religion of either Pravritti or</p>
+<p>Nivritti.</p>
+<p>dispel all my to understand that the king of Mithila would the command of therefore, come hither, at</p>
+<p>I have, doubts.^* purpose of taking from the lessons for thee.</p>
+<p>sire, behooveth thee, 0 foremost of all righteous persons,</p>
+<p>What struct me are the duties of a Brahmana, and what of those duties that have</p>
+<p>Emancipation for is the essence</p>
+<p>How</p>
+<p>Emancipation be obtained ?</p>
+<p>also their object.</p>
+<p>of knowledge obtainable the aid that penances ?</p>
+<p>*Janaka said,—Hear what the duties are of a Brahmana investiture, O</p>
+<p>After from the time of his his birth.</p>
+<p>son.</p>
+<p>thread, he should devote attention with the sacred his</p>
+<p>By practising penances and dutithe study of the</p>
+<p>Vedas.^'^ fully serving his preceptor and observing the duties of Brahmacharyya, 0 puissant he should pay debt one, off the owes to the deities and the</p>
+<p>Pitris, and cast malice.^* off all Having studied the Vedas with close attention and subjugatsenses, and ed his having given his preceptor the tuitionfee, he should, with the permission of his preceptor, return</p>
+<p>Beturiiing home, he home.^^ should betake himself to the domestic mode of life and wedding a spouse confine himself to her, and live himself from every kind freeing of malice, and having established domestic the his</p>
+<p>Living, fire.^* domestic mode, he should procreate sons and grandsons. After forest, and continue to worship that, he should retire to the the same fires and entertain guests with cordial hospitality.** Living righteously in the forest, he should establish at last his soul, and freed from all pairs of opposites, and his fire in attachments from the souli he should para hii casting off all days in the mode called Sanny^a which otherwise called the mode of Brahma.</p>
+<p>“ *Cuka said,—If one succeeds in attaining to understanding cleansed by and study of the scriptures true conceptions of all things, and if t^e heart succeeds freeing itself permanently from the of oppoeffects of all pairs such adopt, one is it still necessary person for sities, after another, the three modes of life</p>
+<p>Brahmacharyya, called Garhastya, and Vanaprastha what</p>
+<p>This ask thee.</p>
+<p>Indeed, 0 It behooveth thee to of men, do ruler tell tell me this according to the true import of the Vedas said,—Without</p>
+<p>“'Janaka of an the aid understanding cleansed by study of the scriptures and without that true is known which the name conception of all things Vijnana, attainment</p>
+<p>Emancipation the impossible. That cleansed understanding, again, unattainsaid, able without one’s connection</p>
+<p>The with a preceptor.** preceptor is the helmsman, and knowledge is the boat</p>
+<p>(aided by whom and which one succeeds in the ocean of the crossing</p>
+<p>After having acquired that boat, one becomes crownworld). ed with success.</p>
+<p>Indeed, having crossed the ocean, one may abandon both.**</p>
+<p>For preventing the destruction the of all worlds and preventing the</p>
+<p>(upon for destruction of acts which the worlds depend)</p>
+<p>the appertaining the duties four modes of life were practised the wise old.** abandoning acts, good and bad, agreeably order to this of many births, in attaining to acts, one succeeds, in course</p>
+<p>That man who, through penances Emancipation.*** performed in course of many births, succeeds in obtaining a cleansed mind and understanding and becomes soul, certainly able to attain to Emancipation</p>
+<p>(in a new birth) in even the very first mode, {viz., Brahmacharyya).^*^</p>
+<p>When, having attained to a cleansed understanding, Emancipation becomes his and<sup id="fnref:p11-1"><a class="footnote-ref" href="#fn:p11-1">2</a></sup></p>
+<p>thereof he becomes of knowledge possessed in consequence in respect of all visible things, what desirable object is there modes the observing three other attain life One should always cast off faults born of the attributes Bajas and Tamas. Adheringjbo the path of Sattwa, one should know</p>
+<p>Self by Self.f*®</p>
+<p>Beholding self in all creatures one’s and all creatures in one’s self, one should live (without being attached to anything) like acquatic animals living water</p>
+<p>He who without being drenched by that element.*® succeeds of attributes and in transcending pairs all resisting their influence, succeeds in casting off all attachments, and attains to infinite felicity in the next world, going thither like a bird soaring into the sky from below.*^ In this connection, there is a saying sung of old by king Yayati and borne in remembrance, O sire, by all persons conversant with the scriptures bearing</p>
+<p>The c., the Supreme upon Emancipation.** effulgent ray Soul) exists in one’s Soul and not anywhere exists else.</p>
+<p>One can see it oneself if one’s heart equally in all creatures.</p>
+<p>When a such a way be devoted to Yoga.** person lives fear at his sight, and when that another is not inspired with a person is not himself inspired with the sight fear others, when a person cherish desire and hate, he ceases to</p>
+<p>When a person ceases to is then said to attain to</p>
+<p>Brahma.** entertain a sinful attitude towards all creatures thought, word, and deed, he is then said to attain</p>
+<p>Brahma.&#36;*® restraining the mind and the soul, by casting off* malice that stupifies the mind, and by throwing off desire and stupefac-</p>
+<p>When tion, one</p>
+<p>Brahma.*® person said attain assumes an equality of attitude respect of all objects bearing and vision</p>
+<p>(and the operations of the other senses)</p>
+<p>creatures, and transcends as also in respect of all living all then</p>
+<p>Brahma.*' pairs of opposites, said to attain</p>
+<p>6., when Emancipation and omniscience have been attained in the very first mode of life, no further need conforming exists for life.—T. the three other modes of e., behold the Supreme Soul by his own Soul.—T.</p>
+<p>I Instead of ‘papakam’</p>
+<p>some</p>
+<p>‘p&amp;vakam,’ meaning read texts the nature of fire.*—T. When a person oasts an equal eye upon praise and dispraise, gold and iron, happiness and and misery,*' heat cold, good and evil, the agreeable and the life and disagreeable, death,</p>
+<p>One</p>
+<p>Brahma/* observing the he is then said attain duties of the mendicant orders should restrain one’s senses and the mind even like a tortoise withdrawing its out-stretch-</p>
+<p>As a house enveloped darkness capable ed limbs.*^* after the same lamp, of being seen with the aid of a lighted with the aid of the lamp of the manner can the soul be seen foremost intelligent persons, I see understanding.*^</p>
+<p>I am communicating that all this knowledge that thee</p>
+<p>Whatever else should be known by one dwells ill thee.</p>
+<p>of Emancipation the religion already sirous of learning</p>
+<p>Rishi, I am known to thee.** convinced that regenerate and through the instructhrough the grace of thy preceptor thou hast already transcended tions thou hast received all</p>
+<p>O great ascetic, through the grace objects of the senses.f** have omniscience, and attained of that sire of thine,</p>
+<p>Thy knowledge knowing thee.** hence I have succeeded is much greater than what</p>
+<p>Thy thou thinkesl thou hast. perceptions also that result from intuition are much greater</p>
+<p>Thy than what thou thinkest thou puissance hast.</p>
+<p>also much greater than thou art conscious</p>
+<p>Whether in consequence of thy tender ago, or of the doubts thou not hast been able to dispel, or of the fear that is due to the uiiattainment of Emancipation, thou art not conscious knowof that ledge due to intuition although it has thy arisen mind.** After one’s doubts have been dispelled persons like one succeeds in opening the knots and heart of one’s then, by a righteous exertion one attains to and becomes conscious</p>
+<p>As regards thyself, thou one of that knowledge.*'</p>
+<p>art that</p>
+<p>Thy hast already acquired knowledge.</p>
+<p>intelligence is steady and tranquil.</p>
+<p>Thou art free from covetousness.</p>
+<p>For all that.<sup id="fnref:p13-1"><a class="footnote-ref" href="#fn:p13-1">3</a></sup> O Brahmana, one to Brahmaj never succeeds attaiiking without exertion." which is the highest object of acquisition, between happiness and Thou distinction misery.</p>
+<p>seest</p>
+<p>Thou Thou art not covetous.</p>
+<p>longing dancing hast for</p>
+<p>Thou hast no attach-</p>
+<p>Thou hast no attachments.*” and song.</p>
+<p>Thou hast ment to friends.</p>
+<p>things that fear inspire</p>
+<p>() blessed one, I see that thou castest an equal eye upon fear.</p>
+<p>Mysdlf and other persons a lump of gold and a clod of earth.®’ possessed of wisdom, behold thee the highest established stayest, O</p>
+<p>Thou and path indestructible of tranquillity.®^ the Brahmana Brahmana, in those duties which obtain for that fruit which should be his and which is identical with the</p>
+<p>What essence of the else hast thou to ask me ?— represented</p>
+<p>Emancipation.</p>
+<p>object</p>
+<p>Section CCCXXVIII.</p>
+<p>“Bhishma said,—‘Having these words of king Jaheard naka, Cuka of cleansed soul and settled conclusions began to stay in his Soul by his Soul, having of course seen Self by</p>
+<p>His being object accomplished, became happy Self.*^ and and without putting tranquil, further questions he proceeded northwards to the mountains of Hima- Jaiiaka, vat with the speed of the wind and like the</p>
+<p>Those wind-f^ mountains abounded with diverse</p>
+<p>Apsaras and tribes echoed with many soft sounds.</p>
+<p>Teeming with thousands of Kinnarus and it was</p>
+<p>Bhriugarajas,t* adorned, besides, with many</p>
+<p>Madgus and many and</p>
+<p>Khanjaritas</p>
+<p>Jivajivakas</p>
+<p>And w^ere many variegated there hue.* peacocks also gorgeous colors, uttering their but melodious shrill cries.® Many bevies of swans also, and many of gladdened flights Kokilas too, adorned</p>
+<p>The the prince place.</p>
+<p>of birds, viz.^ Garuda, dwelt on that summit constantly.*^ The four Regents t)f the world, the deities, and diverse classes of RUhis, used to come always from there doing desire good the world/</p>
+<p>It was there that the</p>
+<p>Vishnu high-souled had dergone the severest austerities the object of obtaining for</p>
+<p>It was there that generalissimo named a son."</p>
+<p>the cel^tial Kumara, in bis younger^days, disregarding the three worlds with all the celestial denizens, threw down his dart, piercing</p>
+<p>Throwing down</p>
+<p>Earth the therewith.</p>
+<p>dart, Skanda&gt; his said,®—If there be any addressing the universe, person that is superior to me in might, or that</p>
+<p>Brahmanas holds with me can compare dearer, or that devotion the Brahmanas and</p>
+<p>Vedas, or that the of energy possessed let him draw up like unto me,^® dart this shako last</p>
+<p>!—Hearing this challenge, the three worlds became filled with anxiety, and all creatures asked one another, saying, "Who will raise this dart ?“—Vishnu beheld the deities all and Asuras and Bakshasas to be troubled in their senses and</p>
+<p>He reflected upon what should the to be mind.^* best</p>
+<p>Without being done under the circumstances.</p>
+<p>to bear able that challenge in respect of the hurling of the dart, he cast</p>
+<p>Skanda</p>
+<p>The pureeyes the son of the</p>
+<p>Fire-god.*" his souled Vishnu caught hold of the blazing dart with his left</p>
+<p>When hand, and began to shake was the dart being thus shaken by Vishnu possessed might, the of great whole forests, and seas, shook Earth with her mountains, with the</p>
+<p>Although Vishnu was competent fully raise dart.^® the himself with still he contented only shaking dart, of Skanda inkept honor only the this, the puissant lord</p>
+<p>Having shaken the divine</p>
+<p>Vishnu, adhimself, tact.^® said,—Behold of Kumara might</p>
+<p>Prahlada, the dressing None else in the universe can</p>
+<p>Unable dart raise this bear this, Prahlada resolved to raise the dart.</p>
+<p>seized it,</p>
+<p>Uttering a loud cry, he but was unable to shake it at all.^® fell down on a swoon.</p>
+<p>Indeed, the son the hill-top fell down</p>
+<p>Repairing Hiranya-ka^ipu the</p>
+<p>Earth.*® grand mountains,</p>
+<p>MahSiwards the northern those side had undergone the having the dava, bull for his sign,</p>
+<p>Mahadeva had</p>
+<p>The asylum where aasterest penances.*® undergone those austerities is encompassed on all sides inritb</p>
+<p>Unapproachable persons of uncleansed blazing fire.</p>
+<p>is known name mountain the that of Aditya.^^ souls, around width There girdle the all fiery ten Yojanas, and incapable being approached</p>
+<p>The</p>
+<p>Bakshasas and Yakshas and</p>
+<p>Danavas.^^ illustrious of mighty god</p>
+<p>Energy, dwells of Fire, possessed there employed removing impediments from person, the all side of Mahadeva of great wisdom who remained there for a all the while standing on thousand celestial years, one foot.^* of mountains, Maha- Dwelling on the side of that foremost vows deva of high penances)</p>
+<p>scorched his the deities mountains, in the foot of those greatly.*'^^ retired</p>
+<p>Para^araa son great</p>
+<p>Vyasa, spot, ascetic merit, viz., taught the Vedas unto his</p>
+<p>Those were disciples.*^ disciples</p>
+<p>Sumanta, the highly blessed</p>
+<p>Vai(jampayana,</p>
+<p>Jaimini great wisdom, and Paila of great ascetic merit.-®</p>
+<p>Ouka proceeded to that delightful asylum where great his the sire, ascetic Vyasa, was dwelling, surrounded his disciples.*^ Seated in his asylum, Vyasa beheld his son approach like a</p>
+<p>Sun himresembling the blazing fire of scattered flames, or</p>
+<p>As Cuka approached, he seem not did self in effulgence,^® to touch the trees or the rocks of the mountain.</p>
+<p>Completely engaged senses, and dissociated from of the objects all speed, a Yoga, the high-sou led ascetic came, resembling, in</p>
+<p>Born fire-sticks, Cuka, apshaft let from a the bow.®’</p>
+<p>With becoming proaching sire, touched forhis his feet.</p>
+<p>With malities he then accosted the of his disciples sire.®® parthe great cheerfulness he then detailed to his father all</p>
+<p>Vyasa the ticulars of bis conversation with king</p>
+<p>Janaka.®^ son, conpuissant son of Para&lt;jara, after the of his arrival teaching tinued to dwell there on the</p>
+<p>Himavat, engaged his disciples and his son.*®</p>
+<p>One day was seated, his</p>
+<p>Vedas, having senses all well-skilled in the their disciples,<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">4</a></sup></p>
+<p>control, and under endued with tranquil them* souls, sat of them had selves around him.''®</p>
+<p>All thoroughly mastered the Vedas with their branches.</p>
+<p>All of them were observant</p>
+<p>With joined hands of penances.</p>
+<p>they addressed their preceptor in the following words.®*</p>
+<p>“ ‘The disciples said,—We have, through grace, been thy</p>
+<p>Our endued with great eiier^.</p>
+<p>fame also has spread. There humbly is one favor grant that thee solicit Hearing these words of theirs, the regenerate</p>
+<p>Rishi answered them, saying,—Ye sons, tell me what that boon is which ye wish I should grant you P®—Hearing this answer of their preceptor, the disciples became</p>
+<p>Once more with filled joy. bowing their low unto and heads preceptor their joining said, 0 all of them one voice king, these their hands,' ^</p>
+<p>\:—If our excellent words preceptor has been pleased with us, then, 0 best of sages, we are crowned sure with</p>
+<p>We all solicit thee, 0 great</p>
+<p>Rishi, grant us a success!®®</p>
+<p>Be thou inclined to be graceful to</p>
+<p>Let boon.</p>
+<p>sixth succeed attaining fame 1“ disciple</p>
+<p>(besides five) We are four.</p>
+<p>Our preceptor s sou forms the</p>
+<p>Let the fifth. Vedas shine in only us five</p>
+<p>Even this is the boon that</p>
+<p>!*"—Hearing these words disciples, Vyasa, the of his ftolicit of Para9ara, son possessed of great well conintelligence, meanings</p>
+<p>Vedas, endued versant with the with of the righteous soul, and always engaged thinking of objects that confer benefits on a person in world the hereafter, said unto bis disciples these righteous words fraught with great benefit:—The Vedas should always be given unto him who is a Brahmana, or unto him who desirous of listening instructions, by him who eagerly wishes to Vedic attain</p>
+<p>Do ye of Brahman 1*^"** a residence in the region multiply*</p>
+<p>The Let the Vedas spread</p>
+<p>Vedas</p>
+<p>(through your exertions).</p>
+<p>unto one not should never be imparted that has formally</p>
+<p>Nor should they be unto one who become a disciple.</p>
+<p>given</p>
+<p>Nor should given is not observant of good they vows.</p>
+<p>These uncleansed dwelling one that soul.*® for should be known as the* proper qualifications of persona that</p>
+<p>(for the communication of Vedic can be accepted as disciples</p>
+<p>No science should be imparted unto one knowledge).</p>
+<p>with-</p>
+<p>As pure out a proper examination of one’s character/* gold is tested by heat, cutting, and rubbing, after the same manner disciples should be tested by their birth and accomplishshould nevep your set disciples tasks ments.*® which they should not be sot, or tasks that fraught are always commei surate with</p>
+<p>One’s knowledge is with danger. one’s understanding and diligence</p>
+<p>Let study.** all disall of them meet with ciples conquer all difficulties, and let competent are lecture the auspicious success.</p>
+<p>Only ye should, scriptures unto persons the of all orders.</p>
+<p>Brahmana, placing him lecturing, address while the</p>
+<p>These are the study rules respect of the of the van.*^</p>
+<p>The</p>
+<p>This again is regarded high</p>
+<p>Vedas Vedas.</p>
+<p>as a task. were created by the Self-born for the purpose of praising the</p>
+<p>That man who, through stupefaction deities therewith.*® ii! of a Brahmana intellect, speaks well-conversant with the meet with Vedas, humiliation consequence is certain to of such evil-speaking.*® who, disregarding all righteous solicits knowledge, and he who, disregarding the rules rules, of them communicates knowledge, either of righteoiisness, falls off and instead affection which of that should prevail and disciple, such questioning and between preceptor such distrust and communication are sure to produce suspicion.®** I have now told ye everything about the way which the</p>
+<p>Ye should act Vedas should be studied and taught.</p>
+<p>this way towards your bearing these instructions disciples, your minds</p>
+<p>Section OCOXXIX.</p>
+<p>“Bhishma said,—‘Hearing these words of their preceptor, Vyasa’s disciples endued with energy, became great filled with joy and embraced one</p>
+<p>Addressing another.^ one they said,—That which has been said by our other, illustrious preceptor in view of our good, will our future live remembrance and we shall certainly act according Having said this unto one with joyful another hearts, who were thorough masters of Vyasa, of words, disciples preceptor and said/—If it pleases once more addressed their this mounthee, 0 puissant one, we wish to dcwscend from</p>
+<p>Earth, 0 great ascetic, purpose of sub-the for tain to the dividing the Vedas —Hearing th^se words of his disciples, them unto son of Paj:a9ara replied these the puissant were fraught, besides, with beneficial words that righteous-</p>
+<p>^—You may</p>
+<p>Earth the to the ness and profit,* repair</p>
+<p>You should always regions of the celestials as ye like.</p>
+<p>for the Vedas are such always that they are liable heedful,</p>
+<p>!***’—Permitted misunderstood preceptor their him circumambulattruthful speech, the disciples left after ing him and bowing unto</p>
+<p>Descending their heads him.^</p>
+<p>Agnishtoma and upon the Earth they performed the other</p>
+<p>; and they began the sacrifices officiate sacrifices Brahmanas and Kshatriyas and</p>
+<p>Happily passing</p>
+<p>Vaicjyas.® domestic mode life, they were their days in the treated by the Brahmanas with great respect.</p>
+<p>Possessed of great fame and prosperity, they were employed and teaching had gone</p>
+<p>After his disciples away, officiating in sacrifices.® Vyasa remained asylum, with only his his son his his days company.</p>
+<p>Passing anxious thoughtfulness, the of wisdom, kept great</p>
+<p>Rishi, possessed sitting silent, time Narada corner of the asylum.*® that retired great ascetic merit came to that spot for</p>
+<p>Vyasa, and seeing addressing him, said these words of melodious sound.“</p>
+<p>“‘Narada said,—O regenerate Rishi of Va^ishthas race,</p>
+<p>Why why are Vedic sounds silent now ?</p>
+<p>thou art sitting silent and alone, engaged in meditation one like taken with an engrossing thought?^®</p>
+<p>Alas, shorn of Vedic echoes, this mountain bath lost its beauty, even as the Moon shorn of splendour when assailed by Rahu or enveloped in dust.f<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">5</a></sup> Though inhabited by the celestial Rishis, yet shorn of Vedio mountain longer now sounds, the looks beautiful but</p>
+<p>The Rishis, the resembles a hamlet of Nishadas.*^* deities, no longer shine as and the Gandharvas, too, before consequence of being deprived^of Vedic sound —Hearing these</p>
+<p>Krishna words of Narada, the</p>
+<p>Island-born answered, saying,—0 great Riahi, 0 thou that conversant with art the all that thou declarations of the Vedas, hast said agreeable to me and it truly behooves unto me thee say</p>
+<p>Thou</p>
+<p>Thy Thou seen art omniscient.</p>
+<p>hast everything. cariosity also embraces all things within its sphere.^*"^^</p>
+<p>All is well known that has ever occurred the three worlds</p>
+<p>Do thou then, 0 regenerate</p>
+<p>Rishi, set thy comto thee.</p>
+<p>tell me what I am mands</p>
+<p>Tell now what should done regenerate</p>
+<p>Rishi, Separated from my disciples, my mind has become very cheerless now.^®</p>
+<p>“ ‘Narada said,—The stain of the Vedas is the suspension</p>
+<p>The</p>
+<p>Brahmanas of the stain of their recitation.</p>
+<p>their</p>
+<p>The Vahika non-observance of vows.</p>
+<p>race the stain women.</p>
+<p>Curiosity the thou</p>
+<p>Earth.</p>
+<p>stain the with thy intelligent son recite the Vedas, and do thou with of Vedic sounds the echoes dispel from the fears arising Rakshasas continued,—‘Hearing</p>
+<p>“Bhishma words of Narada, these Vyasa, the foremost with of all persons conversant duties recitation, became and firmly devoted</p>
+<p>Vedio with filled it,^*— With his son joy and answered Narada, saying,—So Cuka, he set himself to recite the Vedas loud sonorous the of orthoepy voice, observing all rules and, as were,</p>
+<p>One day filling the three worlds with that sound.'^^ sire son, who duties, were were conversant with and well all wind</p>
+<p>Vedas, engaged in reciting the violent arose that bosom seemed to be impelled by the gales that blow the</p>
+<p>Understanding circumstance from that of the ocean.“* this</p>
+<p>Vyasa hour was not suited sacred recitation, the<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">6</a></sup> immediately bade his son suspend</p>
+<p>Cuka^ the recitation.</p>
+<p>sire, became thus forbidden his with filled curiosity.*' He asked his sire, saying,—0 one, whence is this regenerate tell me wind ?</p>
+<p>It behooveth thee to everything about the</p>
+<p>Wind.*®—Hearirfg</p>
+<p>Cuka, conduct the question this</p>
+<p>He answered Cuka by Yyasa became filled with amazement. telling him that that was an omen which that the indicated suspended.*^—Thou recitation of the Vedas should hast</p>
+<p>Thy mind too has, of itself, beobtained spiritual vision.</p>
+<p>Thou hast been come cleansed of every impurity.</p>
+<p>freed from stayest now</p>
+<p>Thou the attributes of Passion and</p>
+<p>Darkness.</p>
+<p>Thou beholdest now thy of Goodness,*® attribute the Soul with thy Soul even as one beholds one’s own shadow</p>
+<p>Staying thyself on thy own</p>
+<p>Soul, do thou reflect a mirror.</p>
+<p>The path</p>
+<p>Supreme of the</p>
+<p>Soul called on the</p>
+<p>Vedas.*®</p>
+<p>The is made Deva-yana (the path of the path that gods). up of the attribute of Tamas is called</p>
+<p>Pitri-yana path</p>
+<p>(the</p>
+<p>These are the two paths in the world hereafter. of Pitris). By one, people go heaven.</p>
+<p>the other people</p>
+<p>• The winds blow, the Earili's and surface the hell.*® courses in which they blow.</p>
+<p>There are seven</p>
+<p>Listen welkin.</p>
+<p>them one</p>
+<p>The to mo as I recount body is after another.*^</p>
+<p>The senses dominated with the senses.</p>
+<p>are over furnished by the Sadhyas and many great of mighty beings strength. These gave birth to an invincible son named Samana.*®</p>
+<p>From</p>
+<p>Frum Udana Samana sprang a sprang son called</p>
+<p>XJdana.</p>
+<p>From Vyana from Apana</p>
+<p>Apana, and Vyana.</p>
+<p>arose lastly</p>
+<p>That invincible sprang the wind called Prana,®* scorcher</p>
+<p>I shall now became childless.</p>
+<p>viz,. Prana, recite to all foes,</p>
+<p>The wind of those thee the different functions winds.-* the cause of the different functions of ail living creatures, and because living creatures are enabled to live by it, therefore is the wind called Prana (or life).®*</p>
+<p>That wind which is is known and the first in the above enumeration which the name of Pravaha (Samana) urges, along the first course, masses of clouds born of smoke and</p>
+<p>Coursing through heat. the welkin, and coming with contact the water coninto clouds, that wind displays tained in the effulgence itself in</p>
+<p>The among the darts second wind, called of lightening.**"</p>
+<p>It is this wind that causes Avaha blows with loud noise. Soma to rise and</p>
+<p>Within and the other luminaries appear.</p>
+<p>microcosm wind the body</p>
+<p>(which is a of the universe)</p>
+<p>that is called Udana</p>
+<p>That wind which the wise.^‘ sucks Water from the four oceans, and having sucked it up imparts welkin, and which, having the imparted it to the clouds in presents them the deity the clouds rain, and known name enumeration the is third the</p>
+<p>That wind which supports the clouds and divides Udvaha.®®"^® them into diverse them portions, which melts pouring for and once more rain them, which perceived solidifies sound clouds, which as the of the roaring the exists for itself assuming world preservation of the form of the the clouds, which bears the cars of all celestial beings along is known by the name of Samvaha.</p>
+<p>The the sky, fourth it is endued with great the enumeration, strength so that it</p>
+<p>The fifth wind is capable of rending the very mountains.*®^* and is fraught with great and dry force speed.</p>
+<p>breaks down and roots</p>
+<p>Existing with the all trees. clouds come to be called the name</p>
+<p>That of Valahaka.** wind causes calamitous phenomena of many kinds, and prois known by duces roaring sounds in the firmament.</p>
+<p>the name</p>
+<p>The wind</p>
+<p>Vivaha.^^'* bears sixth celestial all firmament and them waters the prevents from falling down.</p>
+<p>Sustaining the sacred waters of the celestial Qanga, a downward that wind blows, preventing them from having</p>
+<p>Obstructed by that wind from a distance, the Sun, course.*" which is really the source of a thousand rays, and which enbody of but one lightens the world, appears as a luminous</p>
+<p>Through</p>
+<p>Moon, after wind, the the of that ray.*® action</p>
+<p>That waning, wanes again displays his full disc.</p>
+<p>till known, O name wind the foremost of ascetics,<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">7</a></sup></p>
+<p>That wind takes away which i?arivaha.**^ the of all life living creatures when the proper hour comes, whose track is followed by Death and</p>
+<p>Surya’s</p>
+<p>Yama,*® which becomes son the source of that immortality which is attained</p>
+<p>Togins of subtile sight who are always engaged in Yoga- meditation/* by whose thousands of grandsons of Daksha, that the aid of creatures, by succeeded days lord</p>
+<p>Kis ten sons, ends universe, whose the of the touch old in attaining to</p>
+<p>Emancipation enables one oneself attain freeing world,—that wind obligation of returning from the the name</p>
+<p>The of Paravaha.</p>
+<p>the foremost of all called</p>
+<p>Wonwinds, it is incapable of being resisted by anybody of whom winds the are sons of Diti. derful are these all Capable of going everywhere and upholding things, they all blow all around thee without being attached to at any thee</p>
+<p>This, however, exceedingly wonderful, viz,, that time.” this foremost of mountains should thus suddenly shaken by that wind which has begun to wind blow.”</p>
+<p>This the</p>
+<p>When urged forth with breath of Vishnu's nostrils.</p>
+<p>speed, blow which with great the whole begins force</p>
+<p>Hence, when the wind universe becomes agitated.** begins</p>
+<p>Vedas blow with violence, persons, conversant with the</p>
+<p>The Vedas not recite the Vedas.</p>
+<p>form are of wind.</p>
+<p>wind becomes with the external If uttered force, tortured.'—'”</p>
+<p>“Having said these words, the puissant son of Fara9ara bade his son (when the wind had ceased) to go with his</p>
+<p>He then left that spot plunging Vedic recitation.</p>
+<p>for into</p>
+<p>Ganga.' "f” the waters of the celestial<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">8</a></sup> Section COOXXI.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0001.jpg" alt="Page 1 of the scan: a picture, a plate or a page with little text." loading="lazy" width="538" height="920">
+<figcaption><strong>Scan page 1.</strong> Page 1 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0002.jpg" alt="Page 2 of the scan: a picture, a plate or a page with little text." loading="lazy" width="538" height="920">
+<figcaption><strong>Scan page 2.</strong> Page 2 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0003.jpg" alt="Page 3 of the scan: a picture, a plate or a page with little text." loading="lazy" width="538" height="920">
+<figcaption><strong>Scan page 3.</strong> Page 3 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0005.jpg" alt="Page 5 of the scan: a picture, a plate or a page with little text." loading="lazy" width="538" height="920">
+<figcaption><strong>Scan page 5.</strong> Page 5 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 1–23 of the <a href="https://archive.org/details/in.ernet.dli.2015.217263">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p6-1">
+<p>Vyasa was the priest or Ritwija of the</p>
+<p>of MithiU and ai</p>
+<p>house such the kings of Mithila were his ‘Yajyas' or</p>
+<p>The duty</p>
+<p>‘Yajamftnas.* of a ‘Yajam ana’</p>
+<p>to reverence every member of the</p>
+<p>priest’s family. The sire, therefore, cautious the son that he</p>
+<p>should</p>
+<p>not, while</p>
+<p>living with the king of Mithila, assert his superiority</p>
+<p>over him in</p>
+<p>any</p>
+<p>respect.-.T.&#160;<a class="footnote-backref" href="#fnref:p6-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p11-1">
+<p>It is certain that one must abandon all acts before one</p>
+<p>can</p>
+<p>attain to Emancipation.</p>
+<p>But then acts should not be cast off all at</p>
+<p>once. is according to this order that they should be abandoned,</p>
+<p>the</p>
+<p>e., in order of the several modes.—T.</p>
+<p>T The *karana»’ are the inner faculties.—T.&#160;<a class="footnote-backref" href="#fnref:p11-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-1">
+<p>After 'mauaa&amp;i’</p>
+<p>It does not mean that the</p>
+<p>‘aaha* is understood. senses are to be restrained by the mind, but the words imply that the mind and the senses are to be</p>
+<p>El. P. Singha</p>
+<p>renders</p>
+<p>the</p>
+<p>restrained.</p>
+<p>is careless.—T.</p>
+<p>The Burdwau translator, as usual, lina correctly.</p>
+<p>t K. P. Singha skips over this Verse.—T. 0., he turned his soul’s gaze on his soul and withdrew himself from every worldly object.—T. t He uo longer walked like ordinary men. Without trailing along the solid support of the £artb, he proceeded through the aky.— J Popularly, BhimarAja, the LawiM&#160;<a class="footnote-backref" href="#fnref:p13-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-1">
+<p>that a</p>
+<p>person, by</p>
+<p>performing</p>
+<p>believed</p>
+<p>austere</p>
+<p>penances, scorches the three worlds.</p>
+<p>It is in consequence</p>
+<p>of pen-</p>
+<p>of this</p>
+<p>effect</p>
+<p>by the Aburaa ances that the superior deities were always compelled and Dinaras to grant them whatever boons they solicited.—T.&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-1">
+<p>The sense is that if the Vedas are</p>
+<p>not</p>
+<p>studied, they</p>
+<p>constantly are likely to be forgotten.—T»</p>
+<p>is Bahu</p>
+<p>In many</p>
+<p>t ‘TJpaplava*</p>
+<p>the</p>
+<p>ascending</p>
+<p>node.</p>
+<p>parts of upper India, during the hot months</p>
+<p>particular, large</p>
+<p>quantities dust are raised by whirlwinds</p>
+<p>the afternoon or at evening.</p>
+<p>Called yindi^ the clouds of dust cover the moon for hours together,—T,&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>Xhe low9»t order of men, living by slaying animals,—T,&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>This Verse, in the</p>
+<p>the Bombay</p>
+<p>Bengal</p>
+<p>is a</p>
+<p>texts,</p>
+<p>triplet. edition, the third line is</p>
+<p>excluded from Verse 36.</p>
+<p>There is no</p>
+<p>incon-</p>
+<p>it should be construed as referring to the Wind venience in this</p>
+<p>; only, called Samana or Pruva/ia.—T.&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>Some texts read *Jayatamvarah.’</p>
+<p>it would</p>
+<p>If this</p>
+<p>accepted, be an adjective of Farivaha, meaning the foremost</p>
+<p>strength</p>
+<p>of all er energy.—T.</p>
+<p>t The saerei river Gangft has,</p>
+<p>it is said, three</p>
+<p>courses</p>
+<p>streams. One flows on the surface</p>
+<p>Earth</p>
+<p>the second flows through</p>
+<p>of the</p>
+<p>the</p>
+<p>and the third flows through heaven.—T • aether regions;&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="a-note-on-this-edition.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: A Note on This Edition">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+A Note on This Edition
+</div>
+</div>
+</a>
+<a href="section-ccclxxi.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. Section CCCLXXI">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. Section CCCLXXI
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

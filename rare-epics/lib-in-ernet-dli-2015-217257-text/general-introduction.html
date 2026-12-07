@@ -1,0 +1,614 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-in-ernet-dli-2015-217257-text/general-introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="the-ramayana-or-adventures-of-rama.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2ead9771f8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>GENERAL INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#general-introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+GENERAL INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Ramayana And The Mhahabharatha (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="stm-joseph-lubbock-s-hundred-books-98-and-99.html" class="md-nav__link">
+<span class="md-ellipsis">
+STM JOSEPH LUBBOCK'S HUNDRED BOOKS / 98 and 99
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+GENERAL INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="general-introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+GENERAL INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#general-introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+GENERAL INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-ramayana-or-adventures-of-rama.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE RAMAYANA, OR ADVENTURES OF RAMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-i-the-ramayana-chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. PART I. THE RAMAYANA · CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-i-the-ramayana-chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. PART I. THE RAMAYANA · CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ram-lila-or-play-of-rama.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE RAM LILA OR PLAY OF RAMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-ii-the-mahabharata.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. PART II. THE MAHABHARATA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mahabharata-chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE MAHABHARATA. CHAPTER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-ii-the-mahabharata-chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. PART II. THE MAHABHARATA · CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-ii-the-mahabharata-chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. PART II. THE MAHABHARATA · CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sacred-land.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE SACRED LAND
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX I.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX II.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX III.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="concluding-remarks.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONCLUDING REMARKS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#general-introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+GENERAL INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="general-introduction">GENERAL INTRODUCTION<a class="headerlink" href="#general-introduction" title="Permanent link">&para;</a></h1>
+<h2 id="general-introduction_1">GENERAL INTRODUCTION<a class="headerlink" href="#general-introduction_1" title="Permanent link">&para;</a></h2>
+<p>Foremost amongst the many good things in the oldthe two famous world literature of India, stand epics, the Raniayana and the Mahabharata, which are loved with an untiring love by the Hindus, for they have kept alive, through many a dreary century, the memory of land, whose names are the ancient heroes of the still borne by the patient husbandman and the proud chief.* These great poems have a special claim to the attention even of foreigners, if considered simply as representative illustrations of the genius of a most interesting people, their importance being enhanced by the fact that they as entirely and are, to this day, accepted literally true by some two hundred millions of inhabitants</p>
+<p>And have recommendation they India.</p>
+<p>further attractions, even when regarded of being rich in varied and merely unsubstantial creations ideal oriental imagination. Both the Raniayana and Mahabharata are very lengthy together, would make up not works which, taken less than about five and twenty printed volumes of ordinary</p>
+<p>They embrace detailed histories of wars and advensize. tures, and many a story that the Western World would</p>
+<p>No other work in f ndia at the present day possesses the attraction people.”—Life which in an epics have these majority for</p>
+<p>Village^ by T. Rama Krishna, B.A. (T. Fisher Unwin, Indian</p>
+<p>1891). now call a mere fairy tale, to be listened to by children</p>
+<p>But with wide-eyed interwoven with attention. narrative of events and legendary romances is a great bulk of philosophical, theological, and ethical materials, covering probably the whole field of later Indian specula-</p>
+<p>Indeed, the epics are a storehouse of Brahmanical tion.</p>
+<p>arts of politics and government instruction in the cosmogony and in mythology and mysticism religion</p>
+<p>They abound in ritualism and the conduct of daily life.</p>
+<p>subtle wisdom of the East in dialogues wherein the well displayed, and brim-over with stories and anecdotes to point some moral, to intended consolation afford</p>
+<p>To epitomize trouble, or to inculcate a useful lesson.</p>
+<p>satisfactorily would be quite impossible</p>
+<p>; but this all what little volume will, I</p>
+<p>I hav'e given hope, be this sufficient to show the nature and structure of the epics, that distinguish them as characteristics essentially light they throw upon the Indian productions, and the condition of India and the state of Hindu society at the time the several portions were written, or, at any rate,</p>
+<p>The narrative, brief though collected together.</p>
+<p>it be, will reflect the more abiding features of Indian national life, revealing some unfamiliar ideas and strange customs. Even within the narrow limits of the reduced picture here presented, the reader will get something more than a glimpse of those famous Eastern sages, whose half-comprehended story has furni.shed tnc Theosophists of our own day with the queer notion of their extraordinary Mahatmas ; he will learn somewhat of the wisdom and pretensions of those sages, and will not fail to note divine incarnations was firmly rooted that the belief in</p>
+<p>India very early incidentally will time.s. acquire a knowledge of the fundamental religious all ideas of the Hindus and of the highest developments of become philosophy familiar with their will also some primitive customs which have unmistakable left institutions of modet i in the life in the traces social in the West East as well</p>
+<p>; and Will, perhaps, be able their origin some strange conceptions which to track intellectual atmosphere of our floating about are time. Woven out of the old-time sagas of a remarkable people, “ the ancient Aryans of India, in many respects the most wonderful race that ever lived on Earth,”* the must permanent have Sanskfit epics interest for educated people in every land</p>
+<p>; while all</p>
+<p>Indian studies for those who desire to watch, must have an attraction with intelligent appreciation, the wonderfully interesting transformations in religion and manners, which contact with is producing western ancient civilization</p>
+<p>Not less interesting and populous land of the Hindus.</p>
+<p>to those who are able to note the will such studies be curious, Uiough as yet slight, reaction of Hindu thought upon modern European ideas certain directions for example, of Theosophy, sentirise in some quarters towards mental tendency manifested asceticism. Buddhism and Pantheism in the approval by a small class in Europe of the cremation of the dead, and the growing of such fascination doctrines those of metempsychosis and Karma.</p>
+<p>the Englishman Although of the for difficult nineteenth century to understand intellectual attitude of modern</p>
+<p>India respect to the wild legends it may help towards a comprehension of its youth, this point if one reflects that had not Christianity super-</p>
+<p>Europe, had seded of Northern the original religions the Eddas and tales of wonder</p>
+<p>Sagas, with their weird and my.stery, continued authoritative scripture might now of England</p>
+<p>Britain, the religious faith have been somewhat on a par with that of India to-day —an extraordinary medley of the wildest legends and for wonder how deepest philosophy.</p>
+<p>is a subject the gods of the ancestors of the English people have</p>
+<p>Britain, how entirely faded from popular recollection and</p>
+<p>Eddas have Sagas been completely forgotten, leaving only sfbstratum of superstitions about old beliefs), amongst witchcraft, omens, &amp;c. (once religious<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">1</a></sup></p>
+<p>How many more backward populace. Englishmen ever think, how many of them even know, anything about Thor or Odin and the bloody sacrifices (often human sacrifices)* with which those deities wese'^</p>
+<p>How many honoured ?</p>
+<p>worship that realize these gods and the rights referred to had a footing in some parts of Europe as recently as 800 years ago ?f The complete almost extinction ancestral beliefs of the European nations is a striking fact which the religious history of India presents no parallel.</p>
+<p>Christianity—too In Europe wall of Judaic the great often cemented with blood—has been reared, in colossal dimensions, between the past and the present, cutting communication between indigenous off faiths all and modern</p>
+<p>Western philosophy speculative nations while diverting affectionate interest the devout from local to foreign shrines. No barrier of nearly similar proportions has ever been it is true, has planted its towers raised in India.</p>
+<p>Islam, in many parts of the country and has, to some restricted extent, blocked the old highways of thought, causing a between the old and new world certain estrangement</p>
+<p>; but the severance between the past and the of ideas has nowhere been as complete as in Europe, present for many an</p>
+<p>Indian Muslim, though professing monotheism, still lingers upon the threshold of the old Hindu temples, and times of trouble, stealthily will still, invoke the aid of the national deities, w^ho are not yet</p>
+<p>Hence dead and buried like those of the Vikings. may be the Indian asserted of the vast majority of people that their vision extends reverentially backward, through an uninterrupted vista, to the gods and heroes of their remote ancestors. And who were those remote ancestors, those Aryan in the grey dawm of human invaders of India history ?</p>
+<p>that, question. A have had two answers few years ago ns, very positively, the philologists assured<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">2</a></sup> that the Aryans were a vigorous primitive race whose home was in central Asia and who had sent successive waves and conquest emigration westwards, right across the continent of Europe, to be arrested their onward march only by the wide waters of the Atlantic. We wtre also assured, by these learned investigators the mysteries of words and languages, that one into horde of Asiatic Aryans, instead of following the usual westward course adopted by their brethren, had turned their thoughts towards the sunnier climes of the South,</p>
+<p>India, had and, scaling north-western barrier conquered the aborigines and settled in the great Indo- Gangetic foot of the Himalayas.</p>
+<p>These plain find a place in all our text-books of Indian conclusicyis</p>
+<p>The school boy, who or European has read history.</p>
+<p>brief history* of India, knows</p>
+<p>Hunter’s his well that the Roman, of the forefathers of the Greek and English and the Hindu, dwelt together in Central Asia, the same the same gods,” spoke tongue, worshipped and that “the history of ancient Europe the story</p>
+<p>Aryan around settlements shores</p>
+<p>However, these conclusions have Mediterranean.”</p>
+<p>undergone and cently revision radical modification. Within the last decade a theory, which originated with Dr Latham and England which met with contemptuous disregard when first propounded, has been</p>
+<p>German and savants revived certain scientists.f craniological and Supported latest results</p>
+<p>Latham’s anthropological investigation, theory, under advocacy modified form, erudite has, Dr Schrader and Karl Penka, gained all but universal</p>
+<p>The now theory which acceptance.</p>
+<p>favour, founded more on inferences from racial than linguistic differs from the one<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">3</a></sup></p>
+<p>The home of the Aryans, a very important respect. instead of being found in Central</p>
+<p>Asia, is traced</p>
+<p>India, many the Aryan Europe, so invaders that centuries before Christ, were men of European descent who pushed their way eastzuard and gradually extended dominion first over Iran and subsequently over their Northern India, having scaled the snowclad Himalayas, fields and pastures new.”</p>
+<p>in search of</p>
+<p>“fresh literally When they reached long</p>
+<p>India, sojourn after a mixed</p>
+<p>European and Eastern countries, they were race, with probably a large share of Turanian Asiatic</p>
+<p>Aryan speaking language blood,* origin.f these Aryans won strong, warlike, aggressive race, for dominant position</p>
+<p>Igdia, and themselves a in ancient have this day the unmistakable traces of their left language in many of the vernaculars of the land. The of the of the decision question origin locality of their primitive home is not Aryans and the one of purely antiquarian interest, is one of national importance, as any one will be prepared to admit who effect upon the eduknows, and can recall to mind, the announcement their own</p>
+<p>Hindus cated that ancestors had been the irresistible subjugators of Europe.</p>
+<p>the Norman conquerors of England were of Whether Celtic or, as the late Professor Freeman insisted, of Teuis not unimportant to the Englishman tonic stock, for the true comprehension of his nation^il history and not without some influence even in practical politics</p>
+<p>; but of far greater moment will it be for the Hindu whether he learn to regard the Aryans of old as an</p>
+<p>Asiatic or a race, cradled on the “ Roof of the world ” or European in the flats of the Don.</p>
+<p>all Hindus look upon the Aryan heroes of Although the Indian epics as the ancestors o{ their race, and fondly pride themselves in their mighty deeds, the claim, in the case of the vast majority, is, of course, untenable</p>
+<p>; since the great bulk of the Indian population has no real title</p>
+<p>Yet Rama and Arjuna to Aryan descent.</p>
+<p>are truly lydian creations, enshrined sacred literature of</p>
+<p>And the pride and faith of the Hindus the land. these 4emigods has, perhaps, sustained their spirits and charactens, through elevated their vicissitudes many a century since the heroic age of India. What genuine facts, or real events, may underlie the poetical narratives of the authors of the Ramaya7ia and</p>
+<p>The details naively Mahabhai^ata will never be known. introduced are often such as to leave an irresistible imis a substratum of substantial truth pression that there serving as a foundation for the fantastic and airy structure reared by the poets, and we now and then recognise, for instance despairing fatefulness, a distant their echo of ideas which have travelled with the Aryan race</p>
+<p>But the too to the Northern Seas.</p>
+<p>fertile imagination of the Indian poets, their supreme contempt for details and utter disregard of topographical accuracy, leave little hope of our ever getting any satisfactory history out of the Sanskrit epics, or even of our establishing an identity in regard to localities and details of construction such as has been traced, in our own day, by Schlicmann, between citadel of Hissarlik on the Hellespont and the buried those who do</p>
+<p>For vanished not share these</p>
+<p>I lion. opinions there is*a wide and deep for industrious field</p>
+<p>I am somewhat indifferent</p>
+<p>; but research</p>
+<p>I confess that the extremely doubtful history or the very regarding fanciful allegory that may be laboriously extracted from the Indian epics by ingenious historians and mythologists. Indeed</p>
+<p>I would protest against these grand epics being treated as history, for then they must be judged by the canons of historical composition and would be shorn of</p>
+<p>They are poe^ns not history^ they their highest merits.</p>
+<p>and the romantic legends aspirations of a are living s* ,'ber annals of their social and political people, not the life.</p>
+<p>Like the other great poems created by the genius of the past, the Indian epics have a value quite independent of either the history or the allegory which they enshrine. They appeal to our predilection for the marvellous and our love of the beautiful, while affording striking manners of a bygone age, which, for of the pictures many reasons, we would not willingly lose. Being religious books, the Ramayana and Mahabharata are, more or less, known to the Hindus</p>
+<p>; but it is a noteworthy fact that even educated are but little</p>
+<p>Indians these poems, although acquainted with details of both epics have been translated into the leading vernacu-</p>
+<p>I have known lars of the country and also into English. educated young men, with more their ancient faith books than knowledge of their contents, warmly deny possibility of certain narratives having a place these books, because, to their somewhat Europeanized</p>
+<p>The ideas, they seemed too far-fetched to be probable. more striking incidents are, however, familiar to every Hindu, for Brahmans wander all over the country, recit-</p>
+<p>They gather an ing the sacred poems to the people.</p>
+<p>to them audience of both sexes and all ages and read from the venerable Sanskrit, rendering the verses of the dead language of the Aryan invaders of India into the</p>
+<p>Sometimes living speech the Brahtheir hearers. mans read and expound vernacular translations of these poems of Valmiki and Vyasa.</p>
+<p>Often-times these recitations are accompanied with much ceremony and dignified</p>
+<p>Day after day with a display of religious formalities.* the people congregate to listen, with wrapped attention, to the old national stories, and the moral lessons drawn instruction, by from them, for their</p>
+<p>Pandits.<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">4</a></sup> this day a considerable proportion the people of India order much of their lives upon the models supplied by their venerable epics, which have, moreover, mainly inspired such plastic and pictorial work as the Indian</p>
+<p>; being for the Hindu artist what people have produced of Greek beautiful creations fancy, weird myths of the Middle Ages, have been for his European brother. Impressed with the importance of some knowledge of the Indian epics on the part of every one directly life and opinions of the or indirectly interested in the strange and highly intellectual Hindu race, which has preserved its marked individuality of character through so many/:enturies of foreign domination, I have written, for the benefit of those, whether Europeans or Indians, who may be acquainted with the English language, the brief epitomes of them contained in the following pages deriving my materials not from</p>
+<p>Sanskrit original poems, which scaled books me, but from the are translations, more or less complete and literal, of these voluminous works, which have been given to the world by both European and</p>
+<p>Indian all occascholars. sions where religious opinions or theological doctrines are concerned</p>
+<p>I have given the preference to the trans-</p>
+<p>I know that Indian Sanslations of native scholars, as kritists have a happy contempt for western interpretations of their sacred books, and it seemed very desirable, in such a case, to let the Hindus speak for themselves.</p>
+<p>I am of opinion that the English versions of Besides, the Ramayuxna and MaJuibhax^xta now being given to the world by Indian scholars, have a unique value, wdiich not later translations probability, will, possess.</p>
+<p>all The present translators are orthodox Hindus possessing a competent knowledge of English, and their aim has been to produce English versions of their sacred poems, as understood and accepted by themselves and by the orthodox</p>
+<p>Indian world to-day, their renderings, doubt, interpretation handed reflecting the traditional down from past times.</p>
+<p>Hereafter we shall have more will do in which European learned translations, ideas duty for Indian ones, and the old poems will be interpreted tip to our own standard of science and philosophy. In wild legends we shall discover subtle allegories veiling license and poetry we find deep sober history, in shall mysteries, and in archaic notions shallvecogreligious nise, with admiration, the structure of modern philosophy. Something of this has already come about, and that the for we have only recently rest is not far off is evident told, that “in the sJilokas of the Raniayana and been Mahabharata we have many important historical truths</p>
+<p>Indian relating ancient colonization continent by conquering invaders ....</p>
+<p>all designedly priestly phraseology of the prahman, concealed but with .such e.xactitude of method, nicety of expression whole and render particularity detail, capable of being transformed into a sober, intelligible and probable history of the revolutions that political</p>
+<p>India during ages antetook place over the extent of cedent to the records of authentic history, by any one who will take the trouble to read the Sanskrit aright through the veil of allegory covering it.”* While regretting my shortcomings respect to the language of the bards who composed the Sanskrit epics,</p>
+<p>I am thereby cut off from appreciating the beauty since versification and of expression their felicities which no translation can possibly preserve, I derive conwith from solation that sufficiently reflection, at hand—similar to our English accurate translations versions of the Hebrew and Greek Scriptures—a knowledge of Sanskrit is certainly not essential for the production of a work with the moderate pretensions of this<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">5</a></sup><sup id="fnref:p23-2"><a class="footnote-ref" href="#fn:p23-2">6</a></sup></p>
+<p><em>Scan pages 14–23 of the <a href="https://archive.org/details/in.ernet.dli.2015.217257">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p16-1">
+<p>Professor Max MUller s Hibbert Lectures, 1878, p. 50.&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>Prisoners of war of all ranks were sacrificed in numbers. t Du Chaillu*s T/ie Viking Age, Vol.</p>
+<p>I. Chapter XX. et seq. to above referred peculiarities,&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>A Brief History ofthe Indian People^ by Sir William Wilson Hunter, K.CS.I. (triibner &amp;Cp t The world has rec ^ntly been informed by Dr Brinton that the theory attributed to Dr Lathr/n was really first advanced by Omalius D’Halloy in the Bulletins de VAcadentie Royale de Belgique in May 1848.</p>
+<p>Nature^ July 2 1 St, 1892. is maintained by Dr Hermann Braunehoffer.— of Royal Asiatic Society^ 1890, pp. 687-689. t The Qrigin of the Aryans by Isaac Taylor,- M. A., LL.D. (Walter Scott); Prehistoric Antiquities of the Aryan PeopUsy by Dr O. Schrader, translated by F. B, Jevons, M.A. (Charles Grifhn &amp; Co.).&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>The preparations for a recital of this kind in a village in the Madras</p>
+<p>“People came pouring Presidency are thus described.</p>
+<p>in from Kelambakam and from neighbouring villages to the house of the village headman. On the pial of his house was seated the preacher.</p>
+<p>P&gt;efore him was placed</p>
+<p>The picture the picture of Krishna jdaying the flute and leaning on a cow. was profusely decorated with flowers.</p>
+<p>I'here were jalso two small vessels. In one there were camphor and some burning</p>
+<p>the other were</p>
+<p>ince!.ise, in</p>
+<p>like bees.”—Life</p>
+<p>The people swarmed about flowers and</p>
+<p>in an</p>
+<p>fruits.</p>
+<p>Village^ by T. Kama Krishna, B.A., p. 144. Indian&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>little volume.&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-2">
+<p>The Ethmgraphy of Afghanistatiy by Dr H. W.</p>
+<p>Bellow, C.S.L, in the Asiatic Quarterly Review</p>
+<p>October 1891.&#160;<a class="footnote-backref" href="#fnref:p23-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="the-ramayana-or-adventures-of-rama.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. THE RAMAYANA, OR ADVENTURES OF RAMA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. THE RAMAYANA, OR ADVENTURES OF RAMA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
