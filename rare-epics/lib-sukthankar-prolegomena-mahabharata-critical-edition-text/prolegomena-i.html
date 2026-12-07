@@ -1,0 +1,1317 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-sukthankar-prolegomena-mahabharata-critical-edition-text/prolegomena-i.html">
+<link rel="prev" href="the-adiparvan.html">
+<link rel="next" href="pedigree-of-adiparvan-versions.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2ead9771f8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>Prolegomena I - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#contents-of-volume-one" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+Prolegomena I
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Prolegomena to the Critical Edition of Adi-parva of Mahabharata (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-page.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Page
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mahabharata.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Mahābhārata
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-adiparvan.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Ādiparvan
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+Prolegomena I
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="prolegomena-i.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+Prolegomena I
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#contents-of-volume-one" class="md-nav__link">
+<span class="md-ellipsis">
+Contents of Volume One
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#prolegomena-i_1" class="md-nav__link">
+<span class="md-ellipsis">
+Prolegomena I
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="pedigree-of-adiparvan-versions.html" class="md-nav__link">
+<span class="md-ellipsis">
+Pedigree of Ādiparvan Versions
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="editorial-note.html" class="md-nav__link">
+<span class="md-ellipsis">
+Editorial Note
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="adiparvan-fascicule-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Adiparvan: Fascicule 3
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="editorial-note-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Editorial Note (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="editorial-note-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+Editorial Note II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="editorial-note-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+Editorial Note III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="adiparvan-fascicule-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Adiparvan: Fascicule 4
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="editorial-note-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+Editorial Note (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="editorial-note-ii-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Editorial Note II (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="editorial-note-iii-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Editorial Note III (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="editorial-note-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+Editorial Note IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="adiparvan-fascicule-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Adiparvan: Fascicule 5
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="editorial-note-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+Editorial Note (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="editorial-note-ii-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+Editorial Note II (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="editorial-note-2-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Editorial Note (2) (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#contents-of-volume-one" class="md-nav__link">
+<span class="md-ellipsis">
+Contents of Volume One
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#prolegomena-i_1" class="md-nav__link">
+<span class="md-ellipsis">
+Prolegomena I
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="prolegomena-i">Prolegomena I<a class="headerlink" href="#prolegomena-i" title="Permanent link">&para;</a></h1>
+<h2 id="contents-of-volume-one">Contents of Volume One<a class="headerlink" href="#contents-of-volume-one" title="Permanent link">&para;</a></h2>
+<p>CONCORDANCE OF THE SCHEME OF ADHYĀYAS.
+cxv-exvii ABBREVIATIONS AND DIACRITICAL SIGNS oxvni TEXT AND CRITICAL NOTES OF T H E ĀDI.
+1-881 APPENDIX I
+883-970 APPENDIX II
+971-982 ADDENDA ET CORRIGENDA
+983-996 ERRATA
+997
+<em>Scan pages 5–5 of the <a href="https://archive.org/details/Sukthankar_Prolegomena_Mahabharata_Critical_Edition">original scan</a>.</em></p>
+<h2 id="prolegomena-i_1">Prolegomena I<a class="headerlink" href="#prolegomena-i_1" title="Permanent link">&para;</a></h2>
+<p>P R O L E G O M E N A</p>
+<p>The need of a critical or (as it was sometimes called) a "correct" edition of the Mahābhārata has been felt (at first, of course, rather vaguely) by Sanskritists for over half a century.</p>
+<p>It was voiced, however, in a clear and emphatic manner, for the first time, by Professor M . Winternitz, at the X l t h International Congress of Orientalists, held at Paris, in 1897, when he read a paper drawing attention to the South Indian manuscripts of the Great Epic and ending with the remark that a critical edition of the Mahābhārata was "wanted as the only sound basis for all Mahābhārata studies, nay, for all studies connected with the epic literature of India".</p>
+<p>2 The idea received a concrete shape in his proposal for the foundation of a Sanskrit Epic Text Society, which he laid before the very next session of the Oriental Congress (XIIth), held in Rome (1899).</p>
+<p>Again, three years later, at the following session of the Congress (XIIIth), held in Hamburg (1902), Professor Winternitz reiterated his requisition and endeavoured to impress again upon the assembled savants that a "critical edition of the Mahābhārata was a sine qua non for all historical and critical research regarding the Great Epic of India".</p>
+<p>The reception accorded to the various proposals made by Professor Winternitz in connection with his favourite project was not as cordial as might have been expected from an enlightened, international assemblage of Sanskritists. " A t first", writes Professor Winternitz himself,</p>
+<p>3 "the idea of a critical edition of the Mahābhārata met with great scepticism. Most scholars were of opinion that it was impossible to restore a critical text of the Great Epic, and that we should have to be satisfied with editing the South Indian text, while the North Indian text was represented well enough by the Calcutta and Bombay editions.</p>
+<p>Only few scholars were in full agreement with the plan of one critical edition".</p>
+<p>Notwithstanding this general apathy, a committee was appointed by the Indian Section of the International Congress of Orientalists in Rome (1899) to consider the proposal of Professor Winternitz for the foundation of a Sanskrit Epic Text Society, already mentioned.</p>
+<p>This committee was not in favour of the said proposal. It recom­ mended instead that the work of preparing the critical edition should be undertaken by the International Association of Academies. The London session of this Association, held in 1904, adopted the above suggestion and resolved "to make the critical edition of the Mahābhārata one of the tasks to be undertaken under its auspices and with the help of funds to be raised by the Academies". In pursuance of this decision, the Academies of Berlin and Vienna sanctioned certain funds earmarked for the Mahābhārata work, with whose help the preliminary work for the critical edition was actually begun,<sup id="fnref:p6-1"><a class="footnote-ref" href="#fn:p6-1">1</a></sup><sup id="fnref:p6-2"><a class="footnote-ref" href="#fn:p6-2">2</a></sup><sup id="fnref:p6-3"><a class="footnote-ref" href="#fn:p6-3">3</a></sup></p>
+<p>In furtherance of this project, then, Professor H . Lüders prepared a "Specimen" of a critical edition of the Mahābhārata (Druckprobe einer kritischen Ausgabe des Mahābhārata,</p>
+<p>Leipzig 1908) with the funds provided for the purpose by the Königliche Gesellschaft der Wissenschaften in Göttingen.</p>
+<p>The Specimen, which was meant only for private circulation,</p>
+<p>2 consisted of 18 pages, comprising the constituted text (pp. 1­11) of the first 67 stanzas of the Ādiparvan with their various readings (printed as footnotes), an Appendix (pp. 12­17), on a similar plan, containing the text of the Brahmā-Gaṇeśa interpolation (with its variants), and finally a list (p. 18) of the 29 manuscripts, selected exclusively from European libraries, which formed the specimen apparatus criticus?</p>
+<p>This little brochure, which must rank in the annals of Mahābhārata studies as the first tentative critical edition of the Mahābhārata, was laid before the Indian Section of the X V t h International Congress of Orientalists, held in Copenhagen (1908). The tender seedling, planted with infinite care, did not, however, thrive in the uncongenial European soil.</p>
+<p>Twenty years later, in 1928, at the X V I I t h International Congress of Orientalists, held at Oxford, Professor Winternitz reported that, under the scheme of the International Association of Academies, "except this specimen (Druckprobe) nothing has been printed".</p>
+<p>However, in the interval some preliminary work, such as the classifying and collating of manuscripts had been done by Professor Lüders and some of his pupils (among them my fellow-student and friend Dr. Johannes Nobel, now Professor in the University of Marburg), by Professor Winternitz and his pupil Dr. Otto Stein, and by Dr. Bernhard Geiger (Vienna). The last great World War gave its quietus to this ambitious project, sponsored by the Associated Academies of Europe and America, and finally diverted the attention of European scholars from the Mahābhārata Problem.</p>
+<p>After the war, the Bhandarkar Oriental Research Institute, then in its early infancy, enthusiastically undertook the work, making a fresh start, fortunately without realizing fully the enormousness of the project or the complicacies of the problem. A t a meeting of the General Body of the Institute, held on July 6, 1918, Shrimant Balasaheb Pant Pratinidhi, Chief (now Ruler) of Aundh—the liberal and enthusiastic patron of diverse projects calculated to stimulate research, advance knowledge, and enhance Indian prestige—the president elect on the occasion, easily persuaded by a band of young and hopeful Sanskritists who had returned to India after completing their philological training abroad, with their heads full of new ideas, urged upon the audience the need of preparing a Critical and Illustrated Edition of the Mahābhārata, offering to contribute, personally, a lakh of rupees, by annual grants, towards the expenses of producing the edition.* The donor was warmly thanked for this princely<sup id="fnref:p7-1"><a class="footnote-ref" href="#fn:p7-1">4</a></sup><sup id="fnref:p7-2"><a class="footnote-ref" href="#fn:p7-2">5</a></sup><sup id="fnref:p7-3"><a class="footnote-ref" href="#fn:p7-3">6</a></sup><sup id="fnref:p7-4"><a class="footnote-ref" href="#fn:p7-4">7</a></sup><sup id="fnref:p7-5"><a class="footnote-ref" href="#fn:p7-5">8</a></sup> gift and the offer was gratefully accepted by the spokesmen of the Institute, who in their turn undertook to prepare an edition that would meet with the high requirements of modern critical scholarship. In accordance with this decision of the General Body of the Institute, the late lamented Sir Ramkrishna Gopal Bhandarkar, the doyen of the Sanskritists of Western India and the inspirer of the critical and rigorous scholarship of the present day, inaugurated, in April 1919, this monumental work by formally beginning the collation of the opening mantra of the works of the ancient Bhāgavata sect, which is found also at the beginning of some manuscripts of the Mahābbarata</p>
+<p>%3f «&lt;4skff Ihr cicft ^"3^k^ n Then, on the basis of the promise of the donation of a lakh of rupees by the Ruler of Aundh‚ the Institute appealed for the very large financial support needed to Indian governments, princes, and men of wealth. Not as many favourable responses were received as might have been expected; but very generous aid was and is being given by some, whose names are recorded elsewhere.</p>
+<p>The reasons which have induced Sanskritists both here and abroad to undertake this gigantic enterprise are easy to understand.</p>
+<p>The pre­eminent importance of the epic is universally acknowledged. Next to the Vedas‚ it is the most valuable product of the entire literature of ancient India, so rich in notable works. Venerable for its very antiquity, it is one of the most inspiring monuments of the world, and an inexhaustible mine for the investigation of the religion, mythology, legend, philosophy, law, custom, and political and social institutions of ancient India.</p>
+<p>A s a result of the researches that have been carried on during the last thirty­five years or so, there is now no doubt whatsoever that the text of the Mahābhārata has undergone numerous changes.</p>
+<p>3 The texts of the Northern and Southern manuscripts—to mention only two of the manuscript classes—are widely divergent, and much uncertainty prevails regarding the correctness and originality of the texts preserved by them. The existing editions—which either merely reproduce the version of a particular type of manuscripts, like the Bombay edition,</p>
+<p>3 or else are eclectic on no recognizable principles, like the Kumbhakonam edition—fail to remove the uncertainty of the text.</p>
+<p>The present edition of the epic is intended chiefly to remedy this unsatisfactory state of things. What the promoters of this scheme desire to produce and supply is briefly this: a critical edition of the Mahābhārata in the preparation of which all important versions of the Great Epic shall have been taken into consideration, and all important manuscripts collated, estimated and turned to account.</p>
+<p>Since all divergent readings of any importance will be given in the critical notes, printed at the foot of the page, this<sup id="fnref:p8-1"><a class="footnote-ref" href="#fn:p8-1">9</a></sup><sup id="fnref:p8-2"><a class="footnote-ref" href="#fn:p8-2">10</a></sup><sup id="fnref:p8-3"><a class="footnote-ref" href="#fn:p8-3">11</a></sup> edition will, for the first time, render it possible for the reader to have before him the entire significant manuscript evidence for each individual passage. The value of this method for scientific investigation of the epic is obvious. Another feature of the new edition will be this.</p>
+<p>Since not even the seemingly most irrelevant line or stanza, actually found in a Mahābhārata manuscript collated for the edition, is on any account omitted, this edition of the Mahābhārata will be, in a sense, more complete than any previous</p>
+<p>It will be a veritable thesaurus of the Mahābhārata tradition. edition.</p>
+<p>Under the scheme outlined above, a tentative edition of the Virāṭaparvan was prepared by the late M r . Narayan Bapuji Utgikar, M . A . , and published by the Institute in 1923.</p>
+<p>Copies of this edition were distributed gratis among leading Sanskritists— Indian, European and American—with a view to eliciting from them a frank expression of their opinion on the method worked out by the then editor­in­chief. The opinions received were very favourable and highly encouraging.</p>
+<p>The valuable suggestions made by many eminent authorities have been to a great extent followed in the subsequent work.</p>
+<p>C O L L A T I O N O F M A N U S C R I P T S</p>
+<p>Collation of the maunscripts is being done, regularly, not merely at the Institute, but also at the Visvabharati of Rabindranath Tagore in Bengal under the supervision of Pandit Vidhushekhara Bhattacharya, and at the Saraswathi Mahal in Tanjore under the supervision of M . R. Ry. Rao Saheb T. Sambamurthi Rao Avl., B . A . , B . L . These outside centres were at first intended chiefly for the collation of the Bengali and the Telugu– Grantha manuscripts respectively.</p>
+<p>But provision has now been made at the Institute itself for the collation of manuscripts written in any of the seven scripts ( Śāradā‚ Nepālī‚ Maithilī, Bengali, Telugu‚ Grantha and Malayālam), besides Devanāgarī, which are ordinarily required for our Mahābhārata work.</p>
+<p>The entire Mahābhārata stands now collated from a minimum of ten manuscripts; many parvans have been completely collated from twenty manuscripts; some from thirty; a few from as many as forty 5 while the first two adhyāyas of the Ādi‚ which have special importance for the critical constitution of the text of the entire epic, were collated from no less than sixty manuscripts.</p>
+<p>The collation is done by a permanent staff of specially trained Shastris ( Northern as well as Southern) and University graduates.</p>
+<p>For the purposes of collation, each Mahābhārata stanza (according to the Bombay edition of Ganpat Krishnaji‚ Śaka 1799) is first written out, in bold characters, on the top line of a standard, horizontally and verti­ cally ruled foolscap sheet. The variant readings are entered by the collator horizontally along a line alloted to the manuscript collated, akṣara by akṣara‚ in the appropriate column, vertically below the corresponding portion of the original reading of the "Vulgate".</p>
+<p>On the right of each of these collation sheets, there is a column four inches wide reserved for remarks (regarding corrections, marginal additions etc.), and for "additional" stanzas found in the manuscripts collated, either immediately before or after<sup id="fnref:p9-1"><a class="footnote-ref" href="#fn:p9-1">12</a></sup> the stanza in question. Very long "additions" are written out on separate "śodhapatras" and attached to the collation sheets.</p>
+<p>The collations are regularly checked by a batch of collators different from the one which did the collation in the first instance, before they are handed over to the editor for the constitution of the text.</p>
+<p>T H E C R I T I C A L</p>
+<p>A P P A R A T U S</p>
+<p>G E N E R A L A C C O U N T OF T H E MANUSCRIPTS</p>
+<p>It is by no means easy to answer the question how many manuscripts of the Mahābhārata there are in existence; firstly, because, no complete list of these manuscripts has ever been compiled; and, secondly, because the expression "Mahābhārata manuscript", as ordinarily used, is ambiguous in the extreme; it may apply to a small manuscript of the Bhagavadgītā alone, as well as to a complete manuscript of the Mahābhārata, in several volumes, containing all the eighteen parvans. Moreover, the parvans are mostly handed down separately, or in groups of few parvans at a time, at least in the oldest manuscripts now preserved. Therefore, in taking stock of Mahābhārata manuscripts, it is best to take as unit of measurement a manuscript of a single parvan.</p>
+<p>A s a very approximate computation, I may state that there are known to be about 235 manuscripts of the Ādi‚ counting only such as have come within my knowledge from catalogues of private and public libraries accessible to me, as also those manuscripts whose owners have sent them to the Institute for collation or inspection. But this is probably by a long way not the total number of extant manuscripts of this parvan, because there must be quite a large number of manuscripts in private hands, of which we know next to nothing. It has been the experience of most manuscript collectors in India that when one takes the trouble to look for the manuscripts, they turn up in quite astonishing numbers, though they are as a rule late and of questionable worth. Of these 235 manuscripts of the Ādi‚ a little less than half (107) are in the Devanāgarī script alone. The other scripts are represented in this collection as follows: Bengali 32, Grantha 31, Telugu 28, Malayālam 26, Nepālī 5, Śāradā 3,</p>
+<p>1 Maithilī 1, Kannaḍa 1, and Nandināgarī 1.</p>
+<p>Of these manuscripts of the Ādi about 70 (i. e. a little more than 29 per cent of the total) were fully or partly examined and collated for this edition. And of these again about 60 were actually utilized in preparing the text.</p>
+<p>The critical apparatus of the first two adhyāyas gives the collations of 50 manuscripts.</p>
+<p>Many of these were, however, discarded in the sequel as misch-codices of small trustworthiness and of no special value for critical purposes. A t the same time a few other manuscripts (such as the Śāradā and Nepālī codices), which were not available in the beginning, were added to the critical apparatus subsequently. A table given below supplies all the necessary details of the critical apparatus as to where the collations of the different manuscripts begin, where they end, and so on and so forth.</p>
+<p>in the Raghunatha<sup id="fnref:p10-1"><a class="footnote-ref" href="#fn:p10-1">13</a></sup></p>
+<p>The choice of the critical apparatus is not an easy matter, owing to the astonishing bulk and the amazing variety of the material. The number of exact duplicates among these is decidedly small and almost negligible. A n exception to this rule is formed only by manuscripts of commentators' versions, which show inter se little difference.</p>
+<p>So that what has been said by Kosegarten with respect to the manuscripts of the Pañcatantra, applies, generally speaking, equally well to the Mahābhārata manuscripts: quot codices, tot textus. Notwithstanding these difficulties, the choice of our critical apparatus has not been entirely arbitrary. Efforts were made to secure manuscripts written in as many different Indian scripts as possible, which is the same as saying, manuscripts belonging to as many different Indian provinces as possible.</p>
+<p>Old manuscripts, even though fragmentary and partly illegible, were selected in preference to modern­looking manuscripts, though complete, neatly written and well preserved.</p>
+<p>Within the version, discrepant types were chosen in preference to similar types.</p>
+<p>Of the Nīlakaṇṭha version, only three were selected, though it is by far the most numerous group; because, firstly, it is one of the latest versions; and, secondly it has been edited several times already, though not as well as it should be; and, thirdly, there is little difference between the individual manuscripts of the group. The only important scripts unrepresented in our critical apparatus are: Kannaḍa, Uriyā and Nandināgarī.</p>
+<p>Besides the manuscripts collated specially for this edition, I have made occasional use of the collations of manuscripts preserved in European libraries made by Theodor Goldstücker, photographic copies of which were presented to the Institute, for use in connection with this project, by the University of Strassburg, through the kind offices of the late Professor Émile Senart‚ as also of the collations intended for the edition planned by the International Association of Academies and made by the pupils of Geheimrat Professor Dr. Heinrich Lüders, which have been placed at the disposal of the Institute in pursuance of a resolution on the subject passed by the Indian Section of the X V I I t h International Congress of Orientalists, held at Oxford, in 1928.</p>
+<p>Sixteen of the manuscripts collated bear dates, ranging from the 16th to the 19th century.</p>
+<p>The oldest dated manuscript of our critical apparatus is a Nepali manuscript ( Ñ 3 ) which bears a date corresponding to A . D . 1511.</p>
+<p>The other dates are: A . D. 1519 (Ks), 1528 ( V i ),</p>
+<p>1598 (D2), 1620 (Da 2), 1638 ( K 2 ) , 1694 (K*), 1701 (Dr 3), 1739 ( K o ) , 1740 ( B i ) , 1759 ( B 3 ) , 1786 (B*), 1802 (D5), 1808 (Dn2), 1838 (Ms), and 1842 (Ms). The Nīlakaṇṭha manuscripts are not all dated, but they can scarcely be much anterior to the beginning of the eighteenth century, since Nīlakaṇṭha himself<sup id="fnref:p11-1"><a class="footnote-ref" href="#fn:p11-1">14</a></sup><sup id="fnref:p11-2"><a class="footnote-ref" href="#fn:p11-2">15</a></sup> bear dates, but since they refer to a cyclic era, it is difficult to calculate their equivalents.</p>
+<p>CLASSIFICATION OF MANUSCRIPTS</p>
+<p>The manuscript material is divided naturally into recensions by the scripts in which they are witten.</p>
+<p>Corresponding to the two main types of Indian scripts, Northern and Southern, we get two main recensions of the epic. Each of these recensions is again divided into a number of sub­recensions, which I have called "versions", corresponding to the different provincial scripts in which these texts are written. This principium divisionis is not as arbitrary as it might at first sight appear.</p>
+<p>The superficial difference of scripts corresponds, as a matter of fact, to deep underlying textual differences.</p>
+<p>It is common experience in India that when we have a work handed down in different versions, the script is invariably characteristic of the version.</p>
+<p>1 The reason for this concomitance between script and version appears to be that the scribes, being as a rule not conversant with any script but that of their own particular province, could copy only manuscripts written in their special provincial scripts, exception being made only in favour of the Devanāgarī, which was a sort of a "vulgar" script, widely used and understood in India.</p>
+<p>While the principle mentioned above is not entirely mechanical or arbitrary, it is also not ideal or perfect.</p>
+<p>It is often contravened in practice, mainly through the agency of the Devanāgarī, which is the chief medium of contamination between the different recensions and versions. Thus we come across Devanāgarī copies of the commentary or version.of Arjunamiśra, who was an Easterner; similar copies of the commentary or version of Ratnagarbha, who was a Southerner.</p>
+<p>There are again Devanagarī copies of the Grantha and the Śāradā</p>
+<p>2 versions.</p>
+<p>On the other hand, a popular version like that of Nīlakaṇṭha may be copied in any script.</p>
+<p>I have come across manuscripts of the Nīlakaṇṭha (Devanāgarī) version written in Śāradā‚</p>
+<p>3 Bengali,</p>
+<p>4 Telugu and Grantha scripts.</p>
+<p>Another cause of disturbance was this.</p>
+<p>Along the boundaries of provinces speaking different languages or using different scripts, there are invariably bi­lingual and bi­scriptal zones.</p>
+<p>In these zones there was an ever operating impulse, tending to introduce innovations, obliterating the differentiae and normalizing the text.</p>
+<p>Never­ theless, though nothing is impossible, it would be passing strange if we were to find a copy of the pure Śāradā version written, say, in the Malayālam script, or of the Grantha version in the Nepālī script.<sup id="fnref:p12-1"><a class="footnote-ref" href="#fn:p12-1">16</a></sup><sup id="fnref:p12-2"><a class="footnote-ref" href="#fn:p12-2">17</a></sup><sup id="fnref:p12-3"><a class="footnote-ref" href="#fn:p12-3">18</a></sup></p>
+<p>LIST OF MANUSCRIPTS FORMING T H E CRITICAL APPARATUS</p>
+<p>The manuscripts utilized for this edition of the Ādi are as follows:</p>
+<p>N(orthern) Recension,</p>
+<p>(a) North­western Group (v). Śāradā (or Kaśmīrī) Version ( Ś ). Ś1 = Poona, Bombay Govt. Collection (deposited at the B O R I ) , No. 159 of 1875­76. Devanāgarī Group allied to the (Śāradā or) Kaśmīrī Version ( K ). K 0 = Poona, Bombay Govt. Collection (deposited at the B O R I ) , No. 229 of 1895­1902.</p>
+<p>Dated V. Saiñ. 1795 (ca. A . D . 1739). K1 = London, India Office Library, No. 3226 (2137). Ka = Poona, Bombay Govt. Collection (deposited at the B O R I ) , No. 182 of 1891­95.</p>
+<p>Dated V. Saṃ. 1694 (ca. A . D . 1638).</p>
+<p>Dated V. Saṃ. 1575 ( ca. A . D . 1519 ). Ks = Baroda‚ Oriental Institute Library, No. 632. K4 = Poona, Bombay Govt. Collection (deposited at the B O R I ) , No. 565 of 1882­83.</p>
+<p>Dated Śaka 1616 (ca. A . D . 1694). K5 = Lahore, Dayanand Anglo­Vedic College, No. 1. K0 = Poona, Bombay Govt. Collection (deposited at the B O R I ) , No. 209 of 1887­91.</p>
+<p>(b) Central Group (T). Nepālī Version ( Ñ ). Ñ1 = Nepal, in private possession. Ñ2 = Nepal, in private possession. Ñ 3 = Nepal, in private possession.</p>
+<p>Dated Nepālī Sam. 632 (ca. A.D. 1511). Maithilī Version (V). V1 = Nepal, Darbar Library, No. 1364. Dated La. Saṃ. 411 (ca. A . D . 1528). Bengali Version (B). Bi = Santiniketan, Visvabharati Library, No. 1. Dated Śaka 1662 (ca. A . D . 1740). Bs = Santiniketan, Visvabharati Library, No. 258. Bs== Santiniketan, Visvabharati Library, No. 782. Dated Śaka 1681 (ca. A . D . 1759). B± == Santiniketan, Visvabharati Library, No. 413. B 5 = Dacca, University Library, No. 485. Dated Śaka 1708 (ca. A . D . 1786). Bō = Dacca, University Library, No. 735. Devanāgarī Versions other than K (D). Devanāgarī Version of Arjunamiśra (Da). Dai = Poona, Bombay Govt. Collection (deposited at the B O R I ) , No. 30 of A 1879­80. Daa = Poona,</p>
+<p>Bombay Govt. Collection (deposited at the B O R I ) , Viśrāmbāg I &gt;</p>
+<p>No. 468. Dated V. Saṃ. 1676 (ca. A . D . 1620). Devanāgarī Version of Nīlakaṇṭha ( Dn ), the "Vulgate". D m = M S . belonging to Sardar M . V. Kibe of Indore. Dn* = Mysore, Oriental Library, No. 1064. Dated V. Saṃ. 1864 (ca. A . D . 1808). Dns = Poona‚ Bombay Govt. Collection ( deposited at the B O R I ) , No. 234 of 1895­1902. Devanāgarī Version of Ratnagarbha (Dr). D n = Tanjore, Saraswathi Mahal Library, No. 1246. Dr2 = Tanjore, Saraswathi Mahal Library, No. 1199. Dr 3 = Tanjore, Saraswathi Mahal Library, No. 1313. Dated Śaka 1623 (ca. A . D . 1701 ). Dr* = Tanjore, Saraswathi Mahal Library, No. 1339. Devanāgarī Composite Version. Di = Poona‚ Bombay Govt. Collection (deposited at the B O R I ) , No. 29 of A 1879­80. D2 = Tanjore, Saraswathi Mahal Library, No. 1152. Dated V. Saṃ. 1654 (ca. A . D . 1598). D3 = Tanjore, Saraswathi Mahal Library, No. 1360. D4 = Tanjore, Saraswathi Mahal Library, No. 1126. Ds = Lahore, Dayanand Anglo­Vedic College, No.4. DatedV. Sana. 1858 (ca. A . D . 1802). De = Tanjore, Saraswathi Mahal Library, No. 1223. DT = Tanjore, Saraswathi Mahal Library, No. 1269. Ds = Tanjore, Saraswathi Mahal Library, No. 1329. Do = Tanjore, Saraswathi Mahal Library, No. 1176. D10 ­= Tanjore, Saraswathi Mahal Library, No. 1293. D11 = Tanjore, Saraswathi Mahal Library, No. 1340. D12 = Tanjore, Saraswathi Mahal Library, No. 1373. D 1 3 = Poona‚ Bombay Govt. Collection (deposited at the B O R I ) , ViśrāmbāgII, No. 191. Du = Poona‚ Bombay Govt. Collection ( deposited at the B O R I ) , Viśrambāg II, No. 266.</p>
+<p>S(outhern) Recension. Telugu Version (T). Ti = Melkote, Yadugiri Yatiraj Math Library M S . (without number). T2 = Tanjore, Saraswathi Mahal Library, No. 11865. Ts = Tanjore, Saraswathi Mahal Library, No. 11809. Grantha Version ( G ). Gi = Melkote, Yadugiri Yatiraj Math Library M S . (without number). G2 = Melkote, Yadugiri Yatiraj Math Library M S . (without number). G3 = Tanjore, Saraswathi Mahal Library, No. 11823. G* = Tanjore, Saraswathi Mahal Library, No. 11838. Gs = Tanjore, Saraswathi Mahal Library, No. 11851. Ge = Tanjore, Saraswathi Mahal Library, No. 11860. G* = Melkote, Yadugiri Yatiraj Math Library M S . ( without number). Malayālam Version ( M ). Mi = MS. belonging to Chief of Idappalli, Cochin. M2 = Cochin, State Library, No. 5. 3 = Cochin, State Library, No. 1. Dated Kollam 1013 (ca. A . D . 1838). M4 = MS. belonging to Kallenkara Pisharam of Cochin. M5::::= Cochin ( Jayantamangalam ); property of the Paliyam family. Me = Malabar (Nareri Mana); in private possession. Mt = Cochin ( Avaṇapparambu Mana); in private possession. Ms = Malabar Poomulli Mana Library, No. 297. Dated Kollam 1017 (ca. A . D . 1842).</p>
+<p>D E T A I L E D A C C O U N T OF T H E M A N U S R I P T S</p>
+<p>Poona‚ Bombay Government Collection (deposited at the B O R I ) , No. 159 of 1875­76.</p>
+<p>Total number of folios 114 (some fragmentary), with about 24 lines to a page; size 12"x9^". Clear Śāradā characters (of perhaps the 16th or 17th century).</p>
+<p>Birch­ bark ( bhūrjapatra ).</p>
+<p>This unique and valuable MS. was purchased for the Government of Bombay, by Bühler, in Kaśmīr.</p>
+<p>It is listed on p. xi‚ and cursorily described at p. 64, of his Detailed Report of a Tour in Search of Sanskrit MSS. made in Kaśmlr,</p>
+<p>Rajputana, and Central India, a report printed as Extra Number of the Journal of the Bombay Branch of the Royal Asiatic Society for 1877. The lines of writing of the MS. run parallel to the narrow side of the leaf. There are, on an average, 24 lines on a page, and 36 akṣaras (i. e. a little over a śloka) in a line. A page, therefore, contains, on an average, 26 (anuṣṭubh) stanzas.</p>
+<p>Each folio bears, on its reverse, in the left­hand margin, near the bottom, a cipher representing the serial number of the folio and a signature indicating the title of the work, as well as the name of the parvan. — The MS., which is unfortunately incomplete and fragmentary, must have originally contained at least the first three parvans (Ādi, Sabhā and Araṇya), written, as far as one can judge, by the same hand.</p>
+<p>The extant portion contains the Sabhā in its entirety, but only fragments of the other two parvans, the beginning of Ādi and the end of Araṇya being lost. The Ādi, which appears to have extended from the beginning of the volume up to fol. 154, is particularly fragmentary; a continuous text begins only from fol. 63 (our adhy. 82).</p>
+<p>Of the first 62 folios, the extant portion contains only the lower segments (with 10 to 15 lines of writing on each page) of fol. 24­25, 36­37, 39, 47­48, 53­57 and 61­62; the initial 23 folios as also 15 other intermediate folios (viz. 38, 40­46, 49­52, 58­60) are entirely missing; while only 10 of these folios are complete.</p>
+<p>Folio number 96 is repeated.</p>
+<p>The Ādi ends at fol. 154 a. The colophon repeats the stanzas of the Parvasaṃgraha giving the number of adhyāyas (230) in this parvan, as also its extent in "ślokas", i . e. granthas (7984).</p>
+<p>The writing is neat and careful; erasures and corrections are few and far between.</p>
+<p>Occasionally one comes across variant readings (cf. fol. 115 b), entered (probably by the same hand) in yet smaller letters between the lines; on fol. 116 a, there is a stanza written in the upper margin, which is meant to be added after 1. 162. 15, and which is found, otherwise, only in K1‚ in other words is an interpolation peculiar to Ś1 K1. Many of the marginal additions are glosses, which are rather numerous in the first 15 (extant) folios, evidently notes made from some commentary by a student who intended making a careful study of the text.</p>
+<p>In a few places—perhaps about half a dozen—corrections have been made with yellow pigment. Some of the adhyāyas bear (serial) numbers, written probably by a different hand; the first (legible) figure that we come across is 43, corresponding to adhy. 32 of our edition, involving a difference of 11 in our enumerations of adhyāyas!</p>
+<p>The last adhyāya number noted in this parvan is 100, corresponding to our adhy­ 87: the difference between our enumerations thus rises to 13 in 55 adhyāyas.</p>
+<p>The Purāṇic raconteur is here called, throughout, Sūta‚ not Sauti. Moreover, the prose formula of reference generally omits ~­n~ (resp. ~f:), and gives, as in S MSS., merely the name or designation of the speaker, such as –hhm:.</p>
+<p>However, from the fact that towards the middle and end of the parvan, the full forms containing ~n~f (resp. gjf:) do occur sporadically, e. g. 1. 94. 64 (fol. 73 a) •, 98. 1 (fol. 75 b); 99. 36 (fol. 77 a)etc: it follows that the usual –hPTFR: etc are only abbreviations. The names of the sub­parvans are generally added, in the colophons, agreeing mostly with the corresponding divisions of our edition.</p>
+<p>The extant fragment begins (fol. 24 a) with the words ^W(: I ftf&amp;n "TO qft&gt;qft*i (cf. v. 1. 1. 26. 10). –— A facsimile of the folio (154) containing the end of the 5di and the beginning of the Sabhā is given, facing p. 880.</p>
+<p>Poona‚ Bombay Government Collection (deposited at the B O R I ) , No. 229 of 1895­1902. Folios 181, with about 15 lines to a page; size 14­7"x 6­7".</p>
+<p>Devanāgarī characters; dated V . Saṃvat 1795 (ca. A.D. 1739). Old Indian paper.</p>
+<p>The M S . contains the first three parvans written in the same hand, the date coming at the end of the Aranya.</p>
+<p>The writing is clear and fairly correct; a few corrections of scribe's errors are noted in the margin, probably by the same hand; otherwise the margins are clean. The colophons give adhyaya numbers sporadically, and names of adhyāyas, sub­parvans or upākhyānas generally. On the last folio (181) of the Ādi is given, in different hand, a list of major parvans with the corresponding number of their adhyāyas and stanzas, in a tabular form.</p>
+<p>London, India Office Library, No. 3226 (2137).</p>
+<p>Folios 169, with about 33 lines to a page; size 16^" x 9".</p>
+<p>Devanāgari characters; dated (possibly) 1783 A . D.</p>
+<p>Indian Paper.</p>
+<p>A moderately trustworthy, though somewhat modern and very incorrect transcript of a Śāradā exemplar.</p>
+<p>Even the outward form and get­up of this M S . are suggestive of Kaśmīrī origin. The lines of writing, as in Śāradā (bhūrjapatra) M S S . run parallel to the narrow side of the folio. The signatures in the margin are like those found in Kaśmīrī books. The numerous clerical errors, which disfigure every page, betray the writer to be a professional scribe, not thoroughly familiar with the awkward Śāradā script, and still less so with the language of the text, easily misled by the deceptive similarity between certain letters of the Śāradā and Devanāgarī alphabets.</p>
+<p>He frequently writes *r for for 3f%); 3 for ~ and y for «r (e. g. ~qī for "*rr); 5 for % (e. g. ~~T for ^sqī);</p>
+<p>for *T (e. g. 5r­Erśr for 5T­srô) or for '­f (e. g. qfcreff for Hhreff); medial ~ for subscript ­r (e. g. %ti for ^ );</p>
+<p>for %; 3 for –t‚ % sr (e. g. 3N31art, ?T3*r:, t ^ J t ô for s?i&amp;śrt, *r~*r. and ftft­3T­fr­f); ^ṛ for =sq–; %t for ­f; medial " for subscript ~;</p>
+<p>for &lt;r (e. g. *rfir: for *rôt:); ~ for \~f (e– g­ ßfsr for fif*­rr). Margins are clean; very occasional corrections, in the body of the text, by yellow pigment. The pages from 42 to 45 are left blank, while 41 b and 46 a contain only a few lines of writing.</p>
+<p>Besides Ādi‚ the codex contains also Virāṭa‚ Bhīṣma and a portion of Anuśāsana (Dānadharma), breaking off at the first half of stanza 39 of adhy. 83 of the Bombay ed.</p>
+<p>According to statements at the end of the Bhīṣma and the beginning of the Anuśāsana, the M S . was written in V . Saṃvat 1839 (ca. A . D. 1783), by a Brāhmaṇa named Gopāla‚ residing in Lakṣmīmaṭha; but the writing of the volume is not quite uniform. It is, therefore, uncertain, in my opinion, whether the Ādi was written by this same Gopāla‚ in the said year; contra Eggeling, Catalogue of the Skt. MSS. in the Library of the India Office, Part V I ( 1899), p. 1158, who regards the entire volume as written by the same scribe. The colophons, which are short, sporadically give the adhyāya numbers.</p>
+<p>This is the only M S . of the Ādi belonging to a European Library that was available for collation at the Institute and used for this edition! — The reference c5t 5 f&amp;r^ before stanza 8 of adhy. 1 indicates the intention of the scribe to "illuminate" the M S . by writing the alternate letters (*r‚</p>
+<p>–IT~), which are missing, in red ink.</p>
+<p>Poona‚ Bombay Government Collection (deposited at the B O R I ) , No. 182 of 1891­95.</p>
+<p>Folios 296 (of which 220, 226­30, 232­33, 239­40 appear to be written by a different hand), with about 11 lines to a page; size 10­8"x 4­8". Devanāgarī characters (with sporadic pṛṣṭhamātrās); dated V . Sam, 1694 (ca. A . D . 1638). Indian paper.</p>
+<p>Marginal corrections, as also other corrections in the body of the text, are made by using yellow pigment; the colophons give names of sub­parvans, adhyāya names, and adhyāya numbers sporadically. In the marginal notes one occasionally comes across variants and glosses, and additional passages from M S S . of the central sub­recension (T). The first folio and a part of the second (the latter stuck on to the original torn) are written in a different hand. On fol. 186 b, three lines are left blank by the scribe. After the four stanzas of "phalaśruti" mentioned on p. 879, there follow two stanzas of the Parva¬ saṃgraha, giving the number of adhyāyas (218) and ślokas (8984) and, finally, the date:</p>
+<p>Baroda, Oriental Institute Library, No. 632.</p>
+<p>Folios 407. Devanāgarī characters; dated V . Saṃvat 1575 (ca. A . D . 1519). Old Indian paper.</p>
+<p>This M S . is from Gujarat. A t the end of the MS. is given the date: Saṃvat 1575, śrāvaṇa, dark half, 5th day, Abhinandana. M S . written by Nāñjīka, son of the Nagar Pandit Kālīdāsa of village Kāndalāja, under Samkheṭakapura (modern Sankheda, in Baroda State).</p>
+<p>For further details, see the colophon given on p. 879.</p>
+<p>Poona‚ Bombay Government Collection (deposited at the B O R I ) , No. 565 of 1882­83.</p>
+<p>Folios 237 (not counting the suppl. folios), with about 15­16 lines to a page; size 14­9"x 6". Devanāgarī characters; dated Saka 1616 (ca. A . D . 1694), at the end of one of the subsequent parvans.</p>
+<p>Old Indian paper.</p>
+<p>A carelessly written complete MS., with 55 for ~, throughout, which is a Southern trait; written by one hand, but preserved in the Collection in two bundles numbered 565 and 566. Supplementary folios at 2, 114, 150, 151, 205 include certain long passages (some from Southern sources), copied by the same hand; notable among them being the Brahmā­Gaṇeśa interpolation, whose point of insertion is indicated by a small mark made in the body of the text, and the marginal remark –3~T śfom?fitô (cf. v. 1. 1. 1. 53).</p>
+<p>There are some excerpts in margins, intended as glosses.</p>
+<p>Marginal additions of lines and stanzas are frequent only in the first 35 folios, afterwards few and far between. Corrections are made with yellow pigment.</p>
+<p>Colophons frequently contain adhyāya names, sub­parvan names, but no adhyāya number.</p>
+<p>The copyist was Gaṇeśa‚ son of Trimbaka.</p>
+<p>Lahore, Dayanand Anglo­Vedic College Library, No. 1. Folios 28 (numbered 1­7 and 9­29), with about 11­13 lines to a page; size 12" x 6". Devanāgarī characters, (said to be) about 350 years old. Paper.</p>
+<p>This M S . is incomplete, ending with 1. 3. 152. It was collated at the Visvabharati, up to 1. 2. 40, and was then reported to be missing.</p>
+<p>Poona‚ Bombay Government Collection (deposited at the B O R I ) , No. 209 of 1887­91.</p>
+<p>Folios 386, with about 8­10 lines to a page; size 12­2" x 5­8''.</p>
+<p>Devanāgarī characters.</p>
+<p>Partly old Indian paper and partly modern European paper.</p>
+<p>Folios 359 to end are of different paper (modern European, with water­marks) and are written by a different hand. In the margin, corrections of scribe's errors, additional lines and stanzas (some of them probably omitted while copying), and various readings, which are decidedly more numerous in the beginning. On some folios (after fol. 105) yellow pigment has been used for correction. Here and there, lacunae mark the syllables which the scribe could not decipher, or which were missing in the exemplar. The colophons generally give the adhyāya or sub­parvan names; the adhyāya numbers were added afterwards, perhaps by a different hand, and are often crowded out or squeezed in with difficulty. — Collated up to the end of adhy. 2 only.</p>
+<p>M S . in Nepālī characters from Nepal, in private possession. No specifications of the M S . (such as measurements, number of folios etc.) are available.</p>
+<p>It begins with a short eulogy (praśasti) of king (śrīmān bhūmahendra) Jaya– sirhharāma, at whose bidding the M S . was copied. For a king of that name we have the date (Nepālī) Sam. 516 (ca. A . D. 1395). In the praśasti, he is stated to have built (?) a temple of Paśupati in Nepal.</p>
+<p>Collations of the M S . were kindly supplied by Rajaguru Pandit Hemaraj, C.I.E., D.P.L‚ Nepal, who had it collated, for the Institute, by local Pandits. — The praśasti reads:</p>
+<p>cleft ^a&lt;o&lt;3&lt;ui</p>
+<p>W t ^&lt;^cOf</p>
+<p>R&gt;H^­W ^ ~ T ^ *|Hlf^c–M–lj­4 I<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">19</a></sup></p>
+<p>\~f *&amp;t wī^fê?&amp;gGm f^t *rat</p>
+<p>^ī^rrf^­n^g Br^p­rfct[?j^] snsr~T *–rt fäüfs­f Collations begin at adhy. 3. — Collated in Nepal.</p>
+<p>M S . in Nepālī characters from Nepal; in private possession.</p>
+<p>No further details of the M S . are available.</p>
+<p>Collations of the MS. were kindly supplied by Rajaguru Pandit Hemaraj (Nepal), who had it collated for the Institute by local Pandits. — Collations begin at adhy. 3.</p>
+<p>From a private library in Nepal. Nepali characters, written in ink on palm­leaf.</p>
+<p>Besides the Ādi‚ the M S . contains also Sauptika­Aiṣīka and Viśoka­StrL The last folio of this bundle bears the date (Nepālī) Sam. 632 (ca. A . D . 1511).</p>
+<p>Sent to the Institute for collation, through the kind offices of Rajaguru Pandit Hemaraj (Nepal). The M S . was returned to the owner after a hurried collation, and further details of the M S . are unfortunately not available. —­ Collations begin at adhy. 14.</p>
+<p>Nepal, Darbar Library, No. 1364.</p>
+<p>Maithilī characters; dated L a . Sarii. 411 (ca. A . D . 1528 ).</p>
+<p>Palm­leaf.</p>
+<p>No further details of the M S . are available. The M S . has two lengthy lacunae: 1. 68. 74 to 92. 13, and 96. 37 to 127. 21. — Collations of the M S . were kindly supplied by Rajaguru Pandit Hemaraj (Nepal), who had it collated, for the Institute by local</p>
+<p>Pandits.</p>
+<p>Santiniketan, Visvabharati Library, No. 1. Folios 207; size 28­2" x 2".</p>
+<p>Bengali characters; dated Śaka 1662 (ca. A . D . 1740).</p>
+<p>Palm­leaf.</p>
+<p>The name of the scribe, as given in a stanza following the last colophon, is Kṛṣṇarāmadvija. — Collated at the Visvabharati.</p>
+<p>Santiniketan, Visvabharati Library, No. 258. Folios 82, with about 5­6 lines to a page; size 25­^" x 2J". Bengali characters.</p>
+<p>Palm–leaf.</p>
+<p>This fragmentary M S . breaks off at 1. 43. 13, in the middle of the Āstīka. — Col­ lated at the Visvabharati.</p>
+<p>Santiniketan, Visvabharati Library, No. 782.</p>
+<p>Folios 199; size 19|"x4j". Bengali characters; dated Śaka 1681 (ca. A . D . 1759).</p>
+<p>Paper.</p>
+<p>Name of the copyist, as given at the end of the MS., is Khelārāma Vipra. — Collated at the Visvabharati.</p>
+<p>Santiniketan, Visvabharati Library, No. 413. Folios 164, with about 7­9 lines to a page; size 20" x 5­2". Bengali characters.</p>
+<p>Paper.</p>
+<p>This fragmentary M S . breaks off at 1. 90. 88, in the middle of Sambhavaparvan. — Collated at the Visvabharati.</p>
+<p>Dacca, University Library, No. 485. Folios 366, with about 7 lines to a page; size 17 f7x3f".</p>
+<p>Bengali characters; dated Śaka 1708 (ca. A . D . 1786).</p>
+<p>Much faded old Indian yellow paper.</p>
+<p>The MS., which is well preserved and neatly written, containing a few corrections noted in the margins, was obtained from Malatinagar, Bogra District, Bengal.</p>
+<p>Collations begin at adhy. 3. — Collated at the Vuvabharati.</p>
+<p>Dacca, University Library, No. 735. Folios 346, with about 7 lines to a page; size 19" x 4^". Bengali characters.</p>
+<p>Old Indian yellow paper.</p>
+<p>Appearance, as well as the script of this M S . (which was obtained from U l a Bisnagar, Nadia District, Bengal), is somewhat more modern than that of B«; belongs apparently to the beginning of the 19th century.</p>
+<p>Neatly written and fairly correct; contains occasional brief glosses on margin, apparently by the same hand as that of the copyist. — Collations begin at adhy. 54.</p>
+<p>Collated at the Visvabharati.</p>
+<p>Dai</p>
+<p>Poona‚ Bombay Government Collection (deposited at the B O R I ) , No. 30 of A 1879­80.</p>
+<p>Folios 416, with about 7­10 lines to a page; size 15|"x6f".</p>
+<p>Devanāgarī characters.</p>
+<p>Old Indian glossy paper.</p>
+<p>Text with commentary of Arjunamiśra; written neatly but extremely corrupt and unintelligible in places, on account of the scribe's inability to read the exemplar correctly. The M S . has many short and long blanks in the text, which support the latter surmise. It has very few glosses and corrections, but a large number of variants noted in the margin. The text is written in three strips: the upper and lower ones comprise the commentary, while the central band, which has generally a still wider margin, is the (epic) text. The references to speaker (such as l­if"­R 3­iFf) and colophons are written in red ink. The colophons give generally adhyāya and sub­parvan names.</p>
+<p>Slokas are generally numbered; adhyāyas are almost regularly numbered from adhy. 45 to 109. The M S . is almost consistent in writing *3rô~r (for SR^"°) ~­fT".</p>
+<p>Punctuation is most imperfect. In the numbering of the folios, number 2 is repeated.</p>
+<p>Da 2</p>
+<p>Poona‚ Bombay Government Collection (deposited at the B O R I ) , Viśrāmbāg I, No. 468.</p>
+<p>Folios 415, with about 10 lines to a page; size 157"x 6­6".</p>
+<p>Devanāgarī characters; dated V. Saṃ. 1676 (ca. A . D . 1620). Indian paper.</p>
+<p>Text with commentary of Arjunamiśra.</p>
+<p>The M S . is from Dambal‚ a Jagir in the Kanarese Districts of the Deccan‚ and the last folio contains several stanzas in praise of a certain Gopālabhaṭṭa, a learned Pandit of great fame, who got the M S . written:</p>
+<p>\~*prfêr v-fl*HfiU stan*at –rf^n^ n ft^UMW dMIR^^^!j^^īfk~'. fiftf%dwi The date of the M S . is given as a chronogram corresponding to V . Sarhvat 1676 (ca. A . D. 1620).</p>
+<p>Double daṇḍas in red ink are inserted indiscriminately in the middle of the text.</p>
+<p>The writing, which is full of mistakes, is uniform but not neat. No corrections are, however, to be seen, the M S . being, perhaps, not much used.</p>
+<p>Notwithstanding the fact that this M S . agrees, page for page, with Dai, there are many small differences between them; neither can be a direct copy of the other; they must go back to a more remote common source. It appears to be older, and is less corrupt, than Da1.</p>
+<p>In the numbering of the folios, figure 1 is repeated.</p>
+<p>The colophons contain the names of adhyāyas and sub-parvans generally; but śloka numbers or adhyāya numbers only sporadically. The M S. has a few blanks in the text and commentary.</p>
+<p>M S . belonging to Sardar M . V . Kibe of Indore.</p>
+<p>Folios 446, with about 8-10 lines to a page; size 18-2" x 7-3".</p>
+<p>Devanāgarī characters.</p>
+<p>Thick Indian paper.</p>
+<p>Text with commentary of Nīlakaṇṭha.</p>
+<p>Folios 439, 442, 444-5 are written by a different hand.</p>
+<p>The commentary, and even the text, is sometimes continued on the margin.</p>
+<p>Sporadically one comes across corrections or readings noted in the margin; occasionally also corrections in the body are made by scoring out the portion to be deleted or by writing over, or with yellow pigment.</p>
+<p>The M S . is, on the whole, correct and very clearly written. Daṇḍas are marked in red ink. What would have been blanks in the space left for the text or commentary are often filled up by the addition of pious invocations such as sft*R ~-T -U*r 1 sfttffa^f^T-r</p>
+<p>I etc.</p>
+<p>Adhyāyas are sporadically numbered and ślokas are regularly numbered in both the text and the commentary.</p>
+<p>The colophons give, in general, the adhyāya name or sub-parvan name.</p>
+<p>The last colophon contains the date:</p>
+<p>īiśvara sariivatsara, mārgaśīrṣa śuddha 13, which cannot be identified.</p>
+<p>Mysore, Oriental Library, No. 1064.</p>
+<p>Folios 448, with about 22 lines to a page; size 15J" x 6^". Devanāgarī characters; dated V. Sarfivat 1864 (ca. A.D. 1808). Papar.</p>
+<p>Text with commentary of Nīlakaṇṭha.</p>
+<p>Dns</p>
+<p>Poona‚ Bombay Government Collection (deposited at the BORI), No. 234 of 1895­­1902. Folios 683, with about 9 lines to a page; size 15–2" x 7–2".</p>
+<p>Devanāgarī characters. Thick Indian paper.</p>
+<p>Text with commentary of Nīlakaṇṭha.</p>
+<p>Bold and clear letters; generally correct; margins are almost clean.</p>
+<p>Ślokas and adhyāyas are throughout numbered. As in Dm, blanks were filled with invocations and names of various gods. The lemmata do not always fit the (epic) text. Colophons and the references to the speakers (and for some initial folios even daṇḍas ) are in red ink, but only up to fol. 470.</p>
+<p>Dri</p>
+<p>Tanjore, Saraswathi Mahal Library, No. 1246.</p>
+<p>Folios 448, with about 11 lines to a page; size 15</p>
+<p>Devanāgarī characters. Paper.</p>
+<p>Text with the commentary of Ratnagarbha.</p>
+<p>Collations end at adhy. 2. Collated at Tanjore.</p>
+<p>Dra</p>
+<p>Tanjore, Saraswathi Mahal Library, No. 1199.</p>
+<p>Folios 806, with about 10–13 lines to a page; size 16"x 6J".</p>
+<p>Devanāgarī characters. Paper.</p>
+<p>Text with the commentary of Ratnagarbha. — Collations end at adhy. 2. Collated at Tanjore.</p>
+<p>Drs</p>
+<p>Tanjore, Saraswathi Mahal Library, No. 1313.</p>
+<p>Folios 366, with about 11–13 lines to a page; size 16"x6^". Davanāgarī characters; dated Ś aka 1623 (ca. A.D. 1701). Paper.</p>
+<p>Text with the commentary of Ratnagarbha. MS. dated, in the Śaka year 1623 (current) corresponding to Vṛṣa‚ Sunday the 13th (of the bright half) of the month of Āṣāḍha. — Collations end at adhy. 2.</p>
+<p>Collated at Tanjore*</p>
+<p>Tanjore, Saraswathi Mahal Library, No. 1339.</p>
+<p>Folios 108, with about ll–22 lines to a page; size 16" x 6J".</p>
+<p>Davanāgarī characters.</p>
+<p>Paper.</p>
+<p>Text with the commentary of Ratnagarbha. This fragment contains only about 90 adhyāyas of this edition. The number of lines on each folio fluctuates with the amount of commentary which each folio contains, and which of course, varies considerably. —­ Collations end at adhy. 2. Collated at Tanjore.</p>
+<p>Poona, Bombay Government Collection (deposited at the B O R I ) , No. 29 of A 1879­80.</p>
+<p>Folios 30, with about 16­17 lines to a page; size 12" x 7­15".</p>
+<p>Devanāgarī characters.</p>
+<p>Fine cream­coloured paper.</p>
+<p>For the first 140 folios or so, colophons and part references to speakers (such as t^fq~R 3"°) are generally in red ink; then occasionally. Colophons sporadically give adhyāya or sub­­parvan name and number of adhyāyas ( especially towards the end of the parvan); stanzas are not numbered. The M S . is generally correct; margins are clean. — This is a complete MS. of Mbh., copied apparently from different exemplars; some parvans have the commentary of Nīlakaṇṭha, while others contain some old text tradition (e. g. " M " of the Tentative Edition of the Virāṭaparvan). The M S . is of modern date, being written on paper with water­marks.</p>
+<p>Some of the parvans bear dates at the end, but these seem to be copied from the originals; thus, Sānti (Mokṣadharma) has Saka 1680&gt; while Dānadharma has Saka 1675. The last parvan bears the date:</p>
+<p>* J ^ V S N S g­(HRT^gft.</p>
+<p>Tanjore, Saraswathi Mahal Library, No. 1152.</p>
+<p>Folios 340, with about 10 lines to a page; size 13" x 5j".</p>
+<p>Devanāgarī characters; dated V. Saṃ. 1654 (ca. A . D. 1598).</p>
+<p>Paper.</p>
+<p>The M S . was written on Friday the 13th of Āṣāḍha śuddha of V. Saṃ. 1654, at Benares by a Brāhmaṇa called Govinda, and belonged to Vāsudevabhaṭṭa. — Collated at Tanjore.</p>
+<p>Tanjore, Saraswathi Mahal Library, No. 1360. Folios 120, with about 10 lines to a page; size 14" x 6J".</p>
+<p>Devanāgarī characters.</p>
+<p>Paper.</p>
+<p>Incomplete, breaking off at the end of adhy. 76 (of our edition), in the middle of the Yayāti episode, which, in this M S . (as in S MSS.), precedes the Śakuntalā episode. –— Collated at Tanjore.</p>
+<p>Tanjore, Saraswathi Mahal Library, No. 1126. Folios 235, with about 11 lines to a page; size 16" x 6f".</p>
+<p>Devanāgarī characters.</p>
+<p>Paper.</p>
+<p>Many corrections and additions, the M S . being compared with another of the Southern recension, extracts from which have been written out on the margin, and on supplementary folios. — Collated at Tanjore*</p>
+<p>Lahore, Dayanand Anglo–Vedic College Library, No. 4.</p>
+<p>Folios 246, with about 12­14 lines to a page; size 12" x 5".</p>
+<p>Devanagarī characters; dated V. Saṃ. 1858 (ca. A . D . 1802).</p>
+<p>Paper. — Collated at the Visvabharati. Tanjore, Saraswathi Mahal Library, No. 1223.</p>
+<p>Folios 293, with about 12 lines to a page ; size 14" x 6 J".</p>
+<p>Devanāgarī characters.</p>
+<p>Paper. A n old MS., but with clear and legible writing; well preserved. — Collations end at adhy. 53.</p>
+<p>Collated at Tanjore. Tanjore, Saraswathi Mahal Library, No. 1269.</p>
+<p>Folios 262, with about 11 lines to a page; size 14" x 5f–".</p>
+<p>Devanāgarī characters.</p>
+<p>Paper. Clear and legible writing; well preserved. — Collations end at adhy. 53,</p>
+<p>Collated at Tanjore. Tanjore, Saraswathi Mahal Library, No. 1329.</p>
+<p>Folios 196, with about 16-18 lines to a page; size 15-^" x 7".</p>
+<p>Devanagarī characters.</p>
+<p>Paper. A comparatively modern M S . — Collations end at adhy. 2.</p>
+<p>Collated at Tanjore. Tanjore, Saraswathi Mahal Library, No. 1176.</p>
+<p>Folios 279, with about 11 lines to a page; size 15-|" x 5|".</p>
+<p>Devanāgarī characters.</p>
+<p>Paper. Fol. 1-2 are badly damaged. — Collations end at adhy. 2.</p>
+<p>Collated at Tanjore.</p>
+<p>Dio Tanjore, Saraswathi Mahal Library, No. 1293.</p>
+<p>Folios 352, with about 10 lines to a page ; size 13j" x 5J".</p>
+<p>Davanāgarī characters.</p>
+<p>Paper. Last leaf torn; well-preserved; clear and legible writing. —- Collations end at adhy. 2.</p>
+<p>Collated at Tanjore* Tanjore, Saraswathi Mahal Library, No. 1340.</p>
+<p>Folios 290, with about 11-18 lines to a page; size 14" x 5j".</p>
+<p>Devanāgarī characters.</p>
+<p>Paper. Written, perhaps, by four different scribes. — Collations end at adhy. 2.</p>
+<p>Collated at Tanjore.</p>
+<p>Dl2 Tanjore, Saraswathi Mahal Library, No. 1373.</p>
+<p>Folios 21, with about 12 lines to age; size I4|" x 6".</p>
+<p>Devanāgarī characters.</p>
+<p>Paper. Incomplete, containing only the first two adhyāyas. — Collated at Tanjore.</p>
+<p>Poona‚ Bombay Government Collection (deposited at the B O R I ) , Viśrāmbāg II, No. 191.</p>
+<p>Folios 221, with about 13 lines to a page; size 14.25" x 6­05". Devanāgari characters.</p>
+<p>Old Indian glossy paper.</p>
+<p>Fragmentary, folios 1­7 wanting; begins with H*T53līf*ī –rrf (1. 1. 205). Text very similar to Arjunamiśra's; neatly written and generally correct; marginal corrections are few and far between.</p>
+<p>Adhyāya names or sub­parvan names are given, but the ślokas or adhyāyas are not numbered.</p>
+<p>The reference to narrators is, at first, given at random as *?ifo­rr­r and * i ~ 3°, but then the ecribe settles down to</p>
+<p>3°. The collations are given, as a matter of fact, only from 1. 1. 205 to the end of adhy. 2.</p>
+<p>Poona‚ Bombay Government Collection (deposited at the B O R I ) , Viśrāmbāg I I, No. 266.</p>
+<p>Folios 1­121 ( fol. 122­189 of this M S . are found under Viśrāmbāg II, No. 86 ), with about 15 lines to a page; size 18"x6–^". Devanāgarī characters. Old Indian unglazed paper.</p>
+<p>M S . No. 267 of the same Collection is of Sabhā with commentary and written by the same hand. — Folio 79 is wanting.</p>
+<p>Carefully written, has very few corrections, which are made by use of yellow pigment, and a few marginal additions; gives, as a rule, numbers to ślokas and adhyāyas; also mentions generally sub­parvan and adhyāya names, — Collated up to the end of adhy. 2 only.</p>
+<p>Melkote, Yadugiri Yatiraj Math M S . (without number).</p>
+<p>Folios 195, with about 11 lines to a page; size 16.1" x 2­3".</p>
+<p>Telugu characters.</p>
+<p>Palrn­leaf.</p>
+<p>M S . kindly lent by His Holiness the Yatiraj Swami. Contains Ādi and Sabhā‚ written probably by the same hand; writing clear and correct; adhyāya ends are shown by a small floral (or spiral) design engraved in the right and left margins of the M S .; adhyāyas are regularly numbered, but not the ślokas. It is one of the few Southern M S S . which contain the (Northern) salutatory stanza srrcpri W * ? ^ etc</p>
+<p>Tanjore, Saraswathi Mahal Library, No. 11865. Folios 400, with about 6 lines to a page; size 21" x If".</p>
+<p>Telugu characters.</p>
+<p>Palm­leaf.</p>
+<p>Fragmentary; breaking off at the end of our adhy. 181 (corresponding to its adhy. 140); from adhy. 182, it is replaced in our critical apparatus by the next M S . Ts. — Collated at Tanjore.</p>
+<p>Tanjore, Saraswathi Mahal Library, No. 11809. Folios 164, with about 12 lines to a page; size 29J" x 2J". Telugu characters.</p>
+<p>Palm­leaf.</p>
+<p>A n old M S . , containing the first five parvans; script small, but clear. — Collations begin at adhy. 182; used only to supplement the portion missing in Ta. Collated at Tanjore.</p>
+<p>Melkote, Yadugiri Yatiraj Math M S . (without number).</p>
+<p>Folios 110, with about 16­21 lines to a page; size 18­7" x 1.8". Grantha characters.</p>
+<p>Palm­leaf.</p>
+<p>Leaves are very brittle, and worm­eaten in places; large pieces have broken off, leaving many lacunae. The holes for the string have enlarged, perhaps from constant use, destroying some parts of the text, written round them.</p>
+<p>Melkote, Yadugiri Yatiraj Math M S . (without number).</p>
+<p>Folios 202, with about 15­17 lines to a page; size 14­5" x 2­1".</p>
+<p>Grantha characters.</p>
+<p>Pahn­leaf.</p>
+<p>The M S . contains the first 4 parvans: 5di‚ Sabhā‚ Araṇya and Virāṭa‚ written probably by the same hand.</p>
+<p>Slightly worm­eaten; but, on the whole, a well preserved old M S . with clear and legible writing.</p>
+<p>Tanjore, Saraswathi Mahal Library, No. 11823.</p>
+<p>Folios 316, with about 10 lines to a page; size 16|" x If". Grantha characters.</p>
+<p>Palm­leaf. — Collated at Tanjore.</p>
+<p>Tanjore, Saraswathi Mahal Library, No. 11838. Folios 477, with about 6 lines to a page; size 19" x If".</p>
+<p>Grantha characters.</p>
+<p>Palm­leaf.</p>
+<p>A n old and well­preserved MS., with clear and legible writing, but many corrections. — Collated at Tanjore.</p>
+<p>Tanjore, Saraswathi Mahal Library, No. 11851. Folios 320, with about 8 lines to a page; size 19"x l j ".</p>
+<p>Grantha characters.</p>
+<p>Palrn­leaf.</p>
+<p>The M S . contains the Sabhā also, probably written by the same hand. A well­ preserved old MS., with clear and legible writing. — Collated at Tanjore.</p>
+<p>Tanjore, Saraswathi Mahal Library, No. 11860. Folios 324, with about 8 lines to a page; size 18^" x If".</p>
+<p>Grantha characters.</p>
+<p>Palm­leaf.</p>
+<p>M S . written by Kāśīpati, on the 22nd of the month of Kumbha­ in the year Krodhi. — Collated at Tanjore.</p>
+<p>Melkote, Yadugiri Yatiraj Math M S . (without number).</p>
+<p>Folios 217, with about 12­14 lines to a page; size 19­2" x 2".</p>
+<p>Grantha characters.</p>
+<p>Palm­leaf.</p>
+<p>Clear and legible writing; worm-eaten in places.</p>
+<p>Being a conflated MS., it was discontinued after adhy. 2.</p>
+<p>It is one of the few Southern MSS. which begin with the (Northern) salutatory stanza,</p>
+<p>*r*TC?&gt;3T etc., added later in the narrow upper margin of the first folio, in very fine writing.</p>
+<p>Its place of insertion is indicated by a "hamsapāda", inserted immediately after its first maṅgala stanza (9*). — Collated up to the^ end of adhy. 2 only.</p>
+<p>M S . from the private library of the Chief of Idappalli, Cochin.</p>
+<p>Folios 79. Malayālam characters.</p>
+<p>Palm­leaf.</p>
+<p>Secured on loan and got collated kindly by Prof. K . Rama Pisharoti. No further details of the MS. are available. Incomplete M S . , ending with adhy. 53, the final adhyāya of the Astīkaparvan. — Collated at Sanskrit College, Tripunittura, Cochin.</p>
+<p>Cochin, State Library, No. 5.</p>
+<p>Folios 122.</p>
+<p>Malayālam characters.</p>
+<p>Palm­leaf.</p>
+<p>The M S . was returned to the Cochin State Library after collation.</p>
+<p>No further details of the M S . are available. Incomplete MS., ending with adhy. 53, the final adhyāya of the Āstīkaparvan.</p>
+<p>Cochin, State Library, No. L</p>
+<p>Folios 166, with about 12­13 lines to a page ; size 19­9" x 1­6".</p>
+<p>Malayālam characters; dated Kollam 1013 (ca. A . D . 1838). Palm­leaf.</p>
+<p>A modern M S . , perhaps less than 100 years old; adhyāya numbers and śloka numbers are given. The adhyāya ends are shown by a floral design, inscribed in the margins.</p>
+<p>M S . from the private library of Kallenkara Pishararn, Cochin. Polios Malayālam characters.</p>
+<p>Palm­leaf.</p>
+<p>The M S . was returned to the owner immediately after collation.</p>
+<p>No further details of the M S . are available. Incomplete, ending with adhy. 53, the final adhy. of the Āstikaparvan.</p>
+<p>M S . from the Paliyam M S S . Library, Cochin.</p>
+<p>Folios 245.</p>
+<p>Malayālam characters. Palm­leaf.</p>
+<p>­ Secured for collation by courtesy of M r . P . Anujan Achan‚ now Superintendent, Archaeological Department, Cochin State.</p>
+<p>M S . from the private library of Nareri Mana‚ Malabar.</p>
+<p>Folios 163, with about<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">20</a></sup></p>
+<p>Incomplete M S . , adhy. 1­53 wanting ( i . e. begins with the Ādivaṃiśāvataraṇa sub­parvan); writing clear and legible; generally correct; margins are clean. — Collations begin from adhy. 54.</p>
+<p>M S . from the private library of Avaṇapparambu Mana‚ Cochin.</p>
+<p>Folios 170, with about 10 lines to a page; size 20­5 r' x 1­8".</p>
+<p>Malayālam characters.</p>
+<p>Palm­leaf.</p>
+<p>Clear and legible writing; leaves are in perfect preservation, not a single leaf being worm­eaten; probably not very old. — Scribe has left many blanks in the* writing space, whenever the surface of the leaf was uneven or rugged. –— Collated from adhy. 54.</p>
+<p>Malabar, Poomulli Mana Library, No. 297.</p>
+<p>Folios 183, with about 10 lines to a page.</p>
+<p>Malayālam characters; dated Kollam 1017 (ca. A . D . 1842). Palm­leaf.</p>
+<p>Collated from adhy. 54.</p>
+<p>In view of the great unevenness of the critical apparatus, and of the consequent difficulty likely to be experienced by readers using the critical notes (printed at the foot of the page ) in ascertaining what manuscripts have been added, discontinued, or discarded at different points of the text, I append, on the following page, a table which shows at a glance just what manuscripts have been actually collated for different portions of the text.</p>
+<p>Even the larger lacunae of the manuscripts* which cannot be easily ascertained, have been exhibited in this table.</p>
+<p>Only such (small) omissions have been, as a rule, ignored as are specifically mentioned in the footnote itself pertaining to the particular stanza, and which are therefore brought to the notice of the reader as soon as he reads the footnote.</p>
+<p>T A B L E SHOWING T H E M8S. C O L L A T E D F O R D I F F E R E N T P O R T I O N S O F T H E T E X T Adhyāya &amp; Śloka</p>
+<p>Northern Recension MSS.</p>
+<p>South. Ree. MSS.</p>
+<p>Ko­e 1. 1­204</p>
+<p>Da Dn Dr D1­12.u T1.2 G1­7 M1­4</p>
+<p>V1 Bi–*</p>
+<p>Ko­8 1. 205­2. 39</p>
+<p>V i B1­4</p>
+<p>Da Dn Dr Di­u</p>
+<p>T1.2 G1­7 M i ­ 4 2. 40­191</p>
+<p>Ko­4.6</p>
+<p>V i B1­4</p>
+<p>Da Dn Dr D1u</p>
+<p>T1.2 G1­7 M1­ 4 2. 192­243</p>
+<p>Ko­4.8</p>
+<p>V i B1­4</p>
+<p>Da Dn Dr Di­i*</p>
+<p>T1.2 G2­T M i ­ 4 3. 1­44</p>
+<p>K0­4 Ñi.s V i B1­5</p>
+<p>Da Dn</p>
+<p>D1­7</p>
+<p>T1.2 G2–6 Mi­s</p>
+<p>D1­7 3.45­13.45</p>
+<p>K0­4 Ñ i . 2 V1 B1­5</p>
+<p>Da Dn</p>
+<p>Ti.» G1­6 M1­5</p>
+<p>D1­7 14. 1­26.9</p>
+<p>K0­4 Ñ1­3 V1 B1­5</p>
+<p>Da Dn</p>
+<p>T1.2 G1­e M1­5</p>
+<p>D1­7 26. 10­43. 13</p>
+<p>Ś1 K0­4 Ñ1­8 V1 B1­5</p>
+<p>Da Dn</p>
+<p>T1.2 G1­6 M1­« 43. 14­47. 19</p>
+<p>Ñ1­8 V1 B1.3­5</p>
+<p>Da Dn</p>
+<p>D1­7</p>
+<p>T1.2 G1­e M1­5</p>
+<p>Ś1 Ko­4 47. 20­53. 86</p>
+<p>Ś1 Ko.2­4 Ñ1­8 V1 B1.8­5</p>
+<p>Da Dn</p>
+<p>D1­7</p>
+<p>T1.2 G1­e M1­5 54.1­4</p>
+<p>Ś1 Ko.2­4 Ñ1­8 V1 B1.8­6</p>
+<p>Da Dn</p>
+<p>D1­5</p>
+<p>T1.2 G1­e Ms.5­8 54. 5­55. 3°</p>
+<p>Ś1 K0­4</p>
+<p>Ñ1­8 V1 B1.8­6</p>
+<p>Da Dn</p>
+<p>D1­s</p>
+<p>T1.2 G1­6 Ms.5­8</p>
+<p>D1­s 65. 3b­60. 61b</p>
+<p>K0­4 Ñ1­8 V1 B1.8­6</p>
+<p>Da Dn</p>
+<p>T1.2 G1­8 Ms.5­8 60. 61 c­61. 84* Ś1 K0­4</p>
+<p>Ñ1­8 V1 B1.8­6</p>
+<p>Da Dn</p>
+<p>D1­5</p>
+<p>T1.2 G1­6 Ms.5­8 61. 84b­62. 2</p>
+<p>K0­4 Ñ1­8 V1 B1.8­6</p>
+<p>Da Dn</p>
+<p>D1­5</p>
+<p>T1.2 G1­8 Ms.5­8 62. 3­68. 19</p>
+<p>Ko­4 Ñ1­8 V1 B1.8­6</p>
+<p>Da Dn</p>
+<p>D1.2.4.5 T1.2 G1­6 Ms.5­8</p>
+<p>Da Dn 68.20­74°</p>
+<p>Ñ1­8 V1 B1.8­6</p>
+<p>D1.2.4.5 T1.2 G1­8 M 8.5­8</p>
+<p>Ś1 Ko­4 68. 74b­69. 41"</p>
+<p>Ś1 K0­4</p>
+<p>Ñ1­8</p>
+<p>Da Dn</p>
+<p>D1.2.4.5 T1.2 G1­e Ms.5­8</p>
+<p>B1.s­6 69. 41*­51</p>
+<p>B1.3­9</p>
+<p>Da Dn</p>
+<p>D1.2.4.5</p>
+<p>T1.2 G1­e Ms.5­8</p>
+<p>Ś1 Ko­2.4 Ñ1­8 70. 1­71. 17</p>
+<p>Ś1 Ko­2.4 Ñ1­8</p>
+<p>Da Dn</p>
+<p>D1­5</p>
+<p>T1. 2 G1­8 Ms.5­8</p>
+<p>B1.8­6 71. 17*­72. 8b</p>
+<p>B1.8­6</p>
+<p>Da Dn</p>
+<p>D1­5</p>
+<p>T1.2 G1­6 Ms.5­8</p>
+<p>Ś1 K0­4</p>
+<p>Ñ1­8</p>
+<p>Da Dn 72. 8 e­22</p>
+<p>Ś1 Ko­2.4 Ñ1­8</p>
+<p>B1.8­6</p>
+<p>D1­5</p>
+<p>T1.2 G1­e Ms.5­8</p>
+<p>D1­ 5 72.23­74.4</p>
+<p>B1.8­6</p>
+<p>Da Dn</p>
+<p>T1.2 G1­e Ms.s­8</p>
+<p>Ko­2.4 Ñ1­3</p>
+<p>D1­5 74.5 ­ 76.35</p>
+<p>B1.8­6</p>
+<p>Da Dn</p>
+<p>T1.2 G1­e M3.5­8</p>
+<p>Ko­4 Ñ1­8 77. 1­78. 20b</p>
+<p>^ K0­4 Ñ1­8</p>
+<p>B1.se</p>
+<p>Da Dn</p>
+<p>D1.2.4.5 T1.2 G1­e Ms.5­8 c­90. 88</p>
+<p>Da Dn 78. 20</p>
+<p>Ś1 Ko­4</p>
+<p>B1.3­6</p>
+<p>D1.2.4.5 T1.2 G1­e Ms.5­8</p>
+<p>Ñ1­8 90.89­92.13*</p>
+<p>Ś1 Ko­4 Ñ1­8</p>
+<p>B1.8. 5. 8DaDn</p>
+<p>D1.2.4.5 T1.2 G1­e Ms.s­8 92. 13*­96. 37b</p>
+<p>Ś1 Ko­4</p>
+<p>Ñ1­s V1 B1.3.8.6 Da Dn</p>
+<p>D1.2.4.5 T1.2 G1­e Ms.j­8 96. 87"­127. 21° Ś1 K0­4</p>
+<p>B1.s.5.6 Da Dn</p>
+<p>D1.2.4.5 T1.2 G1­e Ms.5­8</p>
+<p>Ñ1­8 127. 21b­181. 40 Ś1 K0­4</p>
+<p>Ñ1­8 V1 B1.3.5.e Da Dn</p>
+<p>D1.2.4.5</p>
+<p>T1.2 G1­e M3.5­8 182. 1­225. 19</p>
+<p>Ś1 Ko­4</p>
+<p>Ñ1­8 V1 B1.s.5.6 Da Dn</p>
+<p>D1.2.4.5 T1.s G1­e Ms.5­8 1 D18 added at 1. 205. — E5 discontinued from</p>
+<p>— Ds (whioh transp. the Śakuntalā and Yayāti 2, 40. — G1 has lacuna from 2. 192 to 3. 44.</p>
+<p>episodes) has laouna from 62. 3 to 69. 51. — V i — Ee Dr D s ­ u Gt discontinued, and Ñ1.1 Bs Ms has lacuna from 68. 74* to 92. 13. — E s has added, from 3.1. — Ss added at 14. 1. — Ś1 added lacuna from 69. 41* to 71. 17c, and from 72. 8</p>
+<p>C to</p>
+<p>74. 4. — Ś1 has laouna from 72. 23 to 78. 20*. at 26. 10. — Bs ends at 43. 13. — E1 has lacuna from 47. 20 to 54. 4. — De.7M1. j . 4 discontinued,</p>
+<p>—• D3 ends at 76. 35. — B4 ends at 90. 88. — V1 and Be Me­8 added, from 54. 1. — Ś1 has laouna has laouna from 96. 37" to 127. 21". — Ts ends at<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">21</a></sup></p>
+<p>TESTIMONIA</p>
+<p>A s testimonia, or aids of a partial or subsidiary character, there are available, besides the numerous commentaries, the following three important epitomes of the eleventh century: (i) the Javanese adaptation</p>
+<p>Bhāratam (ca. A . D . 1000), (ii) the Telugu adaptation Andhra Bhāratamu by the Telugu poet Nannaya Bhaṭṭa (ca. A . D . 1025), and (iii) the Sanskrit adaptation Bhāratamañjarī by the Kaśmīrī poet Kṣemendra (ca. A . D . 1050); as also an important Persian rendering made some centuries later (ca. A . D. 1580) at the instance of that enlightened and sagacious Emperor of India with catholic sympathies, the great Akbar.</p>
+<p>The commentaries collated for this edition are dealt with below, under the Devanāgarī versions. Here it will suffice to observe that, even when accompanied by the (epic) text, the commentaries are, for reasons which will be explained later on, evidence only for the actual lemmata and the pāṭhāntaras cited. The absence of commentary on a stanza or a group of stanzas or even on an adhyāya is, in general, no proof that that particular passage was lacking in the text used by the commentator.</p>
+<p>For, clearly, his text may have contained the passage in question, but he may not have deemed it necessary to comment upon any portion of it. Nevertheless when the commentary ignores a lengthy and difficult passage, then there is a strong presumption that the text of the commentator did not contain the passage.</p>
+<p>A case in point is the Kaṇikanīti, a passage of 186 lines, which is entirely ignored in Devabodha’s commentary (but hase voked lengthy comments from both Arjunamiśra and Nīlakaṇṭha), and which is missing in the Kaśmīrī version.</p>
+<p>A s regards the old Javanese adaptation, from the reports of Dutch scholars</p>
+<p>1 who have studied the original Javanese text, it appears that only eight out of the eighteen parvans of the Mahābhārata have been traced so far; namely, Ādi, Virāṭa‚ Udyoga‚ Bhīṣma‚ Aśramavāsa, Mausala, Mahāprasthāna and Svargārohaṇa.</p>
+<p>Three of these (Aśramavāsa, Mausala, Mahāprasthāna) were the subject of a doctor dissertation, submitted to the Leyden University by Dr. H . H . Juynboll, as early as 1893.</p>
+<p>The Javanese original was edited by the doctor in Roman characters and rendered into Dutch.</p>
+<p>Thirteen years later (1906) the same scholar published the text of the Ādi (with different readings) in Roman</p>
+<p>Of the old Javanese Ādiparvan, only a few episodes have been as yet transcript. translated, to wit: the Parvasaṃgraha, the Pauṣya‚ the Amṛtamanthana, the story of Parikṣit and the Sauparṇa. Unfortunately these translations are not available in India; at least they were not available to me.</p>
+<p>The chief value of the Javanese adaptation for us lies in the fact that throughout the old Javanese text are scattered Sanskrit quotations, which appear to have "served as landmarks for writers and hearers or readers".</p>
+<p>The text prepared by Dr. Juynboll, which is based upon eight manuscripts, is reputed to be very accurate. But it is admitted that the Sanskrit excerpts in the extant Javanese manuscripts are extremely corrupt, and it is a<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">22</a></sup><sup id="fnref:p30-2"><a class="footnote-ref" href="#fn:p30-2">23</a></sup> question how far the conjectural restorations by the editor correctly represent the original readings.</p>
+<p>It seems to me likely that in his reconstructions Dr. Juynboll was to a certain extent influenced by the wording of the Vulgate, which is certainly not always^ original. To give only one instance. On p. 70, the Javanese manuscripts read (in the Sakuntalā episode ):</p>
+<p>paripatyādayaḥ sunu‚ hāraṇireṇuguṇḍitaḥ f, which is corrupt; it conveys no sense.</p>
+<p>In the text the editor gives:</p>
+<p>pratipadya padā sūnur‚ dharaṇīreṇu gunthitaḥ |, which is nearly the reading of the Calcutta edition ( 3040 ).</p>
+<p>Though the Javanese manus­ cripts are palpably corrupt, yet they have preserved the correct paripatya (for pratipadya of the Vulgate), which is the reading of the Śāradā and K manuscripts of our edition. We have here to thank the Vulgate for the pratipadya of Dr. Juynboll's text!</p>
+<p>Notwithstanding, that the period from which this adaptation dates is comparatively speaking recent, it yet precedes the known date of the manuscripts by several centuries and is hence of considerable importance for critical purposes, as a witness</p>
+<p>1 independent of and uninfluenced by the main line of our extant Indian witnesses.</p>
+<p>Most of the Sanskrit quotations of the Javanese text can be traced both in the Northern and the Southern recensions, as may be seen from our Appendix II, at the end of this volume, which contains a concordance of the Javanese extracts with the Critical Edition, the Calcutta Edition, and Sastri's Southern Recension. A few of the quotations are to be traced to the "additional" passages in the Northern manuscripts, but none to the specific Southern "additions". The conclusion is inevitable that the text of the Sanskrit Ādiparvan used by the Javanese writers must have belonged to the Northern recension, a conclusion already suggested by the sequence of the Sakuntalā and Yayāti episodes, which is the Northern sequence.</p>
+<p>This does not necessarily mean that the entire Javanese Bhāratam represents the Northern recension. It is quite likely that some of the parvans utilized by the Javanese adapters belonged to the Southern recension. The late Mr. Utgikar</p>
+<p>2 was inclined to think that the Javanese Virāṭaparvan was of the Southern type.</p>
+<p>The point will have to be re­examined in the light of further evidence. The books were preserved and handed down separately; consequently the genesis of each parvan must be investigated separately.</p>
+<p>The Telugu adaptation, the Āndhra Bhāratamu,</p>
+<p>8 is a metrical epitome of the Mahābhārata, commenced by Nannaya Bhaṭṭa‚ a court poet of the Eastern Cālukya king Viṣṇuvardhana, who had his capital at Rajamundry, on the East Coast of India, and who appears to have ruled between 1022 and 1066.</p>
+<p>4 The torso of the Telugu rendering left behind by Nannaya, consisting of a version of the first two parvans and of a part of the third, was completed many years later by two other poets.</p>
+<p>Nannaya s version is valuable for the light it throws on the condition of the Southern recension—or, strictly speaking, of the Telugu version—in the eleventh century of the Christian era, especially in view of<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">24</a></sup><sup id="fnref:p31-2"><a class="footnote-ref" href="#fn:p31-2">25</a></sup><sup id="fnref:p31-3"><a class="footnote-ref" href="#fn:p31-3">26</a></sup><sup id="fnref:p31-4"><a class="footnote-ref" href="#fn:p31-4">27</a></sup> the fact that Nannaya has included in his poem an accurate rendering of the Parvasaṃ¬ graha‚ giving the number of ślokas in each of the parvans of his Mabābhārata. figure for the stanzas of the Ādi is 9984, which shows that the text used by Nannaya must have been substantially of the same size as that preserved in the extant Southern manuscripts.</p>
+<p>The poet is reported to have followed the original fairly closely. Notable is consequently his omission of Brahma's visit to Vyāsa.</p>
+<p>Curiously enough, the third old important epitome of the Mahābhārata which we possess, the Bhāratamañjarī by Kṣemendra,</p>
+<p>8 belongs to the same century as the two epitomes mentioned above, since this Kaśmīrī poet must also be assigned to the middle of the eleventh century.</p>
+<p>4 Bühler and Kirste have given in their Indian Studies, No. 2 (pp. 30 ff.), the results of a careful comparison of Kṣemendra's abstract with the Bombay text of the Mahābhārata.</p>
+<p>They show that Kṣemendra's text contains both additions and omissions as compared with the latter.</p>
+<p>Of the omissions they note: adhy. 4, 24, 45­48, 66, 94, 139, and parts of adhy. 141 and 197 of the Vulgate. Of these, adhy. 4 is, as pointed out by Bühler and Kirste, a short introductory chapter, a variant of adhy. 1; adhy. 45­48 are a repetition (with variations) of adhy. 13­15; adhy. 66 is a variant of the preceding adhyāya; adhy. 94 is a variant of adhy. 95 (prose), which is selected by Kṣernendra for his purpose;</p>
+<p>6 finally, stanzas 44 to end of adhy. 197 are a repetition of a part of adhy. 169. The reason for the omission of these adhyāyas is thus clear: they are mere repetitions. The remaining adhyāyas, which are missing and whose omission Bühler­Kirste could not account for, namely, adhy. 24, 139, and 141 (stanzas 1­19) are also missing in many of our Mahābhārata manuscripts and have accordingly been omitted in the constituted text as well.</p>
+<p>To these must be added the important omission of adhy. 140 of the Vulgate, the Kaṇikanīti, which is likewise omitted by Kṣemendra, an omission which appears to have been overlooked by Bühler and Kirste.</p>
+<p>The collaborating authors felt justified in concluding that the omissions and additions "are just such liberties as any Kāvya poet would take in making a similar abridgement.’' They were also of opinion that the original cannot have differed very essentially from our current texts, that is, the Vulgate. This is correct up to a certain point.</p>
+<p>A comparison with the different versions shows that Kṣemendra's version agrees, as was to be expected, most closely with the Śāradā. On comparing the divisions of the Mañjarī with those given in Bombay or Calcutta editions of the Mahābhārata, Bühler and Kirste were struck by the fact that the Mañjarī divisions agreed better with the course of the narrative; and they give examples to show that the arrangement of the Mañjarī is more logical. That is quite natural, because the old Northern manuscripts, which this edition<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">28</a></sup><sup id="fnref:p32-2"><a class="footnote-ref" href="#fn:p32-2">29</a></sup><sup id="fnref:p32-3"><a class="footnote-ref" href="#fn:p32-3">30</a></sup><sup id="fnref:p32-4"><a class="footnote-ref" href="#fn:p32-4">31</a></sup><sup id="fnref:p32-5"><a class="footnote-ref" href="#fn:p32-5">32</a></sup><sup id="fnref:p32-6"><a class="footnote-ref" href="#fn:p32-6">33</a></sup> follows, fully support the arrangement of the Mañjarī, whereas the divisions adopted in the Vulgate are secondary and quite corrupt.</p>
+<p>The Persian translation</p>
+<p>1 of the Mahābhārata, made in the reign of Emperor Akbar‚ being still unedited, could not be consulted. A very full account of this rendering has, however, been given by the late Dr. Sir Jivanji Jamshedji Modi in a paper read before the First Oriental Conference at Poona in November 1919 and published in the Annals of this Institute.</p>
+<p>Of all the Sanskrit works Akbar got translated, the Mahābhārata, it appears, had his most earnest attention.</p>
+<p>Several eminent poets and scholars had a hand in translating the Great Epic of India into Persian. The A'ln­e­Ākbarl gives the following names: Naqīb Khān‚ Maulānā *Abdu'l­Qādir Badāyūnī, and Shaikh Sulṭān of Thanesar, to which the Muntakhab­u't­ Tawārlkh adds the names of Mullā Sheri‚ and Shaikh Faizī (the brother of Abu'l­Fazl).</p>
+<p>"Badaoni translated", we are informed by Sir Jivanji,</p>
+<p>3 on the authority of contemporaneous chronicles, "two out of the eighteen sections.</p>
+<p>Mullā Sherī and Naqīb Khān did a part of the work and the rest was completed by Sulṭān Hājī of Thanessar. Shaikh Faizī converted their 'rough translation into elegant prose and verse, but he did not complete more than two sections.'</p>
+<p>Sulṭān Hājī‚ then revised these two sections and verse.</p>
+<p>Not only did he do so, but he also revised his work which formed a large share of the work.’’</p>
+<p>Quoting Badāyūnī, Sir Jivanji continues: "The Hājī aforesaid revised these two sections, and as for the omissions which had taken place in his first edition, those defects he put right, and comparing it word for word was brought to such a point of perfection that not a fly­mark of the original was omitted"! The preface to this translation was from the pen of that gifted courtier of Akbar who has left us such an admirable account of the Emperor's reign, Abu'l­Fazl.</p>
+<p>This Persian version appears to have been a free rendering of the original, made by Muslim poets and scholars at the Court of Akbar, to whom the sense of the original had been explained by Hindu pandits, under the orders of the Emperor.</p>
+<p>There are numerous other vernacular abstracts of the Mahābhārata besides the Telugu abstract mentioned above, but most of them are of a late date. Moreover, they are all far too free to be of much use to us in reconstructing the text of the Mahābhārata.</p>
+<p>Besides these abstracts and adaptations, there are parallel versions of certain passages or even of whole episodes to be met with in other works. Thus we have a parallel version of the Sakuntalā episode (adhy. 62ff.), in the Padmapurāṇa;</p>
+<p>4 of the Yayāti episode (adhy. 71 ff.), in the Matsyapurāṇa;</p>
+<p>5 of the story of Ruru (adhy. 8 ff.), in the Devībhāgavata; of a portion of Samudramanthana (adhy. 16 f.), again in the Matsyapurāṇa; of a portion of a cosmogonic passage (1. 60. 54 ff.), in the Rāmāyaṇa.<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">34</a></sup><sup id="fnref:p33-2"><a class="footnote-ref" href="#fn:p33-2">35</a></sup><sup id="fnref:p33-3"><a class="footnote-ref" href="#fn:p33-3">36</a></sup><sup id="fnref:p33-4"><a class="footnote-ref" href="#fn:p33-4">37</a></sup><sup id="fnref:p33-5"><a class="footnote-ref" href="#fn:p33-5">38</a></sup> There is more distant connection between our Sauparṇa (adhy. 14 ff.) and the pseudo– vedic Suparṇādhyāya.</p>
+<p>1 Some of the stanzas of the Ādi are cited, with or without mention of the source, in the Tantravārttika of Kumārila Bhaṭṭa (e. g. our 1. 1. 209), as also in the Bhāṣyas of -Scārya Śamkara (e. g. our 1. 1. 37).</p>
+<p>A few of the sententious stanzas (e. g. our 1. 74. 1 ff.) recur, with variation, in Buddhist literature,</p>
+<p>2 while stray stanzas are to be found again in the Khilas of the Rgveda (e. g. our 1. 53. 22 f.)</p>
+<p>8, the</p>
+<p>4 (e. g. our 1. 3. 94) and the Bṛhaddevatā</p>
+<p>5 (e. g. our 1. 59. 12).</p>
+<p>One of Manusmṛti our stanzas (1. 119. 6) has been cited in the Dhvanyāloka of Ānandavardhana, as by Maharṣi Vyāsa.</p>
+<p>There are probably many stanzas which remain to be identified.</p>
+<p>It is perhaps well to add in this place that a certain amount of caution is necessary in making any critical use of citations of stray Mahābhārata stanzas we meet with again in other works. We must, in the first place, bear in mind that most of the other works have yet to be properly edited.</p>
+<p>Even in critically edited texts we must take into account the various readings of the passage in question in the manuscripts collated. Then in the case of citations we must allow for failures of memory; since in ancient times the stanzas were almost invariably quoted from memory, and the quotation was never compared with the original.</p>
+<p>Moreover we must never forget that probably from time immemorial there have existed local versions of the Mahābhārata.</p>
+<p>The citations made even by very old writers were from these local versions. A citation by a writer of the eighth century or even the sixth century proves nothing for the Ur-Mahābhārata, that ideal but impossible desideratum; though the citation is far older than our manuscripts, it is evidence only for the text of the local Mahābhārata in the eighth, respectively the sixth century, notwithstanding that the differences between the various recensions and versions of the Mahābhārata must diminish as we go back further and further.<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">39</a></sup><sup id="fnref:p34-2"><a class="footnote-ref" href="#fn:p34-2">40</a></sup><sup id="fnref:p34-3"><a class="footnote-ref" href="#fn:p34-3">41</a></sup><sup id="fnref:p34-4"><a class="footnote-ref" href="#fn:p34-4">42</a></sup><sup id="fnref:p34-5"><a class="footnote-ref" href="#fn:p34-5">43</a></sup><sup id="fnref:p34-6"><a class="footnote-ref" href="#fn:p34-6">44</a></sup></p>
+<p>P E D I G R E E O F Ā D I P A R V A N</p>
+<p>V E R S I O N S</p>
+<p>Vyāsa's Bhārata</p>
+<p>Ur­Mahābhārata</p>
+<p>E X P L A N A T I O N OF T H E SIGLA U S E D IN T H E A B O V E P E D I G R E E N is the ultimate source from which all versions of the Northern recension are,</p>
+<p><em>Scan pages 6–34 of the <a href="https://archive.org/details/Sukthankar_Prolegomena_Mahabharata_Critical_Edition">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p6-1">
+<p>See below.&#160;<a class="footnote-backref" href="#fnref:p6-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p6-2">
+<p>Cf. Winternitz, Indol. Prag. 1 (1929), 58&#160;<a class="footnote-backref" href="#fnref:p6-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p6-3">
+<p>ibid. p. 58.&#160;<a class="footnote-backref" href="#fnref:p6-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p7-1">
+<p>It was printed by the firm of W. Drugulin.</p>
+<p>donell printed in the "Report of the Joint Session&#160;<a class="footnote-backref" href="#fnref:p7-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p7-2">
+<p>Professor Winternitz had sent me, in 1926, his</p>
+<p>of the Royal Asiatic Society, Société Asiatique, copy, on loan, for perusal, which I returned to him</p>
+<p>American Oriental Society, and Scuola Orientale, almost immediately afterwards.</p>
+<p>Reale University di Roma, September 3-6,</p>
+<p>1919"</p>
+<p>in [Skt.] 1920. 149.</p>
+<p>Cf. also [Skt.] 4. 145 ff.&#160;<a class="footnote-backref" href="#fnref:p7-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p7-3">
+<p>The brochure did not contain any preface, or explanatory notes.&#160;<a class="footnote-backref" href="#fnref:p7-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p7-4">
+<p>Cf.</p>
+<p>Bhavanrao Pandit Pratinidhi,</p>
+<p>[Skt.]</p>
+<p>(1921-22), If.</p>
+<p>Also A Prospectus of a New</p>
+<p>and&#160;<a class="footnote-backref" href="#fnref:p7-4" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p7-5">
+<p>See also the remarks of Professor A . A . Mac–&#160;<a class="footnote-backref" href="#fnref:p7-5" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p8-1">
+<p>The earliest systematic study of the subject Critical Edition of the Mahābhārata</p>
+<p>(Poona 1919),</p>
+<p>aeems to have been made by Burnell in his Aindra published by the Institute, p. v.</p>
+<p>Grammarians; of. also his Classified Index to the&#160;<a class="footnote-backref" href="#fnref:p8-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p8-2">
+<p>For instance, the stanza is foreign to the entire</p>
+<p>Sanskrit [Skt.] in the Palace at Tanjore (London Southern recension of i;he epic Cf. also Bühler­</p>
+<p>1879), p. 180. Kirste‚ Ind. Stud. No. 2, p. 4, n. 2; and Sylvain Lévi‚&#160;<a class="footnote-backref" href="#fnref:p8-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p8-3">
+<p>Representing the Nīlakaṇṭha tradition. R. G. Bhandarkar Commemoration Volume, p. 99.&#160;<a class="footnote-backref" href="#fnref:p8-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p9-1">
+<p>The Institute intends to publish, as a supple­</p>
+<p>bhārata, which will be an alphabetical index of ment to this edition, a Pratīka Index of the Mahā–</p>
+<p>every single pāda of the text of the epic. Temple Library; of. Stein's&#160;<a class="footnote-backref" href="#fnref:p9-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p10-1">
+<p>Of these three, our Ś1 is one, while the other</p>
+<p>Catalogue (1894), p. 196, Nos. 3712­32, 3951­79. two are paper manuscripts, written in</p>
+<p>modern</p>
+<p>They represent probably the Nīlakaṇṭha version. Śāradā characters, with Nīlakaṇṭha's commentary,&#160;<a class="footnote-backref" href="#fnref:p10-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p11-1">
+<p>Consequently, our critical apparatus tends to</p>
+<p>Association of Academies, be</p>
+<p>now</p>
+<p>utilized for reflect greater diversity in the material than what</p>
+<p>the</p>
+<p>purposes of the critical edition being pre­ actually exists, but that was unavoidable.</p>
+<p>pared in India, without prejudice to the original&#160;<a class="footnote-backref" href="#fnref:p11-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p11-2">
+<p>The Resolutions were worded as follows:</p>
+<p>project of the Association of Academies. No. 2. That in view of the eminently satisfactory</p>
+<p>No, 3,</p>
+<p>That this Congress therefore recommends manner in which the work is being done by the</p>
+<p>that; (a) such collations of the Mahābhārata text Institute,</p>
+<p>this Congress is of opinion that</p>
+<p>the</p>
+<p>as have already been prepared by the Association [Skt.] collations made, and the funds collected, for</p>
+<p>of Academies be placed, on loan, at the disposal of the critical edition of the epic planned by the</p>
+<p>the Bhandarkar Oriental Research Institute. . ,,&#160;<a class="footnote-backref" href="#fnref:p11-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-1">
+<p>CI. Lüders, Deutsche Literaturztg. 1929.</p>
+<p>1140.</p>
+<p>Temple Library, Jammu‚ Nos. 3712­32, 3958­79.&#160;<a class="footnote-backref" href="#fnref:p12-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-2">
+<p>Like our K1 (India Office, No. 2137 ),</p>
+<p>­ Some of them were collated for the Institute at&#160;<a class="footnote-backref" href="#fnref:p12-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-3">
+<p>There are two such MSS‚ in the Raghunatha</p>
+<p>the Visvabharati.&#160;<a class="footnote-backref" href="#fnref:p12-3" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>ĀRkd«H'I –HI^T [Skt.] Hltii [Skt.] 44rMI7</p>
+<p>cT?ī [Skt.] I &amp; 4 f r &lt; ^ * I W ^ « W [Skt.] ^vjl^iy^&lt;l­Mti*^ –5R^ft^wfo* II&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>lines to a page; size 18"x 1­6".</p>
+<p>Malayālam</p>
+<p>characters.</p>
+<p>Palm­leaf.&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>to 60. 61*, and from 61. 84* to 68. 19.</p>
+<p>181. 40. — Ts begins from 182. 1.</p>
+<p>from 55. 3 On the Mbh. in the island of Bali, of. R. Friederich.&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>Cf. D. van Hinloopen Labberton, "The Mahā–</p>
+<p>[Skt.] 1876. 176 I., 179 ff. hhārata in Mediaeval Javanese", [Skt.]</p>
+<p>1913. 1 ff‚,&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-2">
+<p>Adiparwa, Oudjavaansch Prozageschriß, aṅd the literature cited there; also Kurt Wulff,</p>
+<p>uitge­ Den old javanske Wirataparva (Copenhagen 1917).</p>
+<p>geven door Dr. H . H . JuynbolI.</p>
+<p>'S–Gra venhage 1906.&#160;<a class="footnote-backref" href="#fnref:p30-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-1">
+<p>Particularly valuable, as the Indian [Skt.] are&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-2">
+<p>V. Ramasvami &amp; Sons, Madras 1924­29. mostly conflated.&#160;<a class="footnote-backref" href="#fnref:p31-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-3">
+<p>Cf. Venkataohellam Iyer, Notes of a Study of&#160;<a class="footnote-backref" href="#fnref:p31-3" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-4">
+<p>The Virāṭaparvan (Poona 1923), Introduction,</p>
+<p>the Preliminary</p>
+<p>Chapters of the</p>
+<p>Mahābhārata p. XIII, and [Skt.] 2. 167 f.</p>
+<p>(Madras 1922), pp. 97­100.&#160;<a class="footnote-backref" href="#fnref:p31-4" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>Keith, A History of Sanskrit Literature, p. 136.&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-2">
+<p>The figures of Nannaya's Āndhra Bhāratamu&#160;<a class="footnote-backref" href="#fnref:p32-2" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-3">
+<p>op. cit. p. 30. are now given by Professor P. P. S. Sastri in his&#160;<a class="footnote-backref" href="#fnref:p32-3" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-4">
+<p>As is</p>
+<p>done also by the</p>
+<p>redactors of</p>
+<p>the edition of the Mahābhārata, Southern Recension,</p>
+<p>Javanese Bhāratam; cf. Labberton, [Skt.] 1913. 7: Vol. II‚ Introduction, p. X X X (Scheme of Slokas ).</p>
+<p>"The knotty point as to the more reliable of the They were first published by Venkatachellam Iyer,</p>
+<p>two sets [of genealogies] is decided by our Old op. cifc. p. 311.</p>
+<p>Javanese text in favour of the second, that being&#160;<a class="footnote-backref" href="#fnref:p32-4" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-5">
+<p>Cf. Venkatachellam Iyer, op. oit. p. 99.</p>
+<p>the only one it knows".&#160;<a class="footnote-backref" href="#fnref:p32-5" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-6">
+<p>Ed. Kāvyamālā, No. 64 (1898).&#160;<a class="footnote-backref" href="#fnref:p32-6" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-1">
+<p>Cf. Holtzmann, Das Mahābhārata,</p>
+<p>3. 110; and</p>
+<p>Giornale delta Societä</p>
+<p>Asiatica 1taliana (NS),</p>
+<p>(1932), 135­140. Ludwig,</p>
+<p>"Das</p>
+<p>Mahābhārata</p>
+<p>als</p>
+<p>Epos</p>
+<p>und Recbtsbuch" (Review), pp. 66 ff., 93 ff.&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-2">
+<p>Cf. Gaya Prasad Dixit‚ " A Textual Comparison&#160;<a class="footnote-backref" href="#fnref:p33-2" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-3">
+<p>Of. vol. 6 (1924­25 ), pp. 84&#160;<a class="footnote-backref" href="#fnref:p33-3" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-4">
+<p>[Skt.] 6. 95.</p>
+<p>of the Story of Yayāti as found in the Mahābhārata&#160;<a class="footnote-backref" href="#fnref:p33-4" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-5">
+<p>Cf. Belloni­Filippi,</p>
+<p>"La leggenda Mabābhā­</p>
+<p>and the Matsyapurāṇa", Proc Fifth Ind. Orient. ratiana di Śakuntalā nell' edizione oritioa di Poona",</p>
+<p>Conf. (Lahore 1930), vol. 1, pp. 721 ff.&#160;<a class="footnote-backref" href="#fnref:p33-5" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>CI. Jarl Charpentier, Die Suparṇasage, Upp–</p>
+<p>(1892), p. 521, stanzas 5­8.&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-2">
+<p>2. 111. sala 1920.&#160;<a class="footnote-backref" href="#fnref:p34-2" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-3">
+<p>Franke, "Jātaka-Mahābhārata-Paralleln", [Skt.]&#160;<a class="footnote-backref" href="#fnref:p34-3" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-4">
+<p>Winternitz, "Bṛhaddevatā und Mahābhārata",</p>
+<p>[Skt.]&#160;<a class="footnote-backref" href="#fnref:p34-4" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-5">
+<p>(1906), 1 ff.; espcially, pp. 10 I., 28 f., KM. 20 (1906), 323, 357 f.&#160;<a class="footnote-backref" href="#fnref:p34-5" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-6">
+<p>ff., 34. s Cf. Max Müller's edition of the Ṛgveda‚ vol. 4&#160;<a class="footnote-backref" href="#fnref:p34-6" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-adiparvan.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: The Ādiparvan">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+The Ādiparvan
+</div>
+</div>
+</a>
+<a href="pedigree-of-adiparvan-versions.html" class="md-footer__link md-footer__link--next" aria-label="Next: Pedigree of Ādiparvan Versions">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Pedigree of Ādiparvan Versions
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

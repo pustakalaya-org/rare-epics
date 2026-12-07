@@ -1,0 +1,977 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-the-bhagavadgita-text/fifteenth-discourse.html">
+<link rel="prev" href="fourteenth-discourse.html">
+<link rel="next" href="sixteenth-discourse.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2ead9771f8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>15. FIFTEENTH DISCOURSE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#151-fifteenth-discourse" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+15. FIFTEENTH DISCOURSE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Bhagavad Gita (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-bhagavad-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE BHAGAVAD-GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-first-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE FIRST EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-bhagavad-gita-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE BHAGAVAD-GITA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-discourse.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FIRST DISCOURSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-discourse.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SECOND DISCOURSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-discourse.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THIRD DISCOURSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-discourse.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. FOURTH DISCOURSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifth-discourse.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. FIFTH DISCOURSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sixth-discourse.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. SIXTH DISCOURSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seventh-discourse.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. SEVENTH DISCOURSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eighth-discourse.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. EIGHTH DISCOURSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ninth-discourse.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. NINTH DISCOURSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tenth-discourse.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. TENTH DISCOURSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eleventh-discourse.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ELEVENTH DISCOURSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twelfth-discourse.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. TWELFTH DISCOURSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thirteenth-discourse.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THIRTEENTH DISCOURSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourteenth-discourse.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. FOURTEENTH DISCOURSE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+15. FIFTEENTH DISCOURSE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="fifteenth-discourse.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+15. FIFTEENTH DISCOURSE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151-fifteenth-discourse" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 FIFTEENTH DISCOURSE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="sixteenth-discourse.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. SIXTEENTH DISCOURSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seventeenth-discourse.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. SEVENTEENTH DISCOURSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eighteenth-discourse.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. EIGHTEENTH DISCOURSE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151-fifteenth-discourse" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 FIFTEENTH DISCOURSE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-15-fifteenth-discourse">Chapter 15: FIFTEENTH DISCOURSE<a class="headerlink" href="#chapter-15-fifteenth-discourse" title="Permanent link">&para;</a></h1>
+<h2 id="151-fifteenth-discourse">15.1 FIFTEENTH DISCOURSE<a class="headerlink" href="#151-fifteenth-discourse" title="Permanent link">&para;</a></h2>
+<p>THE SUPREME SPIRIT.</p>
+<p>The Tree of 5amsara.</p>
+<p>on Me</p>
+<p>Because all beings are dependent the for living</p>
+<p>( their ) actions, and the wise for the fruit of their fruits of therefore those who serve Me with Bhakti-Yoga knowledge, the gu»as by My Grace, (Devotion of Love) cross beyond through the attainment of knowledge, and attain liberation</p>
+<p>; much more so those who rightly understand the (moksha)</p>
+<p>'herefore the Lord proceeds in real nature of the</p>
+<p>Self.</p>
+<p>nature of the to teach the present discourse the real</p>
+<p>Self, though unasked by Arjuna.</p>
+<p>of sawsara or mundane nature describes the First existence by a figurative order representation as a tree* to produce vairagya or absence of all attachment.</p>
+<p>For, he alone who is free from all attachment, and no other person, the knowledge of the real nature of the is fit for attaining Lord.</p>
+<p>The Blessed Lord said</p>
+<p>They speak</p>
+<p>Asvattha of the indestructible having its root above and whose branches below,</p>
+<p>He who knows knows leaves are the metres. the Vedas. As Brahman with Maya f or the unmanifested potentiaas He is the Cause |, as He lity is subtle in point of time, is represented as a how Sai/isara</p>
+<p>\: This shew</p>
+<p>Brahman tree cause it can</p>
+<p>Brahman l)e cut oft lilce a tree.—A.</p>
+<p>"subtle in point of time." S Brahman who is Kii/astha (immutable)</p>
+<p>the Cause because He the invariable cannot by Himself be Ibe cause.—A,]</p>
+<p>antecedent of all effects.—A, of as the One great, He as He is spoken eternal,</p>
+<p>The One above is the root of this Tree of Sa;»sara, above.</p>
+<p>The Sruti to have its which is therefore said above.</p>
+<p>root says: " With root above and branches below, this Asvattha</p>
+<p>(Kai'ha-Up. 3-2-1). is eternal." In the Pura//a also is said " The root from which the Eternal Tree of Brahman"-^= the Unmanifested.</p>
+<p>It has has sprung is the Avyakta, developed by the strength of the same</p>
+<p>(Avyakta).</p>
+<p>Its sense-apertures Its hollows, the</p>
+<p>Buddhi, trunk the great elements Its boughs, the sense-objects</p>
+<p>Its leaves and branches, dharmaand a-dharma fair blossoms,</p>
+<p>Its pleasure and pain Its fruits affording livelihood all</p>
+<p>And of Brahman is the</p>
+<p>(the creatures.</p>
+<p>resort f this Highest Self), and that Highest Self is (the essence) of that Tree of Brahman.</p>
+<p>Having cut asunder and split mighty "sword of knowledge j and the Tree with the then attained to the Bliss of the Self, none comes back from there again." They speak of the illusory sawsara as a tree rooted above. The Mahat, the Ahawkara</p>
+<p>( Egoism the Tanmatras (the it were, and are its branches as Elemental Essences), etc., downwards</p>
+<p>; whence the Tree is said to have these extend</p>
+<p>They call this tree<sup id="fnref:p378-1"><a class="footnote-ref" href="#fn:p378-1">1</a></sup><sup id="fnref:p378-2"><a class="footnote-ref" href="#fn:p378-2">2</a></sup><sup id="fnref:p378-3"><a class="footnote-ref" href="#fn:p378-3">3</a></sup></p>
+<p>tomorrow, because it will not abide the same even till</p>
+<p>The illusion (Maya) undergoes destruction every moment.</p>
+<p>they time without beginning, of sa/«sara having existed in sawsara</p>
+<p>Tree eternal rests, say for, that this of births which as is well known, a continuous series</p>
+<p>The and end thus is without beginning eternal.</p>
+<p>The metres of Sawsara thus Tree qualified further were ( chhandases they are are leaves its</p>
+<p>( Vedas metres such the because, like leaves, called the Tree</p>
+<p>'a.}us a.nd S-kman protect Rik,</p>
+<p>{^chhad'</p>
+<p>to cover)</p>
+<p>of a tree as the leaves serve protect of Sa;«sara.</p>
+<p>Just the Vedas the Tree serve to protect the tree, of dharma a-dharma and treating</p>
+<p>( merit Sa;;/sara,</p>
+<p>He who knows the (demerit), with their causes and fruits. Tree of Sa;«sara and its Root as described above is a knower</p>
+<p>Teaching-of</p>
+<p>Indeed nothing of the the else, not</p>
+<p>'edas.</p>
+<p>be known beyond this Tree of even an iota, remains</p>
+<p>He who knows It is therefore omni- Sawsara and its Root. scient.—This to extol the knowledge of the Tree of Saw?- sara and its Root.</p>
+<p>Now follows another figurative representation the members of this Tree of Sa;«sara.</p>
+<p>Below and above branches spread, are its nourished the its buds sense-objects gu;?as, in the world of man and below stretch forth the roots ending in action.</p>
+<p>From man down to unmoving objects below, and from him up to abode of Brahma, the the</p>
+<p>Creator of the Uni-<sup id="fnref:p379-1"><a class="footnote-ref" href="#fn:p379-1">4</a></sup></p>
+<p>suitable reward verse, whatever regions are attained as the action,—each varying according to the of knowledge and action,—they are character of knowledge or of the spreadthat Tree are nourished it were of they ing branches</p>
+<p>Tamas,</p>
+<p>Rajas and by the gunas of and</p>
+<p>Sattva, fattened</p>
+<p>The</p>
+<p>(upadana). which form sensematerial their basis sprouting objects such as sound are the buds, were, physical and other bodies which from the branches of the actions. — The</p>
+<p>Root</p>
+<p>Highest of the are the result Tree of Sawsdra has been mentioned already, and now will it were be mentioned the secondary</p>
+<p>(of the uniroots as of dharma or a-dharma:</p>
+<p>the as leading to acts verse), viz., feelings of attachment impressions</p>
+<p>(vasanas) of the latent aversion, etc., which were caused by the and fruits of acof man</p>
+<p>These world spread roots are this tions.</p>
+<p>"•''—below the regions of Devas and the like—and give below rise to acts of dharma and a-dharma, these acts springing up on the up-springing of those vasanas. Those roots are spread especially in the world of man.</p>
+<p>is while here, as is well-that men concern themselves with actionf. known to all,</p>
+<p>Cut the Tree and seek the Goal.</p>
+<p>And as to the Tree of Sawsara just described,</p>
+<p>Its form is not perceived as such here, neither</p>
+<p>Having end nor nor its existence.</p>
+<p>its origin its asunder firm-rooted</p>
+<p>Asvattha with cut the this strong sword of dispassion,</p>
+<p>Then</p>
+<p>That</p>
+<p>Goal should sought for, men</p>
+<p>T That is the linga-sariras it is while in the husay, man body these feeUngs of attachment and aversion one is especially, that are constantly present,—A.</p>
+<p>engage in action.—A.</p>
+<p>" I seek whither having gone none return again.</p>
+<p>that Primeval Purusha whence streamed refuge in forth the Ancient Current." As such</p>
+<p>Its form as such is perceivas described above.</p>
+<p>much ed by nobody here</p>
+<p>Hke a dream, a very</p>
+<p>; for mirage, a gandharva-nagaya (an imaginary the sky)</p>
+<p>city by a juggler's appears and produced art</p>
+<p>; indeed, dis-</p>
+<p>It has therefore no finality, no</p>
+<p>Neither appears."</p>
+<p>endt.</p>
+<p>\: nobody knows from it a beginning</p>
+<p>* It has proceeded has nature between the existence this point.'</p>
+<p>Its its origin and the end—is perceived by nobody.</p>
+<p>Dispassion to wealth, and to the freedom from attachment to children, of mind strengthened by a resolute bent world.</p>
+<p>Strong towards the Supreme</p>
+<p>Self and sharpened again and again whetstone the the practice of true discrimination.</p>
+<p>\: uprooted the Tree of sa7«sara with its seed. Cut asundey Then the aspirant should seek for and know the abode</p>
+<p>Those who of Vish;m beyond have reached that</p>
+<p>Tree.</p>
+<p>sawsara.—How this Goal never return to</p>
+<p>Goal that be sought after ?— It is sought after thus seek refuge the Primeval Purusha, " who is spoken in Him, the</p>
+<p>/. c, He is to be sought for by way of seeking refuge Goal</p>
+<p>One may suppose</p>
+<p>Tree for one asunder by means of that the to cut knowledge.—..</p>
+<p>as it is by Saiiisara, constantly kept attachment etc., has no beginning and is</p>
+<p>T In the absence of knowledge, sa;Hsara not liable Co destruction in itself, and that has no end, inasmuch illusion, vasaeven for one to cut it is not possible nas tendencies acquired</p>
+<p>(latent the</p>
+<p>To remove this idea, the Lord past) and works give rise to one another, asunder.</p>
+<p>by action and reaction</p>
+<p>Samsara is firmsays that the Tree of Sawisara described</p>
+<p>; and one should therefore put forth through rooted above, though perceived not sense-organs, should be a very strong uproot it, by re-our inferred to effort be as described above from the teachings sorting to renunciation through practice of indifference.—A.</p>
+<p>So it is possible of the sastra (scripture). in Him.—Who is this Purusha ?— It that Purusha from whom the emanation of the Tree of illusory Saw^sara streamed sights (maya)</p>
+<p>issue from out forth, just illusory juggler.</p>
+<p>The Path to the Goal.</p>
+<p>?— Listen What sort of persons reach that Goal</p>
+<p>Free from pride and delusion, with the evil of attachment conquered, ever dwelling in the Self, having completely turned away, their desires opposites known liberated from the pairs pleasure and pain, the undeluded reach that Goal</p>
+<p>Eternal.</p>
+<p>\: constantly engaged Dwelling, contemplation in the etc. of the nature of the Supreme</p>
+<p>Theiy desires,</p>
+<p>\: they etc</p>
+<p>Self. become sa/;myasins, all desires having fled without leaving any taint behind.</p>
+<p>That</p>
+<p>\: described above.</p>
+<p>The Goal is the Lord's</p>
+<p>Glorious Being. That Goal is again specified thus moon,</p>
+<p>That, the sun illumines not, nor the is My</p>
+<p>; That</p>
+<p>Supreme which</p>
+<p>Abode, nor fire having gone none return. The sun, though possessed of the power of illumining all,</p>
+<p>Abode of</p>
+<p>That does not illumine that Abode,</p>
+<p>Light.</p>
+<p>the Abode to which having gone none return, and which the</p>
+<p>(luminous bodies)</p>
+<p>the sun and other not illumine, Highest Abode of Vish/m.</p>
+<p>Jiva is a ray of the Lord. It has been said 'to which having gone none return.' But, as everybody knows, going ultimately leads to returning,</p>
+<p>How can it be said that there union to disunion. returning of those who have reached that Abode ?—Listen how that may be is thus explained</p>
+<p>A ray of Myself, the eternal Jiva in the world with manas the sixth, of Jivas, attracts the senses, abiding in Prakriti.</p>
+<p>portion of Myself—of the Supreme Self, 'An integral Naraya»a,—is the eternal Jiva (individual soul)</p>
+<p>in sawsara, and enjoyer. manifesting himself in every one as doer the He is like the sun reflected in water sun the reflected</p>
+<p>; and on the removal of water but a portion of the real sun the reflected sun returns to the original sun and remains as that very sun.—Or, the is like the akasa</p>
+<p>(space) in jar,</p>
+<p>This akasa which is limited by the upadhi of the jar.</p>
+<p>and becomes akasa the jar is but a portion of the infinite which one with the latter on the destruction of the jar</p>
+<p>/ Thus the returns no more.</p>
+<p>; then it the cause of limitation statement " to which having gone none return "</p>
+<p>quite explicable.</p>
+<p>\:— How can there be a portion of the Supreme</p>
+<p>[Objection) Self who has no parts ? If He has parts. He would be liable to destruction on the separation of parts.</p>
+<p>\:— Our theory is not open to this objection</p>
+<p>; for,</p>
+<p>[Anstiiey) it is only a portion limited by the upadhi set up by avidya it were , an iniagmary portion.</p>
+<p>This truth it is a portion a.s was established at length in the thirteenth discourse.</p>
+<p>I t lijs been shewn</p>
+<p>Paramfttman, as a that he there identical that, witji the Supreme Self.—A.</p>
+<p>portion not a matter of</p>
+<p>Jiva fact, How Jiva dwells in the body and departs from How does the Jiva or individual</p>
+<p>Soul, who only</p>
+<p>? Or how does imaginary portion of Myself, live in the world</p>
+<p>?"''—Listen</p>
+<p>He draws round himself the he leave it</p>
+<p>(five) senses, such as hearing, with the manas, the sixth sense those six senses which abide in the</p>
+<p>Prakriti, their respective seats such as the orifice of the ear. When</p>
+<p>( does he draw them round himself)</p>
+<p>When the Lord acquires a body, and when it, He takes these and goes, as the wind</p>
+<p>He leaves takes scents from their seats. When the Jiva, body aggregate the the the lord of draws round body, then and the rest, is to leave the himself the senses and the manas). When he leaves a former these—the and enters another, he does so, taking body sixth—with him (five) senses with the manas the the wind takes with it the scents of flowers. What then are those (senses)</p>
+<p>The ear, the eye and the touch, the taste and manas, and the using these the smell, enjoys the sense-objects. Using the manas along with each sense separately, the Dweller in the body enjoys the sense-objects such as sound.</p>
+<p>The Self is visible only to the eye of knowledge.</p>
+<p>Him who departs, enjoys, who stays and is conjoined with guwas, the deluded perceive not they see, who possess the eye of knowledge.</p>
+<p>Self, how if Jiva' is the Supreme as departing from this world ?^A. it that he is spoken of as a sai/'sarin, or /Him who thus dwells In the body, who leaves body the once acquired, who stays in the body, who perceives sound and other objects, who is always in association with gu«as, all dispositions of mind—such as pleasure, e., whom pain delusion— invariably accompany, deluded the not this way He recognise. They do not see Him, though comes quite within the range of their vision, because they are deluded in various ways, their minds being forcibly attracted by the enjoyment of objects seen and unseen.</p>
+<p>1 such human perversity.—Thus does the Lord regret.—But those whose wisdom-eye opened by</p>
+<p>I has been authoritative i.e., who the power source knowledge, possess discrimination, do recognise Him.</p>
+<p>No self-knowledge without Yoga. A few, however,</p>
+<p>Those who endued</p>
+<p>Yoga, with strive, perceive Him dwelling in the self; though striving, those of unrefined self, devoid of wisdom, perceive</p>
+<p>Him not. Those who strive, their mind, behold well balanced dwelling in their own mind (buddhi) Him,</p>
+<p>\: they the Self, recognise Him,</p>
+<p>" This</p>
+<p>But though striving know Him by means proper such authorities the scriptures (sastra), men of unrefined self—whose self (mind) has not been regenerated by and austerity subju-</p>
+<p>(tapas) gation of the senses, who have abandoned not their evil<sup id="fnref:p385-1"><a class="footnote-ref" href="#fn:p385-1">5</a></sup></p>
+<p>subdued,—behold Him ways, whose has not been pride not." Immanence of the Lord, the all-illumining</p>
+<p>(i) as</p>
+<p>Light of Consciousness. That Goal (the Supreme Self) which even such luminaries as fire and sun, the illuminators not illumine of all, the seekers of moksha never which having reached, return towards sa7;/sara</p>
+<p>; of which the Jivas (individual souls)</p>
+<p>are manifesting themselves conformity only parts the as the akasa (space)</p>
+<p>in a upadhis, but a portion jar is the all-pervading akasa,—with a show view that that Goal is the essence of all and the real basis e., object) of the Lord proceeds in the next four verses to all experience, give a brief summary of His manifestations.</p>
+<p>That light which residing in sun the illuis in the moon that which mines the whole world, know and in the fire, thou that light</p>
+<p>Mine.</p>
+<p>\: splendour. Mine Light</p>
+<p>\: Vish;Ri's.<sup id="fnref:p386-1"><a class="footnote-ref" href="#fn:p386-1">6</a></sup><sup id="fnref:p386-2"><a class="footnote-ref" href="#fn:p386-2">7</a></sup><sup id="fnref:p386-3"><a class="footnote-ref" href="#fn:p386-3">8</a></sup><sup id="fnref:p386-4"><a class="footnote-ref" href="#fn:p386-4">9</a></sup><sup id="fnref:p386-5"><a class="footnote-ref" href="#fn:p386-5">10</a></sup> qualification may be ground that the explained the better manifestation (of consciousness in the sun, etc.)</p>
+<p>In the sun and other due to a higher proportion of Sattva.</p>
+<p>and very bodies (mentioned here) the</p>
+<p>Sattva brilliant it is in them that the light of consciousluminous</p>
+<p>; wherefore</p>
+<p>Hence not manifested.</p>
+<p>the qualification ness is better those bodies is a specific only. that the light attribute To illustrate it by an example from experience ordinary A man's face is not reflected in a wall, in a piece of wood or</p>
+<p>; but the same face mirror the like is reflected mirror greater or less degree of clearness, according as the is more or less transparent.</p>
+<p>(2) As the all-sustaining Life. Moreover,</p>
+<p>Penetrating the earth</p>
+<p>I support beings all by (My) Energy</p>
+<p>; and having become watery the moon</p>
+<p>I nourish all herbs. Energy (ojas)</p>
+<p>\: the energy of the devoid</p>
+<p>Isvara. desires and passions.</p>
+<p>permeates the earth supportfor</p>
+<p>Held by the massive ing the world.</p>
+<p>that energy, earth does not fall down and is not shattered to pieces. chanted as follows</p>
+<p>" Whereby the vast heaven and the earth are firmly held. " " He held the earth firm."— (Taittiriya-Saw/hita, Thus do penetrating the Earth, support the moving and unmoving objects.</p>
+<p>Moreover, becoming the savoury moon, I nourish all the herbs germinating on the</p>
+<p>Earth, such rice and wheat, and make them savoury. Soma (the moon) is the repository of all savours.</p>
+<p>indeed the savoury moon that nourishes herbs infusing savours into all them. (3) As the Digestive Fire in all living: organisms. Moreover, the body</p>
+<p>Abiding in beings living associated * with</p>
+<p>Prana and</p>
+<p>Apana, Vaisvanara,</p>
+<p>I digest the four-fold food.</p>
+<p>\: the hve abiding in stomach, the said Vaisvciiiara the sruti within man</p>
+<p>" This fire is Vaisvanara, which is and is digested. "—(Bri. Up. 5-9-1-) by which this food</p>
+<p>\: the food which has eaten by to be mastica- Fourfold food the food which has that which has to be sucked out, tion, and that which eaten by devouring, eaten licking. He who regards that the</p>
+<p>Vaisvanara the eater is</p>
+<p>Fire, is the Soma that the food eaten by Fire</p>
+<p>(moon), and that</p>
+<p>Fire-Soma (Agni-shomau), together form thus the^^two free from all taint of impurity in food,</p>
+<p>(4) As the</p>
+<p>Self in the hearts of all. Moreover,</p>
+<p>I am seated in the hearts of all</p>
+<p>And from Me are memory, knowledge, as well as their loss</p>
+<p>I am r/.n to be known by all the Vedas,</p>
+<p>I who</p>
+<p>Kindled by Prana.—A.</p>
+<p>form of eater and eaten is made</p>
+<p>Agni and Soma<sup id="fnref:p388-1"><a class="footnote-ref" href="#fn:p388-1">11</a></sup></p>
+<p>of the Vedanta as well as the indeed author the knower of the Vedas. I dwell in beings the hearts (buddhi) of all sentient</p>
+<p>Wherefore from Me f, the Self their of all sentient</p>
+<p>Self.''' beings, are memory, knowledge,</p>
+<p>I as well as their loss. Just as knowledge and memory occur in righteous persons as a result of their good deeds (pu7;yakarma«i), so, as a result of their sins, loss of memory and knowledge occurs in the sinful. I, the Supreme Self, am to be known in all the Vedas.</p>
+<p>It is 1 who cause the Teaching of the Vedanta (Upanishads) to be handed down in regular</p>
+<p>I who know succession, and the Vedic Teaching.</p>
+<p>The Lord beyond the perishable and the imperishable universe. From XV.</p>
+<p>a. summary has been given of the et seq glories of Naraya//a, the Blessed Lord, as manifested through</p>
+<p>Now, the Lord superior upadhis.j in the following verses, proceeds to determine the true nature of the same (Blessed Lord), who is pure and unlimited, being quite distinct from all perishable (kshara) and imperishable (akshara)</p>
+<p>upadhis.</p>
+<p>the Lord arranges then, that taught First, the all preceding as well as in the succeeding discourses three groups and says</p>
+<p>There are these two beings the world. I am the witness</p>
+<p>; Memory of what was is good experienced that all and evil in their hearts.—A.</p>
+<p>births, and the past knowledge of things t Who am the wire-puller (Siitra-dhar.i)</p>
+<p>transcending the ordinary limits of space, time, and visible nature,—A.</p>
+<p>machine standing behind the the who over universe, presides g Such as the sun.—A.</p>
+<p>all t ions.—A.</p>
+<p>the perishable and the imperishable</p>
+<p>\: the perishable the immutable comprises all creatures is called the imperishable.</p>
+<p>categories, we there are two In sawisara, arranged see, in two separate groups of beings, spoken of as</p>
+<p>' purushas The one group consists of the perishable</p>
+<p>; and the</p>
+<p>(kshara)</p>
+<p>(akshara)—the other is the imperishable contrary the viz., the Maya-5akti, the Illusion-Power of the Lord, first the germ from which the perishable being takes birth, its the seat of all the latent impressions (sawskaras) of desires, etc., pertaining to the numerous mortal actions, creatures. As to what the two beings (Purushas)</p>
+<p>the Lord comprise,</p>
+<p>The perishable Himself comprises the whole unisays is what of changing forms imperishable the verse</p>
+<p>)—that known immutable which</p>
+<p>( ku/astha remains</p>
+<p>' means immovable illusion, and heap.</p>
+<p>' kuz^a like a ' kufastha means that which manifests various itself</p>
+<p>As the seed of forms of illusion and deception.</p>
+<p>sawsara is is said to be imperishable. endless f, Distinct from these two,—the perishable and the imperishable,—and untainted by the evils of the two upadhis of the perishable and imperishable, eternal, intelligent and pure, free by nature is the Highest Spirit.</p>
+<p>But distinct is the</p>
+<p>Highest spoken</p>
+<p>Spirit of as the Supreme</p>
+<p>Lord the indestructible</p>
+<p>Self, who penetrates and sustains the three worlds.<sup id="fnref:p390-1"><a class="footnote-ref" href="#fn:p390-1">12</a></sup></p>
+<p>Highest distinct from the But/the two.</p>
+<p>quite</p>
+<p>Spirit</p>
+<p>He is Supreme as compared with He is the Supreme Self.</p>
+<p>set up avidya, such as physical the other the selves</p>
+<p>; and He is the Self as constituting the unfailing Inner body</p>
+<p>He is therefore known as the Consciousness of all beings.</p>
+<p>/ The Highest Supreme Self in the Vedantas (Upanishads).</p>
+<p>\: He is</p>
+<p>Eternal Omnispecified thus the further Spirit is scient Lord, Narayana, who penetrates by His Vital Energy three worlds—the</p>
+<p>Earth</p>
+<p>( Bhu/i ), (Bala-Sakti)</p>
+<p>the the</p>
+<p>)—and Mid-region (BhuvaA) and Heaven</p>
+<p>( Suva/;</p>
+<p>supports them by His mere existence in them.</p>
+<p>is a well-known name</p>
+<p>'Purushottama,' the Highest Spirit,</p>
+<p>Now the Lord, of the Lord described above.</p>
+<p>while showing, by of the etymology of the word, declaration that the name is significant, shows what He really is, " I am the unsurpassed Lord."</p>
+<p>I transcend the perishable and am</p>
+<p>Because therefore am even higher than the imperishable, known in the world and in the Veda as</p>
+<p>'Purushottama,' the Highest Spirit.</p>
+<p>the Tree of Because</p>
+<p>I transcend the perishable, illusory</p>
+<p>I am</p>
+<p>Asvattha, because higher sawsara than even called the imperishable which constitutes the seed of that Tree</p>
+<p>I am sawsara, because thus superior the illusory the</p>
+<p>I am known perishable and the imperishable, in the world devotees know Me and in the Veda as the</p>
+<p>Highest Spirit incorporate this name in as such, and the poets, too, their poems and other works.</p>
+<p>Miya means<sup id="fnref:p391-1"><a class="footnote-ref" href="#fn:p391-1">13</a></sup><sup id="fnref:p391-2"><a class="footnote-ref" href="#fn:p391-2">14</a></sup></p>
+<p>The Glory of Self-knowledge.</p>
+<p>Now the Lord to him who speaks of the fruit accruing realises the Self as described above</p>
+<p>He who, undeluded,* thus knows Me, the he, knowing all, worships Me with</p>
+<p>Highest Spirit, his whole being, O Bharata.</p>
+<p>I am</p>
+<p>Lord as above</p>
+<p>Knows</p>
+<p>* that the specified.</p>
+<p>With his whole being</p>
+<p>\: with his whole thought devoted exclusively to the Self of all.</p>
+<p>A knowledge of the true nature of the Lord having been this discourse,—a knowledge which imparted leads moksha,— it is now extolled as follows</p>
+<p>Thus, most Secret</p>
+<p>Science has been this by Me, O sinless one</p>
+<p>; on knowing taught this, wise, O</p>
+<p>( a man becomes</p>
+<p>Bharata and his all duties are accomplished. Though the whole of the</p>
+<p>Gita is called Science</p>
+<p>(5astra), yet from the it appears that the context fifteenth discourse spoken of</p>
+<p>Science, for the purpose as the alone is here</p>
+<p>In fact the whole teaching of the Gita-Sastra extolling has been summed up</p>
+<p>Not in this discourse.</p>
+<p>the teaching of the Gita-Sastra only, but the whole teaching of the Veda</p>
+<p>' he who knows</p>
+<p>; and is here embodied it has been said that</p>
+<p>Veda it (the Asvattha) knows the i), and that Whatever duty a brahmawa of superior birth has to do, all has been done when truth about the duty the that real is known say, by no other means can a Lord that</p>
+<p>And man's duty have been accomplished.</p>
+<p>it has been said " All without son exception, are actions,</p>
+<p>P/'itha</p>
+<p>And wisdom" comprehended</p>
+<p>( iv. 33 ).</p>
+<p>here the saying of Manu</p>
+<p>" This is the fulfilment for a of the birth, especially</p>
+<p>; for, by attaining to this does the twice-born brihina;/a become the accomplisher of all duties, and not other-</p>
+<p>-wise"</p>
+<p>(xii.</p>
+<p>from Me Since you have heard about truth the this Supreme Being, you are a happy man, O Bharata.</p>
+<p><em>Scan pages 377–393 of the <a href="https://archive.org/details/the-bhagavadgita">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p378-1">
+<p>Asvattha&#160;<a class="footnote-backref" href="#fnref:p378-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p378-2">
+<p>because its branches below.</p>
+<p>Tree</p>
+<p>occupied,</p>
+<p>presided</p>
+<p>the</p>
+<p>Tree of sawsara</p>
+<p>this</p>
+<p>infinite</p>
+<p>uni-</p>
+<p>for,</p>
+<p>guided, by Brah-</p>
+<p>in Brahman and in</p>
+<p>governed, over, led,</p>
+<p>verse</p>
+<p>has its</p>
+<p>basis</p>
+<p>It is indeed Brahman Himman.</p>
+<p>It is said to ba eternal</p>
+<p>because</p>
+<p>nothing else. cannot be cut except by knowledge.—A.</p>
+<p>owing</p>
+<p>manifests</p>
+<p>avidya,</p>
+<p>sslf.that,</p>
+<p>Himself in the form of this universe.-A. t It is in this Tree of si»jsara that Brah-</p>
+<p>\: The knowledge " I am Brahman."-A. man abides.—This portion is interpreted&#160;<a class="footnote-backref" href="#fnref:p378-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p378-3">
+<p>Brahman is the to mean</p>
+<p>resort of this&#160;<a class="footnote-backref" href="#fnref:p378-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p379-1">
+<p>The ritualistic of the Veda sections</p>
+<p>sa&gt;;isara by of the</p>
+<p>they protect</p>
+<p>soul concealing its defects.—A. path of ascent and treat of the descent&#160;<a class="footnote-backref" href="#fnref:p379-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p385-1">
+<p>The wisdom-eye here spoken of refers Though A tman is nearest ard (faQVcfore</p>
+<p>to the scriptures (sastra), Raided by reflecmost easily perceivable,</p>
+<p>all do</p>
+<p>not</p>
+<p>still,</p>
+<p>(nyayanugcihita), which</p>
+<p>tion and</p>
+<p>Him,</p>
+<p>reason scc</p>
+<p>because</p>
+<p>complete</p>
+<p>their</p>
+<p>form a means to knowledge.—A, subservience (o sense-objects.—A,&#160;<a class="footnote-backref" href="#fnref:p385-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p386-1">
+<p>may</p>
+<p>to mean</p>
+<p>understood&#160;<a class="footnote-backref" href="#fnref:p386-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p386-2">
+<p>light</p>
+<p>the</p>
+<p>light consciousness (chaitanya).</p>
+<p>\:— The</p>
+<p>consciousness</p>
+<p>light</p>
+<p>{Objection)</p>
+<p>exists</p>
+<p>all</p>
+<p>\: then why</p>
+<p>in the moving and unmoving objects alike,</p>
+<p>this&#160;<a class="footnote-backref" href="#fnref:p386-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p386-3">
+<p>residing in the sun,&#160;<a class="footnote-backref" href="#fnref:p386-3" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p386-4">
+<p>etc. qualification of light as</p>
+<p>\:— This objection does not apply here</p>
+<p>[Answer)</p>
+<p>the</p>
+<p>; for,&#160;<a class="footnote-backref" href="#fnref:p386-4" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p386-5">
+<p>A mere</p>
+<p>siudy of</p>
+<p>scriptures, aided by</p>
+<p>realised the distinction between the perreason and reflection, will not be ofmuch</p>
+<p>manent</p>
+<p>and</p>
+<p>the impermanent, the real</p>
+<p>and the unreal.—A,</p>
+<p>those whose minds avail</p>
+<p>are</p>
+<p>still impure and who therefore have</p>
+<p>not</p>
+<p>yet&#160;<a class="footnote-backref" href="#fnref:p386-5" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p388-1">
+<p>Incidentally the Lord teaches here that</p>
+<p>is untouched</p>
+<p>evil</p>
+<p>arising from bad food.—A. he who at the time of eating contemplates that the whole universe which is in</p>
+<p>the&#160;<a class="footnote-backref" href="#fnref:p388-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p390-1">
+<p>They</p>
+<p>are spoken</p>
+<p>of as 'purushas'</p>
+<p>f In the absence</p>
+<p>of Brahma-j)!ana</p>
+<p>the</p>
+<p>upadhis</p>
+<p>the</p>
+<p>seed does not perish—(A). because</p>
+<p>are</p>
+<p>the</p>
+<p>they Purusha, the one Spirit.&#160;<a class="footnote-backref" href="#fnref:p390-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p391-1">
+<p>Bala' me.-ins enersy. the energy of</p>
+<p>and&#160;<a class="footnote-backref" href="#fnref:p391-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p391-2">
+<p>sakti</p>
+<p>which</p>
+<p>lies</p>
+<p>therein.—A. Consciousness</p>
+<p>or seutiency</p>
+<p>(chaitanya), (xii. who am to be known by the Vedas' ( xv. 15). all above— but knowing taught science not otherthis wise—a man becomes wise. He has accomplished all duties. himself.—A. looking upon Never the physical etc., as himself or as belonging body,&#160;<a class="footnote-backref" href="#fnref:p391-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="fourteenth-discourse.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 14. FOURTEENTH DISCOURSE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+14. FOURTEENTH DISCOURSE
+</div>
+</div>
+</a>
+<a href="sixteenth-discourse.html" class="md-footer__link md-footer__link--next" aria-label="Next: 16. SIXTEENTH DISCOURSE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+16. SIXTEENTH DISCOURSE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
