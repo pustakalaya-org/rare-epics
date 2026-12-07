@@ -1,0 +1,666 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-in-ernet-dli-2015-68949-text/chapter-iv-architecture-in-the-matsya-purana.html">
+<link rel="prev" href="chapter-iii-the-polity-as-described-in-the-purana.html">
+<link rel="next" href="chapter-v-its-indebtedness-to-the-vayu-purana.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2ead9771f8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. CHAPTER IV. ARCHITECTURE IN THE MATSYA PURANA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-chapter-iv-architecture-in-the-matsya-purana" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. CHAPTER IV. ARCHITECTURE IN THE MATSYA PURANA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Matsya Purana (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-matsya-purana-a-study.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE MATSYA PURANA: A STUDY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prefatory-note.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFATORY NOTE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i-flood-legends-and-the-origin-of-the-matsya-purana.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I. FLOOD LEGENDS AND THE ORIGIN OF THE MATSYA PURANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-the-date-of-the-purana.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II. THE DATE OF THE PURANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-the-polity-as-described-in-the-purana.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III. THE POLITY AS DESCRIBED IN THE PURANA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. CHAPTER IV. ARCHITECTURE IN THE MATSYA PURANA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-iv-architecture-in-the-matsya-purana.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. CHAPTER IV. ARCHITECTURE IN THE MATSYA PURANA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-chapter-iv-architecture-in-the-matsya-purana" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 CHAPTER IV. ARCHITECTURE IN THE MATSYA PURANA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v-its-indebtedness-to-the-vayu-purana.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V. ITS INDEBTEDNESS TO THE VAYU PURANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi-the-tamil-matsya-purana.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI. THE TAMIL MATSYA PURANA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-chapter-iv-architecture-in-the-matsya-purana" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 CHAPTER IV. ARCHITECTURE IN THE MATSYA PURANA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-chapter-iv-architecture-in-the-matsya-purana">Chapter 4: CHAPTER IV. ARCHITECTURE IN THE MATSYA PURANA<a class="headerlink" href="#chapter-4-chapter-iv-architecture-in-the-matsya-purana" title="Permanent link">&para;</a></h1>
+<h2 id="41-chapter-iv-architecture-in-the-matsya-purana">4.1 CHAPTER IV. ARCHITECTURE IN THE MATSYA PURANA<a class="headerlink" href="#41-chapter-iv-architecture-in-the-matsya-purana" title="Permanent link">&para;</a></h2>
+<p>CHAPTER IV.</p>
+<p>ARCHITECTURE IN THE MATSYA PURANA.</p>
+<p>By far the most interesting and perhaps the most important section of the Matsya Parana is the section relating to architecture and iconography.</p>
+<p>Origin.</p>
+<p>Before we proceed to examine the vast and varied styles of architecture that are described by this Ihirana it is of absorbing interest to the historian to trace its origin in ancient India. Students of anthropology do not cease to emphasise that the evolution of original man was from the nomad stage into that of a hunter, then from a cave man to the civilised man. The Brahmanda Purana traces in almost a similar way the origin and evolution of man from the earliest times. These data enable us indirectly to arrive at the origin of Indian architecture otherwise shrouded in mystery. The following is a summary account of the origin as furnished by the Brahmanda Purana.^</p>
+<p>Towards the end of the Krta Yuga and the commencement of the Treta Yuga great changes set in. In the epoch that preceded this, people lived in an ideal state of nature. But after the sandhi of the Krta yuga, to speak in the language of the Purana, people who used trees as their abodes — for how<sup id="fnref:p114-1"><a class="footnote-ref" href="#fn:p114-1">1</a></sup> long we are unable to gauge — felt the necessity to abandon them for better housing. To the early man the trees furnished food as well as bed and even clothing if he had any. Besides the fruits and the flowers which the trees yielded in the shape of food to the primitive man, they gave him honey to drink. The thick and leafy branches of the lofty trees served him as his place of residence for rest and sleep. But with the commencement of the Treta Yuga a change crept in. Man found the trees yielding little or no honey. The clouds began to pour rain and the sun’s rays pierced into his leafy residence. Nature compelled him to clothe himself and find better shelter from heat and cold. So the early man sought shelter in the caves of mountains where he discovered that neither rain nor sun troubled him. It cannot be said with any definiteness when man took to cave life or when he abandoned it. But the Record of the rocks will tell us that thousands of years passed before the cave man built his own house and took to a village or town life. Surely an epoch set in when the early man became disgusted with cave life and hankered after a more civilised form of dwelling. Bom and bred up in the environment of nature and hence imaginative in outlook, the trees which were his original abode, furnished him with the mode on which to build a house.* He found the branches of the trees going</p>
+<p>II ;.88.</p>
+<p>32^3 II lengthwise, breadthwise and crosswise, some shooting out upwards and others bending down by sheer weight. Imagination dictated him to cut down these branches and put them on the ground lengthwise, crosswise, breadthwise, up and down, and thatch them perhaps^ with the thick leaves. As he did this building mainly by means of branches of trees (sakhas) he named it salas. The parnasalas or lofts referred to in ancient Sanskrit works, where sages and seers are said to have performed penance and prayers are characteristic of this stage in the story of the evolution of Indian architecture. The rustic sala grew into grha or well-built house which, in course of time, developed into prasada ll ma. 93.</p>
+<p>m 3^ iRIT^IFir &gt;^4 Trr: II</p>
+<p>21SIRR f</p>
+<p>3w&lt;ir«r</p>
+<p>Ibid. 117-20 as it was well built, well furnished, and as it afforded all sorts of convenience.</p>
+<p>Though the early man learnt a lesson from the tree and built (places of residence, yet he could not find a way to solve the problem of food. The trees no more yielded him enough to eat and drink. In fact he found them growing in diminution and getting dwarfed, as time passed by. To his wonder and surprise there was a heavy downpour and immediately after it he found plants shooting forth on soil that was unsown and unploughed. He experimented on these and discovered fourteen kinds of grains, all eatables.® Thus the tale of evolution goes on and we have to stop here as it no more pertains to the subject on hand.</p>
+<p>Thus we have a stimulating account of the origin of house building in ancient India which gi adually led to the settlement of villages and towns according as the number of people increased. Witli these introductory remarks we shall proceed to exatnine the materials contained in the several chapters of the Matsya Purana. At the outset, one thing is clear, viz. : this Purana envisages a period of great advancement in that science. We are no more in the world of crude architecture when man ’s knowledge was confined to the use of wood. Here is an age in which the use of stone had already become</p>
+<p>3?JTr«i ii Ibid, 1S6-7. ancient. Though stone was the chief mateiial for building yet wood was also in use. Thus a study of the material assists in building up, by comparison, with data furnished by other works of art and literature, rigid chronological sequences.</p>
+<p>Authors of the Science.</p>
+<p>The Matsya Purana mentions as many as eighteen teachei's of Vastu SSastra.'* These are Bhrgu, Atri, Vasistha, Visvakarma, Maya, Narada, Nagnajit, Visalaksa, Indra, Brahma, Svamikartika, Nandisvara, J§aunaka, Garga, Krsna, Aniruddha, Suki-a, and Brhaspati. Though most of these may be mythological names still it is reasonable to i)i-esume that some of them were historical personages and were celebrated authors on the science of architecture.</p>
+<p>Vdstudeva.</p>
+<p>As is common with everything in ancient India, things secular were not divorced from things teligious. Though architecture was a secular science, still there was the vastudeva, the presiding deity of all buildings. The legendary origin of this deva as springing from the sweat of giva need iiot detain us here.® Whatever this may be, the fact was that all building commenced according to rules with the worship of this Vastudeva. This custom has not yet died out in this country. Our masons and carpenters<sup id="fnref:p118-1"><a class="footnote-ref" href="#fn:p118-1">2</a></sup><sup id="fnref:p118-2"><a class="footnote-ref" href="#fn:p118-2">3</a></sup> begin their work jtfter offering due prayers to this deity.</p>
+<p>Vastumandalam.</p>
+<p>The building was always started at an auspicious time already chosen for the purpose, in which, the month, the asteiism, the week day, the muhurta and the layna were taken into careful consideration. It is believed that only cert ain months, certain asterisms, and certain days are beneficial, and not all.® Then came the examination of the soil by the prt&gt;cess of digging the earth. Theie were other means by which the land was also tested.’ The whole building was planned and named Viistumandalam. The Purana gives a measurement of a house of 64 feet® and of 81 feet.® Both are recommended to be square in shape. It may be noted that the Brahmanda Pui'ana also prescribes that the squai'e type is the best for a house.'®</p>
+<p>TI ouse-Building.</p>
+<p>The Matsya Punlna goes on then to narrate the buildihg of houses of four salas, three salas, two salas, and one sala. The catussala or the four salas, whether it be of a palace or temple, is known as sarvatohhadra and<sup id="fnref:p119-1"><a class="footnote-ref" href="#fn:p119-1">4</a></sup><sup id="fnref:p119-2"><a class="footnote-ref" href="#fn:p119-2">5</a></sup><sup id="fnref:p119-3"><a class="footnote-ref" href="#fn:p119-3">6</a></sup><sup id="fnref:p119-4"><a class="footnote-ref" href="#fn:p119-4">7</a></sup><sup id="fnref:p119-5"><a class="footnote-ref" href="#fn:p119-5">8</a></sup> considered auspicious. A slightly unsyiiimetrical build - ing is known as dhcunyaka or of three salas. Prom this we are introduced to the building of royal mansions of which fiv’e kinds are distinguished according to their respective sizes. The best is the one with 108 hands in breadth by 135 hands in length. The four classes are each of them eight hands less respectively. Measurements are furnished as to the mansions of the Crown prince, Chief minister, other ministers, other officials and of the members of the four castes. It is said that the foundations should be invariably of well bunit bracks, as timber and mud are inferior and cannot stand the test of time. But it is interesting that this Puraiia does not mention the use of mortar for building pui'poses.</p>
+<p>Details are then furnished as regards the dooi'S, joints, pillars of dilfereiit sizes and measurements. What is of absorbing interest is that the Purana states that paintings and carvings should be made in those<sup id="fnref:p120-1"><a class="footnote-ref" href="#fn:p120-1">9</a></sup><sup id="fnref:p120-2"><a class="footnote-ref" href="#fn:p120-2">10</a></sup><sup id="fnref:p120-3"><a class="footnote-ref" href="#fn:p120-3">11</a></sup></p>
+<p>To a modern student of Indian art and architecture the planning of a house as detailed in the Purana is of great value.'® A dwelling house should not be built near a temple. There must be open space all round it. The trees are to be grown preferably at the back of the house. The site must be lovely and attractive. Flaws should be carefully avoided. If extension is made, it should be effected uniformly and symmetrically in all directions. The bathroom is to be located outside the main building. If these things are read together with the prescription of the Brahmanda Purana where we have village planning and town planning with respective measurements for roads, streets, lanes, bylanes, they will go a long way to attest the development of architectural art in the early centuries of Christian era and perhaps much earlier." The latter description agrees even in minute details with that of the Arthasastra of Kautalya and puzzles us to decide which is indebted to the other. Perhaps the version of the Brahmanda Purana is older, and as I have said elsewhere, the Brahmanda Purana is earlier than the Vayu Purana whose upper chronological limit can be fixed to be the 5th century B. C.'®</p>
+<p>Temple-Building.</p>
+<p>The Purana devotes three chapters to temple building."* He who is an expert in the art and science of housebuilding is recommended to fix up a site proper to<sup id="fnref:p121-1"><a class="footnote-ref" href="#fn:p121-1">12</a></sup><sup id="fnref:p121-2"><a class="footnote-ref" href="#fn:p121-2">13</a></sup><sup id="fnref:p121-3"><a class="footnote-ref" href="#fn:p121-3">14</a></sup><sup id="fnref:p121-4"><a class="footnote-ref" href="#fn:p121-4">15</a></sup> erecting the edifice of a temple. The usual prayers and offerings to the deity Vastu are prescribed as a preliminary to the constraction of any new building. Other deities like Rudra, Surya, are also to be propitiated. The site of the temple chosen was to be divided into 16 parts of which four parts were to be occupied by the garhha or centre. On all the four sides of the temples door-ways are to be made. Dimensions of the top, dome, passages for eircumabulation and of walls are furnished, accoi'ding to the plan of the temple determined upon. The different kinds of temples mentioned in the Purana are: —</p>
+<p>1. Meru with 100 tops (Sikhara) and 16 flats</p>
+<p>(bhumika).</p>
+<p>2. Mandara of 12 flats,</p>
+<p>3. Kailasa of 9 flats.</p>
+<p>4. Kumbha of 9 flats.</p>
+<p>5. Sirnlia in the figure of a lion.</p>
+<p>6. Mrga with candrasala.</p>
+<p>7. and 8. Vimana and Chandaka with several tops.</p>
+<p>10. As^asra — octagonal.</p>
+<p>11. i^odasasra — ^three flats and nice tops.</p>
+<p>12. Vartula or mandala — in the shape of a bull.</p>
+<p>13. Sarvabhadraka or sarvatobhadraka, various tops and five flats.</p>
+<p>14. Simhasya — in the shape of a lion’s face.</p>
+<p>15. Nandana with several tops.</p>
+<p>16. Nandivardhana — with 7 or 8 flats.</p>
+<p>17. Hariisa — resembling crane in form.</p>
+<p>18. Vrsa one flat and round cm all sides.</p>
+<p>19. Suvarnesa — of seven or more flats.</p>
+<p>20. Padmaka or pancaka with 2 flats.</p>
+<p>21. Samudgaka — 16 corners ornamented with</p>
+<p>Pancandakas.</p>
+<p>22. Gaja — in the form of an elephant.</p>
+<p>By far the most remarkable statement is that these different temples were built of bricks, wood or stone.^'' In the Valabhicchandaka Ganesa and Gauri are also installed and this is considered auspicious.^®</p>
+<p>The Purana then proceeds to give a categorical list of mandapas or porches which always cover and precede the door leading to the cell. Of this twenty-seven kinds are mentioned.</p>
+<p>The number of pillars generally determined the name of a mandapa. Por instance, a porch with 64 pillars is named puspaka, that with 40 pillars yajmbhadra and that with 12 pillars subliadra. The plan of these porches was triangular, square, circular, octogonal or with 16 sides. Three kinds of door — the best, the middling, and the inferior are also distinguished. The main gate was to be 140| angulas in height. On the west was a lotus pool of water, and on the east and south, were fruit and milky trees. In the south-east was the kitchen and in the north was the<sup id="fnref:p123-1"><a class="footnote-ref" href="#fn:p123-1">16</a></sup><sup id="fnref:p123-2"><a class="footnote-ref" href="#fn:p123-2">17</a></sup><sup id="fnref:p123-3"><a class="footnote-ref" href="#fn:p123-3">18</a></sup> sacrificial chamber. In front of the 6iva shrine was located Nandi or Bull. There was also a place for the god Cupid. But this is not to be seen in the present day temples. Bells, flags and buntings were a speciality. The biggest mandapa, according to the Purana, was the porch with 64 pillars. In many of the temples today halls of 100 i^illars and more are a redeeming feature and seem to be a later growdh of Indian architecture. These halls are different from the porches and are used for common purposes. These point to the progress of art in India.</p>
+<p>The iSikihara style.</p>
+<p>It has been the opinion of archaeologists all along that the sikhara style of architecture with its curvilinear spire crowning the Hindu temples belonged to the medieval period of India’s history.*" In a note on a teiTacotta Ramayana panel of the Gupta period Mr. K. P. Jayaswal has shown the existence of such a style of building-s in the Gupta period.-"‘‘ The brick temples in this style belonging to the epoch of the Guptas are those of Deo Bainarak and Mahadeopur in the District of Shahbad in Bihar."^ That the sikhara style is much more ancient is attested by the Matsya Purana. Here are furnished varieties of the sikhara temples which go to prove the antiquity of the particular style of Hindu architecture. It is worthy of note that this sikhara style and Anda (Cupola) style have been framed after the model of the<sup id="fnref:p124-1"><a class="footnote-ref" href="#fn:p124-1">19</a></sup><sup id="fnref:p124-2"><a class="footnote-ref" href="#fn:p124-2">20</a></sup> mountain peaks and hills which are so named.*® As if to corroborate this literary evidence the inscription of Kharavela*® of Kalinga refers to the construction of lovely sikharas (varani sikharani)®^ another proof of the antiquity of the sikhara style of Hindu architecture.</p>
+<p>The sikhara otherwise known as vimana is in the form of a tower or spire intended to surmount the inner shrine or the garhhagrha. The sikhara is in fact an external indication as to the location of the central shrine. A style of ardiitecture corresponding to that furnished by the Black Pagoda at Kanarak in Orissa as given by Fergusson is referred to in the Matsya Purana.*® The tower is divided into 4 parts and the last two are the sukhanasa.</p>
+<p>This is the base. The third part above the base is the vedika. The upper part is siiimounted by an dmalaka,^^ a massive circular stone supporting a vase called kapala generally knoAvn as kalasa. Perhaps kalasa is the correct term. It is an old example ‘ as a sort of blocking course dividing the sikharas, horizon-<sup id="fnref:p125-1"><a class="footnote-ref" href="#fn:p125-1">21</a></sup><sup id="fnref:p125-2"><a class="footnote-ref" href="#fn:p125-2">22</a></sup><sup id="fnref:p125-3"><a class="footnote-ref" href="#fn:p125-3">23</a></sup><sup id="fnref:p125-4"><a class="footnote-ref" href="#fn:p125-4">24</a></sup> tally into numerous small compartments but curvilinear in shape. ’ In this ease it can be asserted with confidence that the essential features of the design never changed.</p>
+<p>It is even more remarkable that the Purana mentions an ornamental arch of the temple of Visnu on which were floral designs, images of vidyadhara, devadundubhi, Gandharva couples, lions and tigers, leaves and creepers.-^ This ornamental arch which the Purana calls torana is a chief feature of the Hindu temples, though it figures in some Buddhist monuments like the gateways of the stupa at Sanchi. It is not known whether it was the horizontal arch or the southern style of Hindu architecture, or the horizontal dome its counterpart in the North on the same principle.</p>
+<p>Brick as huUding material.</p>
+<p>It would not be out of place here to examine the question when the use of brick and stone for architectural purposes came to be introduced in India. The late James Fergusson has remarked that ‘it would bo in vain to look for any earlier architecture of any importance in India before Asoka’s time: such could bo expected only in countries where stone had been in use from the very earliest times.’-® A critical examination of this statement leads to trace the chain of architectural evolution from rude beginnings. V. A. Smith marks three distinct periods of Indian architecture — ^the<sup id="fnref:p126-1"><a class="footnote-ref" href="#fn:p126-1">25</a></sup><sup id="fnref:p126-2"><a class="footnote-ref" href="#fn:p126-2">26</a></sup> ^thatch period’, ‘brick period’, and ‘stone period’. can be readily conceded that the more primitive structures of the early Vedic and pre-Vedic epochs were framed in carpentry, and brick succeeded wood as the prevalent building material.®® While it is admitted that the earlier temples like that at Aunda were built wholly in brick, it is contended that the buildings of halls and temples as described in the Vedas and the 6atapatha Brahmana and later works belonged to the ‘thatch period’ in ai'chitecture. But this statement is open to many objections.</p>
+<p>First comes the infallible testimony of archaeologj". Recent excavations in the Indus valley have brought to light a number of interesting monuments which push back the history of ancient India to nearly an age coeval with the age of the Pyramids in ancient Egypt. This is not the place to examine in extenso all the details relating to the architecture in this period of Indian History. Suffice it to say that masonry of high order was established. The instances of the Greath Bath,*® and Pillared HalP® are sufficient. We have here the technique of brick laying®^ the manufacture of bricks®® with the methods of laying, at different epochs, of varied dimensions and shapes, cut, sawn and marked. There is<sup id="fnref:p127-1"><a class="footnote-ref" href="#fn:p127-1">27</a></sup><sup id="fnref:p127-2"><a class="footnote-ref" href="#fn:p127-2">28</a></sup><sup id="fnref:p127-3"><a class="footnote-ref" href="#fn:p127-3">29</a></sup><sup id="fnref:p127-4"><a class="footnote-ref" href="#fn:p127-4">30</a></sup><sup id="fnref:p127-5"><a class="footnote-ref" href="#fn:p127-5">31</a></sup><sup id="fnref:p127-6"><a class="footnote-ref" href="#fn:p127-6">32</a></sup> again a lavish use of burnt and sundried bricks. While the burnt varieties are used for such portions of buildings as are exposed to sun and rain, the sundried bricks are used for x)arts that are not so exposed.®® Further exploratipns have brought to light massive buildings terraced and with stairways leading to upper storeys. According to the Annucd Report (1928-29) a double staircase was found in a large and important building.®^</p>
+<p>The walls of houses relieved by ornamental recesses testify to the use of plaster on them.®® What does all this show? The foregoing evidences point out that Indian architecture in brick was not post-Asokan but it was as old as three thousand years at least before Asoka. The message which these monuments have to impart to us is that we should revise though with caution, the prevalent notions together with chronological limitations we have been entertaining of Indian and Eastern Architecture. What is needed for determining the chronology of early periods is the stratigraphical evidence likely to be yielded by systematic, explorations of ancient towm sites not only in the North but also in South India.</p>
+<p>Secondly there is the evidence of the Vedic literature itself on this point. Among the sacrificial rituals so elaborately narrated in the Yajur Veda samhttd there is the Garudacayana yajna where the sacrificial offerings are given on a garuda-like figure<sup id="fnref:p128-1"><a class="footnote-ref" href="#fn:p128-1">33</a></sup><sup id="fnref:p128-2"><a class="footnote-ref" href="#fn:p128-2">34</a></sup><sup id="fnref:p128-3"><a class="footnote-ref" href="#fn:p128-3">35</a></sup> made of istaka or burnt bricks of varied measurements,®®</p>
+<p>Thirdly in the Sutra period there is a reference to the gaming hall with a roof thrown over it. It is an edifice built by the king for the use of his subjects. One point of interest and value here is that the father is asked to make a hole in the roof of the hall to pull the boy through it. The rest of the details does not interest us for the present. The question of what this edifice was made and of what material the roof was made must engage our attention. Professor E. W. Hopkins thinks that the latter was made of thatch^® assigning the reason that it can be easily repaired and that life depicted in the Sutras is supposed to be country life. This supposition does not however stand in the light of unmistakable internal evidence. The sutras of Apastamba^®'* and Baudliayana^^ imply the existence of towns. Again a public gambling hall would not and could not have been feature of ever}^ village. In those days it was more a royal amusement and the amusement of the citizens than of the rustic. It does not stand to reason that the roof was of thatch simply because it could be easily repaired. It could not be that kings who were responsible for such edifices used such flimsy and inflammable material for a public hall. Therefore it seems likely that brick if not stone architecture must have come into vogue much earlier than we imagine.<sup id="fnref:p129-1"><a class="footnote-ref" href="#fn:p129-1">36</a></sup><sup id="fnref:p129-2"><a class="footnote-ref" href="#fn:p129-2">37</a></sup><sup id="fnref:p129-3"><a class="footnote-ref" href="#fn:p129-3">38</a></sup></p>
+<p>Fourthly Megasthenes who visited India much earlier than the period of Asoka refers to cities built of brick and mud. No doubt he like Strabo another Greek traveller, refers also to wooden buildings.*^ This does not mean that there were no brick structures. They existed side by side with wooden ones. In any age and in any country all could not afford to live in costly dwellings. Even today in many parts of South India we find a number of houses of earth side by side with w ell built stone houses. On this accomit we cannot say that we are still in the Vedic age. The evidence of Megasthenes then shows that the use of brick was known before the days of Asoka.</p>
+<p>Use of stone in architecture.</p>
+<p>But the moot point in this discussion is to find out the existence of any tangible proof as to the use of stone in architecture. The use of stone depended more upon the region than anything else. Speaking of North Gujarat, Burgess^*" has remarked that in regions where stone was abundant the brick stage may not have intervened. Though stone was not as easily accessible a material as brick, still its use for architectural purposes can be traced back to the third millenium B.C. and earlier as testified to us by the finds in Mohenjo-daro and Harappa. Apart from the rough stone structures we have tangible evidence of stone used in buildings^^" in Sind which have been ascribed to the Stone age.^^°<sup id="fnref:p130-1"><a class="footnote-ref" href="#fn:p130-1">39</a></sup></p>
+<p>MATSYA f»ufeANA The restricted use of it is attributed to the fact that as stone of any kind does not occur in the alluvium of the Indus plain, it had to be imported from more or less distant places. That its use continued right on to historic times is corroborated by the following evidences.</p>
+<p>First, Rhys DaAdds who has made a careful study of the Buddhist works and who generally writes with great caution has remarked that stone walls were a feature of fortification in India in the sixth century before the Christian era.^^ Speaking of the walls and remains of dwellings in the old city of Rajagrha forsaken during the reign of King Bimbisara, the contemporary of the Buddha to New Rajagrha, the writer in the Cambridge History of India remarks that “such stractures built of durable materials were certainly the rare exception rather than the rule in ancient India and were possibly essayed only in localities where stones suitable for such masonry were ready to hand.”“;</p>
+<p>Secondly, the Kautaliya refers unmistakably to walls and other parts of building in stone. In fact in discussing the material for the passage of chariots, the Aifhasastra insists on the use of broad and thick slabs of stones and conderrms the use of wood, specifically assigning the reason that ‘fire finds a happy abode in it.’ This does not mean that Kautalya rigidly discarded the use of wood. There were<sup id="fnref:p131-1"><a class="footnote-ref" href="#fn:p131-1">40</a></sup><sup id="fnref:p131-2"><a class="footnote-ref" href="#fn:p131-2">41</a></sup> certainly wooden portions in the buildings. The Kautaliyan style of building is almost modem in character, and Kautalya, it may be noted, Avas the Chancellor Candragupta Maurya and his work therefore belongs to the fourth century B. C.**</p>
+<p>Thirdly, there is again the evidence of the epic Ramayana which testifies from the very nature of its description of the citadels of Ayodhya and Lanka to an advanced state of civilisation with a similar advancement in social life. It cannot be maintained that the picture the epic portrays with all the architectural details full of grace and elegance is merely conjectural. Though it is difficult to assign a correct date for this work yet it is very much older in form than the other epic the Mahabharata. From the description of the city of Ayodhya in the opening chapters of the epic,^® and on the eve of the prospective consecration of Rama as Yuvaraja, with its lofty terraced buildings and halls inlaid with gems*’ it is impossible to reconcile oneself to the view that these edifices were entirely of wood and mud. Equally rich and, perhaps richer is the description of Lanka with its impenetrable fortress on the top of a lofty hill. There is an immistakable reference to silagrhas.*’“ There is again the significant reference to the fact that Hanuman who stationed himself on the torana of Lanka citadel pulled down stones from it and threw them on the enemy<sup id="fnref:p132-1"><a class="footnote-ref" href="#fn:p132-1">42</a></sup><sup id="fnref:p132-2"><a class="footnote-ref" href="#fn:p132-2">43</a></sup><sup id="fnref:p132-3"><a class="footnote-ref" href="#fn:p132-3">44</a></sup> below/’’’ The mention of golden pillars of sapta bhuini and a^tabhmni, of marble laid floorings, of windows with glimmer of pearls and diamonds,*® all must point to the advanced stage of architecture unless it could be proved that the whole thing is false. Thus there are tangible evidences that go to prove the very early use of stone edifice in India, and in the light of such weighty testimony the theory of Fergusson falls to the ground.</p>
+<p>Iconography.</p>
+<p>Image worship : All national art is intimately connected with the religion of the nation. This was largely true of all ancient countries and in India it was the rule rather than an exception. In the Indus valley in the Chalcolithic age when the plastic ai*t was past the primitive stage, we find clear traces of iconic and aniconic worship,*® pointing to the antiquity of Saivism and consequently {^aktism. The Indus valley people were iconolaters in the sense that they practised some kind of idolatry. Though there is no definite recommendation of the cult of idols either in the Vedic books or the earlier law treatises,®® still idols came to be regarded as objects of veneration. With continued progress in art, religion came to be affected by a greater degree of encouragement being given to image worship.®* In the Matsya Purana as there is a great advance</p>
+<p>47b V. Ch. 44, 9—16.<sup id="fnref:p133-1"><a class="footnote-ref" href="#fn:p133-1">45</a></sup><sup id="fnref:p133-2"><a class="footnote-ref" href="#fn:p133-2">46</a></sup><sup id="fnref:p133-3"><a class="footnote-ref" href="#fn:p133-3">47</a></sup><sup id="fnref:p133-4"><a class="footnote-ref" href="#fn:p133-4">48</a></sup> in the style of architecture, so also a similar advance is traced in the cult of idols and idol worship. In fact there is a definite and clear recommendation of this cult in several chapters.</p>
+<p>In the Brahmanda Purana we are told that to Parasurama engaged in penance Siva appeared in the hunter’s guise and Parasurama made an image similar to that form and continued his austerities when the Lord blessed him with his wish. In this connection a reference may be made to pi. exvii, 16 of Marshall’s MoJienjodaro, which figure we have tried to identify with ^iva as the Divine Hunter.®- In this connection the Purana theorises on the superiority of the Karma Yoga to Jnanayoga. One aspect of this Karma Yoga is said to be the installation of images of gods, worship of them by offerings and by holding festivals in their honour®® thus showing that the Purana is full of the idol cult.</p>
+<p>Let us now turn our attention to the iconographic peculiarities of the pantheon as conceived in the Matsya Purana. About ten chapters commencing with the Chapter 258 are devoted to details as to the making of images of various deities. The directions furnished may be favourably compared with similar details given in a later Purana, the Visnudharmottara.’^* The number of deities in the pantheon as conceived by the<sup id="fnref:p134-1"><a class="footnote-ref" href="#fn:p134-1">49</a></sup><sup id="fnref:p134-2"><a class="footnote-ref" href="#fn:p134-2">50</a></sup><sup id="fnref:p134-3"><a class="footnote-ref" href="#fn:p134-3">51</a></sup> Matsya Parana is too little in number if we can count the varieties in hundreds as actual sculptures demand our attention. A student of Indian iconography has to examine as his sources of information not only the literary material f umished in the Puranas and other literature on art but also the abundant sculptures in the host of temples scattered throughout this land to get at an idea of the evolution of art in ancient India. What we are concerned with here is the actual prescription of the Matsya Purana in regard to the making of images of different gods. The first is that of Visnu, an image with eight, four or two hands. A table of measurements is then enunciated. An household image should measure less than a cubit while that intended for a temple or palace can have a maximum height of 16 cubits. The thickness of several limbs is then furnished as pertaining to 7iavatala figures. While ten talas {daAatalas) are assigned to the images of Rama, Bali, Varaha and Nainsimha, seven talas (saptatalas) constitute an iniage of Vamana. No specific measurements are assigned to the images of Matsya and Kiirma which are perhaps left to the individual tastes.®®</p>
+<p>Then we have varieties of Siva images — ^first as a youth of sixteen as if witnessing a dance, secondly as a dancer with ten arms wearing the hide of an elephant, thirdly a figure with 16 hands representing the burning of the three cities, fourthly of eight or four hands in the yogesvara form, and fifthly of the Bhairava form. It<sup id="fnref:p135-1"><a class="footnote-ref" href="#fn:p135-1">52</a></sup></p>
+<p>123 is definitely prescribed that images like the Bhairava, Narasimha and Varaha are not fit to be installed in dwelling houses, and that any image with some defect in limbs will bring disaster and trouble to the worshipper.®®</p>
+<p>We have then prescriptions of the making of Ai'dhanarisvara image, of Sivanarayana, of Garuda, of Brahma, of Kartikeya of 12 hands with peacock for his vehicle, of Ganesa with the trunk of an elephant, of Katyayani, of Mahisasuramardani, and of Indra and Indrani.®* Then there is a description of the making of the image of the sun,®* the image of Yama with Citragupta, of the Lokapalas, like Varuna, Vayu, Kubera, of Isana, and of mother Goddesses like Bralmiani, Mahesvari, Kaumari, Vaisnavi, Varahi, Yogesvari, of Laksmi, images of Ksetrapalas and of Kama.®®</p>
+<p>Then the Purana narrates the pedestals of the different idols of which as many as ten varieties are distinguished. These are sthandila, vapi, yaksi, vedi, mandala, vajra, padma, ardhasaksi, and trikona along with their general characteristics and measurements.®^</p>
+<p>The chapter that follows is on the installation of the lingam of {§iva in a temple and the prescriptions relating to it. It may be of ruby, diamond, crystal, clay and</p>
+<p>B6 Ch. 269.<sup id="fnref:p136-1"><a class="footnote-ref" href="#fn:p136-1">53</a></sup><sup id="fnref:p136-2"><a class="footnote-ref" href="#fn:p136-2">54</a></sup><sup id="fnref:p136-3"><a class="footnote-ref" href="#fn:p136-3">55</a></sup><sup id="fnref:p136-4"><a class="footnote-ref" href="#fn:p136-4">56</a></sup><sup id="fnref:p136-5"><a class="footnote-ref" href="#fn:p136-5">57</a></sup> wood.®^ Details as to the consecration of different idols at auspicious hours are furnished in Chapter 263 and in the succeeding chapter. Besides the offering and rituals, the accompaniment of music and dancing and Vedic chanting is insisted on.®® A comparative study of the relevent chapters in the VisnudharmoUara shows a distinct advance in the evolution of art and in the popular practice of idolatry and iconolatry. We have images of moon, of the planets, of Vyoman, and Aiduka, of Manu, of Kasyapa, of the earth, etc., which are not mentioned in the Matsya Purana. Among the pantheon of this Purana are the standing figures of 6iva with the different arms and in different postures. If we call to aid sculpture, there are few shrines today where we have Siva in a standing posture and in those few again only four armed figures are to be seen. Rarely do we come across eight-armed figures. The Purana is therefore much anterior to the date of origin of our present temples where the linga form has been imiversally adopted. This transformation must have been effected in the early centuries of the Christian era. It was again the period when Bali and Indra were worshipped as deities; while the first is scarcely known, the worship of Indra, an echo of which is seen in the Indradhvaja worship of later literature, is attested to by the Tamil classics, the Maniniekalai and Silappadikdram of the second century A.D. This points to an antiquity of Indra worship though it is difficult to trace its origin. Lastly the omission of the image of moon which is<sup id="fnref:p137-1"><a class="footnote-ref" href="#fn:p137-1">58</a></sup><sup id="fnref:p137-2"><a class="footnote-ref" href="#fn:p137-2">59</a></sup></p>
+<p>125 again mentioned in the Tamil classics and in the Visnudharmottaroi is significant. Though an examination of these sections does not lead up to decisive chronological limits, it is still of value as throwing welcome light on an aspect of Indian culture which has been much neglected and whose importance cannot be sufficiently recognised.</p>
+<p><em>Scan pages 114–138 of the <a href="https://archive.org/details/in.ernet.dli.2015.68949">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p114-1">
+<p>Ch. 7, 75— «.&#160;<a class="footnote-backref" href="#fnref:p114-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p118-1">
+<p>Ch. 252, 2 ir.&#160;<a class="footnote-backref" href="#fnref:p118-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p118-2">
+<p>Ibid, See also the 7th Chapter of mparatna of the leth Century. (Trlv. Sans. Series).&#160;<a class="footnote-backref" href="#fnref:p118-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-1">
+<p>Ch. 263, 2—10.&#160;<a class="footnote-backref" href="#fnref:p119-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-2">
+<p>See III, pp. 820—21.&#160;<a class="footnote-backref" href="#fnref:p119-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-3">
+<p>Ibid., Ch. 253, 47.&#160;<a class="footnote-backref" href="#fnref:p119-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-4">
+<p>Ibid. 25—85.&#160;<a class="footnote-backref" href="#fnref:p119-4" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-5">
+<p>Ch. 7, 108. pillars in the shape of a lotus, a creeper, a pot or a Jar.’*&#160;<a class="footnote-backref" href="#fnref:p119-5" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p120-1">
+<p>What we may call the artistic and human thought has come to influence the styles of architecture. The age of plain and simple art gave way to that of the decorative art which formed a principle feature of buildings. Wood carving and painting as fine arts had been intro-</p>
+<p>duced in much earlier times than we are ai)t to think. The Purana recommends, we may note, a garden house and not a street house. For, says the Purana, good and auspicious ti-ees like the banian and the fig tree should be planted on all sides of the house.*^&#160;<a class="footnote-backref" href="#fnref:p120-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p120-2">
+<p>Ch. 255, 4.&#160;<a class="footnote-backref" href="#fnref:p120-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p120-3">
+<p>Ibid., 20.&#160;<a class="footnote-backref" href="#fnref:p120-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p121-1">
+<p>See Ch. 256.&#160;<a class="footnote-backref" href="#fnref:p121-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p121-2">
+<p>Ch. 7, 106 ft.&#160;<a class="footnote-backref" href="#fnref:p121-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p121-3">
+<p>See author's Borne Aspects of the Vdyn Purdti&gt;a, p 46.&#160;<a class="footnote-backref" href="#fnref:p121-3" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p121-4">
+<p>ChaDters 268 — 7t.&#160;<a class="footnote-backref" href="#fnref:p121-4" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p123-1">
+<p>Aiet^kai? darava^calva 5aila va syulji satoranah, Ch. 269 — 46.&#160;<a class="footnote-backref" href="#fnref:p123-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p123-2">
+<p>Ibid. 54—66.&#160;<a class="footnote-backref" href="#fnref:p123-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p123-3">
+<p>Ch. 270, 3 ff.&#160;<a class="footnote-backref" href="#fnref:p123-3" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p124-1">
+<p>See Codrington, Ancient India, p. 68 — 59, 20a See above pp. 47 — 48.&#160;<a class="footnote-backref" href="#fnref:p124-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p124-2">
+<p>Modem Review, August 1932, p. 148 — 9,&#160;<a class="footnote-backref" href="#fnref:p124-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p125-1">
+<p>In a very interesting paper contributed to the Bhandarkur commemoration volume (1917), E. B. Havell contradicts rightly the theory of Fergusson that the Sikhara temple is an indication of Dasyu extraction and traces it to Mesopotamian architecture of the second mlllenlum B. C. where the Aryans are said to have ruled in Babylon for 600 years from about B. C. 1746. The curvilinear form, It is said, was derived from a similar watch tower built over the fighting car of the [Skt.] chiefs, the ‘tank’ of ancient Aryan warfare, (pp. 444 — 5).&#160;<a class="footnote-backref" href="#fnref:p125-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p125-2">
+<p>2nd Cent B. C.&#160;<a class="footnote-backref" href="#fnref:p125-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p125-3">
+<p>Modern Jteview, ibid.&#160;<a class="footnote-backref" href="#fnref:p125-3" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p125-4">
+<p>Ch. 269, 18— 19.&#160;<a class="footnote-backref" href="#fnref:p125-4" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p126-1">
+<p>Ch. 258—13.&#160;<a class="footnote-backref" href="#fnref:p126-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p126-2">
+<p>A History of Indian and Eastern Architecture, Vol. I, p. 58. (1910).</p>
+<p>M—15&#160;<a class="footnote-backref" href="#fnref:p126-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p127-1">
+<p>A History of Fine Art in India and Ceylon, p. 28. SO See Cousens, Progr. Rep. AM.W.L, 1894-5, p 6.&#160;<a class="footnote-backref" href="#fnref:p127-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p127-2">
+<p>ma.&#160;<a class="footnote-backref" href="#fnref:p127-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p127-3">
+<p>Sir John Marshall, mohenjo daro and the Indus civilisation^ pp. 15—17.&#160;<a class="footnote-backref" href="#fnref:p127-3" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p127-4">
+<p>Ibid., 160—3.&#160;<a class="footnote-backref" href="#fnref:p127-4" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p127-5">
+<p>Ibid., 271— SO.&#160;<a class="footnote-backref" href="#fnref:p127-5" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p127-6">
+<p>Ibid., 266—8.&#160;<a class="footnote-backref" href="#fnref:p127-6" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p128-1">
+<p>IMd.f p, 266.&#160;<a class="footnote-backref" href="#fnref:p128-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p128-2">
+<p>See p. 7L&#160;<a class="footnote-backref" href="#fnref:p128-2" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p128-3">
+<p>Idia., D. 18.&#160;<a class="footnote-backref" href="#fnref:p128-3" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p129-1">
+<p>IV Kap(}a.&#160;<a class="footnote-backref" href="#fnref:p129-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p129-2">
+<p>I. p. 237.</p>
+<p>40a II. 10. 25.&#160;<a class="footnote-backref" href="#fnref:p129-2" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p129-3">
+<p>I, 32. 21 and II, 3, 6, 33.&#160;<a class="footnote-backref" href="#fnref:p129-3" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p130-1">
+<p>Indica, p. 68, (Maccr indie). 42a Vol. ix. A.S.W.I. 42b Marshall, op. cit, p. 81. 42c /bid., pp. 92—3.&#160;<a class="footnote-backref" href="#fnref:p130-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p131-1">
+<p>Buddhist India, p. 96.&#160;<a class="footnote-backref" href="#fnref:p131-1" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p131-2">
+<p>Vol. 1, p. 616.&#160;<a class="footnote-backref" href="#fnref:p131-2" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p132-1">
+<p>See Bk. II, Ch. 3 &amp; 4. Also my Mauryan Polity, p. 333.&#160;<a class="footnote-backref" href="#fnref:p132-1" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p132-2">
+<p>R&amp;mfi: I, Ch. 5 &amp; 6.&#160;<a class="footnote-backref" href="#fnref:p132-2" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p132-3">
+<p>IWd; II, Ch. 7 A 17. 47b V. 41. 19&#160;<a class="footnote-backref" href="#fnref:p132-3" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p133-1">
+<p>[Skt.] V, Ch. 2.&#160;<a class="footnote-backref" href="#fnref:p133-1" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p133-2">
+<p>Marshall — op, cif., p. 58, 61.&#160;<a class="footnote-backref" href="#fnref:p133-2" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p133-3">
+<p>p. 279, Vol. 1,&#160;<a class="footnote-backref" href="#fnref:p133-3" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p133-4">
+<p>Sten Kopow, Indian Antiquary, 1909, p. 146 — 9.&#160;<a class="footnote-backref" href="#fnref:p133-4" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p134-1">
+<p>See Journal M, Uni,, Jan. 1934.&#160;<a class="footnote-backref" href="#fnref:p134-1" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p134-2">
+<p>Ch, 258, 1—3.&#160;<a class="footnote-backref" href="#fnref:p134-2" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p134-3">
+<p>See Ch. 44 — 85 and also a summary of these in English by S. Karmisch — Vi^i^udharmottara, Calcutta University, 1928,</p>
+<p>M«rl6&#160;<a class="footnote-backref" href="#fnref:p134-3" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p135-1">
+<p>Ch. 259, 1—2-&#160;<a class="footnote-backref" href="#fnref:p135-1" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p136-1">
+<p>Ch. 260, 1—20.&#160;<a class="footnote-backref" href="#fnref:p136-1" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p136-2">
+<p>Hid.&#160;<a class="footnote-backref" href="#fnref:p136-2" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p136-3">
+<p>Ch. 261&#160;<a class="footnote-backref" href="#fnref:p136-3" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p136-4">
+<p>Ibid.&#160;<a class="footnote-backref" href="#fnref:p136-4" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p136-5">
+<p>Ch. 262,&#160;<a class="footnote-backref" href="#fnref:p136-5" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p137-1">
+<p>Jhid.&#160;<a class="footnote-backref" href="#fnref:p137-1" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p137-2">
+<p>Ch. 265—7.&#160;<a class="footnote-backref" href="#fnref:p137-2" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-iii-the-polity-as-described-in-the-purana.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. CHAPTER III. THE POLITY AS DESCRIBED IN THE PURANA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. CHAPTER III. THE POLITY AS DESCRIBED IN THE PURANA
+</div>
+</div>
+</a>
+<a href="chapter-v-its-indebtedness-to-the-vayu-purana.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. CHAPTER V. ITS INDEBTEDNESS TO THE VAYU PURANA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. CHAPTER V. ITS INDEBTEDNESS TO THE VAYU PURANA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
