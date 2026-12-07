@@ -1,0 +1,660 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-strayleavesfroms0000unse-text/the-book-of-thoth.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="the-fountain-maiden.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2ead9771f8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. THE BOOK OF THOTH - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-the-book-of-thoth" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. THE BOOK OF THOTH
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Stray leaves from strange literature (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="stray-leaves-from-strange-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+STRAY LEAVES FROM STRANGE LITERATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="explanatory.html" class="md-nav__link">
+<span class="md-ellipsis">
+EXPLANATORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bibliography-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+BIBLIOGRAPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. THE BOOK OF THOTH
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-book-of-thoth.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. THE BOOK OF THOTH
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-the-book-of-thoth" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 THE BOOK OF THOTH
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-fountain-maiden.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. The Fountain Maiden
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-bird-wife.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. The Bird Wife
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-making-of-tilottama.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE MAKING OF TILOTTAMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-brahman-and-his-brahmani.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. The Brahman and his Brahmani
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bakawali.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Bakawali
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="natalika.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Natalika
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-corpse-demon.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. The Corpse-Demon
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-lion.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. The Lion
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-legend-of-the-monster-misfortune.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. The Legend of the Monster Misfortune
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-parable-buddhistic.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. A Parable Buddhistic
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pundari.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Pundari
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="yamaraja.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Yamaraja
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-lotos-of-faith.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. The Lotos of Faith
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="runes-from-the-kalewala.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. RUNES FROM THE KALEWALA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-magical-words.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. The Magical Words
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-first-musician.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. The First Musician
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-healing-of-wainamoinen.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. The Healing of Wainamoinen
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="stories-of-moslem-lands.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. STORIES OF MOSLEM LANDS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="boutimar-the-dove.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. BOUTIMAR, THE DOVE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-son-of-a-robber.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. The Son of a Robber
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-legend-of-love.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. A Legend of Love
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-kings-justice.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. The King’s Justice
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="traditions-retold-from-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. TRADITIONS RETOLD FROM THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-legend-of-rabba.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. A LEGEND OF RABBA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mockers.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. The Mockers
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="esther-s-choice.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. Esther's Choice
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-dispute-in-the-halacha.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. The Dispute in the Halacha
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rabbi-yochanan-ben-zachai.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. Rabbi Yochanan ben Zachai
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-tradition-of-titus.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. A Tradition of Titus
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-the-book-of-thoth" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 THE BOOK OF THOTH
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-the-book-of-thoth">Chapter 1: THE BOOK OF THOTH<a class="headerlink" href="#chapter-1-the-book-of-thoth" title="Permanent link">&para;</a></h1>
+<h2 id="11-the-book-of-thoth">1.1 THE BOOK OF THOTH<a class="headerlink" href="#11-the-book-of-thoth" title="Permanent link">&para;</a></h2>
+<p>ruins of hundred-gated Thebes.</p>
+<p>Written in the thirty-fifth year of the reign of some forgotten Ptolomeus, and in the month of Tybi completed by a scribe famous among magicians, ..</p>
+<p>. Dedicated, doubtless, to Thoth, Lord of all Scribes, Grand Master of all Sorcerers; whose grace had been revere ently invoked upon whomsoever might speak well concerning the same papyrus...»</p>
+<p>... THotu, the divine, lord of scribes, most excellent of workers, prince of wizards, once, it is said, wrote with his own hand a book surpassing all other books, and containing two magi- ‘cal formulas only.</p>
+<p>Whosoever could recite the first of these formulas would become forthwith second only to the gods, —for by its simple utterance the mountains and the valleys, the ocean and the clouds, the heights of heaven and the deeps of hell, would be made subject unto his will; while the birds of air, the reptiles of darkness, and the fishes of the waters, would be thereby compelied to appear, and to make manifest the thoughts secreted within their hearts. But whosoever could recite the second formula might never know death,—for even though buried within the entrails of the earth, he would ‘still behold heaven through the darkness and hear the voices of earth athwart the silence, even in the necropolis he would still see the rising and setting of the sun, and the Cycle of the Gods, and the waxing and waning of the moon, and the eternal lights of the firmament. And the god Thoth deposited his book within a casket of gold, and the casket of gold within a casket of silver, and the casket of silver within casket of ivory and ebony, and the casket of ivory and ebony within a casket of palm-wood, and the casket of palm-wood within casket of bronze, and the casket of bronze within a casket of iron. And he buried the same in the bed of the great river of Egypt where it flows through the Nome of Coptos; and immortal river monstera coiled about the casket to guard it from ull magicians.</p>
+<p>Par</p>
+<p>Now, of all magicians, Noferkephtah, the son of King Minibphtah (to whom be life, health, and strength forevermore !), first by cunning discovered the place where the wondrous book was hidden, and found courage to possess himself thereof.</p>
+<p>For after he had well paid the wisest of the ancient priests to direct his way, Noferkephtah obtained from his father Pharaoh a royal cangia, well supplied and stoutly manned, wherein he journeyed to Coptos in search of the hidden treasure.</p>
+<p>Coming to Coptos after many days, he created him a magical boat and a magical crew by reciting mystic words; and he and the shadowy crew with him toiled to find the casket; and by the building of dams they were enabled to find it.</p>
+<p>Then Noferkephtah prevailed also against the immortal serpent by dint of sorcery; and he obtained the book, and read the mystic formulas, and made himself second only w the gods. But the divinities, being wroth with him, caused his sister and wife Ahouri to fall into the Nile, and his son also.</p>
+<p>Noferkephtah indeed compelled the river to restore them; but although the power of the book maintained their life after a strange fashion, they lived not as before, so that he had to bury them in the necropolis at Coptos. Seeing these things and fearing to return to the king alone, he tied the book above his heart, and also allowed himself to drown.</p>
+<p>The power of the book, indeed, maintained his life after a strange fashion; but he lived not as before, so that they took him back to Thebes as one who had passed over to Amenthi, and there laid him with his fathers, and the book also. Yet, by the power of the book, he lived within the darkness of the tomb, and beheld the sun rising, and the Cycle of the Gods, and the phases of the moon, and the stars of the night.</p>
+<p>By the power of the book, also, he summoned to him the shadow of his sister Ahouri, buried at Coptos,</p>
+<p>—— whom he had made his wife according to the custom of the Egyptians ; and there was light within their dwelling-place.</p>
+<p>Thus Noferkephtah knew ghostly happiness in the company of the Ka, or shadow, of his wife Ahouri, and the Ka of his son Mikhonsou.</p>
+<p>Pal</p>
+<p>Now, four generations had passed since the time of King Minibphtah; and the Pharaoh of Egypt was Ousirmari.</p>
+<p>Ousirmari had two sons who were learned among the Egyptians, — Satni was the name of the elder; Anhathoreroou that of the younger.</p>
+<p>There was not in all Egypt so wise a scribe as Satni.</p>
+<p>He knew how to read the sacred writings, and the inscriptions upon the amulets, and the sentences within the tombs, and the words graven upon the stele, and the books of that sacerdotal library called the ‘* Double House of Life.”</p>
+<p>Also he knew the composition of all formulas of sorcery and of all sentences which spirits obey, so that there was no enchanter like him in all Egypt.</p>
+<p>And Satni heard of Noferkephtah and the book of Thoth from a certain aged priest, and resolved that he would obtain it. But the aged priest warned him, saying,</p>
+<p>‘“ Beware thou dost not wrest the book from Noferkephtah, else thou wilt be enchanted by him, and compelled to bear it back to him within the tomb, and do great penance.” Nevertheless Satni sought and obtained permission of the king to descend into the necropolis of Thebes, and to take away, if he might, the book from thence.</p>
+<p>So he went thither with his brother. Three days and three nights the brothers sought for the tomb of Noferkephtah in the immeasurable many miles of black corridors, and descended into many hundred burial pits, and were weary with the deciphering of innumerable inscriptions by quivering light of lamps, they found his resting-place at last.</p>
+<p>Now, when they entered the tomb their eyes were dazzled; for Noferkephtah was lying there with his wife Ahouri beside him; and the book of Thoth, placed between them, shed such a light around, that it seemed like the brightness of the sun.</p>
+<p>And when Satni entered, the Shadow of Ahouri rose against the light; and she asked him, ‘‘ Who art thou?” Then Satni answered: ‘‘I am Satni, son of King Ousirmari; and I come for the book of Thoth which is between thee and Noferkephtah; and if thou wilt not. give it me, I shall wrest it away by force.” But the Shadow of the woman replied to him: ‘* Nay, be not unreasoning in thy words! not ask for this book.</p>
+<p>For we, in obtaining it, were deprived of the pleasure of living upon earth for the term naturally allotted us; neither is this enchanted life within the tomb like unto the life of Egypt. Nowise can the book serve thee ; therefore listen rather to the recital of all those sorrows which befell us by reason of this book... .”</p>
+<p>But after hearing the story of Ahouri, the heart of Satni remained as bronze; and he only repeated : —</p>
+<p>“If thou wilt not give me the book which is between thee and Noferkephtah, I shall wrest it away by force.”</p>
+<p>Then Noferkephtah rose up within the tomb, and laughed, saying: ‘‘O Satni, if thou art indeed a true scribe, win this book from me by thy skill!</p>
+<p>If thou art not afraid, play against me a game for the possession of this book, —a game of fifty-two!”</p>
+<p>Now there was a chess-board within the tomb. Then Satni played a game of chess with Noferkephtah, while the as, the Shadows, the Doubles of Ahouri, and the large-eyed boy looked on. But the eyes with which they gazed upon him, and the eyes of Noferkephtah also, strangely disturbed him, so that Satni’s brain whirled, and the web of his thought became entangled, and he lost!</p>
+<p>Noferkephtah laughed, and uttered a magical word, and placed the chess-board upon Satni’s head; and Satni sank to his knees into the floor of the tomb. Again they played, and the result was the same. Then Noferkephtah uttered another magical word, and agair placed the chess-board upon Satni’s of the tomb. Once more they played, and the result was the same.</p>
+<p>Then Noferkephtah uttered a third magical word, and laid the chess-board on Satni’s head, and Satni sank up to his ears into the floor of the tomb! Then Satni shrieked to his brother to bring him certain talismans quickly; and the brother fetched the talismans, and placed them upon Satni’s head, and by magical amulets saved him from the power of Noferkephtah.</p>
+<p>But having done this, Anhathoreréou fell dead within the tomb. And Satni put forth his hand and took the book from Noferkephtah, and went out of the tomb into the corridors;</p>
+<p>while the book lighted the way for him, so that a great brightness travelled before him, and deep blackness went after him. Into the darkness Ahouri followed him, lamenting, and crying out: ‘‘ Woe! woe upon us!</p>
+<p>The light that gave life is taken from us; the hideous Nothingness will come upon us!</p>
+<p>Now, indeed, will annihilation enter into the tomb!”</p>
+<p>But Noferkephtah called Ahouri to him, and bade her cease to weep, saying to her: ‘‘ Grieve not after the book; for I shall make him bring it back to me, with a fork and stick in his hand and a lighted brazier upon his head.”</p>
+<p>But when the king Ousirmari heard of all that Aad taken place, he became very much alarmed for his son, and said to him:</p>
+<p>‘* Behold! thy folly has already caused the death of thy brother Anhathoreréou;</p>
+<p>take heed, therefore, lest it bring about thine own destruction likewise.</p>
+<p>Noferkephtah dead is even a mightier magician than thou.</p>
+<p>Take back the book forthwith, lest he destroy thee.”</p>
+<p>And Satni replied:</p>
+<p>‘‘ Lo! never have I owned a sensual wish, nor done evil to living creature; how, then, can the dead prevail against me? is only the foolish scribe —the scribe who hath not learned the mastery of passions</p>
+<p>— that may be overcome by enchantment.” And he kept the book. Now it came to pass that a few days after, while Satni stood upon the parvise of the temple of Pthah, he beheld a woman so beautiful that from the moment his eyes fell upon her he ceased to act like one living, and all the world grew like a dream about him.</p>
+<p>And while the young woman was praying in the temple, Satni heard that her name was Thoutboui, daughter of a prophet.</p>
+<p>Whereupon he sent a messenger to her, saying:</p>
+<p>‘‘ Thus declares my master: I, the Prince Satni, son of King Ousirmari, do so love thee that I feel as one about to die. . .. If thou wilt love me as I desire, thou shalt have kingliest gifts; otherwise, know that I have the power to bury thee alive among the dead, so that none may ever see thee again.”</p>
+<p>And Thoutboui on hearing these words appeared not at all astonished, nor angered, nor terrified; but her great black eyes laughed, and she answered, saying:</p>
+<p>‘* Tell thy master, Prince Satni, son of King Ousirmari, to visit me within my house at Bubastes, whither</p>
+<p>I am even now going.”.</p>
+<p>. Thereupon she went away with her retinue of maidens. So Satni hastened forthwith to Bubastes by the river, and to .the house of Thoutboui, the prophet’s daughter. In all the place there was no house like unto her house; it was lofty and long, and surrounded by a garden all encircled with white wall.</p>
+<p>And</p>
+<p>Satni followed Thoutboui’s serving-maid into the house, and by a coiling stairway to an upper chamber wherein were broad beds of ebony and ivory, and rich furniture curiously carved, and tripods with burning perfumes, and tables of cedar with cups of gold. And the walls were coated with lapis-lazuli inlaid with emerald, making a strange and pleasant light. ... Thoutboui appeared upon the threshold, robed in textures of white, transparent as the dresses of those dancing women limned upon the walls of the Pharaohs’ palace; and as she stood against the light, Satni, beholding the litheness of her limbs, the flexibility of her body, felt his heart cease to beat within him, so that he could not speak.</p>
+<p>But she served him with wine, and took from his hands the gifts which he had brought, — and she suffered him to kiss her.</p>
+<p>Then said Thoutboui:</p>
+<p>‘* Not lightly is my love to be bought with gifts. Yet will I test thee, since thou dost so desire.</p>
+<p>If thou wilt be loved by me, therefore, make over to me by deed all thou hast, -— thy gold and thy silver, thy lands and houses, thy goods and all that belongs to thee.</p>
+<p>So that the house wherein</p>
+<p>I dwell may become thy house !” And Satni, looking into the long black jewels of her eyes, forgot the worth of all that he possessed; and a scribe was summoned, and the scribe drew up the deed giving to Thoutboui all the goods of Satni. Then said Thoutboui:</p>
+<p>‘‘ Still will I test thee, since thou dost so desire.</p>
+<p>If thou wilt have my love, make over to me thy children, also, as my slaves, lest they should seek dispute with my children concerning that which was thine. that the house in which I dwell may become thy house!” And Satni, gazing upon the witchery of her bosom, curved like ivory carving, rounded like the eggs of the ostrich, forgot his loving children; and the deed was written.... Even at that moment a messenger came, saying: ‘‘O Satni, thy children are below, and await thee.” And he said: ‘‘ Bid them ascend hither.” Then said Thoutboui: ‘ Still will I test thee, since thou dost so desire.</p>
+<p>If thou wilt have my love, let thy children be put to death, lest at some future time they seek to claim that which thou hast given.</p>
+<p>So that the house in which I dwell may be thy house!” And Satni, enchanted with the enchantment of her pliant stature, of her palmy grace, of her ivorine beauty, forgot even his fatherhood, and answered:</p>
+<p>‘‘ Be it so; were I ruler of heaven, even heaven would I give thee for a kiss.” Then Thoutboui had the children of Satni slain before his eyes; yet he sought not to save them! She bade her servant cast their bodies from the windows to the cats and to the dogs below; yet Satni lifted not his hand to prevent it!</p>
+<p>And while he drank wine with Thoutboui, he could hear the growling of the animals that were eating the flesh of his children. But he only moaned to her: ‘¢ Give me thy love! I am as one in hell for thy sake!”</p>
+<p>And she arose, and, entering another chamber, turned and held out her wonderful arms to him, and drew him to her with the sorcery of her unutterable eyes. ... But as Satni sought to clasp her and to kiss her, lo! her ruddy mouth opened and extended and broadened and deepened,</p>
+<p>— yawning wider, darker, quickly, vastly, a blackness necropoles, a vastness as of Amenthi!</p>
+<p>And Satni beheld only a gulf before him, deepening and shadowing like night; and from out the gulf a burst of tempest roared up, and bore him with it, and whirled him abroad as a leaf.</p>
+<p>And his senses left him....</p>
+<p>+ When he came again to himself, he was lying naked at the entrance of the subterranean sepulchres ; and a great horror and despair came upon him, so that he purposed ending his life. But the servants of the king found him, and bore him safely to his father. And Ousirmari heard the ghostly tale. Then said Ousirmari: ‘*‘O Satni, Noferkephtah dead is a mightier magician than even thou living. Know, my son, first of all that thy children are alive and well in my own care; know, also, that the woman by whose beauty thou wert bewitched, and for whom thou hast in thought committed all heinous crimes, was a phantom wrought by Noferkephtah’s magic.</p>
+<p>Thus, by exciting thee to passion, did he bring thy magical power to nought.</p>
+<p>And now, my dear son, haste with the book to Noferkephtah, lest thou perish utterly, with all thy kindred.” So Satni took the book of Thoth, and, carrying a fork and stick in his hands and a lighted brazier upon his head, carried it to the Theban necropolis and into the tomb of Noferkephtah. And Ahouri clapped her hands, and smiled to see the light again return.</p>
+<p>And Noferkephtah laughed, saying: ‘*Did I not tell thee beforehand?”</p>
+<p>‘* Aye!” said Ahouri, ‘‘ thou wert enchanted, O Satni!”</p>
+<p>But</p>
+<p>Satni, prostrating himself before</p>
+<p>Noferkephtah, asked how might make atonement. *¢O Satni,” answered Noferkephtah, ‘‘ my wife and my son are indeed buried at Coptos; these</p>
+<p><em>Scan pages 25–38 of the <a href="https://archive.org/details/strayleavesfroms0000unse">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="the-fountain-maiden.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. The Fountain Maiden">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. The Fountain Maiden
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

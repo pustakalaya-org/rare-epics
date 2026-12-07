@@ -1,0 +1,691 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-strayleavesfroms0000unse-text/the-corpse-demon.html">
+<link rel="prev" href="natalika.html">
+<link rel="next" href="the-lion.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2ead9771f8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>8. The Corpse-Demon - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#81-the-corpse-demon" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+8. The Corpse-Demon
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Stray leaves from strange literature (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="stray-leaves-from-strange-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+STRAY LEAVES FROM STRANGE LITERATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="explanatory.html" class="md-nav__link">
+<span class="md-ellipsis">
+EXPLANATORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bibliography-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+BIBLIOGRAPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-book-of-thoth.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE BOOK OF THOTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-fountain-maiden.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. The Fountain Maiden
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-bird-wife.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. The Bird Wife
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-making-of-tilottama.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE MAKING OF TILOTTAMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-brahman-and-his-brahmani.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. The Brahman and his Brahmani
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bakawali.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Bakawali
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="natalika.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Natalika
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+8. The Corpse-Demon
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-corpse-demon.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+8. The Corpse-Demon
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-the-corpse-demon" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 The Corpse-Demon
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-lion.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. The Lion
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-legend-of-the-monster-misfortune.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. The Legend of the Monster Misfortune
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-parable-buddhistic.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. A Parable Buddhistic
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pundari.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Pundari
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="yamaraja.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Yamaraja
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-lotos-of-faith.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. The Lotos of Faith
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="runes-from-the-kalewala.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. RUNES FROM THE KALEWALA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-magical-words.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. The Magical Words
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-first-musician.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. The First Musician
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-healing-of-wainamoinen.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. The Healing of Wainamoinen
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="stories-of-moslem-lands.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. STORIES OF MOSLEM LANDS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="boutimar-the-dove.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. BOUTIMAR, THE DOVE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-son-of-a-robber.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. The Son of a Robber
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-legend-of-love.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. A Legend of Love
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-kings-justice.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. The King’s Justice
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="traditions-retold-from-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. TRADITIONS RETOLD FROM THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-legend-of-rabba.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. A LEGEND OF RABBA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mockers.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. The Mockers
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="esther-s-choice.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. Esther's Choice
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-dispute-in-the-halacha.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. The Dispute in the Halacha
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rabbi-yochanan-ben-zachai.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. Rabbi Yochanan ben Zachai
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-tradition-of-titus.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. A Tradition of Titus
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-the-corpse-demon" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 The Corpse-Demon
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-8-the-corpse-demon">Chapter 8: The Corpse-Demon<a class="headerlink" href="#chapter-8-the-corpse-demon" title="Permanent link">&para;</a></h1>
+<h2 id="81-the-corpse-demon">8.1 The Corpse-Demon<a class="headerlink" href="#81-the-corpse-demon" title="Permanent link">&para;</a></h2>
+<p>years a perfume still exhales from those roses of stone!</p>
+<p>THE CORPSE-DEMON. There is a book written in the ancient tongue of India, and called VETALAPANTCHAVINSATI, signifying “ The Twenty-five Tales of a Demon.”, . . And these tales are marvellous above all stories told by mn ; for wondrous are the words of Demons, and everlasting. ... Now this Demon dwelt within a corpse, and spake with the congue of the corpse, and gazed with the eyes of the corpse. And the corpse was suspended by its feet fiom a tree overshadowing tombs. ... Now on the fourteenth of the moonless half of the month Bhadon, the Kshatrya king Vikramaditya was commanded by a designing Yog: that he should cut down the corpse and bring the same to him.</p>
+<p>For the Yogi thus designed to destroy the king in the night. ... And when the king cut down the corpse, the Demon which was in the corpse laughed and said: “If thou shouldst speak once upon the way, I go not with thee, but return unto my tree.” Then the Demon began to tell to the king stories so strange that he could not but listen.</p>
+<p>And at the end of each story the Demon would ask hard questions, threatening to devour Vikramaditya should he not answer; and the king, rightly answering, indeed avoided destruction, yet, by speaking, perforce enabled the Demon to return to the tree... . Now listen to one of those tales which the Demon told : — O x1na, there once was a city called Dharmpur, whose rajah Dharmshil built a glorious temple to Devi, the goddess with a thousand shapes and a thousand names.</p>
+<p>In marble was the statue of the goddess wrought, so that she appeared seated cross-legged upon the cup of a monstrous lotos, two of her four hands being joined in prayer, and the other two uplifting on either side of her fountain basins, in each of which stood an elephant spouting perfumed spray. And there was exceeding great devotion at this temple; and the people never wearied of presenting to the goddess sandal-wood, unbroken rice, consecrated food, flowers, and lamps burning odorous oil. Now from a certain city there came one day in pilgrimage to Devi’s temple, a washerman and a friend with him.</p>
+<p>Even as he was ascending the steps of the temple, he beheld a damsel descending toward him, unrobed above the hips, after the fashion of her people.</p>
+<p>Sweet as the moon was her face; her hair was like a beautiful dark cloud; her eyes were liquid and large as a wild deer’s;</p>
+<p>her brows were arched like bows well bent; her delicate nose was curved like a falcon’s beak; her neck was comely as a dove’s; her teeth were like pomegranate seeds;</p>
+<p>her lips ruddy as the crimson gourd; her hands and feet soft as lotos-leaves.</p>
+<p>Golden-yellow was her skin, like the petals of the champa-flowers; and the pilgrim saw that she was graceful-waisted as a leopard.</p>
+<p>And while the tinkling of the gold rings about her round ankles receded beyond his hearing, his sight became dim for love, and he prayed his friend to discover for him who the maiden might be. ... Now she was the daughter of a washerman.</p>
+<p>Then did the pilgrim enter into the presence of the goddess, having his mind filled wholly by the vision of that girl; and prostrating himself he vowed a strange vow, saying: ‘* O Devi, Mahadevi,</p>
+<p>— Mother of Gods and Monster-slayer, — before whom all the divinities bow down, thou hast delivered the earth from its burdens!</p>
+<p>thou hast delivered those that worshipped thee from a thousand misfortunes!</p>
+<p>Now I pray thee, O Mother Devi, that thou wilt be my helper also, and fulfil the desire of my heart.</p>
+<p>And if by thy favor I be enabled to marry that loveliest of women, O Devi, verily I will make a sacrifice of my own head to thee.”</p>
+<p>Such was the vow which he vowed. But having returned unto his city and to his home, the torment of being separated from his beloved so wrought upon him that he became grievously sick, knowing neither sleep nor hunger nor thirst, inasmuch as love causes men to forget all these things.</p>
+<p>And it seemed that he might shortly die.</p>
+<p>Then, indeed, his friend, being alarmed, went to the father of the youth, and told him all, so that the father also became fearful for his son.</p>
+<p>Therefore, accompanied by his son’s friend, he went to that city, and sought out the father of the girl, and said to him:</p>
+<p>‘*‘ Lo! I am of thy caste and calling, and I have a favor to ask of thee.</p>
+<p>It has come to pass that my son is so enamored of thy daughter that unless she be wedded to him he will surely die.</p>
+<p>Give me, therefore, the hand of thy daughter for my dear son.”</p>
+<p>And the other was not at all displeased at these words; but, sending for a Brahman, he decided upon a day of good omen for the marriage to be celebrated.</p>
+<p>And he said: ‘¢ Friend, bring thy son hither.</p>
+<p>I shall rub her hands with turmeric, that all men may know she is betrothed.” Thus was the marriage arranged; and in due time the father of the youth came with his son to the city; and after the ceremony had been fulfilled, he returned to his own people with his son and his daughter-in-law.</p>
+<p>Now the love these young people held each for the other waxed greater day by day; and there was no shadow on the young man’s happiness saving the memory of his vow.</p>
+<p>But his wife so caressed and fondied him that at last the recollection of the oath faded utterly away. After many days it happened that the husband and wife were both invited to a feast at Dharmpur; and they went thither with the friend who had before accompanied the youth upon his pilgrimage.</p>
+<p>Even as they neared the city, they saw from afar off the peaked and gilded summits of Devi’s temple.</p>
+<p>Then the remembrance of his oath came back with great anguish to that young husband.</p>
+<p>‘‘ Verily,” he thought within his heart, ‘*T am most shameless and wicked among ail perjurers, having been false in my vow even to Devi, Mother of Gods!” And he said to his friend: ‘‘I pray thee, remain thou here with my wife while I go to prostrate myself before Devi.”</p>
+<p>So he departed to the temple, and bathed himself in the sacred pool, and bowed himself before the statue with joined hands. And having performed the rites ordained, he struck himself with a sword a, mighty blow upon his neck, so that his head, being separated from his body, rolled even to the pillared stem of the marble lotos upon which Devi sat. Now after the wife and the dead man’s friend had long waited vainly, the friend said:</p>
+<p>‘‘ Surely he hath been gone a great time ; remain thou here while I go to bring him back!”</p>
+<p>So he went to the temple, and entering it beheld his friend’s body lying in blood, and the severed head beneath the feet of Devi.</p>
+<p>And he said to his own heart:</p>
+<p>‘* Verily this world is hard to livein!... Should I now return, the people would say that I had murdered this man for the sake of his wife’s exceeding beauty.” Therefore he likewise bathed in the sacred pool, and performed the rites pre-scribed, and smote himself upon the neck so that his head also was severed from his body and rolled in like manner unto Devi’s feet. Now, after the young wife had waited in vain alone for a long while, she became much tormented by fear for her husband’s sake, and went also to the temple.</p>
+<p>And when she beheld the corpses and the reeking swords, she wept with unspeakable anguish, and said to her own heart:<sup id="fnref:p96-1"><a class="footnote-ref" href="#fn:p96-1">1</a></sup> a wicked woman, murdered them both, in order to live wickedly without restraint.</p>
+<p>Let me therefore also make a sacrifice!”.</p>
+<p>Saying these words, she departed to the sacred pool and bathed therein, and, having performed the holy rites, lifted a sword to her own smooth throat that she might slay herself.</p>
+<p>But even as she lifted the sword a mighty hand of marble stayed her arm; while the deep pavement. quivered to the tread of Devi’s feet.</p>
+<p>For the Mother of Gods had arisen, and descended from her lotos seat, and stood beside her.</p>
+<p>And a divine voice issued from the grim lips of stone, saying, ‘‘O daughter! dear hast thou made thyself to me! ask now a boon of Devi!”</p>
+<p>But she answered, all-tremblingly,</p>
+<p>‘‘ Divinest Mother, I pray only that these men may be restored to life.”</p>
+<p>Then said the goddess, ‘‘ Put their heads upon their bodies.” And the beautiful wife sought to do according to the divine command; but love and hope and the fear of Devi made dizzy her brain, so that she placed her husband’s head upon the friend’s neck, and the head of the friend upon the neck of her husband.</p>
+<p>And the goddess sprinkled the bodies with the nectar of immortality, and they stood up, alive and well, indeed, yet with heads wonderfully exchanged. Then said the Demon: “ O King Vikramaditya! to which of these two was she wife?</p>
+<p>Verily, if thou dost not rightly answer, T shall devour thee.”</p>
+<p>And Vikramaditya answered:</p>
+<p>‘‘ Listen! in the holy Shastra it 1s said that as the Ganges is chief among rivers, and Sumeru chief among mountains, and the Tree of Paradise chief among trees, so is the head chief among the parts of the body.</p>
+<p>Therefore she was the wife of that one to whose body her husband’s head was joined.’”’.</p>
+<p>. Having answered rightly, the king suffered no hurt; but inasmuch as he had spoken, it was permitted the corpse-demon to return to the tree, and hang suspended therefrom above the tombs. ... And many times, in like manner, was the Demon enabled to return to the tree; and even so many times did Vikramaditaya take down and bind and bear away the Demon ; and each time the Demon would relate to the king a story so wild, so wonderful, that he could not choose but hear..</p>
+<p>. Now this is another of those tales which the Demon told ; — O king, in the city of Dharmasthal there lived a Brahman, called Kesav ; and his daughter, who was beautiful as an Apsara, had rightly been named Sweet Jasmine-Flower, Madhumalati. And so soon as she was nubile, her father and her mother and her brothers were all greatly anxious to find her a worthy husband. Now one day the father and the brother and the mother of the girl each promised her hand to a different suitor.</p>
+<p>For the good Kesav, while absent upon a holy visit, met a certain Brahman youth, who so pleased him that Kesay promised him Madhumalati; and even the same day, the brother, who was a student of the Shastras, met at the house of his spiritual teacher another student who so pleased him that he promised him Madhumalati; and in the mean time there visited Kesav’s home another young Brahman, who so delighted the mother that she promised him Madhumalati.</p>
+<p>And the three youths thus betrothed to the girl were all equal in beauty, in strength, in accomplishments, and even in years, so that it would not have been possible to have preferred any one of them above the rest.</p>
+<p>Thus, when the father returned home, he found the three youths there before him; and he was greatly troubled upon learning all that had taken place.</p>
+<p>‘ Verily,” he exclaimed, ‘‘there is but one girl and three bridegrooms, and to all of the three has our word been pledged; to whom shall I give Madhumalati?”</p>
+<p>And he knew not what to do. But even as he was thinking, and gazing from one to the other of the three youths, a hooded serpent bit the girl, so that she died. Forthwith the father sent out for magicians and holy men, that they might give back life to his daughter; and the holy men came together with the magicians.</p>
+<p>But the enchanters said that, by reason of the period of the moon, it was not possible for them to do aught; and the holy men avowed that even Brahma himself could not restore life to one bitten by a serpent.</p>
+<p>With sore lamentation, accordingly, the Brahman performed the funeral rites; and a pyre was built, and the body of Madhumalati consumed thereupon. Now those three youths had beheld the girl in her living beauty, and all of them had been madly enamoured of her; and each one, because he had loved and lost her, resolved thenceforth to abandon the world and forego all pleasure in this life. All visited the funeral pyre; and one of them gathered up all the girl’s bones while they were yet warm from the flame, and tied them within a bag, and then went his way to become a fakir. Another collected the ashes of her body, and took them with him into the recesses of a forest, where he built a hut and began to live alone with the memory of her.</p>
+<p>The last indeed took no relic of Madhumalati, but, having prayed a prayer, assumed the garb of a Yogi, and departea to beg his way through the world.</p>
+<p>Now his name was Madhusudam. Long after these things had happened, Madhusudam one day entered the house of a Brahman, to beg for alms; and the Brahman invited him to partake of the family repast.</p>
+<p>So Madhusudam, having washed his hands and his feet, sate him down to eat beside the Brahman; and the Brahman’s wife waited upon them.</p>
+<p>Now it came to pass, when the meal was still but half served. that the Brahman’s little boy asked for food; and being bidden to wait, he clung to the skirt of his mother’s dress, so that she was hindered in her duties of hospitality.</p>
+<p>Becoming angry, therefore, she seized her boy, and threw him into the fireplace where a great fire was; and the boy was burned to ashes ina moment.</p>
+<p>But the Brahman continued to eat as if nothing had happened; and his wife continued to serve the repast with a kindly smile upon her countenance. And being horror-stricken at these sights, Madhusudam arose from his sitting-place, leaving his meal unfinished, and directed his way toward the door.</p>
+<p>Then the Brahman kindly questioned him, saying:</p>
+<p>‘* O friend, how comes it that thou dost not eat?</p>
+<p>Surely both I and my wife have done what we could to please thee! ” And Madhusudam, astonished and wroth, answered:</p>
+<p>‘* How dost thou dare ask me why I do not eat? how might any being, excepting a Rakshasa, eat in the house of one by whom such a demon-deed hath been committed?”</p>
+<p>But the Brahman smiled, and rose up and went to another part of the house, and returned speedily with a book of incantations, —a book of the science of resurrection.</p>
+<p>And he read but one incantation therefrom, when, lo! the boy that had been burned came alive and unscorched from the fire, and ran to his mother, crying and clinging to her dress as before. Then Madhusudam thought within himself: ‘¢ Had I that wondrous book, how readily might I restore my beloved to life!”</p>
+<p>And he sat down again, and, having finished his repast, remained in that house as a guest.</p>
+<p>But in the middle of the night he arose stealthily, and purloined the magical book, and fled away to his own city. And after many days he went upon a pilgrimage of love to the place where the body of Madhumalati had been burned (for it was the anniversary of her death), and arriving he found that the other two who had been betrothed to her were also there before him.</p>
+<p>And lifting up their voices, they cried out: ‘*O Madhusudam! thou hast been gone many years and hast seen much. What hast thou learned of science?” But he answered:</p>
+<p>‘‘I have learned the science that restores the dead to life.”</p>
+<p>Then they prayed him, saying,</p>
+<p>‘‘ Revive thou Madhumalati!’ And he told them: ‘¢ Gather ye her bones together, and her ashes, and I will give her life.” And they having so done, Madhusudam produced the book and read a charm therefrom; and the heap of ashes and cindered bones shaped itself to the command, and changed color, and lived, and became a beautiful woman, sweet as a jasmine-flower, — Madhumalati even as she was before the snake had bitten her! But the three youths, beholding her smile, were blinded by love, so that they began to<sup id="fnref:p103-1"><a class="footnote-ref" href="#fn:p103-1">2</a></sup><sup id="fnref:p103-2"><a class="footnote-ref" href="#fn:p103-2">3</a></sup><sup id="fnref:p103-3"><a class="footnote-ref" href="#fn:p103-3">4</a></sup> he built a hut and dwelt alone with the memory of her, he was truly her lover and rightful husband.”</p>
+<p>Pals ..+ Many other hard questions the Demon also asked, concerning men who by magic turned themselves into women, and concerning corpses animated by evil spirits; but the king answered all of them save one, which indeed admitted of no answer O Vikramaditaya, when Mahabal was rajah of Dharmpur, another monarch strove against him, and destroyed his army in a great battle, and slew him.</p>
+<p>And the» wife and daughter of the dead king fled to the forest for safety, and wandered there alone.</p>
+<p>At that time the rajah Chandrasen was hunting in the forest, and his son with him; and they beheld the prints of women’s feet upon the ground.</p>
+<p>Then said Chandrasen;: ‘¢ Surely the feet of those who have passed here are delicate and beautiful, like those of women; yet I marvel exceedingly that there should be women in this desolate place.</p>
+<p>Let us pursue after them; and if they be beautiful, I shall take to wife her whose feet have made the smallest of these tracks, and thou shalt wed the other.”</p>
+<p>So they came up with the women, and were much charmed with their beauty; and the rajah Chandrasen married the daughter of the dead Mahabel, and Chandrasen’s son took Mahabel’s widow to wife.</p>
+<p>So that the father married the daughter of the mother, and the son the mother of the daughter. ... And the Demon asked: “ O Vikramaditaya, in what manner were the children of Chandrasen and his son related by these marriages?”</p>
+<p><em>Scan pages 91–104 of the <a href="https://archive.org/details/strayleavesfroms0000unse">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p96-1">
+<p>Surely this world is hard to live in at best; and what is life now worth to me without my husband?</p>
+<p>Moreover, people will say that I, being&#160;<a class="footnote-backref" href="#fnref:p96-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-1">
+<p>wrangle</p>
+<p>fiercely</p>
+<p>together</p>
+<p>for</p>
+<p>the</p>
+<p>sake Her iss:</p>
+<p>Then the Demon said: “ O Vikramaditaya! to which of these was she wife?</p>
+<p>Answer rightly, lest I devour thee.” And the king answered: “ Truly she was the wife of him who had collected her ashes, and taken them with him into the recesses of the forest, where he built a hut and dwelt alone with the memory of her.”&#160;<a class="footnote-backref" href="#fnref:p103-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-2">
+<p>Nay!” said the Demon, “how could she have been restored to life had not the other also preserved her bones? and despite the piety of those two, how could she have been resurrected but for the third?” But the king replied&#160;<a class="footnote-backref" href="#fnref:p103-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-3">
+<p>Even as the son’s duty is to preserve the bones of his parents, so did he who preserved the bones of Madhumalati stand to her only in the place of a son.</p>
+<p>Even as a father giveth life, so did he who reanimated Madhumalati stand to her only in the place of a father.</p>
+<p>But he who collected her ashes and took them with him into the recesses of the forest, where&#160;<a class="footnote-backref" href="#fnref:p103-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="natalika.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 7. Natalika">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+7. Natalika
+</div>
+</div>
+</a>
+<a href="the-lion.html" class="md-footer__link md-footer__link--next" aria-label="Next: 9. The Lion">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+9. The Lion
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
