@@ -1,0 +1,607 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-ic-241622-text/the-human-factor.html">
+<link rel="prev" href="organisation.html">
+<link rel="next" href="policy-for-western-india.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2ead9771f8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. THE HUMAN FACTOR - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61-the-human-factor" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. THE HUMAN FACTOR
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Agricultural Progress in Western India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="agricultural-progress-in-western-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+AGRICULTURAL PROGRESS IN WESTERN INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="condition-of-the-peasantry.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CONDITION OF THE PEASANTRY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="progress-in-other-countries.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. PROGRESS IN OTHER COUNTRIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="progress-in-western-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. PROGRESS IN WESTERN INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v-technique.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER V. TECHNIQUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="organisation.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. ORGANISATION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. THE HUMAN FACTOR
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-human-factor.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. THE HUMAN FACTOR
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-the-human-factor" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 THE HUMAN FACTOR
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="policy-for-western-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. POLICY FOR WESTERN INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX III
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-the-human-factor" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 THE HUMAN FACTOR
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6-the-human-factor">Chapter 6: THE HUMAN FACTOR<a class="headerlink" href="#chapter-6-the-human-factor" title="Permanent link">&para;</a></h1>
+<h2 id="61-the-human-factor">6.1 THE HUMAN FACTOR<a class="headerlink" href="#61-the-human-factor" title="Permanent link">&para;</a></h2>
+<p>statements are heard in most countries nowadays, and we may perhaps discount some of the charges brought against labour by employers who are suffering from a change in economic conditions.</p>
+<p>So far as the labourers are concerned, their position is this: they have had their bad times, sometimes very bad ; and now that economic changes have strengthened their hands, they are naturally going to make the most of the chances that fall in their way.</p>
+<p>Their condition still leaves much to be desired, and while it is true that an energetic and able-bodied family which is prepared to work hard, is able to live in comfort, according to its own standard, and to put by money, the average labouring family lives pretty much from hand to mouth, even in good times, and subsists with a minimum of the necessaries of life and with few comforts or luxuries.</p>
+<p>Its standard of living is always very low, and in days of famine or sickness distress is sure to occur.</p>
+<p>In the decade ending with the year 1880 agricultural wages commonly ruled below 3 annas a day, after which a sharp rise occurred to about 4 annas.</p>
+<p>This rate continued until the famine years at the end of the century pulled wages down again to their previous level in many localities.</p>
+<p>Early in the twentieth century, however, wages rose to about 5 annas and continued to rise slowly until in the last few years there has again been a sharp rise, and at the present time, in a normal year, wages in the more prosperous districts amount to as much as 8 or 10 annas a day, and at harvest time rise to 12 annas or more.</p>
+<p>Eeal wages, which for rural labourers may be expressed with fair accuracy in terms of food values, had a very chequered course during the last quarter of, the nine­ teenth century.</p>
+<p>They fluctuated violently from district to district and from year to year, according to the nature of the season, and it was common for them to vary from 4 to 7 scrs (1 ser</p>
+<p>2 lb.) of jowari a day, in the course of every three or four years, if we express the money wages in terms of the standard food, while in famine years the average wage represented less than 2 scrs.</p>
+<p>In the early years of the twentieth century real wages tended to steady at about 5 sers of jowari a day, and in the last few years the fact that the money wage and food prices have both approximately doubled leaves the situation practically unchanged.</p>
+<p>The above estimate is, of necessity, of a very general nature, and the improvement in the posi­ tion of the labourer is greater than the figures appear to indicate.</p>
+<p>The more enterprising and energetic labourers nowadays move freely to the localities where the best wages are available, the less energetic work for shorter hours, and for all classes of labour the demand is now far more steady and continuous than it used tp be.</p>
+<p>A consideration of the difference between Xsx^'r? the rise in daily wages and the rise in wages for piece­ work will give some indication of this.</p>
+<p>In the southern part of the Bombay Presidency it is a com­ mon practice to have cultivated fields which ai’e in­ fested with deep-rooted grasses dug over by hand once in a long period of years, in order to eradicate the grasses.</p>
+<p>This is a heavy and laborious operation in­ volving the use of the pick-axe and the crow-bar. Fifteen years ago the contract rate for such work was Rs.20 per acre, while it is now Rs.75 per acre.</p>
+<p>It will thus be seen that in the same period in which daily wages rose by a little over 100 per cent., wages for certain kinds of piece-work went up by nearly 400 per­ cent.</p>
+<p>So much for the facts about agricultural wages. But it may be inquired what is the meaning of this rise in wages and of the so-called “ scarcity of labour ” about which we hear so much nowadays.</p>
+<p>The explanation often suggested is that the population has been reduced by plague and influenza, and that newmanufacturing industries have caused a greater demand for labour and attracted the best workmen to the towns.</p>
+<p>These considerations are not negligible, but are they sufficient to account for the marked change in the situation with regard to labour which has certainly taken place?</p>
+<p>The population of the Bombay Presidency (excluding Sind) is roughly 28,000,000 and there has been little change in that figure during the last thirty years.</p>
+<p>During that period, however, there has been an appreciable in- Crease in the area of land cultivated, and the industry and commerce of the larger cities have drawn upon the rural population to the extent of perhaps 500,000 persons.</p>
+<p>These facts have certainly had an influence on the general situation, and in some localities the influence has been considerable, but by themselves they would not be sufficient to account for the striking change that has taken place in the position of labour ; for there are many tracts where the popu­ lation has increased and where hardly any of the people leave their villages in search of work.</p>
+<p>Here, at any rate, it might be expected that there would be little change in the labour supply available.</p>
+<p>But this is not the case.</p>
+<p>In such tracts, also, employers have the greatest difficulty in securing workmen at present rates of wages, even in the hot weather when field operations are at a standstill.</p>
+<p>What is the explana­ tion ?</p>
+<p>The fact is that since the Indian farmer has had access to the world’s markets he has managed to secure a much better price for his produce than was formerly possible.</p>
+<p>Add to this the fact that during the last few years the world’s price for agricultural produce has been greatly enhanced as a result of the war, and it will be realised that the Indian cultivators who have produce to sell must have a larger income than they formerly used to have.</p>
+<p>They have used this increase in their income partly in buying more necessaries and luxuries (vide p. 55) and partly in doing less work.</p>
+<p>It is a matter of general comment that whole classes of cultivators who formerly used to do their own field work have now ceased to take any active part in field operations.</p>
+<p>This is said of the Patidarsin Gujarat, of the better class Lingayets, in the southern Maratha country, of the Havigs in Kanara, and of the more substantial cultivators every­ where.</p>
+<p>So also with the smaller proprietors.</p>
+<p>Many a man who formerly supported himself on his hold­ ing during part of the year and was glad to work for hire in the off-season, now finds that he can get on without the latter source of income, and keeps out of the labour market altogether unless excep­ tionally high wages in the neighbourhood of his home tempt him to forgo his hot weather holiday.</p>
+<p>Even in years of serious and widespread crop failure there is hardly any demand for work at famine wages for which only twenty years ago there was such a desperate rush.</p>
+<p>It is even asserted by careful observers that the keenness of the cultivators to grow cotton is due not only to the fact that they can usually make good profits from it, but also to the fact that it is an easy crop to grow and leaves them plenty of leisure, and it is argued that, for this reason, they will continue to grow it in preference to other crops which yield them a better return, and to sow the same fields year after year to cotton, without any rotation of crops, although they know that this constitutes bad agricultural practice.</p>
+<p>A competent and ex­ perienced critic of agriculture in Gujarat, Mr. Gulabhai N. Desai, makes some interesting comments on the labour situation in Gujarat in a series of articles which he recently contributed to the “ Quarterly Journal ” of the Broach Agricultural Association.</p>
+<p>After deploring the fact that all classes of the rural population in Gujarat now require pleasures and luxuries which they did not formerly want, he continues : “ The farmer does not at present do as much personal labour as the farmer of old, nor does his family supply the labour that .they used to supply formerly.</p>
+<p>In my young days I used to see the farmer and his family giving their due share of labour to their ancestral profession.</p>
+<p>It is not so now. At present the whole labour required in all agricul­ tural operations is done by hired labourers.</p>
+<p>This is a great drawback.”</p>
+<p>He then states that amongst the agricultural classes of Patidars, Kunbis, Anavalas, Borahs and Rajputs in Gujarat practically no one does any actual field labour nowadays, and he esti­ mates that amongst these classes alone 300,000 able-bodied men have during the last generation been withdrawn from the ranks of active labourers, in this way, and added to the class which lives on the land without doing any actual field work. We have now considered the two classes of culti­ vators, those who cultivate their own land, and those who hold no land but work only for hire.</p>
+<p>Between those two comes a large intermediate class of men who own a few acres of land, the cultivation of which oc­ cupies part of their time, and who work for hire at other seasons.</p>
+<p>It has already been noted (p. GO) that this arrangement is not conducive to progress, though it, no doubt, has its advantages from the point of view of an easy-going cultivator with simple tastes and no ambition. ■ These have not the incentive or the organisation that would make them really effective either as peasant proprietors or as paid labourers, and it is the case with them in at least as marked a degree as with the land-holders or labourers that they do less work than they formerly used to do.</p>
+<p>This general tendency is a matter for serious consideration. In one way it is satisfactory, in another way it is not</p>
+<p>W e may rejoice that the raiyat no longer lives in the hand-to-mouth condition of former days when numbers of men were available in any village at a few minutes notice for a wage of 4 annas a day, and when a single crop failure sent a large part of the population flocking to relief works; but we should like to see him use his advantage to strengthen his position.</p>
+<p>The victory is not yet w’on, and he cannot afford to stand still while his rivals in other countries are progressing.</p>
+<p>If each economic advantage gained is to be the signal for a relaxation of effort, if improved methods of farming are to serve not only to increase the crop but also to swell the ranks of non-workers, is any marked progress possible ? The question is one which will repay consideration, but in propounding the question it is not intended to suggest pessimism. The economic position of the labouring classes in many countries has changed greatly for the better during the past century, and they have used their advantage, part, to reduce their hours of labour.</p>
+<p>Few people will contend that incessant labour is in itself a blessing; and when a man has satisfied his necessities he will fix the limit up to which he is prepared to work with reference to his desire for more than the bare necessities of life, in other words, in accordance with his standard of comfort.</p>
+<p>The standard of comfort of the Indian peasant is low, and his training teaches him to be content with little; but there is clear evi­ dence that the standard of living is rising. The trouble, of course, is that the efficiency of labour and the standard of effort in India, are, speaking generally, already very low, and will hardly bear any relaxation. In the Bombay cotton mills it takes six men to do work similar to that done in Lancashire by one operative, and even then the outturn is less.</p>
+<p>It is even stated that there are cotton mills, identically constructed, in the Bombay Presidency and in Lanca­ shire, respectively, and that the number of hands employed in the former is ten times as great as the number employed in the latter.</p>
+<p>In agriculture the following examples give some idea of the relative efficiency of agricultural labour in India.</p>
+<p>In the West Indies a labourer gets three times the pay of a labourer in the Deccan, yet it costs less in the former place to get a ton of sugar-cane cut and stripped, be­ cause the West Indian labourer does more than three times the work of the Deccan labourer.</p>
+<p>Again, take the operation of cotton picking.</p>
+<p>A woman in India will pick only one-half as much as a woman in Egypt and one-third as much as a woman in the United States of America.</p>
+<p>In the case of heavy labour the inefficiency of ordinary Indian labour is very marked. In California there is a good deal of competition in the matter of well-boring between the hand-borers and the power-borers.</p>
+<p>It is admitted by both classes that at depths of less than 100 feet hand-boring is the cheapest and that at depths of more than 200 feet power-boring is the cheapest. It is in dispute between the two parties which system of boring is the cheapest at depths between 100 and 200 feet.</p>
+<p>In India, how­ ever, it is found cheaper to use power-driven machines even for depths of less than 100 feet.</p>
+<p>This is not due to the fact that mechanical skill is readily avail­ able in India.</p>
+<p>On the contrary, such skill is notably deficient.</p>
+<p>It is due to the fact that labour for heavy work of this description is very difficult to secure, and, when secured, is very inefficient.</p>
+<p>In the case of some of the lower classes of labourers there is a strong dis­ inclination to do more work than their immediate necessities demand.</p>
+<p>In the Thana district a man who wishes to engage a daily labourer goes to the hut of a Warli or Katkari and asks the man’s wife whether they have sufficient nagli (their ordinary food) for the day.</p>
+<p>If she says “ yes,” he passes on to the next hut.</p>
+<p>There was a depressing theory known to the older economists as the “ Iron Law of Wages, which states that it is impossible to raise wages permanently unless the efficiency of labour is at the same time increased.</p>
+<p>The general truth which underlies this statement was sometimes exaggerated and given un­ due prominence in cases upon which it had little bearing, and consequently the theory tended to be­ come discredited.</p>
+<p>It is a fact, however, that people will not go on paying for labour more than it is worth to them, and in the present day some land-owners prefer to let their land to tenants rather than con­ tinue to work it and improve it by hired labour, and give as their reason for so doing that they cannot now get good labourers. If we turn to the standard of effort amongst thi smaller landed proprietors, it must be confessed that the present tendency of this class to relax their efforts and give up all active part in the cultivation of their land the moment that they can see their way to do so is somewhat disquieting.</p>
+<p>A large land-owner may well be fully occupied in directing and supervising the labour engaged oil his farm, but when we find numbers of land-holders, who own 40 acres or less of dry crop land, sitting idle and leaving the work to hired servants, it is clear that they are simply an incubus on the land.</p>
+<p>Contrast this attitude with that of the small American farmer in the arid tract of the Middle-West, who wrings a hard living from the soil by wheat growing on a quarter section farm (160 acres).</p>
+<p>A single man will work the whole farm with four horses and temporary assistance at harvest time.</p>
+<p>His work is very strenuous and continuous, blit year by year he is able to invest fresh money in his holding, and large areas which were waste only a x^ L^^nort time ago are now covered with prosperous homesteads.</p>
+<p>Or take a man in the same locality or in California who has an irrigated holding of 20 acres. He may be worth 1 or 2 lakhs of rupees; yet he not only works the land himself, but frequently does the whole of the work, his hours being from sunrise to sunset.</p>
+<p>The American holder of somewhat less means will not disdain to work for hire as a navvy in any spare time that he can filch from his farm, and will thus provide himself with additional capital for developing his land.</p>
+<p>In India does any man worth Its.20,000 engage personally in field labour on his own farm, or does any farmer worth Rs.5000 employ his spare time in working for hire ?</p>
+<p>Such instances must be very rare.</p>
+<p>The natural tendency of such men is to engage labour for the performance of their current field operations, and to finance any permanent improvement that they may contemplate by means of a loan.</p>
+<p>Of course it may be said that the reason why the American farmer does not hire more labour is that it is not available, and that the reason why the Indian farmer hires so much labour is that it is available.</p>
+<p>This is so.</p>
+<p>But it is the heavy bill paid for labour which is often inefficient that runs away with the profits of the substantial cultivator.</p>
+<p>The cry nowadays is that owing to the rise in wages the position of the small cultivator who gets his work done by hired labour has become very difficult.</p>
+<p>The onlooker may feel inclined to say “ would that it were impossible ”.</p>
+<p>If the wages for field labour were to rise to Rs.‘2 a day, the small land-holder would probably see the advantage of performing for him­ self most of the work for which he now pays wages, and his labour bill would go down instead of going</p>
+<p>When we contrast the standard of effort in one country with the standard of effort in another and say that the farmers in one country are hard-working and that the farmers of another country are indolent, it does not, of course, mean that all the- farmers in the one country are hard-working or that all the farmers in the other are indolent.</p>
+<p>It is not to be expected anywhere that all will be models of diligence and perseverance; but in countries where a large proportion of the farmers (say 60 per cent.) are keen, hard-working men, we may expect to find agricultural progress, whereas in countries where only a small proportion (say 20 per cent.) of the farmers have de­ veloped these characteristics, we cannot expect to find any general progress.</p>
+<p>Peasant agriculture is most exacting in this respect, and without strenuous ap­ plication and dogged perseverance the cultivator cannot expect success under ordinary conditions. The proportion of hard-working cultivators, therefore, tends to be much the same thing as the proportion of successful cultivators; so that this proportion is a matter of the greatest importance.</p>
+<p>It is to be feared that in India the proportion of really hard-working cultivators is, owing to various causes, not so large as it should be, and it becomes necessary for us to consider these causes briefly, though any elaborate analysis of the foundations of national character would be out of place here.</p>
+<p>The factors in the formation of national character are usually divided into three groups, viz.:—</p>
+<p>1. Race.</p>
+<p>2. Physical environment, including climate, soil, water facilities, etc.</p>
+<p>To this group may be added the presence or absence of widespread and debilitating diseases such as malaria, hook-worm, guinea-worm, etc.</p>
+<p>No doubt such diseases are susceptible of pre­ vention and cure at the hand of man, and are not quite of the same class as the factor of climate which is not susceptible of material modification by such means; but for practical convenience it is desirable to include them in this group, since the effect of their operation over centuries is similar to that of the climate. 3. Institutions, including religion, education, gov­ ernment, and the many and diverse social customs which surround us. In estimating the part which any one of these groups or factors plays in the moulding of national character, the difficulty is that when instituting a comparison between the peoples of various countries with a view to consider how much weight must be attached to any one factor, it will usually be found that there are more variants than one as between any two countries.</p>
+<p>Supposing, for instance, the problem is how far race is accountable for the difference of ^ civilisation found amongst Europeans and Negroes, respectively, it will be found that not only does the race of men varjyhetween Europe and Central Africa, but the climate and institutions also vary largely between the two continents, so that it becomes diffi­ cult to allot to any one factor its due share in the variation between the two civilisations.</p>
+<p>We know, however, of what enormous importance race is in the vegetahle world and amongst the lower animals, and it is only reasonable to assign to racial inheritance a position of importance in the case of man; indeed many scientific writers attach the greatest importance to it.</p>
+<p>In some countries where large movements of population have taken place in comparatively modern times, history may give us some clue as to the charac­ teristics of the various elements of the population. Mr. Theodore Eoosevelt makes the following claim for the United States of America : “ The first colon­ ists to our shores were pioneers who pushed west­ wards into the wilderness and laid the foundation for new commonwealths.</p>
+<p>They were men of hope and expectation, of enterprise and energy; for the men of dull content or more dull despair had no part in the great movement into and across the new world.</p>
+<p>Our country has been populated byVpioneers, and therefore it has more energy, more enterprise, more expansive power than any other in the wide world.”</p>
+<p>Similarly it is claimed for England that its racial inheritance from the vigorous races of Angles, Saxons, Danes and Normans was good, and was at a later date fortified by the emigration into England of Flemings, French Huguenots and others who had the courage and reso­ lution to leav^- their own country and to migrate to England rather than submit to oppression.</p>
+<p>The existence of two distinct races in the United States of America, the White and the Negro popu­ lations, working side by side in identical climates and under similar institutions, offers an opportunity to estimate by actual statistics the variation in efficiency due to race, while if we make a cross division between northern and southern States the variation due to climate may be computed in the case of each race. The census of the United States of America for 1910 gives the following index figures showing the relative efficiency of White and Negro farmers in the North and South, respectively, the figures representing in each case the average of what the members of each group actually produce in the year—</p>
+<p>Northern Whites.</p>
+<p>100 per cent.</p>
+<p>Southern Whites.</p>
+<p>Northern Negroes</p>
+<p>Southern Negroes Taking these figures at their face value the com­ parison is very instructive.</p>
+<p>Apparently the White farmer working in the northern States produces twice as much as either the White farmer in the southern States or the Negro farmer in the northern States, and three times as much as the Negro farmer in the southern States.</p>
+<p>If this is so it is clear that the ^ influence of both race and climate is very great, and that the effect of each on production is very similar in the case quoted.</p>
+<p>It is not proposed to attempt any analysis of the ingredients of the Indian population with a view to estimate their efficiency values, but it must be clear to the most casual observer that there is a great differ­ ence between the characteristics of the various classes which make up the population.</p>
+<p>Not only are the members of the various castes quite distinct racially, but the specialisation in occupation brought about by caste observances has had a marked influence on them.</p>
+<p>The aptitude of the Brahman for intellectual work, of the Bania for mercantile business, and of the Kunbi for agriculture are well known, while the dis­ inclination of the Bliil to any permanent occupation involving hard work and discipline is generally recog­ nised.</p>
+<p>It would be difficult to find in any one country a permanent population which presents more dis­ tinctions of race, or between any two countries popu­ lations whose mental outlook differs more than does that of (let us say) the Brahman and the Bhil.</p>
+<p>Yet in spite of the rigid racial cleavage, in spite of the specialisation in occupation which results from caste customs, it is quite possible to find keen and industri­ ous cultivators both amongst Brahmans and amongst Bliils, and it is only by taking averages that we can say that under identical conditions one race is more efficient in agriculture than another, as can be said with confidence of the old-fashioned* working Patidars of Gujarat, as compared with the Koli cultivators of the same locality.</p>
+<p>The effect of climate on the energy of workers must be recognised in some degree by all, but has been worked out in much detail for the varied climates of the United States of America by Professor Hunting­ don.*</p>
+<p>From an interesting series of records of work done under varying climatic conditions he has deduced that the important climatic factors, so far as they affect human energy, are the mean temperature from month to month, the amount of change from one day to another and the relative humidity.</p>
+<p>The optimum temperature for factory work is a daily mean of 60° for people of North European stock and 65° for people of South European stock.</p>
+<p>In the case of mental work a daily mean of about 40° is the best.</p>
+<p>The best climate for physical and mental work combined is one in which the daily mean never falls below 38' or rises above 65°.</p>
+<p>Marked seasonal changes are bene­ ficial provided that they are not too violent. As regards humidity, with an average temperature of 50° the best work is done with a relative humidity of 75 per cent., and with an average temperature of 65° to 70° a relative humidity of about 60 per cent, is the best, while at higher temperatures a lower humidity percentage is desirable.</p>
+<p>The amount of change in the weather and temperature from one day to another has a great influence on human energy.</p>
+<p>Such changes depend<sup id="fnref:p167-1"><a class="footnote-ref" href="#fn:p167-1">1</a></sup> largely on cyclonic storms, and the fact that a great storm belt circles round the North Pole, taking in its course parts of North America, England, North France and the Baltic provinces of Germany gives a great advantage to those countries, apart from the advantage which they enjoy in the matter of temperature.</p>
+<p>Uni­ formity of climate, even when the temperature is suitable, has a distinctly deadening effect.</p>
+<p>Professor Huntingdon gives detailed figures regard­ ing the effect of climate on factory production. New England production is highest in the stimulating month of November and is denoted by the index figure of 100.</p>
+<p>The heat of July reduces production to 94, and the cold of January reduces it below 90.</p>
+<p>In the wanner climate of Florida, on the other hand, the maximum efficiency is obtained during the winter months of November to March. The effect of humidity and of sudden changes in the weather due to storms can be measured in the same way, though with less accuracy, and there can be no doubt that the total influence of the various climatic factors is very great; indeed the conclusion of the author is that the degree of human energy that is found or can be expected in any country, is largely governed by the climate of that country, estimated in terms of the factors men­ tioned above.</p>
+<p>On this basis he places India low in the list of countries graded according to the climatic advantages which they enjoy, and expresses the opinion that if the influence of climate were fully appreciated immense seasonal movements of the populations of tropical countries would take place, and advocates a great development of migration to hill stations for all brain workers.</p>
+<p>In his concluding re­ marks he says : “ In tropical countries we may perhaps expect that some day millions of people will not only move to other climates during part of each year, but that many will move back and forth from the lowlands to the highlands every few days.</p>
+<p>Their work may be arranged so that they can spend two or three days a week in the highlands and the rest in the lowlands.”</p>
+<p>The influence of climate, however, does not end with its direct effect on human energy, as mentioned above; for it often has indirect effects which are of a far-reaching nature.</p>
+<p>In India we have a purely seasonal rainfall, and as a result of this the cultivators have for the most part been accustomed to periods of enforced idleness, to conditions of intermittent labour; and there can be little doubt that irregularity of labour produces bad results, including a condition of apathy and helplessness, which, being transmitted through centuries, acquires the rigidity of a race characteristic.</p>
+<p>Turning now to the third group of factors included under the heading “ institutions,” it would be impos­ sible to deal with such matters in detail without traversing the whole range of Social Science, and it is not proposed to consider the effects of religion, education or governmental organisation.</p>
+<p>A well-known writer on Social Science says : “ We have a law of civilisation which has all the force of a law of nature, so uniform is its action ; namely, that a ^^'-^emlisation or state of society invariably conforms to the religion with which it is associated.</p>
+<p>The amount of civilisation achieved is, in fact, the amount of pro­ gress permitted by the religion, which, in most cases, sets such limits to further progress as cannot be passed unless the religion be first abandoned.”</p>
+<p>Others again make similar claims regarding the supreme impor­ tance of education, the system of government and social organisation.</p>
+<p>There can be no doubt about the influence of all these matters in the formation of national character, but all that it is possible to do here is to call attention to the fact that there exist in India certain laws and customs which operate directly against agricultural progress.</p>
+<p>Some of these have already been mentioned, such as the law of inherit­ ance in the case of land, the religious obligations towards cattle, and the caste objections to the use of night-soil as manure.</p>
+<p>Others might be instanced such as religious objections of some classes to take the life of animals and insects which damage crops in the field, and the obligation even to take active measures to preserve the life of weevils which ruin the grain in the storehouse.</p>
+<p>From n more general point of view also we cannot omit a consideration of the fact that in the Hindu system the joint family and not the individual is the unit.</p>
+<p>Within the joint family there is complete community of interests and property.</p>
+<p>The members of the family are assured of maintenance from the family funds not only for them­ selves but for as many children as they choose to bring into the world.</p>
+<p>No doubt many moral and social advantages can be and are claimed for this arrangement, but it is a question whether they are not bought at too high a price, since, from the eco­ nomic point of view, the joint family has the disad­ vantages inherent in any communistic system. such a system the individual is. little affected by the incentive of personal ambition or the spur of dire necessity.</p>
+<p>Professor Mukerjee,* after claiming many advantages for the institution of the joint Hindu family, admits that on the economic side the system has grave defects, and remarks with regard to i t “ New investments of capital are disliked. The system discourages individual initiative, and consequently there is a loss of personal energy.</p>
+<p>The stimulus to individual exertion not being very great progress is difficult.” W e have now considered as far as possible all the causes which do or conceivably may reduce the standard of energy of the Indian cultivators, and the process is, of necessity, a depressing one.</p>
+<p>There are many obstacles to progress, but some of them, at any rate, may be surmounted when once their im­ portance is recognised; and there are grounds for definite optimism in the fact that in all tracts there can be found some cultivators who work hard and continuously throughout the year, and whose industry will compare favourably with that of the farmer in<sup id="fnref:p171-1"><a class="footnote-ref" href="#fn:p171-1">2</a></sup> any country.</p>
+<p>Anyone who will attempt to analyse the circumstances which call into operation the pro­ ductive energy of this select band will find ready to hand the materials for a most instructive study. Further, a class of men has come into existence during recent years who make a practice of hiring semi­ derelict or half-cultivated land for a period of ten years or so, and working it for all it is worth. They usually select a tract where either rainfall or irrigation facilities are good, and where profitable commercial crops can be grown.</p>
+<p>Such cases are nowadays numerous in the cotton and sugar-cane tracts, and the men in question frequently show much energy, technical skill and business ability. They usually make good profits, often teach their neighbours a good deal that they did not know before, and are quite ready to shift from one locality to another when they can see good prospects in doing so.</p>
+<p>There are, therefore, individuals who manage to avoid or surmount the obstacles to progress which We have considered in this chapter. It must be the object of any considered agricultural policy to enable others to do the same, and so to call into activity potential energy which is now latent, and to liberate productive forces which are now repressed.</p>
+<p>Such a policy will be considered in the next chapter; but before concluding this chapter it may be instructive to cite a well-authenticated case where the standard of productivity and material welfare were greatly raised in a short period amongst large bodies of Indian agricultural labourers.</p>
+<p>The case referred to is the case of the indentured Indian labourers work­ ing in Trinidad, Jamaica, British Guiana and Fiji.</p>
+<p>The condition of the Indians in these colonies was inquired into in 1913 by special commissioners who submitted a detailed* report on the subject. regards the material change in the welfare of the Indian emigrants the following statement from the report may be quoted as follows: “ The great majority of emigrants exchanged grinding poverty with practically no hope of betterment for a condi­ tion varying from simple but secure comfort to solid prosperity.</p>
+<p>Emigrants live under very much better conditions than their relations in India, and have had opportunities for prospering which exceeded their wildest dreams.”</p>
+<p>The evidence of the material prosperity of these Indians is clear from the figures quoted for Trinidad, where in ten years Indians had bought land worth £72,000, where the annual deposits of Indians in the Government savings bank were £80,000, and the annual remittances of Indians to India £3000.</p>
+<p>It is further recorded that after the period of indentured labour is finished the majority of these emigrants acquire from 10 to 20 acres of rice land and live in considerable comfort, while some become rich and acquire incomes of £500, £1000 and even £2000 a year.</p>
+<p>This constitutes a somewhat<sup id="fnref:p173-1"><a class="footnote-ref" href="#fn:p173-1">3</a></sup> remarkable change in the position of men recruited from the poorest classes in the congested districts of the United Provinces and Bihar, with populations of 700 to 900 to the square mile, whose prospects at the time were practically bounded by a daily wage of 2 annas. As regards the change in the standard of effi­ ciency of these emigrants, their history on arrival in the colony is interesting.</p>
+<p>On arrival it is found that the labour of half to three-quarters ©f them is useless, as they are suffering from hook-worm (ankylostomiasis), the debilitating effects of which are well known, and it is not until they have spent some time in hospital and got cured of this, that they can be put to work at all.</p>
+<p>When put to work on the piece-work system current in these colonies, it is found that in the first year even industrious men earn from 10 to 15 per cent, less than the older hands, not because they are unaccustomed to agricultural labour, but because they have no experience of working for 5 or 5| days a week, for 7 hours a day, at work which requires constant muscular effort.</p>
+<p>They have been accustomed to long hours at a slow pace with irregular tasks.</p>
+<p>Even after the first year of discipline some 10 to 20 per cent, of the emigrants would be glad to limit their work to 3 or 4 days a week, since they can live comfortably on the pay that that amount of labour would bring in ; but the rules of indenture forbid this.</p>
+<p>From an early date an emigrant can easily save 2s. a wTeek, and as his efficiency increases he can save two or three times this amount.</p>
+<p>Finally, when his period of indenture is finished and he starts working for himself his efficiency increases by an amount which is variously estimated at 25 and 50 per cent.</p>
+<p>In effecting this change the factors of race and climate had no part; for the men were Indians of the poorest classes, and the climate of the countries to which they emigrated was a tropical climate. The change that occurred was a change of institu­ tions, and from the group of influences we may eliminate the factors of religion, education and govern­ ment, for no change in these matters affected the indentured Indian emigrants.</p>
+<p>What happened was this.</p>
+<p>Upon arrival in the colony the emigrant came into contact for the first time in his life with an organised and capitalised industry which supplied -him with permanent work at a reasonable wage, and in­ cidentally with effective medical assistance.</p>
+<p>But this would not have been of much use to him unless he had been able to increase the efficiency of his labour so as to take advantage of this opportunity. The road to increased efficiency was opened to him when he escaped from the social and economic regulations and restrictions of family, caste and village organisations.</p>
+<p>The mill-stone of family obligations, that weighs down so many men from their earliest years, as a result of the obligation of early marriage, was removed.</p>
+<p>The caste rules which assign or prohibit particular work and par­ ticular methods of work to each man were no longer ^ ^ ij^ n d in g.</p>
+<p>He found himself a free economic unit with work ready to hand and every incentive to undertake it to the extent of his capacity. these circumstances he learned discipline and ad­ opted new standards of labour.</p>
+<p>Last, but not least, the fact that land could be purchased in suitable holdings afforded a good incentive to ambition and to thrift, and an excellent investment for his capital and for his labour, when the period of indentured labour was completed.</p>
+<p>CHAPTER IX.</p>
+<p>AN AGRICULTURAL POLICY FOR W ESTERN INDIA. W e have now considered in' detail the conditions under which agricultural progress takes place, and analysed both the direct causes from which increased production results, and the more remote causes through the operation of which progress becomes possible. When it is found in any country that much larger crops are being produced than was formerly the case, the immediate cause will probably be traced to the increased use of manure, to better implements, or to the adoption of more profitable lines of production; but the question will still remain to be answered as to how the organisation of the farmers was improved, how the requisite capital and intelligence were at­ tracted to the industry, how the productive energies of the people were stimulated to the extent necessary for such a change.</p>
+<p>Examples have been given of the methods by which rapid progress was achieved in other countries, and it has been shown that while agricultural progress can be claimed in Western India, the movement is restricted and the pace is slow. Finally the probable causes of this comparative stagnation have been suggested.</p>
+<p>It now remains to</p>
+<p>1C8 Consider whether it is possible to formulate a forward policy calculated to secure general agricultural pro­ gress at a more rapid rate.</p>
+<p>Before, however, we attempt this task it is essential to consider whether India wishes for agricultural progress, as denoted by enhanced production resulting in the greater material prosperity of the peasantry; and, if so, what price she is prepared to pay for it. Now, there can be no doubt that amongst the people in general the desire for such progress is not so strong in India as in many other countries.</p>
+<p>Speaking of rural India Professor Mukerjee says: “ There is no desire for a better, more comfortable living, both amongst the cultivators as well as amongst the artisans.</p>
+<p>The village communities are the most complete and the most contented in the world. Within their self-sufficing confines, trade is no vulgar source of profit for which men scheme and strive, but a calling, often a holy calling, handed down from father to son through generations, each with its own unchanging ideals, its zealously guarded crafts.” This is, no doubt, a fairly correct estimate of the typical attitude of many Indian cultivators, though it hardly agrees with some of the opinions expressed in the last chapter; and it is only in the present time that any marked change of attitude is observable. This has led many people to question the desirability of schemes put forward for the material advancement of the peasantry.</p>
+<p>With reference to some such schemes, a former Governor of Bombay remarked not</p>
+<p><em>Scan pages 151–178 of the <a href="https://www.indianculture.gov.in/rare-books/title=Agricultural_Progress_in_Western_India/nid=241622">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p167-1">
+<p>“ Climate and Civilisation,’’ by Ellsworth Huntingdon (Yale University Press).&#160;<a class="footnote-backref" href="#fnref:p167-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p171-1">
+<p>“ The Foundations of Indian Economics,” Chap. III., by Radhakamal Mukerjee (Longmans, 1916),&#160;<a class="footnote-backref" href="#fnref:p171-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p173-1">
+<p>“ Report on the Condition of Indian Immigrants,” etc., by J. McNeill and Chimman Lai (Government Central Press, Simla 1914).&#160;<a class="footnote-backref" href="#fnref:p173-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="organisation.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. ORGANISATION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. ORGANISATION
+</div>
+</div>
+</a>
+<a href="policy-for-western-india.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. POLICY FOR WESTERN INDIA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. POLICY FOR WESTERN INDIA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

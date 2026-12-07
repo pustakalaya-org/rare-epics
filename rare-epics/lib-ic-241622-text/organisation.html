@@ -1,0 +1,537 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-ic-241622-text/organisation.html">
+<link rel="prev" href="chapter-v-technique.html">
+<link rel="next" href="the-human-factor.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2ead9771f8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. ORGANISATION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-organisation" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. ORGANISATION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Agricultural Progress in Western India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="agricultural-progress-in-western-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+AGRICULTURAL PROGRESS IN WESTERN INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="condition-of-the-peasantry.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CONDITION OF THE PEASANTRY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="progress-in-other-countries.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. PROGRESS IN OTHER COUNTRIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="progress-in-western-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. PROGRESS IN WESTERN INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v-technique.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER V. TECHNIQUE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. ORGANISATION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="organisation.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. ORGANISATION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-organisation" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 ORGANISATION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-human-factor.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE HUMAN FACTOR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="policy-for-western-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. POLICY FOR WESTERN INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX III
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-organisation" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 ORGANISATION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-organisation">Chapter 5: ORGANISATION<a class="headerlink" href="#chapter-5-organisation" title="Permanent link">&para;</a></h1>
+<h2 id="51-organisation">5.1 ORGANISATION<a class="headerlink" href="#51-organisation" title="Permanent link">&para;</a></h2>
+<p>Xjs,Acan be secured as in the case of industrial enterprise; but it is certain, none the less, that success in agri­ culture depends largely on factors similar to those already enumerated.</p>
+<p>Are the size and distribution of the holding suitable?</p>
+<p>Is it properly equipped and stocked?</p>
+<p>These are questions which must be answered before success or failure can be attributed to the personal characteristics and skill of the farmer. To revert to the analogy of the factory.</p>
+<p>Suppose that the directors of a cotton mill in Bombay were to call in an expert to advise them as to what was wrong with their system of weaving, and the expert were to find that the mill was situated at Dadar, the offices in Byculla, and the godowns at Colaba, that the engines were much too large for the work that they had to do, the number of looms too small to turn out produce sufficient to support the cost of management, and the working capital inadequate.</p>
+<p>In such a case the weaving expert would assuredly say: “ First get all your buildings conveniently situated in one place, increase the number of your looms, and put your finances in order, and then call me in for technical advice ”.</p>
+<p>This is the problem that the Agricultural Department so frequently has to face when called in to advise cultivators.</p>
+<p>It is often the organisation which is W’rong, not the technical skill; and though there is usually ample room for improvement in the latter, many obvious improvements which might otherwise be suggested are found to be hopelessly blocked by the economic circumstances.</p>
+<p>There are many physical obstacles for the chemist, the botanist and the engineer to surmount, but the value of their assistance must be seriously discounted where the obstacles which dominate the situation are economic; and this state of affairs must continue until the economic difficulties are overcome. First let us consider the internal organisation of the farm.</p>
+<p>The thing which strikes most observers is that the Indian cultivator trusts too much to a single crop, and that he has few subsidiary sources of industry or income.</p>
+<p>The man who puts all his eggs in one basket runs an obvious risk, but, apart from that, such a system must tend to concentrate all the farm work at certain seasons and to leave the farmer, with little to do at other times of the year.</p>
+<p>This is what actually happens; and, as a result, people are always searching for some subsidiary industry with which the farmer can fill up his spare time.</p>
+<p>If techni­ cal skill of a kind which is now conspicuously absent can be developed, some use might be found for the cultivator's spare time in working up the raw materials of wood, bamboos or stone into finished products; but at present there is little movement in this direction, and such work is mainly carried on by definite classes of specialised workers.</p>
+<p>Attempts have been made to get cultivators to take up unskilled work such as cotton spinning by hand, but in view of the efficiency of spin­ ning mills such operations can be justified economically only on the assumption that the cultivator now wastes so much of his time that any work which he does, .'ox^y however badly paid, will be better than nothing. fortunately the existing facts in many cases justify such an assumption ; but to condemn the cultivator to this uphill and uneven competition is a counsel of despair.</p>
+<p>The subsidiary industry par excellence of the cultivator should be the breeding and rearing of live stock, which provides an occupation and an income at all seasons, and returns to the soil the manure which is necessary to maintain it in high fertility. There is a good demand for milk and milk products, as well as for poultry, eggs and mutton; and even the smallest cultivators might keep cows, buffaloes, goats or poultry.</p>
+<p>But it is here that their defective organisation tells against them.</p>
+<p>Not only are their holdings scattered as noted in Chapter IV., but their villages are congested, and the people live crowded into small village sites which give them no facilities for keeping live stock.</p>
+<p>Most cultivators do try to keep some farm animals, but the difficulties caused by lack of accommodation in the village are considerable, and the fact that the animals are crowded into their houses in the village, while the fodder stack is in their fields at a distance, and the manure heap outside the village, prevents the orderly development of the in­ dustry so far as most cultivators are concerned.</p>
+<p>This leads to the result that where economic cattle are bred on satisfactory lines, the work is usually done by pro­ fessional breeders who take special steps to organise the business on workable lines, and not by the ordinary cultivator as a subsidiary occupation to the tillage of \~ the fields.</p>
+<p>It would be of the greatest advantage to the cultivator if he were in a position to undertake the breeding and feeding of live stock on systematic lines as part of his ordinary business ; but this can hardly be done generally until the existing circumstances of scattered holdings and congested villages are modified. Meanwhile the cultivators are unable to take advan­ tage of what should be their principal subsidiary industry, and suffer every year from long periods of enforced inactivity when field work comes to an end.</p>
+<p>From the point of view of organisation the size of the holding is a matter of importance, especially in a country where the tillage is done by bullock power and not by hand.</p>
+<p>As already noted there is room for much diversity of size in holdings, but for the ordin­ ary peasant farmer, in a country where the population presses heavily on the soil, the size of an economic holding is roughly limited in one direction by the maximum area that a pair of bullocks can cultivate, and in the other by the minimum area that can afford the cost of a pair of bullocks.</p>
+<p>It is not necessary to consider the upper limit, but as regards the lower limit most of the holdings are too small to conform to this ideal.</p>
+<p>In many parts of India the period for which, under existing practices, farm work can be found for the cattle is very short. Thus in the Konkan the period of farm work for cattle is practically con­ fined to June and July, and in parts of the eastern Deccan, where ploughing is hardly practised, the Work consists of harrowing and sowihg for the rabi crop between August and October.</p>
+<p>No doubt at such times there is a great rush of work, but at other sea­ sons there is practically no farm work for the bullocks to do.</p>
+<p>Therefore it is, and must be, the object of most cultivators to keep as few bullocks as possible; and in the east Deccan the best cultivators aim at keeping only one pair for 25 acres, while the average is nearer one pair for 40 acres.</p>
+<p>In the highly culti­ vated tracts, where there is little or no free grazing, it will cost about Rs.200 a year to support a pair of large bullocks.</p>
+<p>If a farmer has 40 or 20 acres, the annual cost, per acre, of maintaining his bullocks comes to Rs.5 or RsJO.</p>
+<p>This is a heavy charge, but endurable.</p>
+<p>When, however, a man in such a tract has only 10 acres, the annual charge, per acre, would work out at Rs.20.</p>
+<p>This is prohibitive.</p>
+<p>Such a man would probably solve the difficulty, either by keeping small bullocks and under-feeding them, or by keep­ ing none.</p>
+<p>Neither alternative is satisfactory.</p>
+<p>The difficulty of the cultivator and the so-called scarcity of cattle do not arise solely from the fact that sufficient work cattle are not bred or that their price is higher than he cares to pay, but largely from the fact that many of the holdings are not economic units which will support a pair of bullocks. If you were to present a pair of fine bullocks to a man owning 10 acres or less of rabi land in a region where there was little free grazing, coupled with the condition that he must not sell them or give them away, he would have the alternative of starving them or of becoming a cartman himself; otherwise they would rapidly eat him out of house and home.</p>
+<p>To show that this picture is not exaggerated it is only necessary to make out a rough profit and loss account for the agriculture of any Deccan village, and it will be seen that the cost of maintaining the plough bullocks amounts to the value of about one-third of the gross produce of the fields, and that too in spite of the fact that most of the cultivators declare that they have not got sufficient bullocks to till their fields properly, that many of them make a practice of selling off their bullocks at a ruinous loss at the end of each cultivating season, and that some, who own no bullocks at all, contemplate nothing but the most rudimentary tillage operations, and trust to hiring or borrowing the bullocks neces­ sary for this pm'pose.</p>
+<p>The external organisation of the farmer is hardly less important than the internal organisation of the farm.</p>
+<p>How can he purchase his necessities and market his produce to the best advantage?</p>
+<p>His de­ mands on the outside world are few and far between, but such as they are, they have to be supplied. At the least, he needs the implements of tillage, some con­ centrated manure for irrigated fields, good seed and efficient milk and draught animals; and he often re­ quires an advance to finance such purchases.</p>
+<p>With good security to offer he can usually obtain a loan from the village money-lender at an interest of 15 per cent, and upwards, but agencies for supplying the articles themselves are very defective; indeed it is only in the last few years that agencies have come into existence which aim at supplying implements superior to those which the village carpenter and blacksmith can make, or seed better than can be secured by the casual methods with which the farmers have hitherto been content.</p>
+<p>The establishment of such agencies may be regarded as a milestone on the road of agricultural progress, and there is ample room for developments of this kind on the part of private firms.</p>
+<p>Such developments are bound to come in the near future, and deserve every encouragement; but the most striking progress in this respect that has been achieved is due to the co-operative movement, which has made such rapid strides in India during recent years.</p>
+<p>It was only in 1904 that an effort was made to introduce into India the system of co-opera­ five credit which had proved so successful in parts of Europe, but it was soon evident that the movement was one which contained the elements of success for India, and by 1910 no less than 152 rural co-operative credit societies had been established in the Bombay Presidency, with a membership of 10,000 and a work­ ing capital of Rs.4 lakhs.</p>
+<p>By 1920 the number of agricultural co-operative societies in the Bombay Presidency had increased to 2000 with a membership of 150,000, a working capital of well over Rs.l crore and a reserve fund of Ks.74 lakhs. It will be realised from these figures that the co-operative movement is now beginning to have a real influence on the re­ sources of cultivators as a whole.</p>
+<p>In some tracts its influence is still negligible, but in a district like the Dharwar district, where there is a co-operative society in more than o n e-l^ d of the total number of villages, its influence is considerable.</p>
+<p>The above figures are exclusive of the non-agricultural credit societies ex­ isting in the Bombay Presidency, which have a work­ ing capital of Rs.68 lakhs.</p>
+<p>The societies are linked together by Guaranteeing Unions, and the finance of the movement is assisted by District Banks which tap local capital, and by the Central Provincial Co­ operative Bank which is in touch with the larger money market of .Bombay.</p>
+<p>The strength of the system has been demonstrated in recent years of financial difficulty, and the momentum which the co-operative movement has acquired, as a result of the disinterested labours of many enthusiastic workers, permits the expectation that before many years the bulk of the cultivators will be enabled to realise their credit to the full, and to obtain as much capital for current operations or for productive developments as it is safe for them to handle. There is, however, assistance of another kind, of which the cultivator stands in need for the supply of his requirements and for the marketing of his pro­ duce.</p>
+<p>The establishment of Co-operative Societies for such purposes is a recent offshoot of the credit movement, but by 1920 there were 102 such societies in the Bombay Presidency, of which twenty-six were for the supply of manure, nineteen for the supply of seed and thirteen for the supply of implements. There were eight dairy societies, fourteen societies for the breeding of cattle, four for cattle insurance and eighteen for the sale of coiton and other agri­ cultural produce.</p>
+<p>It is not proposed to insist on the obvious advantages to be derived from such agencies, or to go into the details of the working of existing societies; but a short account of the marketing of cotton may give some idea of the difficulties and loss which the cultivator experiences in dealing with a badly organised and insensitive market, and of the vast field of action which lies open to co-operative effort.</p>
+<p>The case of cotton is selected because it is the article of the greatest importance that is marketed in western India, and the cotton trade is more fully organised than any other trade which deals with raw material.</p>
+<p>In some parts the cultivators bring their cotton to the market and give it to a broker to sell for them, in other parts the custom is for the dealers to go to the villages and buy up the cotton, but in either case a number of small lots will be lumped together and sold in bulk to some purchaser.</p>
+<p>In grading the cotton there are three main points for considera­ tion, viz.: class (cleanliness), ginning percentage and staple.</p>
+<p>The grading done is extremely rough and rudimentary.</p>
+<p>A casual glance will show whether the cotton is unusually dirty and leafy, and, if it is, a slight deduction in price is made on this account. Some indication of the ginning percentage is obtain­ able by the feel of the cotton, and the dealers will give rather more for cotton which this test indicates as having a high ginning percentage; but how in­ accurate this test is may he gathered from the follow­ ing facts.</p>
+<p>Three samples of seed cotton with ascertained ginning percentages of 22, 25 and 28, respectively, were submitted to a number of dealers in the southern Maratha country.</p>
+<p>The latter failed to detect any difference between the samples with per­ centages of 22 and 25, and valued them at the ordin­ ary market rate.</p>
+<p>They agreed, however,- that the third sample was of somewhat higher ginning per­ centage, and on this account valued it at Es.2 per naga (1844 lb.) above the ordinary market rate. point of fact the difference in value between samples (1) and (2) and between samples (2) and (3) was Bs.lfi, and between (1) and (3) was Es.32.</p>
+<p>This shows how insensitive the market is even with regard to a matter so easy to ascertain as ginning percentage In the matter of staple the qualities which the millowner values are length, strength and uniformity. These qualities are very difficult to assess in the case of seed cotton, and even -when samples of clean cotton are submitted to large Bombay firms, the sample which one firm places at the head of the list will bo placed by another firm at the bottom.</p>
+<p>Some assert that the spinning testis the only safe guide, and this test, of course, cannot be applied to seed cotton. The result is that seed cotton can hardly be said to be graded at all for staple, and it is generally assumed for trade purposes that all the cotton of one — T;ract is oi the same staple, though it may be well known that such is not the case.</p>
+<p>So much for the inefficient methods of valuation upon which the cotton passes from the hands of the cultivator to those of the small dealer.</p>
+<p>The dealer, of course, protects himself from loss by the price that he offers.</p>
+<p>After the cotton has passed into the hands of the dealer anything may happen to it.</p>
+<p>Long and short-stapled cottons are freely mixed by the dealers, short-stapled seed cotton from Khandesh is taken to Hubli to be mixed at the ginneries with the long-stapled Kumpta cotton, and bales of Khandesh cotton go down to Surat to get the Surat mark and be passed off as long-stapled cotton.</p>
+<p>Short-stapled cotton from Kathiawar pours into Gujarat by rail and boat for mixture with Broach cotton, and even cotton waste from the Bombay mills is sent up country for pur­ poses of adulterating cotton.</p>
+<p>Not only this, but the cotton is often deliberately damped before pressing, to increase its weight, though it is well known that this rots the fibre.</p>
+<p>That such practices take place is a matter of common knowledge, and was freely commented on by the Cotton Committee which sat in 1918.</p>
+<p>Some people agree that such practices are short-sighted, others call them dishonest; but, as a whole, the trade has accepted them as inevitable. How do they affect the cultivator ? Most disastrously. It is the cultivator who pays for all this inefficiency and fraud.</p>
+<p>The millowner and the exporter know that Jnost of the cotton is mixed and adulterated, and y for it as such, so that the cultivator gets a lower price than he would otherwise get.</p>
+<p>Further, he, too, is caught up in the vicious circle; for knowing that he will get little or no premium for good-stapled, clean cotton, he is quite content to grow anything that will pass as cotton and to market it with a liberal allowance of leaf and dirt.</p>
+<p>The Agricultural Department also is faced with two problems.</p>
+<p>In the first place how can the cultivator be induced to grow superior cottons when the market is so insensitive to quality that he cannot get a superior price for them ?</p>
+<p>In the second place what is the use of securing the growth of pure strains of cotton in the field when the cotton will not come on the market pure ?</p>
+<p>During the last few years the margin in price between long and short-stapled cotton has widened, and this has tended to help matters. is possible that in time the trade may realise that the present vicious circle must be broken; though the out­ cry raised in Bombay during 1920, when the Cotton Contracts Board insisted on a reasonably high stand­ ard for Broach cotton, is not encouraging.</p>
+<p>Much benefit also may be looked for if legislation results from the proposals of the Cotton Committee to regu­ late the movements of cotton and to secure that every bale shall be stamped so as to show the ginnery and press of its origin.</p>
+<p>The safest course, however, is for the cultivator to help himself and to organise the co­ operative sale of cotton on a large scale.</p>
+<p>A beginning has been made in this direction, and in 1920 six * jperative cotton sale societies in the Bombay Presi­ dency marketed cotton worth Rs.30 lakhs.</p>
+<p>The work that lies before such societies is of great magnitude and difficulty.</p>
+<p>Their operations are bound to arouse the enmity of interested dealers; but if they can un­ dertake careful grading and establish a reputation for honest dealing, they will accomplish a great work not only for the cotton cultivators but also for the cotton trade in India.</p>
+<p>The case of cotton has been treated in some detail, but it is regrettable to have to state that, apart from cotton, much other agricultural pro­ duce comes on the market in a dirty and adulterated state, notably such articles as milk, ghi, hemp and wheat.</p>
+<p>It is not proposed to discuss the circum­ stances of each case nor to suggest how the several problems should be dealt with ; but it is important to call attention to the fact that it is the cultivator who is the ultimate loser, when the marketing of agricultural produce is conducted on a basis of inefficiency or fraud.</p>
+<p>There is one other subject which, perhaps, hardly falls under the heading of organisation, but which may be suitably dealt with here, since it is included, together with facilities for credit and marketing, in v.’hat may be termed the machinery of argicultural progress.</p>
+<p>The subject referred to is agricultural edu­ cation.</p>
+<p>This is provided for in the higher grades by the agricultural college at Poona and the veterinary college at Bombay, at which colleges some 300 students receive a good scientific and practical edu­ cation in agriculture and veterinary science.</p>
+<p>This is not a lavish provision for a population of 30,000,000, but it meets with the present demand for such edu­ cation in English, and the colleges are freely resorted to by the sons of the larger land-owners and of pro­ fessional men who wish to take up farming on modern lines or to find employment in some technical depart­ ment of Government.</p>
+<p>The agricultural and veterin­ ary departments of the Bombay Presidency are re­ cruited from the graduates of these colleges, many of whom, also, join the staff of neighbouring Provinces and States or of more distant regions such as Burma, Assam and Ceylon. Some have even secured positions as skilled agriculturists in distant parts of Asia and Africa.</p>
+<p>For the sons of ordinary substantial culti­ vators special agricultural schools have been estab­ lished in various tracts where a two year course in prac­ tical agriculture is given, with sufficient theoretical instruction to enable the boys to understand the mean­ ing of the practices that they arc called upon to follow. The boys are boarded and lodged free, and instruction is given in the local vernaculai’.</p>
+<p>At present there are only six such schools in the Bombay Presidency, but Government have approved of a scheme to provide an agricultural school for each district in the near future, as finances permit.</p>
+<p>In the abstract these schools appeal strongly to popular sentiment, but to ordinary cultivators the idea of boarding schools is unfamiliar, and there is no great rush of pupils to attend them- The advantages to be derived from them are bound to be realised as time goes on, and their influence on the agricultural technique of the country-side should in time be considerable.</p>
+<p>The criticism has been levelled at them that they are costly and that fees ought to be charged.</p>
+<p>Agricultural education of this kind is certainly more costly than the ordinary edu­ cation as given in the villages, but, as an offset to this, it is also more effective.</p>
+<p>The schools are making headway, and to charge fees at this stage would be to check progress.</p>
+<p>Even when twenty such schools have been established the annual cost to Government will be only Ks.2 lakhs, which is not a large sum when the object aimed at is considered.</p>
+<p>It is true that the cost of such schools would prevent their indefinite multiplication ; hut it may be hoped that, before the present programme has been completed, their popularity amongst the cultivators will greatly<sup id="fnref:p147-1"><a class="footnote-ref" href="#fn:p147-1">1</a></sup></p>
+<p>CHAPTER VIII. I t is a commonplace statement of a certain class of writers that the history of western civilisation is the history of man’s emancipation from the tyranny of his surroundings and that the history of tropica! civilisation is the record of his enslavement to them. Americans in particular are prone to make such state­ ments ; and it is perhaps natural that they should do so, contrasting the enormous and rapid development which they have effected in their own country with the stagnation which they found in such naturally fertile countries as Hawaii and the Philippines when they assumed the rule of those islands.</p>
+<p>Perhaps they are apt to minimise the part which the great physical advantages of their own country have played in this development, and the almost unique opportunity which was presented to the men who divided up a continent amongst themselves.</p>
+<p>Still it was not without a severe struggle that they entered into their heritage and turned it to such good account, and we may forgive the complacency with which they regard their handi­ work.</p>
+<p>139 While, therefore, we may deplore the physical poverty of a tract like the Deccan, we may solace ourselves with the recollection that a civilisation which is based 6n natural advantages, and not on the energy of man, contains within itself the seed of its own destruction.</p>
+<p>The land may be good or bad, and the plough may be good or bad, but it is the man behind the plough who counts for most in the long run.</p>
+<p>Let us consider the progress of his struggle with nature in the Bombay Deccan. The picture of the tropical cultivator -leading a life of contented indolence, his simple wants supplied by a bountiful nature, has no relation to the conditions of the Deccan with its thin layer of soil and its light and capricious rainfall.</p>
+<p>The Deccan picture would rather represent a perpetual struggle in which the cultivator has frequently found himself on his back.</p>
+<p>The early years of the nineteenth century saw desolation in the land, and the last years of that century saw this calamity averted only by elaborate administrative efforts.</p>
+<p>So far the victory has been with nature, and the Famine Relief Code, while it secures the best terms for the vanquished, affords evidence of the defeat.</p>
+<p>If, therefore, we hold that nature can smother her favoured children with too much kindness, we might expect that the niggardliness which she displays to her step-children in the Deccan would brace them to strenuous efforts.</p>
+<p>In part this is so; but the struggle has been too severe for many.</p>
+<p>Without its essential equipment the bravest army cannot expect victory, nor can its morale survive constant defeat. So it is with the Deccan cultivators, many of whom have neither the equipment nor the confidence that leads to victory.</p>
+<p>Let us go into the details of their position.</p>
+<p>Begin­ ning at the bottom of the scale we have the landless labourer who works for hire, a class which is steadily recruited from the smaller land-holders as the pressure of population in the most densely peopled tracts squeezes them out of the position of land-holders. In former times labourers were commonly employed as saldars, or yearly labourers, and often remained in the same employment for many years together, not infrequently serving the same master from father to son for several generations.</p>
+<p>Saldars are still to be found in most parts of the country in relatively small numbers, doing the permanent work of substantial cultivators; but the tendency nowadays is for the labourer to prefer to work for daily wages or on the piece-work system, and the long time service of olden days is now most common in the part of Khandesh or Gujarat where Bhils and Dharalas work for the larger land-holders.</p>
+<p>Formerly it was common for contracts to be made which bound down these people to the conditions of serfs, and it is only in the present time that these classes are beginning to show the indepen­ dence that other labourers have shown for some time past. But the change of conditions does not end there. Employers of agricultural labour throughout the Bombay Presidency tell the same tale, that field labourers are more independent, more difficult to secure and to retain than they formerly were, and that they work less efficiently and for shorter hours, though they draw double or treble the wages.</p>
+<p>Such</p>
+<p><em>Scan pages 133–150 of the <a href="https://www.indianculture.gov.in/rare-books/title=Agricultural_Progress_in_Western_India/nid=241622">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p147-1">
+<p>increase ; and, when this occurs, it will be possible to consider the question of charging fees.&#160;<a class="footnote-backref" href="#fnref:p147-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-v-technique.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. CHAPTER V. TECHNIQUE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. CHAPTER V. TECHNIQUE
+</div>
+</div>
+</a>
+<a href="the-human-factor.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. THE HUMAN FACTOR">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. THE HUMAN FACTOR
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

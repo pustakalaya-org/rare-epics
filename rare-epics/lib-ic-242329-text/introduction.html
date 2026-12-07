@@ -1,0 +1,764 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-ic-242329-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="physical-factors-in-deccan-agriculture.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2ead9771f8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Agricultural Geography of the Deccan Plateau of India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="physical-factors-in-deccan-agriculture.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PHYSICAL FACTORS IN DECCAN AGRICULTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="crop-distribution-on-the-deccan.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CROP DISTRIBUTION ON THE DECCAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="study-of-rural-economy-of-the-deccan.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. STUDY OF RURAL ECONOMY OF THE DECCAN
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>THE SIGNIFICANCE OF AGRICULTURE ON THE DECCAN.</p>
+<p>The study of the Agricultural Geography of the Deccan, is the study of the basis of practically all life in the region ; the sons of the Deccan are tillers of the land, and on the return it gives them for their labours they must live.</p>
+<p>It typifies conditions in India as a whole.</p>
+<p>“ The total population of India is 315 millions, and 75 per cent, of this population is supported by agriculture.</p>
+<p>Totally there is less than one acre of cultivated land per head of the total population, and not more than 1| acres per head for the population which is directly supported by agriculture.</p>
+<p>Not only does the land of India provide for this great population, for, with the exception of sugar, no food is imported from other countries, but a very considerable portion of it is set apart for growing produce which is exported.</p>
+<p>India supplies the whole world with jute ; its cotton crop is the second largest in the world—it sends abroad large quantities of rice, wheat and oil seeds—in fact, it pays its bill for imports of merchandise and treasure, and discharges its other internation­ al debts mainly by the sale of agricultural produce.</p>
+<p>Subtracting the area thus utilised for foreign markets from the total area under cultivation, we shall find that what is left over does not represent more than 2/3 acre per head of population.</p>
+<p>India, therefore, feeds and clothes its population from what 2/3 acre per head can produce.</p>
+<p>There is probably no other country in the world where the land is required to do so much.” 1</p>
+<p>It is the object of this study to see how the land of the Deccan fulfils its obligations to its cultivators.</p>
+<p>Firstly, to analyse the physical basis of the region, its soils and its climate, as determining its productive power, and to survey the production of the region in view of these factors.</p>
+<p>Next, to trace the influence of the physical factors on the agricultural settlement of the region, and, taking these physical and human factors, together with the modifications wrought in them by the West, with its roads, railways, irriga­ tion works, commercial cropping and industry,to analyse the Rural Economy of the different “ production regions ” or “ crop associations.”</p>
+<p>Finally, to show the result of all the factors operating, as reflected by the distribution of population.</p>
+<p>CHAPTER I. PHYSICAL FACTORS IN DECCAN AGRICULTURE, I.—PHYSICAL HISTORY AND GEOLOGY OF DECCAN PLATEAU.</p>
+<p>For the purposes of this study the Deccan plateau has been taken as the triangular mass of highland bounded on the West by the Western, Ghats, on the East by the Eastern Ghats, and with its apex at their junction in the Nilgiris.</p>
+<p>On the North it is limited by the batpuras and their continuations the Mahadeo and Maikal ranges ; the North Eastern boundary of the plateau is taken as the watershed between the Mahaaadi and the Godaveri rivers The Mahaaadi basin has been excluded from this study for several reasons.<sup id="fnref:p7-1"><a class="footnote-ref" href="#fn:p7-1">1</a></sup> First, it drains a region orientated to the Bengal region in its economic life rather than to the Deccan, from which it is shut off by the rugged forested country of Bastar and Vizagapatam.</p>
+<p>Secondly, the basin comes within the region of heavy and certain rainfall typical of the Lower Ganges valley, and entirely different from the uncertain scant rainfall of the Deccan plateau. Since rainfall is the primal factor of agriculture on the plateau, the Mahanadi basin differs from the plateau in this respect, and has thus been excluded from the study of its agriculture.</p>
+<p>The region thus comprised consists of a tableland some 2,000 feet high, of which the rims, which range from 3,000 to 6,000 feet, are the Western and Eastern Ghats.</p>
+<p>The Western Ghats are terminated in the north by the Tapti valley, and are generally low and broken north of the latitude of Poona.</p>
+<p>South of Poona they are high and unbroken as far south as the latitude of Belgaum where an extensive break occurs.</p>
+<p>The range regains its height again in Northern Shimoga, and from here to the Nilgiris, in which part it forms the western boundary of the Mysore plateau, it is a high, wide, unbroken, mass of forested mountain country—much more formidable than to the North.</p>
+<p>The range culminates in the Nilgiris at nearly 9,000 feet.</p>
+<p>The Eastern Ghats do not exist as a continuous mountain range.</p>
+<p>They are low and broken highlands, stretching from the Nilgiris to the mountain country of Bastar, with wide gaps where the easterly flowing rivers debouch on to the wide coastal plain.</p>
+<p>To the North, the Satpuras and Mahadeo hills are relict mountain ranges, as a result of long denudation.</p>
+<p>The plateau within these rims is one of the oldest land masses of the world, once part of the mighty Gondwana continent stretching through the southern Seas.</p>
+<p>It has been a land surface since Cambrian times, and shows all the features of age long weathering, having wide open valleys and easy slopes for the most part.</p>
+<p>It has a gentle tilt to the east.</p>
+<p>The plateau is crossed by many spurs of the Western Ghats in a west-east or a north-west south-east direction, but only one, that through Central Hyderabad, extends across the whole breadth of the peninsula.</p>
+<p>The plateau attains its greatest height in Mysore—which is a tableland at an elevation of 3,000 feet, broken by countless rugged ridges, particularly in the West.</p>
+<p>This old land mass is very simple geologically (See Fig. 1) being composed primarily of old metamorphic schists and gneisses corresponding to the Lewisian and Huronian rocks of Scotland and North America.</p>
+<p>These com­ plice all the plateau south of the Kistna and all Eastern Hyderabad and the Eastern Central Provinces ; they arc characterised by rugged rolling country, with isolated bare hill masses, and extensively covered with forest or jungle where not cultivated.</p>
+<p>In parts of the peninsula Paleozoic rocks occur.</p>
+<p>The Cuddapahs, which represent this age of rock on the Peninsula, are an ancient series of sedimentary strata, derived from the old archaean rocks, and consist primarily of shales, slates and limestones.</p>
+<p>They oyerly the archaean rocks in a small area in South Maratha country between the trap and the archaean rocks, extending along the Kistna river from its junction with the Gatparba, westwards to pass underneath the trap of the Western Ghats.</p>
+<p>A more extensive occurrence is in Eastern Madras, where, the rocks extend along the Kistna valley from its</p>
+<p>PHYSICAL FACTORS IN DECCAN AGRICULTURE. junction with the Tungabhadra, to its debouchure on to the east coast plain. Its eastern boundary is the Eastern Ghats, and its western boundary over­ looks the gneissose rocks of Mysore and Bellary.</p>
+<p>It extends southwards as far as lirupatti 30 miles north-w st of Madras, and its core is the Nallamallai Hills.</p>
+<p>v.' IV.t Tertiary</p>
+<p>U pper C retaceous</p>
+<p>! and Deccan T rap</p>
+<p>(londwnnn nml</p>
+<p>M arine equivalents</p>
+<p>GEOLOGY</p>
+<p>P u ran a</p>
+<p>0 F D E C C A N</p>
+<p>(.rcuri/v I'/tiH p ci&gt; S o n .L c tl.</p>
+<p>F i g. 1.</p>
+<p>The next age of rock represented on the plateau is found in the Gondwana series,dating from Upper Carboniferous to the end of Jurassic. These are fresh water sandstone deposits yielding poor gravelly barren soils.</p>
+<p>The system is preserved on the plateau in the valley of the Godaveri only, up which it extends as far as the junction of the'Wharda and Penganga rivers.</p>
+<p>It is thought to have been deposited on the surface of the old Gondwana continent, and preserved in the slowly sinking faulted trough of the river.</p>
+<p>It is the main coal bearing system of the plateau.</p>
+<p>The final geological era represented, exclusive of the alluvial deposits, and the most striking of the plateau, is that of the Deccan trap of Lower Cretaceous and Eocene times.</p>
+<p>This consists of vast horizontal sheets of basaltic rocks, which cover in all 1100.000 square miles, extending from the Bombay coast as far south as Mai van inland as a continuous sheet to Central Hyderabad.</p>
+<p>From here the eastern boundary bends northward, crossing the Manjra River a little to the west of its junction with the Godaveri. then continues as far north as the Penganga, whence it. bends eastward ami runs along the south bank of that river almost to its junction with the Wharda From here it bends north-east and crosses the Wharda Valiev.</p>
+<p>Midway</p>
+<p>;AGRICULTURAL1 GEOGRAPHY OF THE DECCAN P L A T E A tiji^ \~~ between the Wharda and Wainganga it turns north-west running just to the east of the town of Nagpur.</p>
+<p>Thence it continues to the Mahadeo hills, and bends east to include the Maikal Range as far as the headwaters of the Rehr river.</p>
+<p>Its northern boundary is indefinite.</p>
+<p>In the eastern part it is chiefly south of the Vindhyan scarp, but on the west it is continued northwards to cover part of the Malwa plateau.</p>
+<p>Large tracts are also found in Kathiawar and Cutcli, and numerous other small outliers indicate that it once had a far greater extension than at present.</p>
+<p>The beds thin considerably at their limits. On the Bombay coast the depth is about 10,000 feet; it decreases to 500 feet at Amarkantak at the eastern limit, and 100-200 feet at Sind in the west.</p>
+<p>The cause to which this basaltic covering is attributed, is a great out welling of lavas through mighty earth cracks, in late Cretaceous and early Tertiary times.</p>
+<p>The breaking away of the Deccan plateau from the Gondwana Continent in this period is probably connected with these disturbances, 1 since such crustal movements are generally associated with volcanic activity. The lavas spread themselves out over this vast area in horizontal sheets, obliterating all previous scenery, and giving to the region, by their curious</p>
+<p>This weathering, the distinctive scenery known as “ Trap ” Country. exhibits extensive monotonous levels, broken by flat-topped, steep-sided hills, often terraced up their sides, and generally bare of all vegetation save coarse grass.</p>
+<p>The regur or black soil of the Peninsula is particularly associa­ ted with this trap country.</p>
+<p>The general scenic effect affords a striking contrast to the rolling, rugged, wooded country of the metamorphic regions, and the distinction between the two types seems to be maintained in every aspect studied—physical, human, and economic.</p>
+<p>Since these early Tertiary disturbances the peninsula has suffered no movements such as affected the Himalayan region of North India.</p>
+<p>It has been a stable land mass subject to continuous weathering.</p>
+<p>II.—SOILS OF THE DECCAN PLATEAU.</p>
+<p>The main aspect of soil stud}' on the Deccan plateau is the relative productivity of the different soil types.</p>
+<p>This degree of soil productivity, however, is not determined solely by the soil itself, factors of climate and position enter very largely into any consideration of soil productivity. soil may be quite useless under some climatic conditions and of first class productivity under others, hence, a study of soils in relation to production, necessitates the correlation of climatic and topographical factors with soil type.</p>
+<p>The return a soil gives to its cultivation depends upon its power to supply tr&gt; the plant its requirements for successful growth, water, food, and fixation. I he texture of the soil is the main factor in determining its pow'er of retaining and conducting moisture ; this is a vitally important consideration on the Deccan where most of the soils receive four to five months rainfall at one period of the year.</p>
+<p>The retentivity of the soil depends on the size of its particles ; a large grained soil will be necessarily loose in texture, and the water will either sink through rapidly, and drain away out of reach of the plant, or be evaporated before it has had time to do this.</p>
+<p>The finer tex­ tured soils are able to retain their moisture for a much longer period—hence their value on the Deccan.</p>
+<p>The degree of capillarity, which greatly influences the availability of the water in the soil to the plant roots, is also determined by texture.</p>
+<p>If the water sinks through to a great depth in the soil, and thus lies beyond the root range of the plant, it is of no use to the plant unless the<sup id="fnref:p10-1"><a class="footnote-ref" href="#fn:p10-1">2</a></sup> soil is of fine enough grain to provide effective capillary tubes.</p>
+<p>A loose grained soil is practically useless under such conditions. Also, to be consider­ ed is the friability of the soil—its working properties, a-d its powers of permitting fixation and penetration by the nl ery heavy soil is at all times more difficult to work than ttributes of soils in this respect vary greatly with the sea.</p>
+<p>ay soils during a hot period with no rain, may become so hard bake,.</p>
+<p>_ ants find it impossible to exist in them during this period, and under heavy rainfall they may be too heavy and sodden.</p>
+<p>The lighter soils tend to be too friable and dry under hot rainless conditions, but are at their best in the wet seasons,when frequent and not too heavy rains constantly renew the water in the upper layers of the soil, and weld the particles together.</p>
+<p>Very heavy rainfall is detrimental in that it serves only to scour a light soil, and the excess water is only wasted, whereas a heavy soil is able to utilise a heavy shower by storing it up for use in a dry period.</p>
+<p>The importance of a heavy soil in a region like the Deccan, where the rain often comes in down-pours, and is followed by a long break, is evident.</p>
+<p>This is particularly important since the weather during these breaks is very hot and dry.</p>
+<p>A high temperature and a dry atmosphere mean rapid evaporation from the soil, and rapid transpiration from the plants growing in it, hence there is much water lost from the soil.</p>
+<p>Evaporation takes place most easily when water is near the surface, hence the deep heavy soils are valuable, in that they keep the water stored up beyond the limits of excessive evaporation.</p>
+<p>This, however, is only for a short period.</p>
+<p>During a prolonged hot season the water is brought up to the surface continually by capillary action, and these soils become intensely dry to a very great depth.</p>
+<p>The food capacity of the soil is the second great factor in relation to plant growth.</p>
+<p>All plants require from their soils certain chemical foods in order to grow successfully.</p>
+<p>Some soils are very rich in these foods, others are very deficient.</p>
+<p>Again, some plants require foods which other plants do not, hence it is important to know the chemical composition of the soil in</p>
+<p>This chemical composition order to understand the plants grown on it. depends on many factors.</p>
+<p>Much depends on the chemical composition of the rock underlying it, from which the soil is in most cases derived.</p>
+<p>Climatic factors may considerably modify this chemical composition; vegetation again is a big factor in adding to the chemicals in a soil, particularly to its nitrogenous content.</p>
+<p>Thirdly,must be considered the position of the soil, for on this depends its depth, maturity and drainage.</p>
+<p>Soils in valleys and on level plains have been able to accumulate to a much greater depth, and to attain a more mature state,than soils on sloping ground which are constantly subject to erosion and redeposition, hence the former are of much greater fertility.</p>
+<p>Drainage is dependent either on the slope of the ground, or on the nature of the subsoil.</p>
+<p>Too great a slope means scouring under heavy rain and the soil cannot attain to any maturity ; too flat a surface with no drainage might cause a water-logged condition fatal to plant growth.</p>
+<p>Where the land is fiat, as in many parts of the black soil regions of the Deccan, and where there is no topographical drainage much depends on the nature of the subsoil. Sometimes this is a porous limestone layer termed " Inurum,” which affords good drainage, and is particularly valuable in that the regur soils are heavy and might very easily become water-logged.</p>
+<p>In view of these facts underlying soil productivity, the relative qualities of.the Deccan soils may now be discussed, together with their distribution and some attempt at explaining their origin, winch is in most cases, however, much in dispute.</p>
+<p>The only soil map for India which has been available, is ^W ^^VAG RICULTURAL GEOGRAPHY OF THE DECCAN PLATEAU. practically identical with the geological map, and is, therefore, based on the assumption that soils are the product of the rocks underlying them.</p>
+<p>Such a map conveys r.'veal idea of the main asset of a soil—its degree of product­ ivity ; hence, sin treat of soils in their relation to production, the classification</p>
+<p>--yl not only on factors of geology, but also on climate, topoglup</p>
+<p>10n, thus assuming that “ soils are not merely the disintegrai</p>
+<p>■ Ci/'or the rocks underlying them, but rather are due to factors of climate, vegetation and topography acting on the weathered product.’’1</p>
+<p>SOIL CLASSIFICATION OF THE DECCAN.</p>
+<p>Type</p>
+<p>Class.</p>
+<p>Soil.</p>
+<p>Example.</p>
+<p>Deep black</p>
+<p>Tapti valley Black heavy.</p>
+<p>(Bombay Pres.) soils</p>
+<p>Medium black</p>
+<p>East Bombay Regur.</p>
+<p>heavy.</p>
+<p>Deccan.</p>
+<p>III.</p>
+<p>Poor black or</p>
+<p>Rugged trap uplands sandy red.</p>
+<p>of Bombay Deccan.</p>
+<p>Deep dark brown,</p>
+<p>Wainganga valley or red and</p>
+<p>(C. Provinces). Red yellow loams, loams.</p>
+<p>Medium red loams. Mysore plateau.</p>
+<p>III.</p>
+<p>Poor sandy or</p>
+<p>Rugged hills gravelly red of Mysore soils.</p>
+<p>plateau.</p>
+<p>Dry porous</p>
+<p>Capping many of laterite soils.</p>
+<p>Deccan hills.2</p>
+<p>Lateritic, or</p>
+<p>Coffee soils of ferruginous red,</p>
+<p>Mysore.</p>
+<p>loamy, forest soils.</p>
+<p>Mixed gravelly,</p>
+<p>Lower Godaveri and clay, or sandy</p>
+<p>Kistna valleys, soils.</p>
+<p>The soils of type A are the typical regur or black cotton soils of the Deo an.</p>
+<p>The three classes represent grades of productivity ; the deep black soils are of very great fertility, the medium black of moderate fertility, and the poor black or sandy red of very low fertility.</p>
+<p>The deep black soil represents regur at its greatest maturity ; it is typically the soil of the river valleys, or the more level plains of the black soil n gion9.</p>
+<p>It has its greatest extension on the trap of the plateau, along the valleys of the Tapti and Puma rivers, through the central valley or Payanghat of Berar, to the Wharda valley and the plain of Nagpur. It reaches its<sup id="fnref:p12-1"><a class="footnote-ref" href="#fn:p12-1">3</a></sup><sup id="fnref:p12-2"><a class="footnote-ref" href="#fn:p12-2">4</a></sup></p>
+<p>] Poor Black or Rod overlying1</p>
+<p>I T rap; Productivity poor. U,.y,";,.^.l Da rk Brow n or Red B row n Loam s in valleys o f Reil Soil regions. Irarafia</p>
+<p>Productivity lirs t clans.</p>
+<p>li' .1 Loam s overlying Met stmorphic</p>
+<p>Rocks; Productivity m oderate- JVj</p>
+<p>P oor Sandy Red Soils overlying</p>
+<p>M etam orphic Rooks.</p>
+<p>Deposits of this soil are found in the valleys of many rivers of the plateau nowhere near the main regur tract; in the Nandyal valley of Madras,and the Cauvery valley o4 Southern Madras.</p>
+<p>They are alluvial deposits in these river valleys, but are not different from the black soils of the main regur tracts.</p>
+<p>"1 he medium black regur is the most distributed s/ail 01 Cue trap regions of the peninsula.</p>
+<p>It is a mature soil, but shallower than the first type, and it is found on the level or sloping trap lands of the Bombay Deccan and Karnatak.</p>
+<p>East of the Ghats, its continuity is broken by'rugged east-west spurs of the Ghats, with lighter sandier red soils.</p>
+<p>It covers also the Nizam’s dominions west of the Manjra river, exclusive of the rugged tracts of the Central Hyderabad range, where again red sandy soils are found. Berar and the Western Central Provinces it covers the more rolling country the north and south of the central valley.</p>
+<p>A big extension of regur also occurs in the Madras Deccan in Eastern Bellary, Northern Anantapur, Yv estern Kurnool, and Cuddapah, also in parts of Western Dharwar (Bombay Pres.) and Northern Chitaldrug (Mysore) ; in these latter regions it overlies not trap, but metamorphic rocks.</p>
+<p>I he poor black and red sandy soils, which form the third grade of regur ire found throughout the trap regions on the rugged hills, where topographical conditions prevent maturity.</p>
+<p>They are essentially immature soils.</p>
+<p>They occur extensively along the eastern slopes of the Western Ghats within the trap area, and on the Satpuras ; they also occur on the east-west spurs of the Dhats, the A.janta range, the Hyderabad range, and other minor spurs.</p>
+<p>The red sandy soils are the most typical of all these regions, and the fact that they, like most of the regur, overlie trap, has raised some difficult problems in relation to the origin of regur, further complicated by the fact that extensive deposits of regur are found overlying not trap, but metamorphic rocks.</p>
+<p>the fact that regur has its greatest and most consistent distribution on the trap lands, and further, that, except in the river valleys of the region, the boundary of the trap is the boundary of the regur, would suggest that regur is due to subaerial weatln ring of trap, and such has been the view held till quite recently.</p>
+<p>It was further supported by the fact, that the only part of Bengal where regur occurred was the basaltic Rajmahal Range.</p>
+<p>It was dehniti ly negatived however, by the discovery that the extensive tracts of x cotton soil outside the trap regions, particularly in Madras, were essentially similar to those overlying the trap, and yet there was no evidence in these legions of a former extension of trap ; the deposits occur either overlying metamorphic rocks as in Bellary, or as alluvial deposits in rivers of the metamorphic regions.</p>
+<p>I he fact that the boundary of the trap was also t he boundary of the regur, was attributed to the sudden change from a clay to ” ■-’■indy -oil,1 and the occurrence ’ of red soils within the trap regions, was proved to be due to the normal weathering of basalt.2</p>
+<p>The conclusion ' rawn, therefore, is that regur is a superficial formation, due to subaerial .. itlvung of f it.h i trap or metamorphic rock, and a reason other than a purely geological one must be sought to explain its origin.</p>
+<p>Sud) factors are to be looked for in the physical conditions found in association with regur, climate, topography and vegetation.</p>
+<p>The climatic factm - in association show that regur is confined to those regions of the plateau with a high temperature and a rainfall not exceeding<sup id="fnref:p14-1"><a class="footnote-ref" href="#fn:p14-1">5</a></sup><sup id="fnref:p14-2"><a class="footnote-ref" href="#fn:p14-2">6</a></sup> 50 ins.</p>
+<p>Its main distribution is in those regions with a rainfall 20-40 ins. Above this rainfall, as shown on the slopes of the Western Ghats, the greater supply of moisture tends to remove the silicates and laterite is formed; regur contains a high proportion of silicates, hence its absence from regions of very high rainfall.</p>
+<p>A second physical feature associated with regur is, that everywhere, it occurs only on level or gently sloping surfaces, save in the river valleys where it is alluvial. Thus it is a mature soil which has attained its character­ istics in situ.</p>
+<p>This fact is particularly interesting, in that, where on the trap the land becomes rugged, prohibiting soil maturity, regur gives way to the red sandy soils, which, being constantly rejuvenated, are immature soils. Since the best regur soils are found on the levels, and become poorer on sloping surfaces, till finally on the rugged lands they are replaced by the red soils, it would seem to suggest that the first class regur is the most mature soil, the medium regur not quite so mature, and the red soils, stages on the way toregur formation, but such that will never attain to a mature form as they are too often rejuvenated.</p>
+<p>Regur is the most valuable agriculturally of all the Deccan soils, and “ in spite of the fact that it occurs in close relationship with many geological formations, and varies in colour and working properties, it possesses many common characteristics.” 1</p>
+<p>It is a highly argillaceous soil, with resultant high retentivity, and it is this fact which gives to it its particular value on the Deccan, since it can retain that most precious requirement of agriculture in the region, water, which over most of the plateau, occurs at one season only. Such is the retentive capacity of this soil, that it can conserve sufficient moisture from the “ lcharif ” or summer rains period, to bring a " rabi ” or winter crop to maturity in February or March.</p>
+<p>It is further valuable, in view of the erratic character of the rains within the rainy season. Long draught and sudden down-pours are common, and regur, being retentive, can conserve rainfall from a heavy downpour for use in a dry period. Its clayey character does not prevent it from being workable after the rains, save in particular cases. This fact is probably due to its high calcareous content, and in some parts to the drainage afforded by the murum beneath it.</p>
+<p>In the Tapti valley, however, where the soils are particularly heavy, and where the underlying material is impervious yellow clay, the soil often becomes quite incapable of cultivation till the rains are over ; it is typically “ rabi ” land. During the hot dry season, regur, being a clay soil, becomes baked hard, and huge cracks are formed on the surface which extend some distance down. At this period it is quite incapable of cultivation- even trees will not exist' since the cracking tears their roots apart.2</p>
+<p>The cracking, however, is one of the most valuable attributes which the soil possesses.</p>
+<p>The surface soil, owing to exposure, becomes crumbled, and is carried either by the winds oi by the first rain falls, into the cracks, whence it falls some distance beneath the surface, lljis is one of the greatest factors in the fertility of regur.</p>
+<p>Its value lies in the constant process of reversal which takes place—the surface soil being continually carried down the cracks,and the lower soil layers being brought to the surface.</p>
+<p>This not only prevents the surface layers of the soil from being exhausted, (which are the most important for plant growth), but permits of thorough aeration.</p>
+<p>To these facts, together with its great reten­ tivity, must be attributed ifs fertility.</p>
+<p>lu view of this great fertility the chemical composition of regur is some­ what surprising ; all regur soils are strikingly deficient in nitrogen, which<sup id="fnref:p15-1"><a class="footnote-ref" href="#fn:p15-1">7</a></sup><sup id="fnref:p15-2"><a class="footnote-ref" href="#fn:p15-2">8</a></sup> Canges between ’012 and '05 per cent.</p>
+<p>This is due to the absence of organic matter in the soil; regur has only a scant vegetation.</p>
+<p>But for this fact one might be tempted to class these soils along with the chernozem black soils of Russia.</p>
+<p>When it is remembered that nitrogen is the most vital requirement of any soil for the plant, in that it renders most of the other constituents of the soil available for plant use, the enormous value of the soil reversal and retentivity, as compensating factors for this deficiency, can be appreciated.</p>
+<p>Of the other plant requirements, lime is present in sufficiency, and its presence physically aids the friability of the soil, save when it occurs too frequently as nodules of kunkar.</p>
+<p>Regur contains sufficient magnesia and potash for plant requirements, but is somewhat deficient in phosphoric acid.</p>
+<p>It contains high percentages of both oxide of iron and alumina.</p>
+<p>The</p>
+<p>Difficulty has been encountered in explaining the colour of regur. black colour of a soil is usually attributable to humus, but this cannot be said of regur.</p>
+<p>Annet, from a study of the regur soils of the trap, concluded that the colour was due to the presence of a black mineral, titaniferous magnetite. 1 Regur soils from the trap and from South Madras have also been analysed by Harrison and Sivan, who assert that the black colour is due to the presence of dark particles of low specific gravity, common to all regur soils, assisted by the low percentage of organic matter.2</p>
+<p>The Madras regur differs from the Trap regur, in that it lacks the black mineral present in the latter.</p>
+<p>The agricultural properties of the red soils found on the trap, in associa­ tion with regur, are quite different from those of regur.</p>
+<p>They are typically poor sandy upland soils, coarse in texture, and unretentive. This latter fact makes them useless in the “ rabi ” season and they are typically " kharif ” 3 cropped soils—the crop being generally inferior millet or pulse.</p>
+<p>They are best in a season of light and frequent rains, since a heavy fall runs off the surface, scouring the soil as it goes.</p>
+<p>In the valleys they are generally re­ placed by regur soils.</p>
+<p>Of their composition no information is available. Class B.</p>
+<p>Red Soils.</p>
+<p>These soils are typically those overlying the metamorphic rocks of the Southern and Eastern Deccan, outside the trap area.</p>
+<p>They are generally ascribed as due to the weathering of the metamorphic rocks, and are described by Leather as “ sandy clays, coloured red by iron peroxide.”4</p>
+<p>The three classes into which these soils are divided are based on their productive capacity.</p>
+<p>The richest and deepest of the highest productivity, are found in the river valleys throughout the region, where they have either been carried down by the river or washed down the valley slopes.</p>
+<p>The most fertile stretch of these soils is in the Wainganga valley of the Eastern Central Provinces, where they are either rich dark brown or red or yellow loams ; but they occur throughout the river valleys of the metamorphic regions.</p>
+<p>The second class red loams have the widest distribution, occurring on the sloping hill-sides and more level teaches of the metamorphic regions, while the third class, the least mature soil of all, scanty, stony,and infertile, is found on the. steep and rugged uplands throughout Mysore, Southern Bombay, Eastern Madras, and Eastern Central Provinces.</p>
+<p>These latter seem essentially similar to the red soils of the trap regions in their productive capacity, being extremely poor, and of little use agriculturally.</p>
+<p>Since no data are available for either, however, no definite statement as to their relationship can be made.<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">9</a></sup><sup id="fnref:p16-2"><a class="footnote-ref" href="#fn:p16-2">10</a></sup><sup id="fnref:p16-3"><a class="footnote-ref" href="#fn:p16-3">11</a></sup><sup id="fnref:p16-4"><a class="footnote-ref" href="#fn:p16-4">12</a></sup></p>
+<p>k_&gt;/JL—JL i physical composition these red loams differ absolutely from regur. They are primarily sandy and not clayey soils, i.e., they are of coarser texture and far less retentive, and are only at their best agriculturally when they can be supplied frequentlv with water, either from rainfall or from irrigation. They are typically, therefore, either “ dry ” 1 kharif lands or “ wet ”2 rabi or hot season lands.</p>
+<p>They are the typical rice lands of the Deccan, as the regur soils are the typical cotton and millet lands.</p>
+<p>The richest of the red and brown loams in the valleys are of very high productive value, and when irrigated and manured will yield two or three crops a year.</p>
+<p>The medium soils require greater cultivation, but are productive if well manured ; the poor red soils are not worth either manuring or irrigating and grow only “ dry ” crops of inferior millets.</p>
+<p>Irrigation is essential over most of the red loam lands, since being non-retentive, they cannot produce more than one crop a year without it, and further, under the erratic rainfall conditions of the plateau, irrigation must be available to supplement breaks in the rains, when the red loams are quickly robbed of all their water by the hot sun.</p>
+<p>Only in the river valleys, of which the Wainganga is the best, are these soils used for rabi crops without irrigation.</p>
+<p>Thus it is that the red loam lands, in contra­</p>
+<p>Chemically these soils are distinction to regur, are typically irrigated soils.3 poorer than regur, and require, save in the river valleys, good manuring if they are to yield well.</p>
+<p>The percentage of humus, phosphoric acid and lime in them is low, and they do not redeem these deficiencies as regur does, by retentivity or soil reversal.</p>
+<p>Their agricultural value then, mainly lies in the extent of their irrigation or manuring.</p>
+<p>Very little information beyond this is available about them. Classes C. &amp; D.—Laterite Soils.</p>
+<p>C.—These soils overlie the lateritic formations of the plateau.</p>
+<p>Both the definition of laterite and the theories as to its origin vary considerably. The formation is found in many parts of the tropics, and in association with manygeological formations, thus proving,as does regur,that soil type is due to many physical factors operating on the weathered product of the rock.</p>
+<p>Laterite - in its most typical form is a porous, argillaceous rock,which is coloured red by the large amount of iron peroxide present,and from which the silica has been removed by the action of chemicals dissolved in water.</p>
+<p>The soils, being very porous, tend to be dry and hungry, and are frequently found on the tops of the trap hills of the Deccan ; when manured and irrigated they are productive garden land.</p>
+<p>D.—-The forest soils, of which the coffee soils of Mysore are typical, arc those which occur on the slopes of the Western Ghats and have been enriched with forest humus.</p>
+<p>These soils may be either red and brown loams, or lateritic soils which have been brought down from the laterite cappings on the crests of the Ghats, and the mixture of these lighter soils with the rich forest humus, gives a very fertile and easily worked loam.</p>
+<p>The laterite soils of the plateau are often confused with the red soils, being very similar to them in chemical composition.</p>
+<p>Like both regur and the red loams they contain a very low amount of nitrogen; they contain also a low amount of phosphoric acid as do the red loams.</p>
+<p>Very little lime is present, and this fact is most noticeable in the coffee districts where lime must be supplied artificially.</p>
+<p>The amount of ferric oxide and alumina in laterite is high, and it is their red colour due to the ferric oxide which makes them look like the red loams.</p>
+<p>In their phy sical properties the two soils are similar, both being unretentive and requiring watering to make them productive.</p>
+<p>In spite of these similarities, however, 1-2 '■ Dry ” and “ Wet ’ refer to unirrigated and irrigated land respectively.<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">13</a></sup> S y - ^ RICULTURAL GEOGRAPHY OF THE DECCAN PLATEAu S J,r- Mann states that the laterite soils are quite distinct ‘ from the red soils, being very deep, while the red soils are much shallower and often stony. Since very little information is forthcoming about the red soils either of the trap region or of the metamorphic region, no further comparisons can be made.</p>
+<p>Studying the distribution of laterite on the Deccan, however, it is at once apparent that the physical factors of climate and topography, found in association with laterite, are not those found in association with the red soils; on these grounds they must be differentiated from them.</p>
+<p>It has already been stated that laterite is found overlying rocks of widely different types, gneiss, trap, and granite, and Fox states that all rocks are potential sources of laterite provided they are not of impossible chemical composition. 1</p>
+<p>A second feature of their distribution is that throughout the world they are in process of formation, only in regions of hot moist climates,</p>
+<p>I his differentiates them again from the red with a lainfall over 50 inches. loams.</p>
+<p>A third factor in association is, that everywhere they are found only on level or gently sloping surfaces, and hence are matured soils.</p>
+<p>The red loams are found on more sloping or rugged lands, and are more immature.</p>
+<p>the distribution of laterite in India is confined to the Peninsula, mainly south of the latitude of Poona.</p>
+<p>North of this it occurs only as isolated cappings.</p>
+<p>South of this it caps the crests of the Western Ghats, at altitudes of 2.000 to 0,000 feet,and its distribution follows the regions of high temperature, and a rainfall not less than 50 inches.</p>
+<p>The low level laterite often found on the plains belov. the crests, is only reconsolidated high level laterite.</p>
+<p>Ferrugi­ nous red loams, very like the laterites, have been found on the Nilgiris at &lt; leva!ions of 6,000 feet or so, but these are not generally accepted as laterites, though very similar to them ; it is possible that they are stages on the way to lateritic formation, iraets of laterite are found throughout the plateau, &lt; upping the flat-topped hills, as near Bidar and Sholapur, but here the laterite is not in process of iormation, it is a relic of past ages, when different climatic conditions prevailed from those of the present.</p>
+<p>In their recent work on the " Soils of Africa,” Shantz and Marbut have mapped the red loam soils of Africa in belts around the laterites.</p>
+<p>The distribution of these soils shows that they are found in those regions where the land is not sufficiently level for laterite formation, or where the rainfall is not heavy enough.</p>
+<p>This distribution finds a parallel in India where the red loams occur dm lands not level enough for laterite formation, or districts where (he rainfall is not heavy &lt; nough.</p>
+<p>1 his leads then, to the conclusion that the red loams are stages on the way to laterite formation, but will never attain to it, a.s topographical and climatic factors arc operating against them.</p>
+<p>It is questionable whether such a theory could not be applied to all the soil types of th&lt; Deccan.</p>
+<p>It seems feasible to suggest, that, in those level regions with . rainfall under 60 inches and a hot climate, the normal mature soil formation is regur ; in the level regions with a hot climate and a rainfall over 50 inches ™ mature soil formation is laterite.</p>
+<p>In the intermediate zone where the land is more sloping and rugged, and the rainfall either more or less than 50 utC®es the soil is an immature red loam, which increases in immaturity in proportion to the ruggedness of the land.</p>
+<p>This red loam, because of its instability, attains neither to lateritic nor io regur formation, and may be n garded as a stage between (he two.</p>
+<p>An ideal sequence then, is a high level laterite capping, red loam on the slope increasing in maturity as the land becomes more level, iiJl at the foot on the level land it is replaced by mature regur soil.<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">14</a></sup> Alluvial Soils.</p>
+<p>Little need be said about these soils.</p>
+<p>In the valleys of the regur regions they are deep regur, while in the river valleys of the red loam regions, they are deep red loams.</p>
+<p>The soils of the lower courses of the Kistna and Godaveri, (on the plateau) are in some ways different.</p>
+<p>These rivers in their lower courses flow over geological formations, yielding a very sandy and gravelly weathered product, the Cuddapah series in the former river, and the Gondwana series in the latter.</p>
+<p>In parts the soils are fertile mixed loams, but in others, stretches of poor sandy soils or gravels occur, which are of very low product­ ivity.</p>
+<p>The above survey of Deccan soils is only a very general one; the soils vary enormously within each of these regions, and generally the cultivator has his own name for all the varieties of soil which occur on his land.</p>
+<p>But in spite of these varieties, practically all of the Deccan soils can be included under one of the soil types enumerated.</p>
+<p>III.—RAINFALL OF THE DECCAN.</p>
+<p>Climatically the Indian peninsula is part of the great monsoon area of Asia, and exhibits the monsoonal control in a more perfect form than any other part of this area.</p>
+<p>The term “ monsoon technically applies to the reversal of winds which takes place throughout the monsoon area, and which divides the climatic year into two distinct periods—that of the south west Monsoon, and that of the north-east Monsoon.</p>
+<p>Monsoon, however, to the Indian cultivator, means but one thing, rain, since 85 per cent, of India s rainfall is brought with the south west monsoon.</p>
+<p>Perhaps in no other region of the world does the climatic regime enter so much into every aspect of life as in the Indian peninsula, this from the fact that life here is based on agriculture, which is dependent for its very existence on the rainfall, in its turn almost wholly dependent on the south west Monsoon.</p>
+<p>Thus the south west Monsoon is the pivot upon which almost the whole of Indian life swings.</p>
+<p>Any variation in this pivot, however slight, means a consequent</p>
+<p>The rainfall variation throughout the whole structure of life in the region. of India thus has definite periodicity due to monsoonal control, and for this reason the climatic year may be divided as follows</p>
+<p>Season of the south west Monsoon.1</p>
+<p>1. Mid June to Mid September, season of general rains.</p>
+<p>2. Mid September to December, season of retreating Monsoon.</p>
+<p>Season of north east Monsoon.</p>
+<p>1. January and February, cold weather season.</p>
+<p>2. March to Mid June, hot weather Sseason.</p>
+<p>The climatic regime throughout India is as above, but the amount and distribution of the rainfall is far from uniform.</p>
+<p>From a study of the rainfall statistics of the Indian Meteorological Department,2 it is apparent that there is a distinct regional distribution of rainfall regimes on the Deccan plateau.</p>
+<p>Fig. 3 shows the distribution of these rainfall regimes.</p>
+<p>It has been constructed upon an analysis of rainfall graphs, plotted from the figures of the Indian Meteorological Department. ] " C lim ates of the Continents,”</p>
+<p>Kendrew.<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">15</a></sup> §j§L4 . AGRICULTURAL GEOGRAPHY OF THE DECCAN PLATEiVO^Lj</p>
+<p>JFMAMJJASQHO</p>
+<p>P ac h o ra x atfPu r</p>
+<p>P oona# ^ \~«[Ff.'AMjJASOXD</p>
+<p>JFMAMJJASOXO j R A I N F A L L</p>
+<p>T Y P E S j 1.10,000,000 (160 miles 1 inch)</p>
+<p>G ear go P h ilip &lt;£ S o n , l.td.</p>
+<p>F ig . 3.</p>
+<p>It will be seen that the Deccan resolves itself into six main rainfall regions which may first be enumerated</p>
+<p>J .• 1 he region comprising the leeward slopes of the Western Ghats from the Satpuras, south to the Mysore plateau, and as far east as a line nO-tiO miles east of Poona.</p>
+<p>A sub region of this type is found in the lapti valley, in East and VV t Khandesh and Berar</p>
+<p>—The region comprising the Eastern Bombay Deccan, from south of the Tapti river to the edge of the Mysore plateau.</p>
+<p>—The region comprising the basins of the Wharda, Wainganga, and Lower Penganga Rivers, tributaries of the Godaveri, and the Lower</p>
+<p>Godaveri valley.</p>
+<p>4. —The region comprising Central and Eastern Hyderabad.</p>
+<p>—The region comprising the Madras Deccan, and south western</p>
+<p>Hyderabad.</p>
+<p>0.—The plateau of Mysore, with sub regions on the Western Ghat slopes, and on the Nilgiris. Region 1.</p>
+<p>This region extends north and south along the leeward slopes of the Western Ghats, but is not sufficiently far away from the crest to be in the rain shadow, hence it has a much higher and more certain rainfall than the regions further east which are lower in altitude and very definitely in the rain shadow. The graphs plotted for this region, of which Poona may be taken as typical, show that the region as far south as Belgaum has rain from June to October, while south of this it has appreciable rains in May also, but with its main rainy season June to October.</p>
+<p>The dominant rainfall features of this region are, a major maximum in July, a slight drop in August, and a rise again to a minor maximum in September.</p>
+<p>From Kohalpur southwards the minor maximum occurs in October.</p>
+<p>The total rainfall is about 30 ins., of which Oin.-lOins. falls in July while 5ins. or less falls in September.</p>
+<p>A feature of this Western region South of Belgaum, is the May rainfall generally 2ins.-3ins., which is absent in the more northerly parts.</p>
+<p>The region is practically rainless from the end of October till June in the North, and May in the South, having the cold season November, December, January and February, and the hot season March to May or June.</p>
+<p>The sub-region of this type (1 a ) in the Khandesh valley and Berar valley, of which Pachora is typical, seems to be a distinctly transitional type between that of Poona with its major maximum in July and minor maximum in Sept­ ember, and the Godaveri valley type with its single maximum in July. differs from the former in that it has no September maximum, and from the latter in that its July rainfall is considerably less.</p>
+<p>Although the September maximum is absent in this region, the graph shows that the rainfall for that month is no less here than in the Poona region ; in fact it increases eastwards, fhe variation in the graph is due to the fact that in the region of which Poona is typical there is a distinct drop in August, while the Pachora type has no such drop. Region 2.</p>
+<p>This comprises the Fast Bombay Deccan as far west as a line lying 50 or 60 miles to the east of Poona, and extending from south of the tapti valley in the north to the rim of the Mysore plateau in the south ; it may be termed the Ghat rain shadow type.</p>
+<p>The graphs for Bijapur and Mudhol are typical. They show, as does that of Poona, two maxima of rainfall, but differ from the latter in that the minor maximum of the year comes at the beginning of the rainy season in June, and the major maximum towards the end of the season in September, or, at some stations in the south, in October.</p>
+<p>These East Deccan stations exhibit the same features in their spring rainfall as do the stations of Region r., i.e., the southern stations show a May rainfall while the northern stations do not. ^ S l j 6 9 a g r ic u l t u r a l GEOGRAPHY OF THE DECCAN PLATEAe I L j</p>
+<p>&lt;f, . iO</p>
+<p>Or-H</p>
+<p>1^1 j J j~j</p>
+<p>° /M N T I yT &lt;s1</p>
+<p>I V I<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">16</a></sup><sup id="fnref:p22-2"><a class="footnote-ref" href="#fn:p22-2">17</a></sup></p>
+<p><em>Scan pages 7–22 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Agricultural_Geography_of_the_Deccan_Platea.../nid=242329">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p7-1">
+<p>Provincial Census Report India, 1021.&#160;<a class="footnote-backref" href="#fnref:p7-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p10-1">
+<p>W'adai " Geology of India,” 1921.&#160;<a class="footnote-backref" href="#fnref:p10-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-1">
+<p>Sh..1,1.7. and M arhut " Soils of Africa,"&#160;<a class="footnote-backref" href="#fnref:p12-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-2">
+<p>u exact (Jala for distribution of these soils. Productivity poor. - - V : Mixed S ands,C lays and Gravela. Productivity poor. L atcrite Soils. P roductivity poor. F orest Loam s. Productivity first cluaa. Ctoryc Philip £• Son, Ltd. F i g . 2. (This map shows the area discussed in the study). greatest tkptli along the river valleys where it may be. as deep as 20 feet. This great: belt is the principal cotton, jowar. wheat and linseed land of the Deccan, Less extensive deposits are found in the valleys of all the rivers (lowing through the black soil regions, as the Godaveri, Penganga, Bhirna, or Kistna, and in many cases these soils have been carried down by the rivers well beyond the limits of the regur zone.&#160;<a class="footnote-backref" href="#fnref:p12-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-1">
+<p>O l dh a m " Manual of Geology of India ••&#160;<a class="footnote-backref" href="#fnref:p14-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-2">
+<p>Oldham "Manual of Otology of India'”&#160;<a class="footnote-backref" href="#fnref:p14-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-1">
+<p>Harrison and Sivau, Department Vgriuilturc India, Chemical Series. Hull N'o.&#160;<a class="footnote-backref" href="#fnref:p15-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-2">
+<p>The absence of trees on the Deccan regur lands may Ik? due to this fact. t Annet. Bull. No. h, Memoirs Department Agriculture India, Chemical Series.&#160;<a class="footnote-backref" href="#fnref:p15-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-1">
+<p>Harrison &amp; Sivan Bull. No. V Memoirs Department Agriculture India, Chemical Series.&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-2">
+<p>" Kharii ” raters to the rainy season crop and " rabi " to the cool season crop.&#160;<a class="footnote-backref" href="#fnref:p16-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-3">
+<p>Leather.&#160;<a class="footnote-backref" href="#fnref:p16-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-4">
+<p>Report to Government of India on Soils," 1897.&#160;<a class="footnote-backref" href="#fnref:p16-4" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>See Section on Irrigation.&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>Memoirs Geological Survey India, 1923.&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-1">
+<p>Monthly and Annual Normals of Rainfall.</p>
+<p>Memoirs Indian Meteorological Society,</p>
+<p>Vol. 22. Pf. I.&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>1— 3- ^ —I ' V</p>
+<p>jy aa</p>
+<p>h sI:</p>
+<p>fcjl !</p>
+<p>g s j</p>
+<p>5gg.s</p>
+<p>122 : *—S^s&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-2">
+<p>- 4 - 4 3 2 5 - —</p>
+<p>S s s</p>
+<p>o23</p>
+<p>i l l i</p>
+<p>j a r ’</p>
+<p>I I I</p>
+<p>i l l</p>
+<p>i l l.</p>
+<p>S l i -</p>
+<p>o i l</p>
+<p>a l l</p>
+<p>Saa</p>
+<p>P5*1</p>
+<p>fl - 5 I . J o</p>
+<p>\:l - o O If J « Jl 2 ^ * A 1 • » ^ f .X Cl -&#160;<a class="footnote-backref" href="#fnref:p22-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="physical-factors-in-deccan-agriculture.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. PHYSICAL FACTORS IN DECCAN AGRICULTURE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. PHYSICAL FACTORS IN DECCAN AGRICULTURE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

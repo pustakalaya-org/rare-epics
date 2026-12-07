@@ -1,0 +1,748 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-ic-240607-text/additional-notes.html">
+<link rel="prev" href="book-ix.html">
+<link rel="next" href="index-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2ead9771f8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>ADDITIONAL NOTES - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#additional-notes_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+ADDITIONAL NOTES
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Ramayan of Valmiki (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="consultation.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONSULTATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-rama-yan.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE RAMA'YAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. BOOK I.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. BOOK II.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. BOOK III.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. BOOK IV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. BOOK V.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. BOOK VI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. BOOK VII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. BOOK VIII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. BOOK IX.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+ADDITIONAL NOTES
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="additional-notes.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+ADDITIONAL NOTES
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#additional-notes_1" class="md-nav__link">
+<span class="md-ellipsis">
+ADDITIONAL NOTES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#additional-notes_1" class="md-nav__link">
+<span class="md-ellipsis">
+ADDITIONAL NOTES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="additional-notes">ADDITIONAL NOTES<a class="headerlink" href="#additional-notes" title="Permanent link">&para;</a></h1>
+<h2 id="additional-notes_1">ADDITIONAL NOTES<a class="headerlink" href="#additional-notes_1" title="Permanent link">&para;</a></h2>
+<p>Page 4</p>
+<p>Arfuya, a ifcfe;/ wio»i obey'd,</p>
+<p>Once to a Aamk a p rom ise m ade. The following is a free version of this very ancient story which occurs more than once in the Mahdbhdrat:</p>
+<p>The Suppliant D ove, Chased by a hawk there came ft dove</p>
+<p>With worn and weary wing, And took her stand upon the hand</p>
+<p>Of K&amp;sfs mighty king. The monarch smoothed her ruffled plumes</p>
+<p>And laid her on his breast, And cried, ‘ No fear shall vex thee here,</p>
+<p>Rest, pretty egg-born, rest! Fair Kall’s realm is rich and wide,</p>
+<p>With golden harvests gay, But all that’s mine will I resign</p>
+<p>Ere I my guest betray,’ But panting for his half won spoil</p>
+<p>The hawk was dose behind, And with wild cry and eager eye</p>
+<p>Came swooping down the wind<sup id="fnref:p489-1"><a class="footnote-ref" href="#fn:p489-1">1</a></sup> Thou shouldst not stay a bird of prey</p>
+<p>Who claims his rightful spoil They sty thou art a glorious king,</p>
+<p>And justice is thy care: Then justly reign in thy domain,</p>
+<p>Nor rob the buds of air,1 Then cried the king : ‘ A cow or deer</p>
+<p>For thee shall straightway bleed, Or let. a mm or tender lamb</p>
+<p>Be slain, for thee to feed. Mine oath forbids me to betray</p>
+<p>My little twice-BoAi gjufcSt: See how she clings with trembling wings</p>
+<p>To her protector’s breast.’ ‘ No flesh of lambs, the hawk replied,</p>
+<p>• No blood of deer for me The falcon loves to feed on doves,</p>
+<p>And such is Heaven’s decree. But if affection for the .love</p>
+<p>Thy pitying heart has stirred, Let, thine own flesh my maw refresh,</p>
+<p>Weighed down against the bird. F e carved the flesh from off his side,</p>
+<p>And threw it in the scale, While women’s cries smote on the skies</p>
+<p>With loud lament'and Wail. He hacked the flesh from side and arm,</p>
+<p>From chest and back arid thigh, But still above the little dove</p>
+<p>The monarch’s scale stood high. He heaped the settle with piles' oh flesh.</p>
+<p>With sinews, blood, and skin, And when alone was left him bone</p>
+<p>He threw1 himself therein.</p>
+<p>4 3 7 Then thundered voices through the air;</p>
+<p>The shy grew black as night; And fever took the earth that shook</p>
+<p>To see that wondrous sight. The blessed Gods, from every sphere,</p>
+<p>By Indra led, came nigh; While drum and flwta and shell and lute</p>
+<p>Made music in the sky. They rained immortal chaplets down,</p>
+<p>Which’ hand? celestial twine, And softly shed upon his h&gt; ad</p>
+<p>Pure Anirit, drink divine. Then God and Seraph, Bard and Nymph</p>
+<p>Their heavenly voices raised, And a glad throng with dance and song</p>
+<p>The glorious monarch praised. They set him on a golden car</p>
+<p>That blazed with many a gem; Then swiftly through the air they, flew,</p>
+<p>And bore him home with them. Thus KiiSi’s lord, by noble deed,</p>
+<p>Won heaven and deathless fame; And when the weak protection seek</p>
+<p>From thee, do thou the same.</p>
+<p>Scenes fm m the R am ayan , &lt;tc.</p>
+<p>PAGE 12.</p>
+<p>The tm ict-b tm chiefs, with zealous h i d,</p>
+<p>M a d e rea d y what the rite w ould need.</p>
+<p>PAGE 7.</p>
+<p>The ceremonies thatattended the consecration of a l ing (Abhikshepa, lit Sprinkling over) are fully described in Goldstiicker’s Dictionary, from which the following extract is made: ‘ The type of the inauguration memo- " ^ g p J '/ 4 S a ny as practised at. the Epic period may probably be recognized in the history of the inauguration of Rdr.itc, as told in the Ild'mdy' iwx, and in that of the inauguration of YuLhishpiira. as told in the Mahdhhd rata. Neither ceremony is describee) in these poems with the full detail which is given of the vaidik rite in the Aitaret/u- Brd.hmanam; but the allusion that Rama was inaugurated by VaMshtha and the other Brahinanas in the same manner as indra by the Vaaus.......and the observation which is made in some passages that a certain rite of the inau­ guration was performed ‘ according to the sacred rule’........... admit of the conclusion that the ceremony was supposed to have taken place in conformity with the vaidik injunction.......As the inauguration of M m a was intended and the necessary preparations for it were made when his father Dafemiha was still alive, hut as the ceremony itself, through the intrigues of his step-mo­ ther Kaikeyi, did.not take place then, but fourteen years later, after the death of Dasaratha, an account of the preparatory ceremonies .s given in the Aymlhydklmgkt (Book II.) as well as in the F ucl&lt;iha■ K d &gt;4a (Book VI.) of the Ramhyana. but an account of the complete cere­ mony in the latter, book alone.</p>
+<p>According to the Ayodhydk/mda, on the day preceding the intended inauguration itdma and his wife Stid held a fast, and in the night they performed this preliminary rite : Ildma having made his ablutions, approached the idol of Ndrdyaria, took a cup of clarified butter, as the reli­ gious law prescribes, made a libation of it into the kindled fire, and drank the remainder while wishing what was agreeable to his heart.</p>
+<p>Then, with bis mind fixed on the divinity, he lay, silent and composed, together with Sitd, on a bed of Knia-grasa, which was spread before the altar of Vishnu, until the last ■watch of the flight, when he awoke and ordered the palace to be prepared for the solemnity.</p>
+<p>At day-break reminded of the time by the voices of the bard®, he performed the usual morning devotion and praised the divinity.</p>
+<p>In the meantime the town Ayodbyk had assumed a festive appearance and the inauguration; implements had been arranged................. golden 'Waterjars, an ornamented throne-seat, a chariot covered with a. splendid tiger- ',kin, water taken from the con­ fluence of the Ganges and Jumna, as well as from other sacred rivers, tanks, wells, lakes, and li ora all oceans, honey, curd, clarified butter, fried grain, KuSa-grass, flowers, milk; besides, eight beautiful damsel* and a splendid furious elephant; golden and silver jars, filled with water, covered with Udumbam branches and various lotus flowers, besides a white jewelled ekm rit, a white splendid parasol, a white bull, a white horse, all manner of musical instruments and bards.__ . In the preceding chapter.... there are mentioned two wnite eftourlea instead of one, and all. kinds of seeds, perfumes and jewels, a scimitar, a bow, &amp; litter, a golden vase, and a blazing fire, and amongst the living implements of the pageant, inster.d of the bards, gaudy courtesans, and besides the eight damsels, professors of divinity, BiAhmanas, cows and pure kinds of wild beasts and birds, the chiefs of town and country-people and the citizens with their train.’</p>
+<p>Page 12.</p>
+<p>Thtu with the rayed e/utpfo.in* they</p>
+<p>Took each his place in long array. ' Now about the office of a Purohita. (house-priest). The gods do not eat the food offered by a king, who has no houae-priest (Purohita). Thence the king even when 4fK&gt; (not) intending to bring a sacrifice, should appoint a Brahman to the office of -.house-priest.' „ H atjg’s A'ifMrcya Brahmanavn,</p>
+<p>Vol. 11. p. 5 2 8.</p>
+<p>Page 15.</p>
+<p>There, by the. gate the Same screamed. The StLras or Indian Crane is a magnificent bird easi ­ ly domesticated and speedily constituting himself the watchman, of his master’s house and garden.</p>
+<p>Unfortu­ nate],yhe soon becomes a troublesome and even danger­ ous dependent, attacking strangers with his long bill and powerful wings, and warring especially upon * small infantry’ with unrelenting ferocity.</p>
+<p>P a g e 53.</p>
+<p>My. Mothers or my sire the Vmg. All the wives of the king his father are regarded and spoken of In Rama as his mothers.</p>
+<p>Page 70.</p>
+<p>Such blessings as the Gods o'eijoyed</p>
+<p>Poured forth vjhen Vritra was destroyed. " Mythology regards Vritra as a demon or Asur, the implacable enemy ot Indra, but this is not the primi­ five idea contained in the name of Vritra. In the hymn., of the Veda Vritra appears to be the thick dark cloud which Indra the God of the firmament attacks and disperses with his thunderbolt.’</p>
+<p>Gorrksio. ' In that class of Rig-veda hymns which there is rea­ son to look upon as the oldest portion of Vedk poetry, the character of India is that of a mighty ruler of the firmament, and his principal teat is that of conquering the demon Vritra, a symbolical personification of the<sup id="fnref:p494-1"><a class="footnote-ref" href="#fn:p494-1">2</a></sup> with Vritra he is therefore described as ' opening the re­ ceptacles of the waters,’ as ‘ cleaving the cloud ’ with his ‘ far-whirling thunderbol t,’ as '-casting.the waters down to earth,’ and ‘ restoring the sun to the- sky.’ is in consequence ‘ the upholder of heaven, earth, and firmament,’ and the god 1 who has engendered the sun aa-d the dawn.’</p>
+<p>Chambers’s Cvcujp^ hia. Indra. ‘ Throughout these hymns two images stand out be­ fore us with overpowering distinctness.</p>
+<p>Ora one side is the bright god of the heaven, as beneficent as ho is irresistible; on the other the demon of night and of darkness, as false and treacherous as he is malignant... The latter (as his name Vritra, from var, to veil, indi­ cates) is pre-eminently the thief who hides away the rain-clouds...........But the myth is yet in too early a state to allow of the definite designations which are brought before us in the conflicts of Zeus with Typhdn and his monstrous progeny, of Apollon with the Python, of Bellerophon with Chirnaira, of Oidipous with the Sphinx, of Hercules with Caras, of Sigurd with the dragon Fafnir; and thus not only is Vritra known by many names, but he is opposed sometimes by India, sometimes by Agni the fire-god, sometimes by Trita, Bribaspati, or other deities; or rather these are all names of one and the same god</p>
+<p>7toXAwv avoy.arttiv ftafirpy fi'a. Cox’s Mythology of the Aryan Nations.</p>
+<p>Vol. II. p. 326</p>
+<p>P age 71.</p>
+<p>A n d th at p rised herb whose sovereign ;«m e r</p>
+<p>Preserves from dark misfortune's hour.</p>
+<p>•And yet more med'ciiial if. it thu liai Moly,</p>
+<p>That Hermes once to wise Ulysses gnw;</p>
+<p>He called it .Haroouy, aail gave it me,</p>
+<p>And bade me keep it as of sovereign use</p>
+<p>' Qain»t all tmclismtaerit, mildew, t&gt;ta&lt;e or daoip,</p>
+<p>Or ghastly furies’ apparition.'</p>
+<p>G o u m - The Muly of Efomer, which l)ierbach considers to have been the Mandrake, is probably a corruption of the Sanskrit MMa a rOot.</p>
+<p>PAGE 116.</p>
+<p>tfru c is (hi- an ideni tarn : (tie N tem</p>
+<p>C an ne’e? d is til a h on eyed stream. The JTeejn tree, especially in the Rains, emits a strong unpleasant sin* like that of oniohs.</p>
+<p>i ts lea,vca» however make an excellent cooling poultice, and the Extract of Neetn is an admirable remedy for cutaneous disorders.</p>
+<p>Pa c e 178.</p>
+<p>W h o o f Nish'lida lineage cam e.</p>
+<p>The following account of the origin of the Nishadas ,g taken.from Wilson’s Vishnu Purdna, Book 1. Chap. 15. ‘ Afterwards the Munis belieid a great dust arise,. and they said to the people who were nigh : “ What is this?”</p>
+<p>And the people answered and said: "Now that the kingdom is without a king, the dishonest men have begun to seize the property of their neigh­ hours.</p>
+<p>The great dust that you behold, excellent Munis, is raised by troops of clustering robbers, has­ tening to fall upon their prey.”</p>
+<p>The sages, hearing this, consulted, and together rubbed the thigh of the king (Vena), who had left no offspring, to produce a sou.</p>
+<p>From the thigh, thus rubbed, came forth a being of th&lt;- complexion of a charred stake, w ith flattened features (like a negro), and of dwarfish stature, « What am I to do," cried he eagerly to the Munis, own (nishida),’- said they.</p>
+<p>And thence bis name was Nishada.</p>
+<p>His descendants, the inhabitants of the Viudhya mountain, great Muni, are still called Nrsbl- ,iks, and are characterized by the exterior tokens of depravity,’ Professor Wilson adds, in his note on the passage * ‘ The Matsya says that there were bom outjcad or barbarous races,Mleclichhas,as black aw coilyrfiun. The Bhfigavata describes an individual of dwarfish stature, with short arms arid legs, of a complexion as black as a crow, with projecting chin, broad tat nose, red eyes, and tawny hair, whose descendants were mountaineers and foresters.</p>
+<p>The</p>
+<p>Padma</p>
+<p>(Bhurai K handa) has a similar description; adding to the dwarf­ ish stature and black complexion, a wide mouth, large .ears, afid a protuberant belly.</p>
+<p>It also particularizes his posterity as Nishadaa, Kirfitw, Bfcillas, and other barbarians and Mleohchhas, living in woods and on jpotmtainB.</p>
+<p>These passages intend, and do not much exaggerate, the uncouth appearance of the Honda, Koles, Jithils, and other uncivilized tribes, scattered a long'the forests and mountains of central India from Before to Khaudesh, and who are, not improbably, the predecessors of the present occupants of the cultivated portions of the country.</p>
+<p>They are always very black, ill-sbapen, and dwarfish, and have countenances of a very African character.</p>
+<p>Maau gives a different origin of the Nishfidas as the offspring of a Brahman father and a Sudra mother. See Muir’s Sanskrit Texts, Vol. 1 P. 481 ■<sup id="fnref:p497-1"><a class="footnote-ref" href="#fn:p497-1">3</a></sup></p>
+<p>The figure*; not that kind for fruit renowned.</p>
+<p>But such as at this day, to Indians novih, fn .Malabar or Deccan spreads her arms</p>
+<p>Briusohirig so broad and long, that in the ground</p>
+<p>The bended invigs take root, and do ugh tars grow</p>
+<p>About the mother tree, a. pillared shade</p>
+<p>H«#S“ yorjuched, and echoing walkp betvrosn.’</p>
+<p>tfuradiic .Lost, Hook IX.</p>
+<p>Page 21S.</p>
+<p>Now, ZalAmpt, as our cot is Made,</p>
+<p>Must sacrifice be duty paid</p>
+<p>The rites performed in India on the completion of a house are represented in modern Europe by the familiar ‘ house-warming.’</p>
+<p>Page 243.</p>
+<p>/ longed with all my taitim will</p>
+<p>Some elephant by night to HU.</p>
+<p>One of the regal or military caste was forbidden to kill an elephant except iu battle.</p>
+<p>Page 246.</p>
+<p>Tiiy hand ’ as made no Brahman bleed. • The punishment which the Code of Mann awards to the slayer of a Brahman was to be branded in the fore­ head with the mark of a headless corpse, and entirely banished from society; this being apparently eommutable for a fine.</p>
+<p>The poem is therefore in accordance "With the Code regarding the peculiar guilt of killing Brahmans; but in allowing a hermit who was not a Dwija (twice-born) to go to heaven, the poem is far in advance of the Code.</p>
+<p>The youth in the poem is allow­ ed to read the Veda, and to accumulate merit by his own as well as his father’s pious acts ; whereas the ex­ clusive Code reserves all such privileges to Dtvijas in-</p>
+<p>A D D I T I O N A L N O T E S.</p>
+<p># 5 O l j</p>
+<p>MSa Speir’s Life in A n­ vested with the sacred cord.’ cient India, p. 107.</p>
+<p>PAGE 204'.</p>
+<p>THE PRAISE OF KINGS. ‘ Compare this magnificent eulogium of kings and kingly government with what Samuel says of the Icing and his authority: And Samuel told all the words of the L obd unto the people that asked of him a king. And he said, This will be the manner of the king that shall reign over you : He will take your sons, and appoint them for himself, for his chariots, and to be his horsemen; and some shall run before his chariots. And he will appoint him captains over thousands, and captains over fifties, and will set them to ear his ground, and to reap his harvest, and to make his in­ strument of war, and instruments of his chariots.</p>
+<p>And he will take your daughters to be confection­ aries, and to be cooks, and to be bakers.</p>
+<p>And he will take your fields, and your vineyards and your oliveyards, even the best of them, and give them to his servants.</p>
+<p>And lie will take the tenth o f your seed, and of your vineyards, and give to his officers, and to his servants.</p>
+<p>And he will take your men-servants, and your maid­ servants,' and your goodliest young men, and your asses, and put them to his work.</p>
+<p>He will take the tenth of your sheep: and ye shall be his servants.</p>
+<p>And ye shall cry out in that day because of your king which ye shall have chosen you. in India kingly- government was ancient and conse­ crated. by tradition; whence to change it seemed disor­ derly and'. revolutionary: in iJudm theocracy was ancient and 'consecrated by tradition, and therefore the innovation which would substitute a king was re­ presented as fall of dangers,'</p>
+<p>(JOBRESXO.</p>
+<p>PAGE 2 7 1,</p>
+<p>SA'LMALT. According to the Bengal recension Sdlmali appears to have been another name of the Vipd&#36;6.</p>
+<p>Salmaii may be an epithet signifying rich in Bombax heptaphyllon.</p>
+<p>The commentator makes another river out of the word.</p>
+<p>PAGE 280.</p>
+<p>BH ARAT’S RETURN.</p>
+<p>‘ Two routes from Ayodhya to Rdjagriha or Girivraja are described.</p>
+<p>That taken by the envoys appears to have been the shorter one, and we are not told why Rharat returned by a different road.</p>
+<p>Tito capital of the Kekayaa lay to the west of the Vipasl</p>
+<p>Between it and the Satadru stretched the country of the B&amp;hikae Upon the remaining portion of the road the two recensions differ.</p>
+<p>According to that of Bengal there follow towards the east the river Indamati, then the town Ajak&amp;la belonging to the Bodhi, then Bhulinga, then the river fWadancla.</p>
+<p>According to the other instead of the first river comes the Ikshumati....... instead of the first town Abhikala, instead of the second Kuling&amp;, then the second river.</p>
+<p>According to the direction of the route both the above-mentioned rivets must be tributaries of the Satadru......The road</p>
+<p>497 than crossed the Yamunfi. (Jumna), led beyond that riverthrough the country of the P.mchfilas. and reached, the Ganges, at 1 fasti napura, where the ferry was Thenas it, led over the Iiarnagangh and its eastern tributaries, then over the Uomati, and then in a southern direction along the iliilini, beyond 'which reached</p>
+<p>Ayodhyfi.</p>
+<p>Bharat’s journey the following rivers arc passed from west to east: Kuii~ hashtiM, tftidnikd, Rutiled, KaptmU, Gomaii accord - iug to Sohlegel, and Iliranyavati, Utldrikd Kufild, Kapiuaii, Q'omatiaccording to Gorresio.</p>
+<p>As these riv­ ers axe to ho looked for on the east of the Gauges, the first must ho the modern Koh, a small affluent of the RiimagaugS, over which the highway cannot have gone as it bends too far to the north,</p>
+<p>The Uttanika or (Jttarika must be the Riitnagauga, the Kufikd or Ku* tild its eastern tributary Kolila, the Kapfvatl the next tributary which on the maps has different names, Gitrr&lt;.( or above Kailas, lower down Bhaigu.</p>
+<p>The Gomati (Goomtee) retains its old name.</p>
+<p>The Malini, mentioned only in the e n v o y s 'journey, must have been the western tributary of the Sarayu now called Cheka.’</p>
+<p>LASSEN'S Indische Alterthumaku. nde, Vol. II. p. *24.</p>
+<p>P a g e 2 9 6.</p>
+<p>WJuit worlds await thee, Queen, for this 7 ‘Indian belief divided the universe into several worlds (lokdk).</p>
+<p>The three principal words were heaven, earth, and hell.</p>
+<p>But according to another division there were seven: Bburloka or the earth, Bhuvarloka or the space between the earth and the sun, the seat of the Munis, Siddhas, &amp;c., Svarloka or the heaven of Indra between the sun and the polar star, and the seventh Brahmatoba or the world of Brahma.</p>
+<p>Spirits which reached the last were exempt from being burn again.</p>
+<p>OoRRESlo</p>
+<p>P ag e 378.</p>
+<p>Whet* from a utiliion htvbt a toast</p>
+<p>O f th e ir ow n h m i n e u t p to rg p la y*.</p>
+<p>This mention of lambent flames emitted by herbs at night may be compared with Lueauh description of ft similar phenomenon in the Druidical forest near Marseilles, (Rharttalia, 111. 420/,</p>
+<p>Nen ardent is fulgere incemlia silvae. Seneca, speaking of Argolis, (Thyestes, Act IV), says.:—</p>
+<p>Tot a solet</p>
+<p>Micare Hamms sil va, et exeelsae trabes</p>
+<p>Ardent sine igni. Thus also the bush at Horeb (Exod. If.) flamed, but was not consumed. The Indian explanation of the phenomenon is, that the sun before be sets deposits bis rays for the. night with the deciduous plants. See Journal o f R. 4&#36;i S. Bengal. Vql. IE p. 33!).</p>
+<p>PAGE 440.</p>
+<p>W e ra n k the. B u d d h ist w ith th e th ief. Schlegel says in bis Preface: ‘ Lubrico vestigio insistit V. Cl Heerenins, p rof Gottingen da, in libro suo de commerciis veterum popnlorum (Opp. Vol. H ist, XII, pag. 129,) dum putat, ex mention© sectaforum Buddhas secundo libro Paraeidos iniecta de tempore, quo totnm carmen sit comlitum, -quicquam legitime concludi posse ..... ...Sunt versus spurii, reiecti a Bengalis in sola enmmentatorum recensions legun tur.</p>
+<p>Buddhas qnidem •inilie fere annis ante Christum naten v isit: «ed post multadenmnusecula,odioini©mecivo inter.Braehmaisoset Buddbae secta tores or to, bis denique ex India pulsis, fingi potuit imquissima criminatin, sos auimi immortalitatem poenasque et praeima in vita fiitura negare.</p>
+<p>Praeterea metrum, quo concinnati sunt hi versus, do quo metro rncxdisseram, recentiorem aetetem argui-t........................ ....... Poenitet me nunc mei eahsilii, quod non statim «ab initio,....... eiecerim cuncta distieha diversia a sloes vulgari metris composite.</p>
+<p>Metra sunt duo: paritcr ambo constant quatuor hemistichiis inter ee aequalibus, altenim undenarum syliaharuru, alterum duodenarum, hunc in tnodum;</p>
+<p>Cuius generis versus in primo et secundo Ramcidos libro Bttsquam nisi ad finem capitum apposite inveniuntur, et huic loco unice sunt accommodate, quasi peroratio, lyricis numeric assurgens, quo magis eanorae cadaut clausulae: sicut musici in concentibus extre­ mis omnium voeum instrumentorumque ictu fortioro acres percellere amant.</p>
+<p>Igitur disticha ilia non ante divisionem per capita iilatam addi potuerunt: harm autem grarnmaticis deberi argumento est ipse receusionurn dissensus, manifesto inde ortus, quod singuli editores in ea constituenda suo quisque iudicio usi sunt; praeterquam quod non credibile est, poetam artif suae peritum narrationemcontinuam in membra tarn minute dissecnisse.</p>
+<p>Porro discolor est dictio: magniloquentia aflectatur, sed nimis turgida ilia atque effusa, neo senti otiarum pondere satis suffulta.</p>
+<p>Denique nihil fere novi affertur: amplificantur prius dicta, rarius aliquid ex capite sequento anticipatur.</p>
+<p>Si quis appendices hosce legendo transiliat, sentiet sloeum ultimnm cum prime* capitis proximi apte coagmentatum, nec sine vi quadam inde avulsurn. Eiusmodi versus exhibet ntraque rtcensio, sod modo bqec modo ilia piures paucioresve numero, et lectio interdum maguopere variat.’</p>
+<p>INDEX OF PRINCIPAL NAMES.- A t w k a l a , 271,</p>
+<p>A so ib a s, 102. A s m , 71, 368.</p>
+<p>arscimU n a, 281. A oastya. 100, 175.</p>
+<p>AiSftnals, 415. A &lt;3se ta, 280.</p>
+<p>AnutlfAf YiT,</p>
+<ol>
+<li>A&gt;k I, K</li>
+</ol>
+<p>A paHTa La , 27 0. AoNrVARXa, 445.</p>
+<p>A w abask s, 358, 35". A ja, 445,</p>
+<p>A » yam an, 88. A ij.adbam a, 280.</p>
+<p>A samakj, 121,</p>
+<p>122, 415, A n ti vat, 16, 278,</p>
+<p>A m t, 148, A * d b y a tL 280.</p>
+<p>A b**. 269. AtAM Bnsiu', 358.</p>
+<p>A bvatati, 95, 278,</p>
+<ol>
+<li>A labka, 4.</li>
+</ol>
+<p>ATM. 488. A m baw bB a , 445.</p>
+<p>Aavms, 221. A b a h a h y a,, 413.</p>
+<p>A yodhyI, pasBim. A habv ya 46-3, fl.’. B a b ik a, 275.</p>
+<p>BbjmX, 358. Ha U, &amp;.</p>
+<p>B harat passim, 413. B r «&lt;m , 08,</p>
+<p>B h w o t, 102, 111.- Bh au ik atb, 415.</p>
+<p>B booaVa t i, 401. Bb a r a b v AjJJ, 202, ft., 887. 852,</p>
+<p>B i.aHsU, 82, 188, 815. 401 442. 356, 869, 155.</p>
+<p>R ciw h ist, 440. B habxjkda, 280. Can’ csh, 12.</p>
+<p>C h it b a b a t b a,</p>
+<p>101, 125, 371, ff, C h a itu a h a th a, 280,</p>
+<p>3(31.</p>
+<p>CStyayaK, 444. C HtTKA, 19. &lt;~n!Ti; ' k.t't a , 204, 205, 208, 211, 212, 355. 367, 155. D a it y a, 71, 177, 4XO.</p>
+<p>D iiI fa, 252,</p>
+<p>326, 416. DaNdak, 31, 38, 10, 68, 78, 83,</p>
+<p>IIb t m t i, 873. 110, 1 ©S, 432.</p>
+<p>D h m iv a s a.nbhi, 413. B and a it, 15, 859.</p>
+<p>D hundhumI b , 252, 413, B aI ah ath a, passim.</p>
+<p>445,</p>
+<p>D yumatsena, 88, H a a b m a v a r d h a n. 281.</p>
+<p>INDEX.</p>
+<p>501 EkaJU'U, 282. Fats, 42, 53, ft, 65, 66.</p>
+<p>Fine, 439. Gaml 1, 12, n r, 192, 201, 207, Gaya, 431, 217, 225, 270, 280, 281, 332, Gay,£, 431. 337, 350, 852, 457.</p>
+<p>GhbitI ohi, 358. O andhajiadan, 204,</p>
+<p>OtRIVRAJA, 272, Gakdeurva, 361,</p>
+<p>Gomati, 175, 232. Garbo, 160,</p>
+<p>Go pa, 881. Gauta.j, 284.</p>
+<p>Goha, 178 ff., 216, 228, 332 ff., Garc. a, 102.</p>
+<p>350 ff. Haha, 358.</p>
+<p>Himalaya, 889, 444. Haihayas, 443</p>
+<p>Himavak, 385, HaStikapora, 270.</p>
+<p>HtXiiisi, 280. HASTIPRrBHTHAK, 232,</p>
+<p>HohO, 358. Hbma, 858. iKSHOAIAli, 271.</p>
+<p>iNMUBUtA, 278. I ksbvakij, 175, 326, 442. Ih dra, 5, 9, 15, 1,5, 20, 2.5, 60, 68, 70, 71, 123, 144, 241, 253, 297, 101, «(,, 428, 439. Jahnavi, 184.</p>
+<p>Ji.vAU, 264, 433, 436, 489 ff„ 455, JamaDaciht, 47.</p>
+<p>J ayahta, 269. Jambltpbastha, 281.</p>
+<p>Jomna, 12. J ahak, 92, 97, 202, 261, 475.</p>
+<p>J upiter, 143. J anamkjaya, 252. K aikbyi, passim.</p>
+<p>Kai.mashapI da,</p>
+<ol>
+<li>K All.asa, 15, 16, 107.</li>
+</ol>
+<p>Kando, 47, K akuistea, 445,</p>
+<p>Kapivati, 282, K a i.inba, 280.</p>
+<p>Kas yap, 46. 264, 442, Kaunm, 207 ff,, 444.</p>
+<p>Katvayan . 264. K al.'-.'oa, 282.</p>
+<p>K adsaly^, passim. B uraya, 117, 126, 2t54, 270, 278, KoawiNr.At, 270. 408.</p>
+<p>Kosm, 100. KeraEa, 825.</p>
+<p>Kutika, 282. K o*ala, 175 ff, 187, 282, 259.</p>
+<p>K umkobhtika, 271. K okski, 443.</p>
+<p>Kbvera, 9, 14, 16, 19 ff., S3, 117.<sup id="fnref:p506-1"><a class="footnote-ref" href="#fn:p506-1">4</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0488.jpg" alt="Page 488 of the scan: a picture, a plate or a page with little text." loading="lazy" width="520" height="845">
+<figcaption><strong>Scan page 488.</strong> Page 488 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 488–506 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Ramayan_of_Valmiki_Vol._II/nid=240607">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p489-1">
+<p>This bird’, he cried,' my destined prise,</p>
+<p>’Tis not for thee to shield Tis mine by right and toilsome flight</p>
+<p>O’er hill and dale and field. Hunger and thirst oppress me sore,</p>
+<p>And I am faint with toil;&#160;<a class="footnote-backref" href="#fnref:p489-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p494-1">
+<p>cloud which obstructs the clearness of the sky, and with­ holds the fructifying rain from the earth.</p>
+<p>In his battles&#160;<a class="footnote-backref" href="#fnref:p494-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p497-1">
+<p>Page 195. iltneaih a rfy-tree's mighty shads. With countless pendent shoots displayed. •So counselled he, and both together went Into the thickest wood j there soon they chose&#160;<a class="footnote-backref" href="#fnref:p497-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p506-1">
+<p>K ulisqa, 271,</p>
+<p>358, S79.</p>
+<p>K oru, North, 358, 360.</p>
+<p>L akshman, pausin'.</p>
+<p>LobjTTa, 2S2.</p>
+<p>Jj.ntSEsa, 39, 135.</p>
+<p>MahehoRa, 115, ISO, 234, 419,</p>
+<p>MamcSI. 142.</p>
+<p>ir.it.ATA,. 859.</p>
+<p>MAKKANDBrA, 264</p>
+<p>M iu si, 170.</p>
+<p>Mabtt, 445.</p>
+<p>MANOjCsixi, 367, 379, 899.</p>
+<p>MataU, 9, 37.</p>
+<p>Makdab, 221, 321.</p>
+<p>Mi ho, 9, 15, 23, 69, 138, 293.</p>
+<p>'MjCkdbata, 443.</p>
+<p>MiSRAKrfi, 881.</p>
+<p>IfANTHARA. 309, 812.</p>
+<p>Moon, 9. 14, 19, 23, 439.</p>
+<p>M aSO, 17.5, 282, 442.</p>
+<p>Mbdqadya, 264.</p>
+<p>'S im la, 445.</p>
+<p>Nawdan, 269, 361, 365, 393..</p>
+<p>Naeadanta, S58.</p>
+<p>NANDtauXit, 401</p>
+<p>N aoar, 150.</p>
+<p>Narad. 68, 861.</p>
+<p>N ahdsh, 262, 326.</p>
+<p>If wain a, 178, 385 11.</p>
+<p>N alWi, 378, 879.</p>
+<p>O c -A N , 28, 47, 240, 453.</p>
+<p>IJAN(JHA!,A, 270.</p>
+<p>P * A « w f c H K.</p>
+<p>F arjaata, 21, 265,</p>
+<p>Prayao, 201. 205, 225, .553, 361.</p>
+<p>P O R A N D x tR A , 7.</p>
+<p>[Skt.] 443</p>
+<p>PfTSHi, 68.</p>
+<p>PtTNDAIUI&lt;X, 361.</p>
+<p>P rX«va'J, 281.</p>
+<p>Pobobhadak, 445.</p>
+<p>PralaMba, 270.</p>
+<p>fatiiHA, 12, 74.</p>
+<p>Prases a jit, 418.</p>
+<p>Basia, fxt'Mm.</p>
+<p>B.amatil, 361.</p>
+<p>B aohd, 445.</p>
+<p>RsNDKi, 47.</p>
+<p>BahO, 458.</p>
+<p>Bowsi, 23, 458, 473,</p>
+<p>KAJAaRMA, 254, 269,</p>
+<p>IiODitA, 214.&#160;<a class="footnote-backref" href="#fnref:p506-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="book-ix.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 9. BOOK IX.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+9. BOOK IX.
+</div>
+</div>
+</a>
+<a href="index-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: INDEX">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+INDEX
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

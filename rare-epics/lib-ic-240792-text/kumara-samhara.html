@@ -1,0 +1,761 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-ic-240792-text/kumara-samhara.html">
+<link rel="prev" href="title-pages-and-contents.html">
+<link rel="next" href="../lib-ic-240815-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2ead9771f8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. KUMARA SAMHARA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-kumara-samhara" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. KUMARA SAMHARA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Ramayana of Valmeeki (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. KUMARA SAMHARA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="kumara-samhara.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. KUMARA SAMHARA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-kumara-samhara" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 KUMARA SAMHARA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-kumara-samhara" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 KUMARA SAMHARA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-kumara-samhara">Chapter 1: KUMARA SAMHARA<a class="headerlink" href="#chapter-1-kumara-samhara" title="Permanent link">&para;</a></h1>
+<h2 id="11-kumara-samhara">1.1 KUMARA SAMHARA<a class="headerlink" href="#11-kumara-samhara" title="Permanent link">&para;</a></h2>
+<p>^ g g ^ a s a r a t h a next took himself to the presence of salya and offered her the same choice.</p>
+<p>But, she checked him with mild caution.</p>
+<p>“ Lord !</p>
+<p>All my thoughts are bound up in the desire that the child in my womb should come out of it safe and reign over his subjects for un­ numbered years. Have you forgotten how we escaped from the very jaws of death even on the day of our mar­ riage, when the dread Ravana sought our destruction?” No sooner was the name of Ravana uttered by Kausalya, than the babe in the womb cried out in fury, “Lakshmana ! Bring me my bow and shafts this very instant.</p>
+<p>I will rid the earth of that monster and place Vibheeshana on the throne.</p>
+<p>Look to it that a bridge is thrown across the sea where the Rakshasa lives.</p>
+<p>My friends the monkeys are bound to be there in no time.”</p>
+<p>Kausalya fainted away with sheer fright. Dasaratha sent for Vasishtha in hot haste to lay the evil spirit that, as he believed, afflicted her sore. But, the wise one heard him with patience, laid his head on the ground in lowly obeisance to the Lord of the Universe that abode in the womb of the thrice-blessed Kausalya.</p>
+<p>64.1.</p>
+<p>The birth and exploits of the famous monkey chiefs mentioned in this chapter find a more detailed treat­ ment in Karidas IV, V, VI and V II.</p>
+<p>65. 31.</p>
+<p>Rikshawan :— The modern Satpuras, between the rivers Narmada and Tapti— M. B. Vdndparva, 61-21.</p>
+<p>P. II. iii, 11 tells us that the rivers Payoshini, Thapi, and Nirvindhya take their rise in it.</p>
+<p>Thapi or Thapani or Thapanathmaja, was called in later times Tapti.</p>
+<p>Payoshini is now known as Poorna and falls into the Tapti.</p>
+<p>M, B. Vanaparva 40 ; 120. 31; 121. 16; locates the Vidharbha-desa south of the Narmada.</p>
+<p>This river is con­ sidered to have a peculiar sanctity [lb. 88. 9). Nirvindhya is the river referred to in Kalidasa’s Meghadootha I. 29. vindhyas and taking a northerly course east of Ujjain. might be that it is the modern Parvathi that we find there. Some Puranas describe it as having its source in the Vin ­ dhyas ; so, it might be by a slip that it is described as having is origin in the Rikshawan mountains.</p>
+<p>The curse of Parvathi (V. R. I. 36) prevented th Devas from begetting offspring upon their legitimate wives. Hence, the origin of the monkey hosts from Gandharvas, Vidhyadharas and Apsaraas. Besides, the curse of Nandikeswara (F. R. 5) made the Devas take monkey forms.</p>
+<p>Q :—But then, how could it be said that Vali came down upon earth to render help to Sree</p>
+<p>Rama in his great work ?</p>
+<p>A :— His son Angada served Rama long and well. Nay, but for Vali’s quarrel with Sugreeva, Rama would not have come into contact with the latter.</p>
+<p>Vali was the foe of Sugreeva ; and Rama had to help him and in return receive help, from his monkey hosts.</p>
+<p>If Rama had sought the friendship of Vali, he would have restored Seetha to him in no time, for Ravana was in mortal terror of Vali.</p>
+<p>But, that was not what Sree Rama came down for. Ravana and his thosts would not have been wiped off the face of the earth All the Devas created sons out of their essence, all except Mahadeva, who, as Ravana’s Ishta-devatha (tutelary deity) would have no hand in his downfall.</p>
+<p>D .—The Devas came to Dasaratha’s hall of sacrifice after Rishyasringa began his Puthreshti. The Lord’s appearance among them and the coming down of the Gods on earth are described as subsequent events.</p>
+<p>But, we are told that Vali and Sugreeva were mighty kings when</p>
+<p>Ravana was on his tour of conquest; Maindaand Dwivida were pre­ sent at the churning of the ocean.</p>
+<p>Krodhana fought for the to be reconciled with the statement of their having been born only a short time before the Lord came down as Sree Rama ?</p>
+<p>A :—The commands of Brahma— “ Bring forth mighty sons out of your essence”—was of a general nature.</p>
+<p>But, the poem narrates the birth of Vali and Sugreeva even as it describes the origin of Jambavan in the far past, even at the very beginning of this kalpa.</p>
+<p>It is not to be understood that all the monkey-chiefs mentioned in the chapter were begotten simultaneously.</p>
+<p>Only such of the Gods carried out the behests of Brahma as had not done it before.</p>
+<p>Chose to take human form :— Ambareesha, king of Ayodhya, had a lovely daughter by name Sreemathi.</p>
+<p>Narada, the Devarshi and Parvatha his nephew, one day chanced to pay a visit to him.</p>
+<p>Narada noticed Sreemathi, who stood by her father’s side and said, “ Ambaree­ sha !</p>
+<p>Who is this child ?</p>
+<p>There is very little of this universe that I have not visited time and oft, but, believe me when I say that this spot holds the loveliest form that Brahma ever fashioned.”</p>
+<p>To which Ambareesha replied with a joyful heart and reverently clasped hands, “ Holy one !</p>
+<p>She calls me her father ; and the world knows her as Sreemathi.</p>
+<p>She is about to take upon herself the duties of a wife, if she could get a husband after her own heart.” Meanwhile Parvatha, the younger of the two, was no less smitten with the beauty of the princess ; but he offered silent homage at the shrine of love.</p>
+<p>The same thought flashed across the minds of both— to ask Sreemathi of her father in marriage.</p>
+<p>Just before they took leave of the king, Narada took him apart and said to him earnestly, “ 1 request a mighty favour from you—even the hand</p>
+<p>But, Ambareesha of your charming daughter in marriage.” replied, « You cannot honour me more than by deigning J ; -to bless my daughter thus.</p>
+<p>But, I have no heart to fetter her choice, and she will, as I sincerely hope and pray, give you her heart and her hand.</p>
+<p>Parvatha waited till Narada had taken his leave of Ambareesha and started on his journey, to make to him the same proposals as his uncle did.</p>
+<p>Ambareesha gave him a similar reply and added,</p>
+<p>“ But, your uncle too would have me give her in marriage to him.</p>
+<p>Equally dear to me are both of you and worthy of reverence.</p>
+<p>And it were best that I left the solu­ tion of this enigma to the dictates of my girl’s heart. ” Parvatha promised to come back the next day and his uncle with him.</p>
+<p>Strange indeed was it to see Narada and Parvatha caught in the toils of earthly love, albeit they were high on the path of perfection and were dear to the Lord. But, stranger still are the ways of Karma and more mysterious. Narada went to Vaikuntha, saluted the Dweller thereof and related to Him his visit to Ambareesha, his unaccountable passion for the princess and prayed, “ Lord ! I would crave of you a favour.</p>
+<p>Parvatha would be here to-morrow. I pray that you give him a hideous baboon-face. But, Sreemathi alone should see him so, and flee from him in horror and loathing.</p>
+<p>Then, I will have the field clear and fear no rivals.” “ Be it so ’» replied Govinda with a smile and Narada hied back to Ayodhya on the wings of joy.</p>
+<p>Later on, Parvatha sought the persence of the Lord and confided to him the secret of his heart and prayed •* Lord! I seek no greater favour at your hands than to make the face of Narada as repulsive as that of a gorilla.</p>
+<p>Sreemathi would go into fits at the sight of him, and prefer me as her husband.” “ May your heart’s desire be fulfilled” replied the Lord.</p>
+<p>“ Narada is even now on his way to Ayodhya.</p>
+<p>Manage to be there in time.</p>
+<p>Let not Narada know of your visit to me.”</p>
+<p>King Ambareesha was duly informed of the visit of the holy sages ; he caused his capital to the gaily attired, and received Narada and Parvatha with divine honors. Then, Sreemathi was sent for ; she came to the hall of audience, breaking upon their vision like some sweet dream of beauty. Ambareesha called her to his side and said “ Darling of my heart!</p>
+<p>Here are Narada, the divine sage and Parvatha, his nephew, to seek your hand in holy wedlock.</p>
+<p>I leave it to you to choose one of them and throw the garland in your hands aifcuiM the shoulders of the fortunate one. Sreemathi approached the sages, looked long and earnestly at them and stood as it purified.</p>
+<p>“ Why, my child ! Art struck dumb with their radiant lustre engendered of unparalleled thapas ?” “ Nay, father!” replied Sreemathi, as if roused from a horrible dream, “ Narada and Par­ vatha, the holy ones— where are they ? I see them not ; but there stand before me two men one with the face of a baboon and the other with the features of a gorilla.</p>
+<p>My heart is turned into water at the frightful sight.</p>
+<p>Rut, the resplendent Form between them attracts unto itself my life, my soul, my very being. looks no older than a youth of sixteen, fair as the rain-charged clouds lighted by the fires of heaven, adorned with every grace of nature and device of art, his massive arms well shaped reaching down to his knees, his broad eyes of rosy hue even as the petals of the full-blown lotus, he beckons to me with his right hand to come and take my</p>
+<p>Narada. (with a shade of suspicion) place by his side.” “ Just tell me how many hands he has.” Sreemathi, “ Two.” Parvatha, “ Do you notice any thing peculiar on his breast ? Has he any thing in his hands ?” S. “ A resplendent garland adorns his broad breast; and a mighty bow and arrows are his only weapons.”</p>
+<p>Then, the sages were at a loss to make out who the unwelcome rival was. “ Whose witchery is this ? None but Janardana, the master of illusion, come between us and the object of our desire.</p>
+<p>It is he and no other.</p>
+<p>Else, why should our features appear to the lovely princess hideous beyond description ?</p>
+<p>They were lost in dejected thought, when Ambareesha turned to them and said. “ This deep reverie betokens not the eager­ ness and anxiety of a lover.</p>
+<p>If you have a mind to make my daughter your wife, why not go about it, the right way and the straight ? ”</p>
+<p>They flared up at this accusation of unfair dealing and cried out, “ Crookedness of ways and double-dealing is yours to command ; we have neither art nor part in it. We are quite willing that your daughter should choose one of us for her husband, and small blame to us if she doesn’t see her way to it.” Ambareesha was non-plussed; he ordered Sreemathi, a trifle too severely than was necessary, to choose one the two as her hus­ band.</p>
+<p>Poor girl!</p>
+<p>She bowed herself in thought to the deity of her heart and in mortal dread of the terrible curse of the Rishis, took up the garland and raised her eyes with fear and trembling to the faces of her unwelcome suitors. She found them more repulsive than ever ; and impelled to it by some unaccountable force within herself, she threw the garland around the shoulders of the glorious</p>
+<p>Pre­ sence that sat between them.</p>
+<p>Right away she disappeared from the ken of men ; and the vast concourse of people raised a shout of wonder and apprehension at it. Births out of count had she passed through in earnest prayer and thapas to be blessed with Lord Vishnu as her husband.</p>
+<p>She was born as Sreemathi and had her desires accomplished.</p>
+<p>Meanwhile, Parvatha and</p>
+<p>Narada took their way to Vaikuntha in deep dejection of heart, dashed with a shade of suspicion in it. The Lord saw them approach and directed Sreemathi. who was by his side, to take herself away for a time from their sight.</p>
+<p>Narada saluted Vishnu andcried out, “ Lord ! Surely it becomes you not.</p>
+<p>What have we done unto you, that you should put us to such dis­ grace and blacken our faces so in the hall of audience at Ayodhya ? Full well do we know that you and you alone have spirited away Sreemathi from our midst; no other dare do it.” Govinda closed, his ears with his hands and exclaimed in h o r r id tones “ Narada ! What sacrilege is this? You call yourself a Devarshi and rave like some moon struck lover ! ”</p>
+<p>Narada came near and whispered, “ But, how did</p>
+<p>I happen to come by the hideous baboon face.”</p>
+<p>which</p>
+<p>Narayana replied as softly, “ Narada ! May be, you know not that</p>
+<p>Parvatha preferred to me a similar request.</p>
+<p>Now, what would you have me</p>
+<p>You are equally dear to me and could I refuse either? I made no difference between you, but gave what you asked without stint.</p>
+<p>Verily, you do not blame me for ful­ filling the wishes and prayers of those that seek refuge of</p>
+<p>But, Narada interrupted him with, “ Let be.</p>
+<p>There was a stranger between us, a glorious Presence with two arms and bows and arrows to grace them, who made away with Sreemathi, our intended bride. Just tell us who he might</p>
+<p>And Vasudeva spake back calmly,</p>
+<p>“ The world holds many such answer your description, mighty magicians, masters of the arts of illusion.</p>
+<p>May be some one of them has abducted</p>
+<p>Sreemathi. Four­ armed I am, with conch and discus gracing them ; you ever know me as such.</p>
+<p>Do you not ?' The sages were convinced. “ Surely, we did wrong to suspect you of any complicity in this affair. We ought to have remembered that you are the same to all beings, high and low, friend and foe.</p>
+<p>That Ambareesha is at the bottom of this. is not minded to give his daughter to such poor hermits as y^e, and has taken refuge in this disreputable trick to cheat</p>
+<p>Well, we will show him that we are poor in the world's</p>
+<p>R-.G9 - goods, bat make up for it in spiritual might and super­ human powers. ”</p>
+<p>They took respectful leave of Madhava and went back to where Ambareesha was at Ayodhya.</p>
+<p>With flaming eyes and wounded hearts, they shot out a dreadful curse upon the innocent king. “ ou passed your word to give your daughter in marriage to one of us.</p>
+<p>You got us down to your place.</p>
+<p>You raised fond hopes in us which you were all the while planning to shatter. ^:ou gave your daughter to another and by your arts o f' illusion you took her from our sight. Even so, the utter darkness of igno­ rance shall wrap you in its impenetrable folds; and you shall not recognise yourself”.</p>
+<p>And all at once the darkness of midnight wrapped him in its dread coils.</p>
+<p>But, Narada and his nephew had counted without their host, for, lo ! the flam­ ing discus of the Lord appeared on the scene. It had orders to watch with sleepless care over the safety of Ambareesha and make short work of any that dare harm him. The dark horror that was choking Ambareesha was choked in its turn by the arrows of light short from the flaming discus. It had to let go</p>
+<p>Ambareesha and turned upon its senders.</p>
+<p>They took to flight, their curse at their heels in hot chase and the discus behind the darkness consu­ ming it ever.</p>
+<p>Thus, they fled north and south, west and east, above and below, right np to the Lokaloka mountain, even to the utter-most limits of the world-egg. But, the circle of fire was behind them, calm, consuming, remorseless.</p>
+<p>Then, the sages, miserable past expression, cried out, “ Woe unto us 1</p>
+<p>What have we of pure vows and serene thoughts to do with the love of womanf We degraded ourselves from the calm levels of spiritu­ al life and have got but what we deserve.’</p>
+<p>I hey Hew back to Vaikuntha into the presence of the Lord, clasped His feet with streaming eyes and cried out, “ Lord of a ll! Fountain of mercy ! protect us.</p>
+<p>Great Father! save crer*2'vasudeva looked down upon them with a pitying heart and an inscrutable smile.</p>
+<p>He motioned the dark­ ness and the discus away and raising the poor sup­ pliants, said in gentle tones that sank deep into their hearts, “ Narada ! Parvatha ! Dear unto me are both of you ; but, Ambareesha is not less so.</p>
+<p>I could not stand by and see any one of you co^rys to grief.</p>
+<p>My chakra caused you all this trouble and discomfort in the discharge of its duty to Ambareesha.</p>
+<p>I crave pardon at your hands.”</p>
+<p>Narada and Parvatha reflected long and deeply over the whole affair and awoke to the conclusion that it was but the outcome of the Lord’s illusion.</p>
+<p>And, in a fit of un­ controllable anger, they shook their hands at Him and cried</p>
+<p>You took to yourself by cunning, all unmeet, “ janardana ! her upon whom we had set our hearts.</p>
+<p>You made our faces hideous to behold before her whom we wanted to win by our graces of body and mind.</p>
+<p>It was you that</p>
+<p>It was you trapped us into cursing poor Ambareesha. that set at us the darkness and the flaming discus.</p>
+<p>Now, your acts shall reach upon your own head.</p>
+<p>You shall be born as son to Dasaratha in the line of the very Ambareesha</p>
+<p>You shall take the very who was cursed through you. form with which you managed to cloud the senses of Sreemathi,</p>
+<p>The girl will be born as the daughter of the goddess of earth ; but, king Janaka of Videha will find her</p>
+<p>You out and bring her up ^as his own.</p>
+<p>used your powers of illusion to abduct our intended bride even like an unprincipled Rakshasa. So, a Rakshasa shall carry away by force the wife of your heart.</p>
+<p>You wrung our hearts by depriving us of the woman who was to us more than lite</p>
+<p>So, you shall suffer the pangs of separation from itself. your wife and the forests shall ring with your cries. ” But, the Lord of Peace said to them with a smile of ineff­ able sweetness, “ Holy ones! Upon my head and eyes be it fulfil your commands.</p>
+<p>When were the words of such as you known to fail?</p>
+<p>Dasaratha will surely come, in the line of king Ambareesha, and I will not fail to go down upon earth as Sree Rama, the eldest son of Dasaratha. Bharatha shall be my right arm and Sathrughna the left, while this Sesha on whom I recline, shall go with me as Lakshmana.</p>
+<p>And thou discus! Let these go unscathed. And thou darkness! come to me when I take birth as man. away from Ambareesha.” Narada and Parvatha, now that their fit of insane fury passed away, were filled with un­ speakable grief and remorse. ‘‘Fie upon us!” cried they “we swear by everything we hold sacred and holy, never to har­ bour the thought of woman, nay, the dimmest suspicion of it in our hearts"; and they sought the wildest recesses of the Himalayas to expiate the results of their folly in long and stern thapas— Adb. R- IV.</p>
+<p>Once upon a time, in the Thretha-yuga, there lived a Brahmana, Kausika by name, who was a master-musician; he devoted his time, his talents and his resour ces to glorify the Lord and his works to the sweet strains of music, Padmaksha, another Brahmana who lived in the same part of the country, was an ardent admirer of Kausika; he lavished his great wealth upon the musician and saw that he wanted for nothing.</p>
+<p>Soon, the fame of Kausika spread far and wide ; and disciples came to sit at his feet and learn.</p>
+<p>One day, the ruler of Kalinga paid him a visit and was mightily pleased writh him.</p>
+<p>“ Sing of me" commanded he “ you and your pupils.</p>
+<p>For my name will be crys­ tallised in immortality by being set in your wonder­ ful strains.”</p>
+<p>“ Nay, your Majesty” mildly replied Kauseka “ I sing but of the Giver of good.”</p>
+<p>Vasishtha, Gauthama, Arum-, Sarasvathee, Vesya, Chitratnala and Sisu assured the king That theirs noble master would not use his divine gift to any other pupose.</p>
+<p>“ Is it even so ?” cried he “ Well, riiy poets are not so fastidious. You shall hear them sing my glories.’’ But, Kausika and his disciples said to one another,</p>
+<p>“Our ears, that have till now been used to listen to the recital of the ineffable glory of the Lord, shall not be polluted with ungodly sounds. Our tongues shall henceforth utter no word lest we may ^e tempted or forced to sing of puny mor­ tals’’ ; forthwith they closed their ears with pieces of wood and cut off the tips of their tongues. The king was enraged at this open defiance of his authority and drove them out of the country, while their wordly goods went to enrich his coffers.</p>
+<p>When the time came for them to shuffle off this mortal coil, Brahma commanded the Devas and the Regents of the worlds to welcome them with divine honors and escort them to his Sathyaloka.</p>
+<p>From there they were conducted in high pomp to Vaikuntha.</p>
+<p>The Lord welcomed them with every mark of joy and honour and related to those around his throne the high deeds of Kausika and his disciples that won for them the worlds of light.</p>
+<p>“ Kausiga ” said he “your unbounded devotion to me and your recital of my glories, not to speak of the countless souls you have led unto my feet,-have earned for you the proud distinction of being one of the leaders of my angelic hosts.</p>
+<p>Dikbala shall be your name and you will ever stay by my side. And you,</p>
+<p>Padmaksha ! shall succeed to the office of Kubera, the lord of wealth, in that you have placed at the disposal of my elect your untold riches freely and without stint."</p>
+<p>There was high festival held in Vaikuntha to do honor to Kausika and his disciples.</p>
+<p>Thumburu, the Gandharva, was commanded to sing before the Lord, arid he excelled himself on the occasion.</p>
+<p>Meanwhile, the Great Mother entered the presence to hear the music of Thumburu add tu have a sight of Kausika and the others so dear to her mother’s heart.</p>
+<p>Her attendants cleared the way for her; and Brahma, Rudra and Mahendra had to stand aside until she passed by.</p>
+<p>But, Narad a paid no heed to the command and was haled out by the waiting-women who spared him not.</p>
+<p>Envy and jealousy of Thumburu, the for­ tunate singer, dug their brazen talons deep into his heart. The honors and rewards so profusely lavished upon the Gandharva were so many streams of molten lead poured into hi3 eyes. Smarting under the blows and insults of the hand­ maidens, he turned upon Lakshmi and shook his fist at her. And when she was coming back from the presence, he plant­ ed himself square across her way and cried, “ The favoured consort of the Lord, you, above all, should avoid the least disrespect to a Brahmana.</p>
+<p>Like a brutal Rakshasa you set your minions at me, a Brahmana and a Rishi ; and it is but just that you should be born of the Rakshasas.</p>
+<p>You caused me to be put out of this hall ; likewise a Rakshasi will put you out of the city."</p>
+<p>The worlds trembled in affright at this dread curse laun­ ched against the Mother of Mercy; the countless hosts of the Shining Ones cried out “ Alas !" Narada came to his senses; the fit of insane fury that had possessed him passed away and left him sad, weak, and supremely repentant. “ Woe is me !</p>
+<p>I am lost.</p>
+<p>I laid myself open to anger and have uttered curse the</p>
+<p>Mother all. Thumburu stands immeasurably above me in that he has found favour in the eyes of the Lord and is chosen to sing in His presence.</p>
+<p>I did not recognise that I was all unfit to remain in that audience where the Mother of Mercy presided; 1 was rightly driven out.”</p>
+<p>He was raving like a maniac, bemoaning his fate ; when the Lord came to where he was, attracted by the news of the unprecedented curse pronounced against His consort.</p>
+<p>Then, Lakshmi bowed in ^ ^ e ^ e ren ce to Narada and said in accents of gentle fnfy “ Holy One ! It is ray care to see that your words are ful­ filled even to the letter. But, I pray you grant me a favour. A Rakshasi shall drink of a vessel in which has been stored the blood of the holy Rishis drop by drop ; and I shall be born of her womb.”</p>
+<p>And, Narada feebly replied “ Be it</p>
+<p>One day I^ayapa, the Rakshasa king, came to the forests of Dandaka and chanced to pass by the hermitages of the holy Rishis shining in the splendour of their thapas. “ Of a truth, I cannot, in conscience, call myself the con­ queror of the three worlds if these acknowledge me not as their lord and master</p>
+<p>But, there is neither fame nor profit in the useless massacre of these poor devils.” he went to them and said “ I am Ravana, the Rakhasa king of Lanka.</p>
+<p>The three worlds acknowledge my sway; and you have not yet made a formal recognition of it.</p>
+<p>You shall pay me yearly tribute of the things you hold most precious.” “ W e are not rich’ replied they “ in the world’s goods; and they are generally held as most acceptable to kings</p>
+<p>Our life-blood is the only precious thing we have about us and that we are prepared to offer up to you.”</p>
+<p>The idea tickled Ravana’s fancy; it was the strangest of all tributes he had re­ ceived till then; and its very strangeness made it all the</p>
+<p>“ Ah ! That I shall have and more valuable in his eyes. it is a right royal tribute to me, the Terror of the worlds. I give you credit for the supreme originality of the con­ ception.”</p>
+<p>Forthwith, he drew a drop of blood with the point of his arrow from the wasted frame of every one of the Rishis of Dandaka and departed in high glee with the precious vessel holding the strangest tribute ever paid by a subject to his king.</p>
+<p>He gave strict orders to his servants to have it carefully preserved, for, said he in warning “ It con­ tains the deadliest of poisons ever known to man or God, x^ sar^ or Rakshasa.” Now, one of the Rishis of Dandaka, Gt&gt; tsamadaby name had a hundred sons and no daughter. His wife made his life weary with her ceaseless complaints at this cruel stoke of Destiny. So, he set himself to pray to Mahalaksmi that she should deign to be born as his daughter and at the close of each day’s prayer poured a drop of very powerfully magnetised milk into a pitcher.</p>
+<p>As it chanced, he was not in his hermitage when Ravana paid them a visit. The Rakshasa used that very pitcher to hold the blood tribute paid to him by the Rishis, for he found no Rishi in the cottage and decided to attach as a trubute the most Valuable object there—the pitcher.</p>
+<p>Mandodari, the queen of Ravana, had long observed with an ever-growing grief of heart that her husband was growing more and more estranged from herself ; his heart Was not with her ; he was ever wandering about the worlds; and every time he failed not to bring back a choice collection of the fairest and the most lovely women he could find any­ where. Life grew a torture to her; and in a fit of despondency she rushed into the room where the deadly poison was so carefully preserved and quaffed it to the last drop.</p>
+<p>But, she was struck dumb with surprise to see that instead of the instant death that she bargained for, she gave birth to a girl of dazzling lustre.</p>
+<p>“ I am lost” cried she in dismay, “ It is a long time since my lord has been away; and if it should come to his ears that I conceived in his absence • and gave birth to a girl, he will most naturally conclude that I have gone after strange men and will put me to a horrible death.”</p>
+<p>So, she set out in her aerial car as if on a pilgrimage to Kurukshethra, where she buried the girl deep beneath the earth ; and purifying herself by a bath in the holy Sarasvathi, returned to Lanka. (Parvathi had conferred a boon upon the Rakshasa women that they should conceive and forthwith give birth to a child which would grow at once to the age and size of the mother).</p>
+<p>Long after, Janaka, ruler of Videha came there and began a sacrifice in the Jangala country. During the preli­ minary rites, he was ploughing the sacrificial ground and throwing out the herbs and weeds that grew upon it, when he came upon a lovely girl.</p>
+<p>He stood aghast at the strange find, but a voice from above dispelled his doubts.</p>
+<p>“ Janaka ! Take this girl unto your heart and home; your daughter is she from this moment.</p>
+<p>She is to be the centre and visible channel of mighty world-activities and will bring down joy, peace and pros­ perity to the worlds.</p>
+<p>Seetha shall be her name, as she sprang up from the furrow (seetha).—lb . V.VI.VIII. [Thus Seetha is more truly the daughter of Ravana than of Janaka.]</p>
+<p>Once upon a time Mahadeva fought with the Asura Jalandhara long and fiercely ; but, all his energy, strength and tactics were wasted upon his foe, who grew all the more strong and fierce.</p>
+<p>Then, Parvathi, the wife of Siva, said to Vishnu, her brother "You know that Jalandhara owes his invincibility to the utter and flawless chastity of his wife Banda."</p>
+<p>Vishnu caught her meaning and forthwith re­ paired to where Brinda abode.</p>
+<p>That night the lady dreamt that her husband was riding south on an ox his naked body smeared with o il; and later on, he was seen as a headless corpse sinking into a horrible darkness.</p>
+<p>She awoke with a shuddering heart and roamed about the town, but could find no relief.</p>
+<p>She sought the lovely gardens in the suburbs and with two hand-maidens to accompany her, was passing through the dimly lit groves and arbors, when two Rakshasas of frightful mien burst upon her sight ; affrighted beyond measure, she ran hither and thither to escape the horror and came upon a</p>
+<p>R—79 x;-.-.- .sag£' lost in meditation, with countless disciples respectfully waiting upon him.</p>
+<p>She sought refuge with him, clung to his neck and cried “ Soul of mercy ! Save me. O ! Save me. ” The Holy One came out ot his Samadhi and glancing an eye of pity at the trembling suppliant, calmed her wild fears and drove away the approaching Rakshasas with a terrible Hum. Brinda, beside herself with gratitude, joy and wonder, fell at his feet and exclaimed “ Lord ! I entreat you to put an end to this frightful suspense.</p>
+<p>Jalandharasura, my husband, is even now carrying on a terrible fight with Mahadeva.</p>
+<p>Your opened eye will give me the surest and the speediest news of his welfare.”</p>
+<p>The Rishi glanc­ ed upwards and two monkeys came down f rom the sky and touched his feet with their heads.</p>
+<p>He made them a sign, whereupon they vanished from sight and returned in a moment with the severed head and arms of the redoubtable Jalandhara. Brinda swooned away at the sight. The Rishi sprinkled her with the water in his pitcher, when she came back to consciousness and cried with a breaking heart, “ Master of compassion f you alone have power to restore my husband to life and to me.”</p>
+<p>To which the sage replied “ Noble lady ! It is not given to every one to bring back to life the object of the wrath of Mahadeva.</p>
+<p>But, my heart melts at your intolerable grief ; have your wish ; ” and forthwith he and his disciple disappeared from view. Jalandhara stood before her as one awakened from deep slumber ; they returned to their capital in inexpressible joy and spent a long time of happiness.</p>
+<p>One day she awoke from sleep by the side of her husband only to find Mahavishnu in his full glory occupying the place of Jalandhara. A storm of fury shook her whole frame when she realised that she was made the unconscious dupe and tool of the Lord of Vaikuntha.</p>
+<p>“ Vishnu, you soul of perfidy ! You have perpetrated this iniquity through your unparal- \~ deled power's of illusion. Well, there is no crime that you are not up to ; your hellish ingenuity has compassed the ruin of my spotless chastity ; my lord Jalandhara was done to death jn consequence. Ah ! my eyes are opened and I see you in at your true colours.</p>
+<p>You are the sanctimonious hypocrite, that villain of a Rishi whom I met in the gardens.</p>
+<p>Your disciples are Garuda and his brethren.</p>
+<p>The two monkeys who came down at your call are but Punyaseela and Suseela, the angels of your presence.</p>
+<p>The Rakshasas who drove me mad with affright are no other than Jaya and Vijaya, your door­ keepers.</p>
+<p>But, you shall not escape the just wrath of one whose feet have never strayed from the path of virtue. These Jaya and Vijaya shall go down upon earth as Rakshasas and shall carry away with violence and outrage the wife of your heart.</p>
+<p>Misery, more than that which falls to the lot of man, shall crush you with iron grip and the forests will resound with your lamentations.</p>
+<p>Your omnipotence shall avail you nothing;</p>
+<p>and you shall be driven to seek help of the beasts of the forests, even the monkeys.</p>
+<p>And this Punya­ seela and Suseela shall retain for long years the shape they took to effect my ruin. ’</p>
+<p>And right away she threw herself into a blazing fire and joined her husband in the mansions of the blessed.—A. R■ I. 4.</p>
+<p>There lived in the town of Karaveera, near the Sahyadri mountains, a Brahmana named Dharmadaita.</p>
+<p>He was a devotee of Vishnu, whose grace he won by the recitation of the twelve-lettered manthra ; he observed the numerous fasts, penances and vows'that go to make up the hard life of a Brahmana and kept open house for the way-farer and the needy.</p>
+<p>Once, on the eleventh day of the month of Kritthika, he observed a total fast, kept awake the whole night reciting the names and deeds of glory of the Lord and started before dawn to go to the temple and proffer his worship there.</p>
+<p>On his way, a Rakshasi barred his y.,^ath.</p>
+<p>He threw at her the materials of worship he carried with him, and sprinkled her with the water consecrated by the Thulasi leaves, mentally calling upon the Lord Vishnu meanwhile to help him.</p>
+<p>The dark cloak of sins fell away from the Rakshasi ; the memory of her past births came back to her; she fell at the feet of the Brahmana and cried</p>
+<p>“ Holy Sir ! There lived in the Sauraslitra country a Brahmana by name Bikshu and I was his wedded wife. Kalaha (quarrel) was my name.</p>
+<p>I contradicted him at every step ; he had not a moment of peace.</p>
+<p>I used to pre­ pare the daintiest meals every day and partake of them to my heart’s content; I left him to feed himself with what remained of them.</p>
+<p>One day he hit upon a very ingenious expedient to relieve himself of the life of misery he was leading. Said he to me “ My dear ! 1 am resolved to invite none, not even a dog, to our house; I have a friend who is the very incarnation of wickedness ; and he shall cross our doors only at the peril of his life.”</p>
+<p>At which I flared up in anger and cried “ You are a nice Brahmana. I know and I do not care to thrust it into your face that your friend is the most gentle-minded creature that ever trod the earth. You should consider yourself supremely blessed in being al­ lowed to claim his friendship.</p>
+<p>I have set rny heart upon getting him down to dine with us this day as our honored guest; and no power in heaven or earth or hell shall stand in my way.”</p>
+<p>Forthwith I proceeded to his house, threw myself at his feet and humbly entreating him to pardon my husband’s countless faults of commission and omission, invited him to my house. I treated him to the most unbound­ ed hospitality and placed before him the very best of everything 1 had or could procure.</p>
+<p>From that day, my husband made me do whatever he wanted to by ordering me just to the contrary.</p>
+<p>Thus we had a happy time of it and things went on swimmingly.</p>
+<p>One day, there came about the anniversary of my fatherin-law's death. My husband took me aside and with angry looks cried out “ My dear! That cursed father of mine is bothering me even after he is dead and gone. This day I am expected to observe the anniversary of his con­ founded death.</p>
+<p>But, I will be cut into pieces before 1 stir a little finger to show him the least attention.”</p>
+<p>Thereupon I slapped my thighs in fury and thrusting a fist under his nose, cried “ Have you clean taken leave of your senses ? It is a pity that your parents ever gave birth to such a mons­ ter of ingratitude and wickedness.</p>
+<p>I know not what dark and loathesome hell is reserved for a son who harbours the thought of ever omitting to observe, in the very best man­ ner he could, the anniversary of his parent’s death ”.</p>
+<p>And away I went and invited a large number of Sadhus. “Then” said my husband “ I forbid you to prepare any thing in the shape of a meal.</p>
+<p>One Brahmana as a guest is enough to plague our lives.</p>
+<p>I will see the celebration of the anniver­ sary rites shall not take more than a few minutes.”</p>
+<p>But, I respectfully invited eighteen Brahmanas instead of the usu­ al three ; took my bath, prepared every conceivable delicacy, saw with a careful eye that no detail of the fune­ ral rites was omitted, even the slightest and it was near sun­ set when the Sraddba was over.</p>
+<p>Meanwhile my hus­ band, fuming and raging, burst upon me with am almost dying of hunger and fatigue.</p>
+<p>Let us sit down to our meals with no more delay and throw the rest to the loafers and the vagrants in the streets.” Whereat, I rebuked him harsh and said “ The holy books enjoin that we should perform the funeral ceremonies of our forefathers on the anniversary of their death, and feed sumptuously the other Brahmanas that might have congre­ gated there ; it is only when they utter the words ‘ We are content ; you may go and have your meals’, that we ' ' ' should think of our creature comforts. You are the strangest man that I have ever seen—the most ungrateful, the most irresponsible, fearing neither man nor God nor devil. ” And, fed the assembled</p>
+<p>Brahmanas their heart’s content;</p>
+<p>gave them money, clothes, rings, ear rings, umbrellas, sandals, seats without stint ; and only when they pressed me again and again to go and have my meals, did 1 seek my husband to invite him to have his meals.</p>
+<p>But, he was exceedingly wroth and cried “ I will see that you dine first and rest your wearied limbs before l will think of food or drink”,</p>
+<p>I clapped my hands in high glee and cried “ What an atrocious specimen of humanity you are [ The wise ones say that we should not fast after performing the anniversary ceremonies of our ancestors ; else, you will have to perform the Sraddha again.</p>
+<p>Moreover, the wife that sits down to her dinner before her husband, is doomed to a frightful h ell; and you are not very anxious that I should tenant it, are you?’ And I haled him off to dinner, fed him to the full with the very best, and partook of the remains.</p>
+<p>Later oni, my husband, in a moment of forgetfulness and entirely off his guard, said to me “My dear ! See &lt;hat you throw these balls of food offered to the manes into the holy waters. ” sooner said than done ; they were lying upon the dung heap and I was assiduously seeing to it that dogs and asses fed upon them freely.</p>
+<p>Seeing which, he was filled with inexpressible grief ; but, recollecting himself, he said to me with a smile “ Well done ! let them stay where they are.”</p>
+<p>But I lifted my hands in horrified indig­ nation and cried “What sacrilege is this ! The balls of food offered to our ancestors to be lying on that unholy spot i And would I stand by and see them polluted ?”. And I drove away the asses and the dogs and reverently taking the balls of food, throw them into holy waters.</p>
+<p>i g years passed over our heads until my husbAull^J Nl&amp;aljle to go throughthis miserable cat-and-dog life with me, resolved to take unto himself another wife; whereat I was seized with a fit of jealousy and put an end to my tumultuous existence by poison.</p>
+<p>I stood before the judgment seat of King Yama, who called unto him Chithraguptha, the Keeper of the Book of Karma and said “ Read out to me the good and evil deeds of this defunct.”</p>
+<p>And to him replied the Recorder “ Lord ! There is not one good act to the credit of this soul. Every day she used to dine to heart’s content before her husband; she will take birth as the animal vulgoo and feed upon her own excrement.</p>
+<p>She ate in secret from the vessel in which her food was cooked ; she will be born as a cat and feed upon her kittens.</p>
+<p>She took poison to end her life * tor countless years she will roam the earth as a shade (Pretha); then, she will be confined to a howling desert ; she will pass a very long time in that horrible spot and will go through three more births, growing more and more wicked each time.” Accordingly I abode for fifteen years in that waste of sand, after which I enternd the body of a Vaisya girl that chanced to die there and lived at the confluence of the rivers Krishna and Veni,</p>
+<p>But, some holy men that came there to bathe drove me out of that body. Thereafter, I have been wandering over the desolate places of the earth until I came here this morning ; and thanks to your unheard of generosity and compassion, was freed from all my sins. Now, how shall I put away this Pretha body of mine ? How shall I escape the three dreadful lives of iniquity ?</p>
+<p>The Brahmana heard her out with a heart well nigh breaking with supreme compassion and when she had en­ ded, lifted his hands and exclaimed “ I freely and with a full heart make over to you one half of the merit that accrues to me from the strict observance of this vow during the month of Kritthika.” He recited in her hearing the all- ;; potent twelve-lettered raanthra and sprinkled her with trie water impregnated with the holy thulasi leaves.</p>
+<p>The pretha body dropped away from her and a glorious body of light took its place.</p>
+<p>A radiant car descended from the regions on high and the messengers of Vishnu took her with high honors to the abode of their Lord.</p>
+<p>Dharmadatta continued to live as before, the wholesouled devotee of Vishnu ; when the time came for him to lay aside his garment of flesh, he was taken and his two wives with him, to where the Lord Vishnu awaited him in fond expectation. Eight thousand years did he remain in the presence of the Lord, rendering sweet service to Him; at the end of which he took birth among men as King Dasaratha of the solar race.</p>
+<p>His two wives accompanied him as Kausalya and Sumithra, while</p>
+<p>Kalaha, whom his noble generosity freed from a life of horror and shame, came back to him as Kaikeyi.</p>
+<p>The Lord could not keep himself away from his beloved devotee and took birth of him as his sons Rama, Lakshniana, Bharathaand Sathrughna.— lb. 5</p>
+<p>There lived of old a king named Padmaksha. practised’ stern thapas to be blessed with a daughter who should be none other than Maha Lakshmi.</p>
+<p>The Mother of iMercy acceeded to his prayers, appeared before him and said “ Padmaksha! seek permission ot my Lord to have your wishes fulfiled."</p>
+<p>Again the king had recourse to prayers, penances, vows, and fasts ; the Lord was pleased with his purity of heart and earnestness of purpose and gave him a pomegranate.</p>
+<p>One half of it was filled with juicy seeds and in the other half Padmaksha found a girl of dazz­ ling lustre, whom he at once named Padma.</p>
+<p>She was the joy of his heart and the centre of his life ; and, when the time came for her to take a husband, Padmaksha instituted a Swayamvara and invited to it the kings of the earth.</p>
+<p>Rishis and Gods, Rakshasas and Astiras, the ruling mtet&amp;Is' came to his hall of audience in their native forms. When all were assembled before him, Padmaksha rose and made the following announcement,</p>
+<p>“ I give Padma in marriage to him who clothes himself in the blue of the vaults of heaven right above our heads.”</p>
+<p>The assembled myriads knew not what to flunk of it,</p>
+<p>Some set him down as a raving lunatic ; some proclaimed him as a very deep one, who put forward an ever impossible test to marry his daughter to some one whom he had already fixed upon. So, they banded themselves against him and resolved to kill him and take away Padma as the prize of war.</p>
+<p>But, they counted without their host ; for, Padmaksha met them with his keen shafts, which put to flight in a moment the craven multitudes of men and Devas.</p>
+<p>Alas ! every one of us can do his level best anti no more ; and poor Padmaksha was overwhelmed,after a splendid fight,by the terrible Asuras and Rakshasas ; his capital was laid waste and the victors seemed in a fair way to be rewarded for all their pains and troubles,when Padma, the unconscious root of the strife and destruction, slipped through their fingers and threw herself into the fire.</p>
+<p>She was but an embodiment of the potency that for ever lies concealed in the bosom of the Lord, and as such knew no death or destruction.</p>
+<p>For long years she dwelt in that fire-altar, free from the molestation of her un­ welcome suitors.</p>
+<p>One day, Ravatia, the Rakshasa king, chanced to come that way in his aerial car and his generals with him.</p>
+<p>He was on his tour, of conquest; Sarana, one of his nobles, suddenly drew his attention to some object far far down upon the earth and exclaimed “If my eyes do not deceive me, there is</p>
+<p>Padma reclining gracefully near that fire-altar.</p>
+<p>Your Majesty remembers, I am sure, how we had been once to her Swayamwara.</p>
+<p>That infatuated</p>
+<p>K—71 fool of her father we put to death and searched far and wide for this marvel of a girl, but, failed to come upon her. It was but a wild-goose-chase for us all and our friends the Asuras. Well, better late than never. This time she shall not slip so easily through our fingers.” Havana directed his Pushpaka-vimana to where she was and sprang forward to catch her, when she flashed like a streak of flame into the altar and vanished from view. But, Ravana was an obstinate customer to deal with. He trod out the blazing fire and threw up the hot ashes, when lo ! five gems of unparalleled lustre met his view. He grabbed at them greedily, took them to Lanka and deposited them with all care in a casket.</p>
+<p>That night he re­ counted that marvellous adventure to his queen Mandodari and said “ They deserve to shine for ever around your fair neck. Go bring them to me now. ’</p>
+<p>But, after a while, she returned with a discomfited look and exclaimed, “ It is too heavy for me to handle”. Ravana thereupon proceeded to where it was, but for all his gigantic strength and marvellous boons, his twenty hands could barely move it from where it was—a toy casket to all appearance. He gave up the task as hopeless and opend it, when lo ! Padma, the mysterious maiden, came out of it smiling all sweetly.</p>
+<p>By that time the palace was filled with an eager crowd of Rakshasas, men and women, whom the news of that wonderful casket and its occupant had attracted thither. And to them did Ravana narrate in great detail the anteced­ ents of Padma, when Mandodari turned upon him with a black frown upon her fair features and exclaimed “ Krithya, the daughter of Pippalada the sage, brought destruction upon the members of the clan in which she was born.</p>
+<p>This Padma is but such another one.</p>
+<p>See you not that she was born but to destroy her father, and mother, {kith and kin, capital and kingdom ?</p>
+<p>Who knows what awful ruin she is comm&gt; sioned to work out in this fair world ?</p>
+<p>What evil genius prompted you to bring her here ?</p>
+<p>I feel intuitively that she bodes you no good.</p>
+<p>She will, I am sure, prove your Fate.</p>
+<p>Lose not a moment in conveying her far away from here as you can.</p>
+<p>But, wait.</p>
+<p>She is a terrible basilisk whose very looks carry death in them ; so, bury her deep, deep under the earth.</p>
+<p>It will not be long before a Son of Wisdom will come upon her by accident and bring her up as his daughter.”</p>
+<p>But, Padma smiled all the more mysteriously and said in gentle accents " Well ; please your­ selves. t No one has yet scored a point against Fate.</p>
+<p>This Lanka, your fair capital, has not seen the last of me.</p>
+<p>Soon, sooner than you think, do I come here to call to account this Ravana and every one that calls himself his friend or follower.</p>
+<p>A third time do I visit this island home, to bring death to Paundraka, the son of yonder Nikumbha and to the hundred-headed Ravana, his noble ally. And for the fourth and the last time do I visit this doomed town, to work merited destruction upon the Asura Moolaka and Soora, the son of yon Kumbhakarna.”</p>
+<p>Intolerable fear seized the hearts of the assembled Rakshasas in its mightly grip. But Ravana gnashed his teeth in rage and whipped out his sword exclaiming, “ You shall not live to carry out your nefarious prophecies and evil croakings.”</p>
+<p>But, Mandodari caught his wrist and said with a far away look in her lovely eyes, “Nay, nay, my Lord !</p>
+<p>I see but too clearly that she comes to no harm through you or any one here.</p>
+<p>But, she is your Fate and there is no putting it away.</p>
+<p>Why anticipate, all foolish­ ly, what is to come upon you years hence ? ”</p>
+<p>Ravana gave way to her and had the casket with the maiden o( evil in it conveyed far far from Lanka and buried fathoms deep beneath the earth.</p>
+<p>Long long after, the Videhas ruled over the country. Janaka, a brilliant representative of that line of monarchs, '% u &#36; 0 e in gift to a holy Brahmana the plot of ground in which was buried the mysterious casket.</p>
+<p>The Brahmana spent many years before he could fix upon an auspicious moment to plough the ground ; and his Sudra tenant was ordered to bring it under cultivation.</p>
+<p>His plough-share struck against the casket. The farmer dug it up from where it lay buried for countless years and taking it to his master, said “ Holy Sir ! I cannot sufficiently admire your wisdom in choosing this auspicious moment to plough your field.</p>
+<p>Here have I come across this casket, which, I am sure, contains treasures of priceless value, it is so heavy.</p>
+<p>It is yours to dispose of as you like.”</p>
+<p>But, the high-souled Brahmana exclaimed “ Neither I nor any other have any claim to it, but our king, who gave me this piece of land as a gift.”</p>
+<p>Forthwith he took it to Janaka and said, &lt;! I have the pleasure to inform your Majesty that this casket was found by accident buried y deep in the plot of land given to me as a gift.</p>
+<p>I request you to accept it of me, for, you are the rightful owner of it.” But, Janaka lifted his hands in surprise and exclaimed, “ I see not the justice of your argument.</p>
+<p>My gift to you of the piece of land included everything above it , or beneath.</p>
+<p>It is yours by every law of gift. Save me, I pray you, from the sin of taking back what 1 gave as a free gift.” Thus they argued and wrangled until Sathananda, the royal priest, interfered with an amused smile.</p>
+<p>A nice pair of men you are, wasting your breath over a casket the contents of which you know not.</p>
+<p>Open it, pray and settle your claims to it after.”</p>
+<p>Janaka acted upon this wise sug­ gestion and opened the casket, when there flashed forth upon their wondering eyes a girl of marvellous beauty and dazzling radiance.</p>
+<p>The Brahmana reverently offered her to Janaka, who felt his heart go out to the precious find. He adopted her as his daughter and lived in her and for her.,</p>
+<p>Many are the names by which she is known among athulangi, since she came out from a poniegrar^jp| i K-&amp;*fiRgarbha, from her long abode in the fire-altar, Rathnavathi, from her transformation into five rare gems in the hands of Ravana, Bhoo-puthri, seeing that she came out of the womb of the earth, Jan aki, after her adopted father Janaka, Padm a, as the daughter of Padmaksha, her first mortal parent, Seetha, from her being dug up by the point of the plough­ share, Vaidehi, as the daughter of the king of the Videhas and Maithili, after her father the ruler of Mithila.</p>
+<p>Sree Rama, whose body shone with the radiance of the darkblue sky, took her to wife ; and thus, after countless years,</p>
+<p>— A. R. III. was the vow of Padmaksha fulfilled</p>
+<p>Jaya and Vijaya, the gate-keepers of Maha Vishnu, came down on earth as Ravana and Kumbhakarna—Vide ante, note on Sanathkumara.</p>
+<p>Once upon a time Narada felt an illimitable glow of devotion to the Lord, whereupon the curse launched against him by Daksha, the patriarch, dropped away. Indra was greatly troubled at this and apprehending a desire on the part of Narada to usurp his office, sought to destroy his purity of heart and concentration of mind by sending against him his lovely Apsarasas and Kama, the God of Love, but all in vain. Narada was inordinately puffed up at this, and boasted of his invulnerability to Mahadeva. “ Poor fellow ! ” said Sankara to himself “ he is on the high-road to ruin.</p>
+<p>It will go hard with him if Vishnu should get scent of this, for, there is n &gt; saying what H is mighty illusion can mak#of poor Narada.” And he strongly impressed upon the sage the neces­ sity of holding his tongue on this subject before the Lord of Vaikuntha.</p>
+<p>But, the ways of the Lord are mysterious past under­ standing and his illusion irresistable.</p>
+<p>Narada repaired forthwith to</p>
+<p>Swetha-dweepa, where the</p>
+<p>Lord</p>
+<p>Vishnu adroitly induced him to describe in glowing terms his xim ctt^of heart and invulnerability to love. Supreme pity filled the heart of the Lord; his overweening pride would prove the ruin of Narada.</p>
+<p>So, Janardana created out of His illusion a kingdom and a capital, with a king Seelanidhi as the ruler thereof.</p>
+<p>He had a daughter by name Viswamohini, to whose wedding (Swayamvara) the princes and the wise men of the earth were invited.</p>
+<p>Narada was one of the visitors and lost his heart to the lovely enchantress.</p>
+<p>Back he flew to Vaikuntha where Vishnu abode and clasping his feet exclaimed “ Lord ! Grant me for a while to assume this resplendent form of yours.</p>
+<p>I have lost my heart to the lovely Viswamohni, the daughter of Seelanidhi.</p>
+<p>If I obtain not her hand in marriage, I die." “ Well, ” replied Madhava “ there is no saying what some will do when under the in­ fluence of love.</p>
+<p>I will not fail to do the very best for you."</p>
+<p>Narada trod upon air on his way to the audience hall of Seelanidhi, his heart bursting with pride and joy at what he considered the all-fascinating form he had been blessed with. He took his place among the monarchs, utterly confident that Viswamohini had but to look at him to fall into his arms. But, the Lord Vishnu had changed his visage so that the be­ holders fled in affright at the horror.</p>
+<p>Two of the attend­ ants of Paramasiva were in the secret and followed Narada unseen to get from him as much fun as they could.</p>
+<p>They sat behind him and whispered to one another but sufficiently loud to reach the ears of Narada “ Ah ! what a splendid sight! I cannot for a moment believe that this is the self­ same Devarshi Narada whom we had seen time and oft. Where did he manage to transform himself so wonderfully? Thrice-blessed is he who could, even for a moment, claim possession to such marvellous beauty and grace. ” Narada, their unconscious dupe, was drinking in this sweet praise with never-satisfied ears and was sure beyond all doubt that he had but to see the princess to win X&lt;^If§r'/heart, to make her the slave of his enchanting beauty.</p>
+<p>So, he gave himself the proudest airs he could and in the excitement of his almost fulfilled hopes, eagerly craned his neck to receive the expected garland from the hand of the princess.</p>
+<p>Well, she came into the hall none too soon and preceded by her maidens, was leisurely passing between the line of monarchs, scanning them from beneath her long lashes and taking an inventory as it were of them with a glance.</p>
+<p>But, no sooner her eyes fell upon where Narada sat in exultant expectation than she ut­ tered a frightful shreik of horror and repulsion and fled from the hall back to where her ladies were waiting for her. Yet, on the way she stood as if spell-bound at the sight of a young man of radiant presence and all-compelling beauty advancing towards her; and carried away by an impulse she could not divine, she threw the garland over his shoulders. Narada almost swooned away from rage and mortification; when the two tormentors approached him with reverently-folded hands and said “ Believe us when we say that we feel ourselves no less insulted and out­ raged than yourself. An idiot of a girl, who is as blind as a bat to the splendour of such soul compelling beauty as yours, is, we swear, scarce worth a moment’s thought.</p>
+<p>If you will not believe us, we entreat you to get a mirror wherein you will find that we have but done ill-justice to your charms. "Narada was taken by the conceit and looked at his face as it was reflected in still water ; but, he started back in terror, for it was hard to believe that the monstrosity was himself.</p>
+<p>It flashed upon him like a revelation the trick played upon him by Vishnu and the horse-play of the two confounded Brahmanas. “Graceless wretches !” cried he, in a terrible voice “ You wear the garb of Brahmanas, but like heartless Rakshasas, made me the butt of your practical jokes. You shall be born what you really are—Rakshasas.1’</p>
+<p>Next, he went to Vaikuntha and on his way came upon the Lord Vishnu and by his side tood Visvamohini, for whom he had suffered so much. Poor Narada !</p>
+<p>He could not see that the Lord was playing his powers of illusion upon him. ‘‘ Ha ! I have caught you red-handed and you shall not escape. Your envy and double-dealing would disgrace the meanest creature that crawls the earth.</p>
+<p>If you wanted to have the girl, why not go about it like a gentleman and take your chances with the others ? I did not bargain with you for this gorilla face of mine when I requested you to render me every help in your power.</p>
+<p>But, you have counted without your host.</p>
+<p>I am more than a match for your wiles and witcheries. You assumed a charming shape to confound the heart of this girl, did you not? Well, you shall go down upon earth in that very form and wear it until you are sick of it. You obliged me with the face of a chimpanzee, did you not ? Well, you shall beg help from such monkeys and they shall be known as your benefactors.</p>
+<p>You took away from me her whom I would otherwise have got, did you</p>
+<p>Well, a Rakshasaand your mortal enemy shall abduct not ? the lawfully wedded wife of your heart."</p>
+<p>The Lord Vishnu accepted the fateful curse with a sweet smile.</p>
+<p>The irate sage completed his work of mischief by turning upon the two Brahmanas who followed him and said “ You flouted me, a Brahmaua and a Rishi.</p>
+<p>Fierce Rakshasas you shall become and be freed from my curse when you fall in battle by the hand of yonder Vishnu.</p>
+<p>Laugh at a Deva- Rishi if you dare.”— Ramayana ofTulasidas, Balakanda.</p>
+<p>The Manu Swayambhuva and his wife Satharoopa ob­ served stem vows for thousands of years on the banks of the sacred Gomathi.</p>
+<p>The Lord Vishnu appeared unto them and said “ How can l serve you?”</p>
+<p>To which they re­ plied in all reverence “ Lord!</p>
+<p>May we have a glimpse of the real Sree Rama”. “ One more boon” spoke the Lord you have.</p>
+<p>“ Then, may we make bold to request to be blessed with a son like yourself.” “ Well, I myself will have the honour.”</p>
+<p>And Dasaratha, the ruler of Ayodhya, was no other than the Mann.—lb.</p>
+<p>Sathyakethu, king of Kekaya, had two sons name</p>
+<p>Prathapabhanu and Arimarddana.</p>
+<p>The former succeeded to the throne and ruled his subjects wisely and well.</p>
+<p>One day went a-hunting and lost himself in the dark forests chasing a boar.</p>
+<p>At sunset, he came upon a hermit of whose lavish hospitality he partook that night.</p>
+<p>He thanked the recluse in warm terms and said “ Holy Sir ! may an unworthy admirer of yours crave to know the name of his charming host ? This wild forest home seems no meet place for one of your stamp and re­ finement.”</p>
+<p>Now, the seeming anchorite was no other than a proud king whom Prathapabhanu had defeated in battle and depriv­ ed of his kingdom. He thanked Fate that had brought within his grasp without the least effort the very man round whom his thoughts of revenge had centred for long years. So, he re­ plied charmingly “ Your majesty will gain nothing by know­ ing the name of an obscure person like myself.</p>
+<p>Ekathanu was I named. I saw the dawn of Creation and have been keeping on this fleshly tenement of mine all through, thanks to my poor yogic powers’".</p>
+<p>Prathapabhanu was in the cods of the wily serpent; and unbounded reverence towards the holy One filled his heart.</p>
+<p>He tell at his feet in profound supplication and cried<sup id="fnref:p62-1"><a class="footnote-ref" href="#fn:p62-1">1</a></sup></p>
+<p>Brihaspathi, the guru of the Devas.</p>
+<p>Engage yoursewes in unremitting thapas, casting aside your weapons of of­ fence and defence. The Devas will not harm you the while”; and he observed a stern vow for a thousand years.</p>
+<p>The Devas took advantage of his absence to engage the Asuras in battle, who sought refuge with Khyathi, the mother of Sukra and the wife of Brighu, the Patriarch. She promised to pro­ tect them and when the Devas turned against her she deprived Indra of the power of motion , The Lord Vishnu came to his assistance, but she began to consume him with the might of her fiery thapas ; whereupon he cut her head off with his chakra (discus). Brighu came to know of it and pronounced a curse upon the Lord. “ You shall be born on earth as man four times and three and forthwith brought Khyathi back to life through his yogic powers. Vishnu carried out the behests of Brighu and incarnated on earth as Dattathreya, Parasurama, Rama, Vyasa, Krishna, Upendra the son of Kasyapa and Kalki.— Vayupurana.</p>
+<p>67. 33. Shone :—The horse-sacrifice and Puthreshti of Dasaratha do not solely account for the coming down of the Lord ; but Kausalya’s thapas drew Him down to her irresistably.</p>
+<p>68. 1. Ghve birth to :— Rama came out of the womb of Kausalya even as he was in Vaikuntha with four arms, the divine weapons, Sreevathsa the mole, the garland. Vaijayanthi, etc.</p>
+<p>Kausalya was overwhelmed with joy and sang high his countless perfections and glory.</p>
+<p>“ Lord ! I entreat you that this divine form be hidden from the eyes of mortals and that you take a human shape.”</p>
+<p>To which He replied graciously ” Be it so.</p>
+<p>I have promised to accede to the prayers of Brahma and the gods that I should go down upon earth as man and destroy Ravana and his dark brood.</p>
+<p>Dasaratha and yourself have in past birth performed dire penance that I should be born as your son; ^ n ^ Jh a t is why I chose to manliest myself to you in my divine form—Adh. R. I. 3.A.R. I. 2.</p>
+<p>The divine four :— 1. Rama was the incarnation of Dharrna; Lakshma exemplified the truth that one should render humble service to the Lord all his life; Bharatha was the perfect example for all time of the doctrine of sur­ render to the Lord; and Sathrughna chose to be the practi­ cal exponent of the grandest of all truths,— supreme surren­ der to the Lord’s elect.</p>
+<p>Rama had the complexion of the blue vaults of the empyrean; Lakshmana shone like molten gold;</p>
+<p>Bharatha was of a splendid sea-green and Sathrughna was white as driven snow.</p>
+<p>Q.—As appears from Dasaratha’s division of the Payasa among his wives, Lakshmana had more in him of the divine essence than Bharatha.</p>
+<p>Further, Sumithra might have partaken of the Payasa before Kaikeyee.</p>
+<p>Again, when the brothers met at Nandigrama, Bharatha is said to have saluted Rama, Seetha and Lakshmana. So, it is but reason­ able to infer that Lakshmana was the elder of the two.</p>
+<p>A :—No. It was Kaikeyee that partook of the Payasa first, since we read that Sumithra was given a portion of it a second time.</p>
+<p>Again, Rama addresses</p>
+<p>Lakshmana more than once as he %vho is born after Bharatha. As to the inci­ dent at Nandigrama, it is generally undersood that Bharatha saluted Rama and Seetha and but embraced Lakshmana only.</p>
+<p>Authoritative statements that may be found in other works that do not fit in with the above, ought to be explained as applicable to other</p>
+<p>Rama incarnations in previous world-periods.</p>
+<p>The queens of Dasaratha are said to have conceived after they pat took of the Payasa; hence the gross and the sub­ tle vehicles of SreeRama and his brothers were not formed of the matter that goes to build up our universe and its inhabit-</p>
+<p>The puranas affirm emphatically that the five elements nor their combinations have anything to do with the vehicles in which the Lord manifests himself during his incarnations. The six divine perfections transformed themselves into the Payasa.</p>
+<p>The bodies did not grow upon food and drink nor were in the least affected by heat or cold, fire or water, weapons or missiles.</p>
+<p>They adapted themselves to the least wish of those that tenanted them.</p>
+<p>26. Thirteenth day :—Or, the twelfth from the birth of Lakshmana. The period of pollution is twelve days in the case of a Kshathriya when a child is born to him; but, the pollution due to the birth of Lakshmana occurred within the period of the former; hence, Dasaratha was purified on the thirteenth day.</p>
+<p>Vasishtha. A kshathriya is not qualified to give the names and generally does it though his Purohitha.—Kathaka.</p>
+<p>28. Rama :— So called because the Yogis, the Rishis and every object of creation delight in him. “ The Lord was named Sree Rama as he was the consort (ramana) of Mahalakshmi, enthroned on the Lotus.</p>
+<p>He who meditates on the profound mysteries of this name acquires the merit of meditating on His thousand ineffiable names”—Padmapurana.</p>
+<p>Bharathd :—As he bore the responsibility of governing the kingless kingdom when Dasaratha departed to the worlds of bliss and Rama to the dark forests.</p>
+<p>30. Lakshm ana:—As he was blessed with the supreme good fortune to render all services to Rama.</p>
+<p>Sacraments:—Ashe had in him the mighty energy that lays low the foes within and without.</p>
+<p>The Vedic Religion teaches us that the highest Dharma of every jeeva lies in his performing the duties of his status in life without the least desire for the fruits thereof ; purity of heart engendered thereby leads him to ^tKejfeet of the Masters of Compassion; the bonds of Karma fall away from him ; unbounded wisdom and power and bliss are his reward ; and he leads the other jeevas on the path of Light that he has trod so gloriously.</p>
+<p>Various sacraments (Samskaras) are ordained for him, from the moment he enters the womb of his mother to when he casts away from him his gross and subtle vehicles and joins the glorious band of the Pithris (ancestors).</p>
+<p>These rites aim at the building up of each vehicle with the purest atoms possible that they may enable the consciousness to manifest its countless varieties and acquire experience in all worlds. Of them the most important are Garbha-dhana, Pum-savana, Seemanthonnayana, fatha-karma, Nama-karana, Anna-prasana, Chooda-karana, Go-dana, Upa-nayana, Sam-avarthana, Vivaha, Dahana, Sanchayana and Sapindee-karana.</p>
+<p>Garbha-dhana— The husband lays his hands on the spot where the womb of the woman is located and says " May Vishnu make ready your womb.</p>
+<p>May Thwashta build up forms. O, Sineevali ! do thou impregnate it.” (Rig Veda XI. 85, 21 22.) ;and he proceeds to place his seed in her.</p>
+<p>This sacred rite should not be performed carelessly or contemptu­ ously or with hearts filled with impure thoughts or with the sole object of satisfying one’s lust.</p>
+<p>He is bringing into manifestation a form, in that he has in him a fragment of the Infinite Potency which brought this universe into ex­ istence ; he is furnishing a Jeeva with vehicles that will be utilised by him to tread the Path of Perfection.</p>
+<p>He should pray that a pure Jeeva might dwell in the abodes he means to build and obtain supreme wisdom.</p>
+<p>Hismanas and his consciousness should be centred on his favourite deity; while the manas and the consciousness of his partner in that glorious work should be centred on himself.</p>
+<p>Pum-savana :— It is performed in the third month after conception, on a day when the asterism Pushya or</p>
+<p><em>Scan pages 32–66 of the <a href="https://www.indianculture.gov.in/rare-books/title=Ramayana_of_Valmeeki:_Rendered_into_English,_Pa.../nid=240792">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p62-1">
+<p>Lord ! I throw myself on your mercy and crave of you long life, prosperity, victory in battle and unlimited power”, he hermit pretended to be in deep thought over the mo­ mentous request ; he came out of it with a sigh and said gravely “ Do nothing that would give the least offence to the Brahmanas. No one should know what has passed between R—72&#160;<a class="footnote-backref" href="#fnref:p62-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="title-pages-and-contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Title Pages and Contents">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+Title Pages and Contents
+</div>
+</div>
+</a>
+<a href="../lib-ic-240815-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

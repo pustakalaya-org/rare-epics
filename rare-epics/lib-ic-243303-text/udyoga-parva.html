@@ -1,0 +1,1218 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-ic-243303-text/udyoga-parva.html">
+<link rel="prev" href="adi-parva.html">
+<link rel="next" href="bhishma-parva.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2ead9771f8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. UDYOGA PARVA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-udyoga-parva" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. UDYOGA PARVA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Mahabharata of Krishna-Dwaipayana Vyasa: Udyogaparva (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="adi-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ADI PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. UDYOGA PARVA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="udyoga-parva.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. UDYOGA PARVA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-udyoga-parva" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 UDYOGA PARVA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="bhishma-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. BHISHMA PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="drona-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. DRONA PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karna-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. KARNA PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="shalya-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. SHALYA PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="savarni-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. SAVARNI PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mausala-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. MAUSALA PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mahaprasthanika-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. MAHAPRASTHANIKA PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ashramavasika-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. ASHRAMAVASIKA PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="moksha-dharma-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. MOKSHA DHARMA PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xxxiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Section XXXIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-cxlix.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Section CXLIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-clxxxvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Section CLXXXVI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-udyoga-parva" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 UDYOGA PARVA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-udyoga-parva">Chapter 2: UDYOGA PARVA<a class="headerlink" href="#chapter-2-udyoga-parva" title="Permanent link">&para;</a></h1>
+<h2 id="21-udyoga-parva">2.1 UDYOGA PARVA<a class="headerlink" href="#21-udyoga-parva" title="Permanent link">&para;</a></h2>
+<p>A w m s, and the men.</p>
+<p>Therefore, hear ye dwellers of heaven this is my resolution.</p>
+<p>Proceeding to the abode of Vishnu, in company with that high-souled Being must we consult, and ascertain the means of slaying this ruthless wretch.__’</p>
+<p>“'Galya continued.— ‘Indra having thus spoken, the gods with that host of Rishis repaired to the mighty god Vishnu to place themselves under the protection of that protector of all. And afflicted with the dread of Vritra, they said unto the Supreme Lord of the deities,— Thou hadst in former times covered the three worlds with three steps !</p>
+<p>Thou hadst procured the ambrosial food, O Vishnu, and destroyed the Asuras in battle! Thou didst bind the great A sw a Vali and hadst raised Indra to the throne of heaven !</p>
+<p>Thou art the Lord of the gods, and this entire universe is pervaded by thee. Thou art the God, the mighty Deity, saluted by all persons! Be thou the refuge of all the celestials together with Indra, O best of gods!</p>
+<p>The whole universe, O slayer of Asuras, hath been pervaded by Vritra !— And Vishnu said,—I am no doubt bound to do what is for your good.</p>
+<p>I shall, therefore, tell you of a contrivance whereby he may be annihilated.</p>
+<p>Do you with the Rishis and the Gandharvas repair to the place where that bearer of a universal form is, and adopt towards him a conciliatory policy.</p>
+<p>You will thus succeed in overthrowing him.</p>
+<p>By virtue of my power, victory, ye gods, will be won by Indra, for, remaining invisible, I shall enter into his thunder-bolt, that best of weapons! foremost of gods, depart ye with the Rishis and the Gandkarvrs!</p>
+<p>Lot there be no delay in effecting a peace between Indra and Vritra !—’</p>
+<p>“ Ga!ya continued,— ‘When he had thus spoken, the Rishis and the celes tials placed Indra at their head, and uniting to­ gether, wont away.</p>
+<p>And all those mighty beings with Indra approached and beheld Vritra glowing and resplendent as if scorching the ten poi nts, and swallowing all the three worlds, and resembling the sun or the moon. And then the Rishis 03 me “P to ^ r^lrj and spoke to him in .conciliatory terms, say in n- — O thou unconquerable being, the whole of this universe hath been pervaded by thy energy !</p>
+<p>Thou art not able however to overpower Indra, O best of mighty beings ! A long period hath now elapsed since you two began to fight.</p>
+<p>All beings, with the gods and the Asuras, and men, are suffering from the effects of the fight.</p>
+<p>Let there be eternal friendship between thee and Indra.</p>
+<p>Thou shalt be happy and shalt dwell eternally in Indra’s regions!—And the mighty Vritra, having heard the words of the saints, bowed his head, unto them.</p>
+<p>And the A sura (thus) spoke,—What you, O highly-gifted beings and also all these Gandharvas, are saying, I have heard ! stainless beings, hear also what I have got to say.</p>
+<p>How can . there be peace between us two, Indra and myself ?</p>
+<p>How can there be friendship, ye gods, between two hostile powers ?—■ Tne Rishis said,—Friendship among righteous persons happens at a single meeting. It is a desirable object.</p>
+<p>Thereafter will happen what is fated to be. The opportunity of forming friend­ ship with a righteous person should not be sacrificed.</p>
+<p>There fore, the frondship of the righteous should be sought.</p>
+<p>The friendship of the righteous is (like) excellent wealth, for he that is wise would give advice when it i3 needed.</p>
+<p>The friendship of a good person is of great use; therefore, a wise person should not desire to kill a righteous one. Indra is honored by the righteous, and is the refuge of magnanimous persons, being veracious, and unblameable, and knows what virtue is, and is possessed of a refined judgment.</p>
+<p>Let there be eternal friendship between thee and Indra, as described above.</p>
+<p>In this way, have faith (in him) ; let not thy heart be differently inclined.—’</p>
+<p>“Calya said,—‘Hearing these words of the great Rishis, the illustrious Asura spoke to them,—No doubt, the Rishis, endued with supernatural powers, are to be respected by me. Let what I am going to say, ye gods, be performed in its entirety;</p>
+<p>then I shall do everything that (these) best of Brahmauas have said to me.</p>
+<p>Ye lords of the Bralimana race, ordain so that I may not bo killed either by what is dry, or w et; either by stone, or by wood ; either by a weapon fit for close fight, or by a missil. ; either in the day-time, or at night; either by Indra himself, or by the gods 1</p>
+<p>On those terms eternal peace with Indra would be acceptable to me !—Very good '—was what the Rishis told him, O best of Bharata race! Thus peace having beer, concluded, Vritra was very much pleas­ ed. And Indra also became pleased, though constantly occupied with the thought of killing Vritra.</p>
+<p>And the chief of the deities passed his time in search of a loophole, uneasy (in mind). And on a certain day when it was evening and the hour awful, Indra caught sight of the mighty Asura on the coast, of the sea.</p>
+<p>And he bethought himself of the boon that was granted to the illustrious Asura, saying,—This is the awful evening time; it is neither day, nor night; and this Vritra, my enemy, who hath stripped me of my all, must undoubtedly be killed by me.</p>
+<p>If I do not kill Vritra, this great and mighty Asura of gigantic frame, even by deceit, it will not go well with me !—And as Indra thought of all this, hearing Vishnu in mind, he beheld at that instant in the sea a mass of froth as large as a hill.</p>
+<p>And he said,—This is neither dry, nor wet, nor is it a weapon; let me hurl it at Vritra.</p>
+<p>Without doubt, he will die immediately!—And he threw at Vritra that mass of froth blended with the thunderbolt. And Vishnu, hav­ ing entered Within that froth, put an end to the life of Vritra. And when Vritra was killed, the cardinal points were free from gloom ; and there also blew a pleasant breeze ; and all beings were much pleased. And the deities with the Gandkarvas, and Yalcskas, and Rdkshusas, with the great snakes and saints, glorified the mighty Indra with various laudatory hymns. And saluted by all beings, Indra spoke words of encourage­ ment to all.</p>
+<p>And his heart was glad as also that of every one of the gods, for having killed the foe. And knowing the nature of virtue, he worshipped Vishnu, the most praise­ worthy of all objec j in the worlds.</p>
+<p>Now when the mighty Vritra, terrible to the gods, was killed, Indra became over­ powered by falsehood, and he became exceedingly sad ; and he was also overpowered by the sin of Brahmanicide on account of having killed the three-headed sou of Twoshtri. And he betook himself to the confines of the worlds, and became bereft of his senses and consciousness. And over­ powered by his own sins, he could not be recognized.</p>
+<p>And he lay concealed in water, just like a writhing snake.</p>
+<p>And when the lord of celestials, oppressed with the dread of Brfth</p>
+<p>27308 '-^S^ncide, had vanished from sight, the earth looked as if a ■navoc had passed over it.</p>
+<p>And it became treeless, and its ■woods withered; and the course of rivers was. interrupted; and the reservoirs lost all their water; and there was distress among animals on account of cessation of rains.</p>
+<p>And the deities and all the great Riehis were in exceeding fear; and the world had no king, and was overtaken by disasters, ■Then the deities and the divine saints in heaven, separated from the chief of the gods, became terrified, and wondered who was to be their king.</p>
+<p>And nobody had any inclination ■to.act as the king of the gods.’ ”</p>
+<p>■Se c t io n X.</p>
+<p>“Galya said,—‘Then all the Rishis and the superior goefe said,—Let the handsome Nahusha be crowned as king of the gods.</p>
+<p>He is powerful, and renowned, and devoted to virtue evermore!—And they all went and said to him,—O lord of the earth, be thou our king !—And Nahusha, intent on his welfare, spoke to those gods and saints accompanied by the progenitors (of mankind),— I am feeble; I am not capable of protecting you ; it is a powerful person who should be king; it is India who hath always been possessed of strength.— And all the gods, led by the saints, spoke again to him,— Aided by the virtue of our austerities, rule thou the kingdom of heaven.</p>
+<p>There is no doubt that we have all our respective fears.</p>
+<p>Be crowned, O lord of raonarcks, as the king of heaven.</p>
+<p>Whatever being may stand withiD thy sight, whether he be a god, an Asura, a YaksJux, a saint, n Filri, or a Gandharva, thou shalt absorb his power and (there­ by) wax strong.</p>
+<p>Always placing virtue before (all other things), be thou the ruler of the worlds.</p>
+<p>Protect also the Brahmana saints and the gods in heaven!—Then, O lord of monarchs, Nahusha was crowned king in heaven.</p>
+<p>And placing virtue before (everything else), he became the ruler of all the worlds.</p>
+<p>And though always of a virtuous disposi­ tion, yet when he obtained that precious boon and the kingdom of heaven, Nahusha assumed a sensual turn of mind. . VoqiA P a r v a.</p>
+<p>UDYOGA PARVa, And when Nahusha became the king of the gods, he sur­ rounded himself with celestial nymphs, and with damsels of celestial birth, and took to enjoyments of various kinds, in the Nandana groves, on mount Kailasa, on the breast of Hiinawafc, on Mandara, the White hill, Sahya, Mahendra, and Malaya, as also upon seas and river's. And he listen­ ed to various divine narratives that captivated both the ear and the heart, and to the play of musical instruments of different sorts, and to sweet vocal strains. And Viswavasu and NaraJa and bevies of celestial nymphs and bands of Gandharvas and the six Seasons in living shapes, attended upon the king of the gods.</p>
+<p>And fragrant breezes, refreshingly cool, blew round him.</p>
+<p>And while that wretch was thus enjoy­ ing himself, on one occasion the goddess who was the favorite queen of Indra came in&gt; his sight.</p>
+<p>And that vicious soul, having looked' at her, said to the courtiers,— Why doth not this goddess, the queen of Indra, attend upon me ?</p>
+<p>I am the monarch of the gods, and also the ruler of the worlds. Let Cachi make haste and visit me in my house!— Saddened at hearing this, the goddess said to Vrihaspati,— Protect; me, 0 Brahmana, from this Nahusha.</p>
+<p>I come to you as my refuge.</p>
+<p>You always say, O Brahmana, that I have got on my person all the auspicious marks, being the fovorite of the divine king; that I am chaste, devoted to my lord, and destined never to become a widow.</p>
+<p>All this about me you have said before.</p>
+<p>Let your words be made true. possessor of great powers, O lord, you never spoke words that were vain.</p>
+<p>Therefore, 0 best of Brahmanas, this that you have said ought to be true!— Then Vrihaspati said to the queen of Indra who was beside herself through fear, — What thou hast been, told by me will come to be true, bo sure, O goddess!</p>
+<p>Thou shalt see Indra, the lord of the gods who will soon come back hero.</p>
+<p>I tell thee truly, thou hast no fear from Nahusha: I shall 'vc unite then with India, —Now Nahusha came to hear that India’s queen had taken refuge with Vrihaspati, the sou of Augusts.</p>
+<p>And at this, the king became highly enraged.’ ”</p>
+<p>S ection X I.</p>
+<p>“ Calya said,—‘Seeing Nahusha enraged, the gods led by the saints said unto him, who was now their king of awful mien,— O king of gods, quit thy wrath.</p>
+<p>When thou art in wrath, O lord, the Universe, with its A suras and Gandharvas, its Kinnaras, and great snakes, qnaketh!</p>
+<p>Quit this wrath, thou righteous being!</p>
+<p>Persons like thee do not put them­ selves out.</p>
+<p>That goddess is another person's wife.</p>
+<p>Be paci­ fied, O lord of gods!</p>
+<p>Turn back thy inclination from the sin of outraging another’s wife.</p>
+<p>Thou art the king of gods, prosperity to thee ! Protect thy subjects in all righteousness !— So addressed, he heeded not the saying, rendered senseless by lust.</p>
+<p>And the king spoke to the gods, in allusion to Indra,— Ahalya of spotless fame, the wife of a saint, was outraged by Indra while her husband was alive.</p>
+<p>Why did yo not prevent him?</p>
+<p>Many were the deeds of inhumanity, of unrighteousness, of deoeit, committed by Indra in former times.</p>
+<p>Why did ye not prevent him ?</p>
+<p>Let the goddess do my pleasure ; that would be her permanent good.</p>
+<p>And so the same evermore will redound to your safety, ye gods!— ’</p>
+<p>‘The gods said,—We shall bring to thee the queen of Indra even as thou hast laid thy command, 0 lord of heaven ! Quit this wrath, thou valiant soul!</p>
+<p>Be pacified, O lord of gods !•—’</p>
+<p>“Calya continued,—‘Thus having spoken to him, the gods with the saints went to inform Vrihaspati and the queen of Indva of the sad news. And they said,— We know, 0 foremost of Brahmanas, that the queen of Indra hath betaken hervrif to thy bonr-:o, for protection, and that thou hast promis­ ed hor protection, O best of divine saints!</p>
+<p>But we the gods and Gandharvas and saints, beseech thee, O thou of great lustre, to give up the queen of Indra to Nahusha. Nahu- »ha, the king of gods, of great effulgence, is superior to Indra. Let her, that lady of choice figure and complexion, choose him as her lord!—Thus addressed, the goddess gave vent to tears; and sobbing audibly, she moaned in piteous accents. And she spoke io Vrihaspati,-0 best of divine saints, do not desire Nahusha to be my lord.</p>
+<p>I have betaken my­ self to thy protection, O Brahmana!</p>
+<p>Deliver me from this great peril!—</p>
+<p>‘Vrihaspati said,— My resolution is this,— I shall not aban­ don one that hath sought my protection.</p>
+<p>O thou of unblam­ able life, I shall not abandon thee, virtuous as thou art and of a truthful disposition !</p>
+<p>I do not desire to do an improper act, especially as I am a Brahmana, knowing what righteous­ ness is, having a regard for truth, and aware also oi the precepts of virtue.</p>
+<p>I shall never do it. Go your ways, ye best of gods!</p>
+<p>Hear what hath formerly been sung by Brahma with regard to the matter at hand,— He that deliv ereth up to a foe a person terrified and asking for protection, obtaineth no protection when he himself is in need of it.</p>
+<p>His seed doth not grow at seed-time and rain doth not come to him in the season of rains.</p>
+<p>He that delivereth up to a foe a person terrified and asking for protection, never succcedeth in anything that he undertaketh; senseless as he is, he droppeth paralysed from heaven; the gods refuse offer ings made by him.</p>
+<p>His progeny die an untimely death and his forefathers always quarrel (among themselves).</p>
+<p>The gods with Indra at their head dart the thunderbolt at him.— Knowing it to bo so, I shall not deliver up this Cachi here, the queen of Indra, famous in the world as his favorite consort, 0 ye best of gods, what may be for both her good and mine 1 ask you to do !</p>
+<p>Cachi I shall never deliver up</p>
+<p>« Crdya continued,—‘Then the gods and the Gandharvas said those words to the preceptor of the gods, - 0 Vrihaspati, deli­ berate upon something that may be conformable to sound policy!— Vrihaspati said,—Let this goddess of auspicious looks ask for time from Nahusha in order to make up her mind to his proposal.</p>
+<p>This will be for the good of Indra’s queen, and of us as well.</p>
+<p>Time, ye gods, may give rise to many impediments. Time will send time onward.* Nahusha is proud and powerful by virtue of the boon granted to him !— ’<sup id="fnref:p53-1"><a class="footnote-ref" href="#fn:p53-1">1</a></sup></p>
+<p>“'Galya continued,— ‘Vrihaspati having spoken so, the god3, delighted, then said,—Well hast thou said, 0 Brahmana! This is for the good of all the gods. It is no doubt so. Only, let this goddess be propitiated.— Then the assembled gods, led by Agni, with a view to the welfare of all the worlds, spoke to Indra’s queen in a quiet way. And the gods said,—Thou art supporting the whole universe of things mobile and immobile.</p>
+<p>Thou art chaste and true; go thou to Nahusha.</p>
+<p>That vicious be­ ing, lustful after thee, will shortly fall; and Indra, O goddess, will get the sovereignty of the gods!—Ascertaining this to be the result of that deliberation, Indra’s queen, for attaining her end, went bashfully to Nahusha of awful mien.</p>
+<p>The vicious Nahusha also, rendered senseless by lust, saw how youthful and lovely she was, and became highly pleased.’ ”</p>
+<p>S ection X II.</p>
+<p>Galya said,—‘Now then Nahusha, the king of the gods, looked at her and said,— O thou of sweet smiles, I am the Indra of all the three worlds.</p>
+<p>O thou of beautiful thighs and fair complexion, accept me as thy lord !—That chaste goddess, thus addressed by Nahusha, wa3 terrified and quaked like a plantain-stalk at a breezy spot.</p>
+<p>She bowed her head to Brahma, and joining her hands spoke to Nahusha, the king of the gods, of awful mien,—O lord of the deities,</p>
+<p>I desire to obtain time.</p>
+<p>It is not known what hath become of Indra, or where he is. Having enquired into the truth regarding him, if, O lord, I obtain no news of him, then I shall visit thee; this I tell thee for truth 1—Thus addressed by Indra’s queen, Nahu­ sha was pleased.</p>
+<p>And Nahusha said,—Let it be so, O lady of lovely hips, even as thou art telling me. Thou wilt come, after having ascertained the news.</p>
+<p>I hope thou wilt remember thy plighted truth !—Dismissed by Nahusha, she of auspicious looks stepped out; and that famous lady went to the abode of Vri­ haspati.</p>
+<p>And, O best of kings, the gods with Agni at their hea l, when they heard her words, deliberated, intent upon what would promote the interests of Indra.</p>
+<p>And they then joined the powerful Vishnu, the God of god.. And skilled in mailing speeches, the uneasy gods spoke the following words to him,— Indra, the lord all of the gods, hath been overpowered by the sin of Brahmanicide.</p>
+<p>Thou, 0 lord of the gods, art the first-born, the ruler of the universe, and our refuge!</p>
+<p>Thou hadst assumed the form of Yishnu for the protection of all beings.</p>
+<p>When Vritra was killed through thy energy, Indra was overwhelmed by the sin of Brahmanicide.</p>
+<p>O best of all the gods, prescribe the means of setting him free ! — Havin'? heard these words of the gods, Vishnu said,—Let Indra offer sacrifice to me.</p>
+<p>Even I shall purify the holder of the thunder­ bolt.</p>
+<p>The chastiser of Paka, having performed the holy horse-sacrifice, will fearlessly regain his dignity as lord of the gods. And the wicked-minded Nahusha will be led to destruction by his evil deeds. For a certain period, ye gods, ye must be patient, being vigilant at the same tim e!— Having heard these words of Vishnu, words that were true, and pleasant like ambrosia to their ears, the gods, with their preceptor, and with the Hishis, proceeded to that spot where Indra was, uneasy with fear.</p>
+<p>And there, O king, was per­ formed a great horse-sacrifice, capable of removing the sin of Brahmanicide, for the purification of the high-minded and great Indra. And the lord of the gods, O Yudhishthira, divided the siii of Brahmanicide among trees and rivers and mount­ ains and the earth and women.</p>
+<p>And having distributed it thus among those beings, and parted with it, Indra was free from fever.</p>
+<p>And rid of his sin, he came to himself.</p>
+<p>And at that place, the slayer of the Asura Vala, quaked when he looked at Nahusha, before whom all animated beings felt cowed, and who was unapproachable by virtue of the boon the Hishis had granted to him.</p>
+<p>And the divine husbuud of Cachi vanished from sight once again.</p>
+<p>And invisible to all beings, he wandered biding his time.</p>
+<p>And Indra ha,ing dis­ appeared, Cachi, fell into grief.</p>
+<p>And exceedingly miserable she bewailed.— Alas !</p>
+<p>O Indra !</p>
+<p>If ever I have made a gift, or made offerings to the gods, or have propitiated my spiritual guides, if there is any truth iu me, then I pray that ray chastity may remain inviolate.</p>
+<p>I bow myself to this goddess -Night, holy, pure, running her course during this the northern journey of the sun,* let my desire be fulfilled !—Saying this, she, in a purified condition of body and soul, worshipped the goddess Night. And in the name of her chastity and truth she had recourse to divination.f</p>
+<p>And she asked,— Show me the place where the king of the gods is. Let truth be verified by truth!—And it was thus that she addressed the goddess of Divination.’ ”</p>
+<p>S e c t io n XIII.</p>
+<p>“ Calya said,—‘Then the goddess of Divination stood near that chaste and beautiful lady. And having beheld that goddess, youthful and lovely, standing before her, Indra’s queen, glad at heart, paid respects to her and then said,— I desire to know who thou art, 0 thou of lovely face!— And Divi­ nation said,—I am Divination, O goddess, come near thee, Since thou art truthful, therefore,</p>
+<p>0 high-minded lady, do I appear in thy sight.</p>
+<p>Since thou art devoted to thy lord, employed in controlling thyself, and engaged in the practice of religious rites, I shall show thee the god Indra, the slayer of Vritra.</p>
+<p>Quickly come after me, so may good betide thee ! Thou shalt see that best of gods !—Then Divination proceeded and the divine queen of Indra went after her. And she crossed the heavenly groves, and many mountains; and then having crossed the Himavat mountains, she came to its northern side. And having reached the sea, extending over many yojanas, she came upon a large island covered with various trees and plant ., And there she sa .v a beautiful lake, of heavenly appear­ ance, covered with birds, eight hundred mile-: in length, and as many in breadth.</p>
+<p>And upon it, 0 descendant of Bharata, were lull-blown lotuses of heavenly appearance, of five colours, hummed round by bees, and counting by thousand:;. And in the middle of that lake, there was a large and beautiful assemblage of lotuses having in its midst a large white lotus standing<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">2</a></sup> on a lofty stalk.</p>
+<p>And penetrating into the lotus-stalk, along with Cachi, she saw Indra there who had entered into its fibres.</p>
+<p>And seeing her lord lying there in a minute form, Cachi also assumed a minute form, as did the goddess of Di­ vination too.</p>
+<p>And Indra’s queen began to glorify him by reciting his celebrated deeds of yore.</p>
+<p>And thus glorified, the divine Purandara spoke to Cachi,— For what purpose hast thou come ?</p>
+<p>How also have I been found out ?— Then the goddess spoke of the acts of Nahusha.</p>
+<p>And she said,— O performer of a hundred sacrifices, having obtained the sovereignty of the three worlds, powerful and haughty and of a vicious soul, he hath commanded me to visit him, and the cruel wretch hath even assigned mo a definite time.</p>
+<p>If thou wilt not protect me, O lord, he will bring me under his power.</p>
+<p>For this reason, O Indra, have I come to thee in alarm.</p>
+<p>O thou of powerful arms, slay the terrible Nahusha of vicious soul! Discover thyself, O slayer of Daityas and Danavcis 1 0 lord, assume thy own strength and rule the celestial kingdom !— ’ ”</p>
+<p>S e c t io n XIV.</p>
+<p>" Calya said,— ‘Thus addressed by Cachi, the illustrious god said to her again,— This is not the time for putting tooth valour.</p>
+<p>Nahusha is stronger than I am.</p>
+<p>O beautiful Irdy, he hath been strengthened by the ffi-skis with the merits of offerings t 'i the gods and the PUria.</p>
+<p>I shall have recourse to policy now.</p>
+<p>Thou wilt have to carry it out, O goddess ! lauy, thou must do it secretly and must not disclose it to any person.</p>
+<p>O lady of a beautiful waist, going to Nahusha in private, tell him,— 0 lord of the Universe, thou must visit me mounted on a nice vehicle borne by Riskis,</p>
+<p>In that case I shall be pleased and shall place myself at thy disposal!— This shouldst thou tell him ' —And thus addressed by the king ©f the gods, his lotus-eyed consort expressed her consent and went to Nahusha.</p>
+<p>And Nahusha, having seen her, smilingly addressed her, saying,— I welcome thee, O lady of lovely thighs!</p>
+<p>What is thy pleasure, O thou of sweet ^~sirulcs</p>
+<p>Accept me, 0 lad}' of propitious looks, me who am devoted to thee!</p>
+<p>What is thy will, O spirited dame !</p>
+<p>I shall do thy wish, 0 lady of propitious looks and slender waist! Nor needst thou be bashful, 0 thou of lovely hips!</p>
+<p>Have trust in me.</p>
+<p>In the name of truth I swear, O goddess, that ■I shall do thy bidding !— ’</p>
+<p>‘Cachi said,— O lord of the Universe, I want the time that thou hast assigned to me. Thereafter, 0 lord of the gods, thou shalt be my husband.</p>
+<p>I have a wish.</p>
+<p>Attend and hear, O king of the gods! What it is I shall say, 0 king, so that thou mayst do what I like.</p>
+<p>This is an indulgence that I ask from thy love for me.</p>
+<p>If thou grantest it, I shall be at thy disposal, Indra had horses for carrying him, and elephants, and cars. I want thee to have, 0 king of the gods, a novel vehicle, such as never belonged to Vishnu, or Rudra, or the Asuras, or the Rakshasas, 0 lord !</p>
+<p>Let a number of highly dignified Rishis, united together, bear thee in a palanquin !</p>
+<p>This is what com­ mends itself to me.</p>
+<p>Thou shouldst not liken thyself to the Asuras or the gods !</p>
+<p>Thou absorbest the strength of all by thy own strength as soon as they look at thee!</p>
+<p>There is none so strong as to be able to stand before thee !— ’</p>
+<p>“ Galya continued,— ‘Thus addressed, Nahusha was very ■much pleased. And the lord of the deities said to that lady of faultle.s features,—0 lady of the fairest complexion, thou hast spoken of a vehicle never heard of before.</p>
+<p>I like it exceed­ ingly, 0 goddess!</p>
+<p>I am in thy power, O thou of lovely face !</p>
+<p>He cannot be a feeble person who employeth Rishis for bearing him.</p>
+<p>I have practised austerities, and am mighty. arn the lord of the past, the present, and the future. The Uni­ verse would be no more if I were in a, rage. The whole Universe is established in me.</p>
+<p>O thou of sweet smiles, the gods, and Asuras, and Qandharvas, and Kinnaras, and snakes, and Rakshasas, are together unable to cope with me when I am in a rage. W homsoever I gaze upon I divest him of his energy. Therefore, thy request I shall no doubt fulfil, O goddess! The seven Rishis, and also the regenerate Rishis, shall carry</p>
+<p>See our greatness and splendour, 0 lady of lovely com­ plexion !— ’</p>
+<p>“ Calya continued,— ‘Having thus addressed that goddess ot lovely face, and having dismissed her thus, he harnessed to his heavenly car a number of saints devoted to the practice of austerities. A disregarder of Brahmanas, endued with power, and intoxicated with pride, capricious, and of visious soul, he employed those saints to carry him.</p>
+<p>Meanwhile dismissed by Nahusha, Cachi went to Vrihaspati and said,— But little remaineth of the term assigned by Nahusha to me.</p>
+<p>Be com­ passionate unto me who respect thee so, and quickly find out Indra!— ’</p>
+<p>‘The illustrious Vrihaspati then said to her,—Very good * tnou needst not, O goddess, fear Nahusha of vicious soul! Surely* he shall not long retain his power.. The wretch, in fact, is already gone, being regard less, of virtue and because, O lovely nine, 01 his employing, the great saints to carry him ! And I shall perform a sacrifice for the destruction of this vicious wretch, and I shall find out Indra. Thou needst not fear. Pare ice we .'—And Vrihaspati of great power then kindled a fire !U th&lt;; Prescribcd form, and put the very best offerings upon ifc in order to ascertain where the king of the gods was. * And .aving put his offerings, O king, he said to the fire,— Search out Indra!—And thereupon that revered god, the eater of burnt offerings, assumed of his own- accord a wonderful femi­ nine form and vanished from sight at that very spot.</p>
+<p>And WK UCd Wlth the sPeed of the mind, he searched everywhere mountains and forests, earth and sky, and came back to rihaspati within the twinkling of the eye. And Agnisaid —O ' Vrihaspati, nowhere in these places do-1 find the king of the gods.</p>
+<p>Ike waters alone remain to be searched.</p>
+<p>1 am always backward to enter the waters.</p>
+<p>I have no ingress therein, Brahman* 1</p>
+<p>What am I to do for thee ’-T h e preceptor of ,,eS "S taen said to him,—0 illustrious god, do thou enter</p>
+<p>'Agni sa id ,-I cannot enter the waters. Therein it is ox tinctwn hat awaits toe. I place myself in thy baud. O thou of great eff ulgence !</p>
+<p>Mayst thou fore well !</p>
+<p>Fire rose from water, the military caste rose from the priestly caste; and iron had us Jlgm m 8toae&lt;</p>
+<p>The power of these, which eon pcuotrato all other things, hath no operation upon- the sources from which they sprang !— ’ ”</p>
+<p>S e c t io n XV.</p>
+<p>“ ‘Vrihaspati said.— ‘Thou art the mouth, O Agni, of all the gods!</p>
+<p>Thou art the carrier of sacred offerings.</p>
+<p>Thou, like a witness, hast access to the inner souls of all creatures. The poets call thee single, and again, three-fold.</p>
+<p>O eater of burnt offerings, abandoned by thee the Universe would forthwith cease to be.</p>
+<p>The Brahmanas bowing to theo, win with their wives and sons an eternal region, the reward of their own meritorious deeds.</p>
+<p>O Agni, it is thou who art the bearer of sacred offerings.</p>
+<p>Thou, O Agni, art thyself the best offer­ ing.</p>
+<p>In a sacrificial ceremony of the supreme order, it is thee that they worship with incc .sant gifts and offerings.</p>
+<p>bearer of offerings, having created the three worlds, thou, when the hour cometh, consumeth them in thy en­ kindled form,</p>
+<p>Thou art the mother of the whole Universe; and thou again, O Agni, its termination.</p>
+<p>The wise call thee identical with the clouds and with the lightning; flames issuing from thee, support all creatures.</p>
+<p>All the waters are deposited in thee; so is this entire world.</p>
+<p>To thee, O purifier, nothing is unknown in the three worlds.</p>
+<p>Every body taketh kindly to his progenitor ; do thou enter the waters without fear.</p>
+<p>I shall render thee strong with the eternal hymns of the Vcda— Thus glorified, the bearer of burnt offerings, that best of poets, well-pleased, spoke laudable words to Vrihaspati.</p>
+<p>And he said,—-I shall show Indra to thco! This I tell thee for truth!—■’</p>
+<p>“ Calya continued,— ‘Then Agni entered uhe waters, includ­ ing seas and tiny ponds, and came to that reservoir where, Q best of Bharat a’s race, while searching the lotus flowers, he saw the king of the gods lying within the fibres of a lotus-stalk. And soon com'eg back, ho informed Vrihaspati how Indra had taken refug in the fibres of a lotus-stalk, having assumed a minute fi rm. Then Vrihaspati, accompanied by the gods, the saint?, and the Ganitfoirvae, wont and glorified the slayer of Vala by referring to his former deeds.</p>
+<p>And he said,— 0 Xndra, the great A sura Namuchi was killed by thee ; and those two AsuvctS also of terrible strength, viz, Camvara and Vala!</p>
+<p>Wax strong, O performer of a hundred sacrifices, and slay all thy foes!</p>
+<p>Rise, 0 India!</p>
+<p>Behold, here are assembled the gods and the saints !</p>
+<p>0 great Indra, O lord, by slaying Asuras, thou hast delivered the worlds.</p>
+<p>Having got the froth of waters, strengthened with Vishnu’s energy, thou formerly slew Vritra. Thou art the refuge of all creatures and art adorable.</p>
+<p>There is no being equal to thee.</p>
+<p>All the creatures, 0 Indra, are supported by thee. Thou didst build the greatness of the gods.</p>
+<p>Deliver all, together with the worlds, and assume thy strength, O great Indra !— And thus glorified. Indra increased little by little ; and having assumed his native form, he waxed strong and spoke to the preceptor Vrihaspati standing before.</p>
+<p>And he said,—-What business of j ours yet remaiueth ; the great Asuvci, son of Twashtri, hath been killed; and Vritra also, whose form was exceedingly big end who destroyed the worlds !— ’</p>
+<p>‘Vrihaspati said,—The human Nahusha, a king, having ob­ tained the throne of heaven by virtue of the power of the divine saints, is giving us exceeding trouble !— ’</p>
+<p>‘Indra said,— How hath Nahusha obtained the throne of heaven, difficult to get ? What austerities did he practise ? How great is his power, 0 Vrihaspati!— ’</p>
+<p>‘Vrihaspati said,—The gods having been frightened, wished for a king of heaven, for thou hadst given up the high dignity of heaven’s ruler.</p>
+<p>Then the gods, the Pitris of the universe, the saints, and the principal Qxmdharvas, all met together, O Indra, and went to Nahusha and said,—Be thou our king, and the defender of the Universe !-*-To them said Nahusha,- I am not able ; fill me with your power and with the virtue of your austerities 1— So told, tha deities strengthened him, O king of the gods 1 And thereupon Nahusha became a person of terrible strength,</p>
+<p>And becoming thus the ruler of the three worlds, he hath put the great saints in harne-a, and the wretch is thus journeying iron world to world. Mayst thou never see Nahusha who is terrible!</p>
+<p>He ewiiteth poison from his eyes, and qbsbrbeth the energy of all.</p>
+<p>All the gods are exceedingly frightened; they go about concealed and do not cast a glance at him '— ’</p>
+<p>Calya continued,— ‘While that best of Angiras’s race wan thus speaking, there came that guardian of the world, Kuvera, and also Yama the son of Surya, and the old god Soma, and ^ aruna. And arrived there they said to- the great Indra,— How lucky that the son of Twasbtri hath been killed, and ritra also!</p>
+<p>How lucky, O Indra, that we are beholding theesafe and sound, while all thy enemies have been killed !—Indra. received all those guardians of the worlds, and with a glad heart greeted them in proper form with a view to request them in connection with Nahusha.</p>
+<p>And he said,—Nahusha of terrible mien is the king of the gods; therein lend me your assistance!— They replied,— Nahusha is of awful mien; his sight is poison; we are afraid of him, 0 god !</p>
+<p>If thou overthrowest Nahusha, then we should be entitled to our shares of sacrificial offerings, 0 Indra!—Indra said,— Let it be so. You, and the ruler of the waters, and Yama, and Kuvera, shall this day be crowned along with me! Aided by all the gods, let us overthrow the foe Nahusha of terrible gaze!</p>
+<p>I nen Agni also said to Indra,— Give me a share in. sacrificial offerings.</p>
+<p>I also shall lend you my assistance! —Indra said to him,— O Agni, thou also shaft get a share in great sacrifices,— there will be a single share (in such) for both Iudra and A gni!—’</p>
+<p>Calya continued,— ‘Thus did the illustrious lord Indra, the chastiser of Faka, the giver of boons, bestow, after deli­ beration, upon Kuvera the sovereignty over the Yakshas, and all the wealth of the world; upon Yama, the sovereignty over the Pitris ; and upon Varuna, that over the waters,’ ”</p>
+<p>S ection XVI.</p>
+<p>“ Calya said,— ‘Now when the great Indra, the intelligent chi. * of the gods, was deliberating with the guardians of the world and other deities upon the means of slaying Nahusba, there appeared at that spot the venerable ascetic Agastya.</p>
+<p>And Agasfcya honored the lord of the gods and said,— How fortunate that thou art flourishing after the des­ truction of that being of universal form, as also that of Yritra ! And how fortunate, 0 Purandara, that Nahusha hath been hurled from the throne of heaven !</p>
+<p>How fortunate, 0 slayer o f Yala, that I behold thee with all thy enemies killed !— ’</p>
+<p>‘Indra said,—Hath thy journey hither been pleasant, O great saint!</p>
+<p>I am delighted to see thee !</p>
+<p>Accept from me water for washing thy feet and face, as also the Arghya and •the cow !— ’</p>
+<p>‘•Calya continued,— ‘Indra, well-pleased, began to question that best of saints and greatest of Brahmanas when he was seated on a seat after receiving due honors, thus,— 0 revered saint, 0 best of Bramhanas, I wish to have it recited by thee how Nahusha of vicious soul was hurled from heaven !— ’</p>
+<p>‘Agastya said,— Listen, O Indra, to the pleasant narrative how the wicked and vicious Nahusha, intoxicated with pride of strength, hath been hurled from heaven.</p>
+<p>The pure-spirited Brahmanas and celestial saints, while carrying him, weary with toil, questioned that vicious one, O best of victors, saying.— O Indra, there are certain hymns of the Vedas, directed to be recited while sprinkling the cows.</p>
+<p>Are they authentic or not ?—Nahusha, who had lost his senses by the operation of the dark principle,* told them that they were not authentic. The saints then said,— Thou art tending towards unrighteous­ ness ; thou takest not to the righteous path.</p>
+<p>The great saints •have formerly said that they are authentic</p>
+<p>Agastya continu­ ed,— Then he began to wrangle with the saints, O Indra 1 And incited by his vicious soul, he touched me on my head 'with his foot.</p>
+<p>At this, 0 lord of Cachi, he became divested of power and of good looks.</p>
+<p>Then, as the was agitated and overpowered with fear, I spoke to him,— Since thou hast pronounced as spurious the unexceptio’ able hymns of the Veda which have been recited by Brahmnna saints, and since thou hast touched my head with thy foot, find since thou, O igno­ rant wretch, hast turned these unapproachable saints, equal</p>
+<p>* Tamasa.— T nn^^ , 'styes' to Brahma, into animals for carrying thee, therefore, 0 wretch, be divested of thy lustre, and hurled headlong, fall thou from heaven, the effect of all thy good deeds being exhausted ! For ten thousand years, thou shalt, in the form of an enormous snake, roam over the earth I</p>
+<p>When that period is full, thou mayst come back to heaven!—Thus hath that wretch been hurled from the throne of heaven, O represser of foes!</p>
+<p>How fortunate, 0 Indra, that we are flourishing now !</p>
+<p>That thorn of the Brahmanas hath been killed.</p>
+<p>O lord of Cachi, repair thou to heaven, protect the worlds, subdue thy senses, subdue thy foes, and be glorified by the great saints !—’</p>
+<p>"Galya continued,— ‘Then, 0 ruler of men, the gods, and the bands of great saints were exceedingly pleased.</p>
+<p>And so also were the Pitris, the Yakshas, the snakes, the Rakshasas, the Gondharvds, and all the bands of celestial nymphs. And the tanks, the rivers, the mountains, and the seas also were highly pleased.</p>
+<p>And all came up and said,—How fortunate, 0 slayer of foes, that thou art flourishing!</p>
+<p>How fortunate that the intelligent Agastya hath killed the vicious Nahusha ! How fortunate that that vile individual hath been turned into a snake to roam over the earth !—’ ”</p>
+<p>S ection XVII</p>
+<p>"Galya said,—‘Then Indra, glorified by the bands of Gan• dharvas and celestial nymphs, mounted on Airavata, the king of elephants, characterised by auspicious marks.</p>
+<p>And the illustrious Agui, and the great saint Vrihaspati, and Yama. and Varuna, and Kuvera the lord of riches, accompanied him. And the lord Cakra, the slayer of Vritra, then went to the three worlds surrounded by the gods together with the Gandliarvas and the celestial nymphs.</p>
+<p>And the performer of a hundred sacrifices, the king of the deities, was thus united with his queen, And he began to protect the worlds with exceeding gladness.</p>
+<p>And the great lord Indra became satisfied and granted a boon to the At harvangiras Vrihaspati.</p>
+<p>And Indra said,—There will be a name in the Veda, of Atharvangiras; for this is an example; thou wilt also get a share in sacrifices.—And having honored Atharvaugiras thus, the great lord Indra, the performer of a hundred sacrifices, parted with him, 0 great king ! And he honored all the deities and all the saints endued with wealth of asceticism,</p>
+<p>And, 0 king, Indra, well-pleased, governed the people virtuously.</p>
+<p>Thus was misery en­ dured by Indra with his wife. And with the view of slaying his foes, even he had to pass a period in concealment.</p>
+<p>Thou shouldst not take it to heart that thou, O king of kings, hast suffered with Draupadi as also with thy high-minded bro­ thers in the great forest.</p>
+<p>0 king of kings, O descendant of Bharata, 0 delighter of Kuru’s race, thou wilt get back thy kingdom in the same way as Indra got his, after having killed Vritra.</p>
+<p>The vicious Nahusha, that enemy of Brahmanas, of vile mind, was overthrown by the curse of Agastya, and reduced to nothing for endless years.</p>
+<p>Similarly, O slayer of foes, thy enemies, Kama and Duryodhana and others, of vicious souls, will quickly be destroyed.</p>
+<p>Then, 0 hero, thou wilt enjoy the whole of this earth, as far as the sea, with thy brothers and this Draupadi.</p>
+<p>This story of the victory of Indra, equal to the Veda in its sacred character, should be listened to by a king desirous of victory and when his forces have been arrayed in order of battle.</p>
+<p>Therefore, O best of victors, I am reciting it to thee for thy victory, 0 Yudhishthira !</p>
+<p>Higli-souled persons attain prosperity when they are glorified.</p>
+<p>O Yudhishthira, the destruction, of high-souled Kshatriyas is at hand by reason of the crimes of Dur­ yodhana, and through the might also of Bhinia and Arjuna. He who readeth this story of Indra’s victory with a heart full of religious faith, is cleansed of his sins, attaineth a region of blis:; and obtainethjoy both in this world and the next. He hath no fear of his foes; he never becometh a souless m an; never encountereth any peril whatever, and enjoyeth long life. Everywhere victory dcclarcth for him, and he knoweth not what defeat is!’ ”</p>
+<p>Vaifjampayana continued.— “O best of Bharata’s race, the king, that best of righteous men, thus encouraged by Calya, honored him in proper form.</p>
+<p>And Yudhishthira the son of Kunti, of powerful arms, having hoard the words of Calya, l o 3</p>
+<p>[ SAINfOD. spoke to the king of the Madras the following words:—'There is no doubt that thou wilt aet as the charioteer of Kama, Thou must damp the spirits of Kama then by recounting the praises of Arjuna!’</p>
+<p>“Galya said.—‘Let it be so !</p>
+<p>I shall do just as thou tellest</p>
+<p>And I shall do for thee anything else that I may be able to do.’ ”</p>
+<p>Yak;ampayana continued.— “Then Galya, the king of the Madras, bade farewell to the sons of Kunti.</p>
+<p>And that hand­ some man then went with his army to Duryodhana, O' represser of foes! ’’</p>
+<p>S ection XVIII.</p>
+<p>Vaiqampayana said.—"Then Yuyudhana, the great hero of the Satwata race, came to Yudhishthira with a large army of foot, and horse, and cars, and elephants. And his soldiers of great valour, come from various lands, bore various weapons of war, and heroic in look, they beautified the Pandava army. And that army looked splendid by reason of battle-axes, and missiles, and spears, and lances, and mallets, and clubs, and staves, and Cords, and stainless swords, and daggers, and arrows of various kinds, all of the best temper. And the army, beautifi­ ed by those weapons, and resembling in colour the cloudy sky, assumed an appearance like to a mass of clouds with lightningflashes in its midst.</p>
+<p>And the army counted an Akshoi.hirii of troops.</p>
+<p>And when absorbed in the troops of Yudhish- ,ni", it entirely disappeared, as doth a small river when it enters the sea.</p>
+<p>And similarly, the powerful chief of the Chedis, Dhrishtakv tu, accompanied by an Akshauhini, came to the sons of Fandu of immeasurable strength.</p>
+<p>And the king of Magadlia,</p>
+<p>Jayatscna of great strength, brought with him fc: Yudhishthira an Akshauhini of troops.</p>
+<p>And similarly Tandy a, accompanied by troops of various kinds who dwelt on the coast-land near the sea, came to Yudhishthr a the king of kings.</p>
+<p>And, 0 king, when all these troops had assembled, his army, finely dressed and exceedingly the army of Drupada also was beautified by valiant soldiers who had come from various lands, and also by his mighty sons.</p>
+<p>And similarly Virata, the king of the Matsyas, a leader of troops, accompanied by the king of the hilly regions, came to Pandu’s sons.</p>
+<p>And for the high-souled sons of Pandu there were thus assembled from various directions, seven Akshanhinis of trooops, bristling with banners of various forms.</p>
+<p>And eager to fight with the Kurus, they gladdened the hearts of the Pandavas.</p>
+<p>And in the same way king Bhagadatta, gladdening the heart of Dhritarashtra's son, gave an Akshauhini of troops to him.</p>
+<p>And the un­ assailable mass of his troops, crowded with</p>
+<p>Chins and Kiratas, all looking like figures of gold, assumed a beauty like to that of a forest of Karnikara trees.</p>
+<p>And so the valiant Bhuri^avasyand Calya, O son of Kuru. came to Duryodhana, with an Akshauhini of troops each.</p>
+<p>And Kritavarman, the son of Hridika, accompanied by the Bhojas, the Andhas, and the Kukuras, came to Duryodhana with an Akshauhini of troops. And the body of his troops composed of those mighty soldiers, who wore on their persons garlands of many-coloured flowers, loooked as graceful as a number of sportive elephants that have passed through a wood.</p>
+<p>And others led by Jayadratha, the dwellers of the laud of Sindhu sauvira, came in such force that the hills seemed to tremble under their tread.</p>
+<p>And their force, counting an Akshauhini, looked like a mass of clouds moved by the wind.</p>
+<p>And Sudakehina, the king of the Kimbojas, O ruler of men, accom­ panied by the Yavanas andCakas, came to the Kuru chief with an tlkslMuldrd of troops.</p>
+<p>And the body of his troops that looked like a flight of locusts, meeting with the Kuru force, was absorbed and disappeared in it.</p>
+<p>And similarly came king Nila, the resident of the city of Mihishmati, wish mighty soldiers from the southern country, who carried weap ms of a pretty make. And the two kings of Avanti. accompanied by a mighty force, brought to Duryodhana, each a separate Akshau - kini of troops.</p>
+<p>And those tigers among men, the five royal brothers, the princes of Kekaya, hastened to Duryodhana with an AkshavJii/iii of troops, and gladdened his heart.</p>
+<p>And from the illustrious kings of other quarters there came, 0 best of Bharata’s race, three large divisions of troops.</p>
+<p>And thus Duryodhana had a force which numbered eleven AJcshauhinis all eager to fight with the sons of Kunti, and bristling with banners of various forms.</p>
+<p>And, O descendant of Bharata, there was no space in the city of Hastinapura even for the principal leaders of Duryodhana’s army.</p>
+<p>And for this reason the land of the five rivers, and the whole of the region called Kwrujangala, and the forest of Rohitaka which was uniformly wild, and Ahichlatra, and Kdlalcuta, and the banks of the Gangs, and Varans, and Vatadhana, and the Yamuna hill— the whole of this extensive tract—full of abundant corn and wealth, was entirely overspread with the army of the Kauravas.</p>
+<p>And that army, so arranged, was beheld by the priest who had been sent by the king of the Panchalas to the Kurus. ”</p>
+<p>Section XIX.</p>
+<p>( Sanjaya-ydna Parva. )</p>
+<p>Vaigampayana said,—“Then</p>
+<p>Drupada’s priest, having approached the Kaurava chief, was honored by Dhritarashtra as also by Bhishma and Vidura.</p>
+<p>And having first told the news of the welfare of the Pandavas, he enquired about the welfare of the Kauravas.</p>
+<p>And he spoke the following words in the midst of all the leaders of Duryodhana’s army,—‘The eternal duties of kings are known to you all!</p>
+<p>But though known, I shall yet recite them as an Introduction to what i am going to say.</p>
+<p>Both Dhritarashtra and Pandu are known to be sons of the same father.</p>
+<p>There is no doubt that the chare of each to the paternal wealth should be equal.</p>
+<p>The sons of Dhritarashtra obtained the paternal wealth.</p>
+<p>Why did not the sons of Pandu at all receive their paternal portion ?</p>
+<p>Ye are aware how formerly the sons of Pandu did not receive their paternal property which was all usurped by Dhritarashtra’s sons.</p>
+<p>The latter endeavoured in various ways to remove the sons of Pandu from their path by employ­ ment even of murderous contrivances;</p>
+<p>but as their destined terms of life had not wholly run out, the sons of Pandu could not be sent to the abode of Yama.</p>
+<p>Then again, when those high-souled princes had carved out a kingdom by their own strength, the mean-minded sons of Dhritarashtra, aided by Suvala’s son, robbed them of it by deceit.</p>
+<p>This Dhrita­ rashtra gave his sanction even to that act as hath been usual with him.</p>
+<p>And for thirteen years they were then sent to sojourn in the great wilderness.</p>
+<p>In the council-hall, they had also been subjected to indignities of various kinds, along with their wife, valiant though they were.</p>
+<p>And great also were the sufferings that they had to endure in the woods. Those virtuous princes had also to endure unspeakable woes in the city of Virata,— such as are endured only by vicious men when their souls transmigrate into the forms of inferior beings.</p>
+<p>Ye best of Kuru’s race, overlooking all these injuries' of yore they desire nothing but a peaceful settlement with the Kurus!</p>
+<p>Remembering their behaviour, and that of Duryodhana also, the latter’s friends should entreat him to consent to peace !</p>
+<p>The heroic sons of Pandu are not eager for war with the Kurus.</p>
+<p>They desire to get back their own with­ out involving the world in ruin.</p>
+<p>If Dhritarashtra’s son assigns a reason in favor of war, that can never be a proper reason.</p>
+<p>The sons of Pandu are more powerful.</p>
+<p>Seven Akshauhinis of troops have been collected on behalf of Yudhisthira, all eager to fight with the Kurus, and they are now awaiting his word of command.</p>
+<p>Others there are, tigers among men, equal in might to a thousand Ahshauliinis, such as Satyaki and Bhimasena, and the twin brothers of mighty strength,</p>
+<p>It is true that these eleven divisions of troops are arrayed on one side.</p>
+<p>But these are balanced on the other by the mighty-armed Dhananjaya of manifold form,</p>
+<p>And as</p>
+<p>Kiritin exceeds in strength even all these troops together, so also doth Yasudeva’s son of great efful­ gence and powerful intellect.</p>
+<p>Who is there that would fight, in view of the magnitude of the opposing force, the valour of Arjunu, and the wisdom of Krishna ?</p>
+<p>Therefore, I ask you to give back what should be given, as dictated bv morality and compact!</p>
+<p>Do not let the opportunity pass !’ ”</p>
+<p>Section XX,</p>
+<p>Vai(jampayana said.—“Having heard his words, Bhishma, senior in wisdom, and endued with great effulgence, paid honors to him, and then spoke words suitable to the occa­ sion.</p>
+<p>And he said,—‘How fortunate that they are all well, with Krishna!</p>
+<p>How fortunate that they have procured aid, and that they are inclined to a virtuous course !</p>
+<p>How for­ tunate that those scions of Kuril’s race desire peace with their cousins.</p>
+<p>There is no doubt that what thou hast said is true. Thy words, however, are exceedingly shrap,—the reason, suppose, being that thou art a Brahmana,</p>
+<p>No doubt, the sons of Piindu were much harassed both here and in the woods. No doubt, by law they are entitled to get all the property of their father.</p>
+<p>Arjuna, the son of Pritha, is strong, trained in weapons, and is a great car-warrior.</p>
+<p>Who, in sooth, can with­ stand in battle Dhananjaya the son of Pandu ?</p>
+<p>Even the wielder himself of the thunderbolt cannot,—other bowmen are hardly worth mention.</p>
+<p>My belief is that he is a match for all the three worlds!’</p>
+<p>And while Bhishma was thus speaking, Kama wrathfully and insolently interrupted Lis words, and looking at Duryodhana, said,— ‘There is no creature in the world, O Brahmana, who is not informed of all these facts. What is the good of repeating them again and again ? behalf of Duryodhana, Cakunx formerly won in a game of dice.</p>
+<p>Yudhishthira the son of Pandu went to the woods according to a stipulation. He is now paying no regard to that stipulation, out confident of aid from the Matsyas and the Panchalas, he wisheth to get back his ancestral throne O learned man, Duryodhana would not yield even a single foot of land if thou appealest to his fears, but if justice re­ quires, he would give up the whole earth even to a foe! they wish to get back their ancestral throne, they should the specified period of time in the forest us had b n Stipulated.</p>
+<p>Afterwards lot them live as the dependants of Duryodhana, safe and sound,</p>
+<p>From dull-headed.ness, hpwever. lot them not turn their mind towards an absolutely unrighteous course.</p>
+<p>If, nevertheless, abandoning the path of virtue, they desire war, then when they encounter in battle these praiseworthy Kurus, they will remember these my words !’</p>
+<p>“Bhishma said,— ‘What is the use of thy talking, O Radha’s son;</p>
+<p>Thou shouldst remember that occasion when Pritha’s son, single-handed, overpowered in battle six car-warriors ! If we do not act as this Brahmana hath said, to be sure, we shall be slain by him in battle !’ ”</p>
+<p>Vaisampayana continued.— “Then Dhritarashtra pacified Bhishma with words of entreaty, rebuked the son of Radb.i, and spoke the following words,— ‘W hat Bhishma, C&amp;ntanu’s son, hath said is salutary for us as also for the Pandavas, and likewise for the whole Universe !</p>
+<p>I shall, however, after deliberation, send Sanjaya to the sons of Pandu.</p>
+<p>So thou needst not wait.</p>
+<p>Go thou to the son of Pandu this very day.* Tae jvaurava chief then honored Drupada’s priest and sent lam back to the Pandavas.</p>
+<p>And summoning Sanjaya to the council-hall, he addressed him in the following words. ”</p>
+<p>S ection XXI,</p>
+<p>“DhntarSshtra said,— 'They say, O Sanjaya, that the Pandavas have arrived at Upaplavya.</p>
+<p>Go thou and enquire after them.</p>
+<p>Thou must greet Ajata?atru in the following words, By good luck it is that (emerged from the woods) thou hast reached such a city !—And to all of them thou must say O Sanjaya, these words,-Are ye well, having spent that harassing period cf sojourn, ye who were unworthy of such harassment ? -In n d time will they be appeased towards us, or though treated treacherously (by foes), yet are they righte °us and good.</p>
+<p>In no case, O Sanjaya, have I ever met with any untruthfulness on the part of the Pandavas.</p>
+<p>For bv heir own valour they had won all their prosperity, and Vve were ever dutifol to me!</p>
+<p>Though I scrutinized their confault f</p>
+<p>&amp;;Ut WUh</p>
+<p>°ot even a single fault for Which we might blame them !</p>
+<p>They always act mind-</p>
+<p>VU tUC and &gt;Vfcalth ; the-v Mver give way to love of sensual enjoyments, or cold, or hunger, or thirst; they subdue sleep and laziness and wrath and joy and heedlessness.</p>
+<p>The sons of Pritha, mindful of both virtue and wealth, are ever pleasant to all.</p>
+<p>On proper occasions they part with their wealth to friends.</p>
+<p>Friendship with them never loses its ardour on account of length of time ; for they bestow honors and wealth on every one according to his deserts. Not a soul in the race of Ajamida ever entertains hatred for them excepting this vile, capricious, dull-headed Duryodhana, and excepting also the still more mean-minded Kama. These two always enhance the energy of those high-souled ones who have been divested of both friends and happiness.</p>
+<p>Enterprising, and brought up in every indulgence, Duryodhana reckons all that to bo well done.</p>
+<p>It is childish on Duryodhana’s part to think that it is possible to rob the Pandavas of their just share do long as they are alive.</p>
+<p>It is wise to yield his due to him, before war,—to him whose steps are followed by Arjuna and Krishna and Bhima and Satyaki and the two sons of Madri and the warriors of the Srinjaya race.</p>
+<p>That wielder of the Gandiva, Savyasachin, seated on his car, would alone be able to devas­ tate the whole world.</p>
+<p>And likewise the victorious and high-souled Krishna, the lord of the three worlds, incapable of de­ feat, is able to do the same.</p>
+<p>What mortal would stand before him who is the one worthiest person in all the worlds and who \::ows about his multitude of arrows that roar like the clouds, covering all side.-, line flights of swiftly coursing locusts i Alone on his car, holding the Gandiva, he had conquered \:0e Northern region as also the Kurus of the North, and brought away with him all their wealth.</p>
+<p>He converted the men of the Dravida land into a portion of his own army. It was Falguna, the wielder of the Gandiva, who defeating in the Kkaw.dava woods, all the gods together with Indra, made offerings to Agni, enhancing the honor and farm of t! e Pandavas.</p>
+<p>Of all wielders again of the mace, there is none equal to Bhima; and there is none also who is so skil­ ful a rider of elephants.</p>
+<p>On car, they say, he yields not to even Arjuna , and as to might of arms, he is equal to ten thousand elephants.</p>
+<p>Well-trained and active, he who hath again been rendered bitterly hostile, would in anger ccfnsume the Dhartarashtras in no time.</p>
+<p>Always wrathful, and strong of arms, he is not capable of being subdued in battle by even Indra himself,</p>
+<p>Of great heart, and strong, and endued with great lightness of hand, the two (twin) brothers, sons of Madri, carefully trained by Arjuna, would leave not a foe alive, like to a pair of hawks preying upon large flocks of birds.</p>
+<p>This our army, so full, to tell thee the truth, will be nowhere when it will encounter them.</p>
+<p>In their midst will be Dhrishtadyumna, endued with great activity,— one who is re­ garded as one of the Pandavas themselves.</p>
+<p>The chief of the Somalia tribe, with his followers, is, I have heard, so de­ voted to the cause of the Pandavas that he is ready to lay down his very life for them.</p>
+<p>Who would be able to withstand Yudhishthira who hath the best of the Vrishni tribe (Krishna) for his leader ?</p>
+<p>I have heard that Virata the chief of the Matsyas, with whom the Pandavas had lived for some time and whose wishes were fulfilled by them, old in years, ia devoted, along with his sons, to the Pandava cause, and hath become an adherent of Yudhishthira.</p>
+<p>Deposed from the throne of the Kekaya land, and desirous of being reinstated thereon, the five mighty brothers from that land, wielding mighty bows, are now following the sons of Pritha with a view to fight. All who are valiant among the lords of the earth have been brought together and are devoted to the Pandava cause.</p>
+<p>I hear that they are all bold, worthy, and respectful,— they who have allied themselves to the virtuous king Yudhish­ thira from feelings of attachment to him.</p>
+<p>And many warriors dwelling on hills and inaccessible fastnesses, and many that are high in lineage and old in years, and many Mleccka tribes also wielding weapons of various kinds, have been assembled together and are devoted to the cause of the Pandavas.</p>
+<p>And there hath come Pandya also, who, hardly inferior to Indra on the field of battle, is followed when he fights by numberlc~s warriors of great courage.</p>
+<p>Remarkably heroic and endued with prowess and energy that have no parallel, he is devoted to the Pandava cause.</p>
+<p>That same Satyaki who, I have heard, obtained weapons from Drona and Aijuna and Krishna and Kripa and Bhishma, and who is said to be equal to the son of Krishna,* is devotedly attached to the Pandava cause.</p>
+<p>And the assembled kings of the Chedi and the Karusha tribes have all taken the part of the Pandavas with all their resources.</p>
+<p>That one in their midst who, having been endued with blazing beauty, shone like the sun, whom all persons deemed unassailable in battle and the very best of all drawers of the bow on earth, was slain by Krishna in a trice, by help of his own great might, and counting for naught the bold spirit of all the Kshatriya kings. Kec;ava cast his eye on that Cigupala and smote him, enhancing the fame and honor of the sons of Pandu,</p>
+<p>It was the same Ci^upala who was highly honored by those kings at whose head stood the king of the Karusha tribe.</p>
+<p>Then the other kings, deeming Krishna unassailable when seated on his car drawn by Suc/riva and other steeds, left the chief of the Cbedis and ran away like small animals at sight of a lion.</p>
+<p>And it was thus that he who from audacity had sought to oppose and encounter Krishna in a combat hand to hand, was slain by Krishna and lay down lifeless, resembling a Karnilcara tree uprooted by a gale.</p>
+<p>O Sanjaya, O son of Gavalgana, what they have told me of the activity of Krishna in the cause of Pandu’a sons, and what I remember of his past achievements, leave me no peace of mind !</p>
+<p>No foe whatsoever is capable of with­ standing them, who are under the lead of that lion of the Vrishni tribe.</p>
+<p>My heart is trembling with fear upon learning that the two Krishnas,f are seated on the self-same car! my dull-headed son forbear to fight with those two, then may he fare well,—else those two will consume the race of Kuru as Indra and Upendra consume the Daityci hosts! Dhananjaya is, I conceive, equal to Indra, and the greatest of the Vrishni race, Krishna, is the Eternal Vishnu himself! The son of Kunti and Par.du, Yudbishthim. is virtuous and brave and eschews deeds that bring on shame.</p>
+<p>Endued with<sup id="fnref:p74-1"><a class="footnote-ref" href="#fn:p74-1">3</a></sup><sup id="fnref:p74-2"><a class="footnote-ref" href="#fn:p74-2">4</a></sup> ^2.gfo£t energy, he hath been wronged by Duryodhana.</p>
+<p>If he were not high-minded, he would in wrath burn the Dhirtarashtras. I do not so much dread Arjuna or Bhima or Krishna or the twin brothers as I dread the wrath of the king, O Suta, when his wrath is excited!</p>
+<p>His austerities are great; he is devoted to Brakmackar-ya practices.</p>
+<p>His heart’s wishes will certainly bo fulfilled.</p>
+<p>When I think of his wrath, O Sanjaya, and consider how just it is, lam filled with alarm ! Go thou speedily on a car, despatched by me, whore- the troops of the king of the Panchalas are encamped. Thou wilt ask Yudhishtkira about his welfare. Thou wilt repeatedly address him in affectionate terms.</p>
+<p>Thou wilt also meet Krishna, O child,, him who is the chief of all brave men and who is endued with a magnanimous soul!</p>
+<p>Him also thou wilt ask on my part as to his welfare, and tell him that Dhritarashtra is desir­ ous of peace with Pandu’s sons!</p>
+<p>0 Suta, there is nothing that Yudhishthira the son of Kunti would not do at the bidding of Krishna.</p>
+<p>Ke&#36;ava is as dear to them as their own selves.</p>
+<p>Possessed of great learning, he is ever devoted to their cause.</p>
+<p>Thou wilt also enquire about the welfare of all the assembled sons of Pandu and the Srinjayas and Satyaki and Virata and all the five sons of Draupadi, professing to be a messenger from me.</p>
+<p>And whatsoever also thou mayst deem to be opportune, and beneficial for the Bhavata race, all that, O Sanjaya, thou must say in the midst of those kings,— everything, in sooth, that may not be unpalatable or provocative of war !’ ”</p>
+<p>Section XXII.</p>
+<p>Vai?ampayana said.— “Having heard those words of king Dlmtarashtra, Sanjaya went to Hpaplavya to see tin Pandavas of immeasurable strength.</p>
+<p>And having approached king Yudhishthira (he son of Kunti, he made obcisanco to finn first and dien spoke. And the son of Gavalgana, by name San­ jaya and by casta a Suta, cheerfully spoke unto Aja u;atru, How lucky O king, that. I see you ha!.:, attended h, Friends, and little inferior to the great India,</p>
+<p>The aged and wise king Dhritarashtra the son of Ambika, hath enquired about your welfare.</p>
+<p>I hope Bhimasena is well, and that Dhananjaya, that foremost of the Pandavas, and these two sons of Madri, are well. I hope the princess KrishnS, also, the daughter of Drupada, is well,—she who never swerves from the path of truth, that lady of great energy, that wife of heroes!</p>
+<p>I hope she is well with her 6ons,— she in whom are centered all your dearest joys and whose welfare you constantly pray for!’</p>
+<p>“Yudhishthira said,— ‘O Sanjaya, son of Gavalgana, hath thy journey here been safe ?</p>
+<p>We are pleased with thy sight. I ask thee in return how thou art.</p>
+<p>I am, 0 learned man, in excellent health with my younger brothers. O Suta, after a long while do I now receive news of the aged king of the Kurus, that descendant of Bharata !</p>
+<p>Having seen thee, O Sanjaya, I feel as if I have seen the king himself, so pleased I am ! Our aged grandsire endued with great energy and the high­ est wisdom and always devoted to the practices of his own order, is that same</p>
+<p>Bhishma, the descendant of Kuru, O sire, in health ?</p>
+<p>I hope he still retains all his former habits.</p>
+<p>I hope the high-souled king Dhritarashtra the son of Vichitravirya is in health with his sons.</p>
+<p>I hope the great king Vaklika the son of Pratipa, endued with great learnning, is also in health. I hope, O sire, that Somadatta L? in health, and Bhuricjravas, and Satyasandha, and Cala, and Drona with his son, and the Brfthmana Kripa.</p>
+<p>I hope all those mighty bowmen are free from disease.</p>
+<p>O Sanjaya, all tb J3e greatest and best of bow-men, endued with the highest intelligence and versed in letters, and occupying the very top of those who wield weapons, have attached them­ selves to the Kurus.</p>
+<p>I hope those bowmen receive their honors due.</p>
+<p>I hope they are free from disease.</p>
+<p>How happy are they in whose kingdom dwells the mighty and handsome bowman, the well-behaved son of Drona ! I hope Yuyutsu, the highly intelligent son of Dhritarashtra by his Vaisyci, wife \:s in health. I hope, 0 sire, the adviser Kama, whose counsels ore followed by the dull-headed Suyodbana, is it<sup id="fnref:p76-1"><a class="footnote-ref" href="#fn:p76-1">5</a></sup> boys, the sisters’ sons and the sisters, and the daughters’-sons, of Dhristarashtra’s house are all free from trouble.</p>
+<p>O sire, I hope the king still allows their former subsistence to the Brahmanas. I hope, O Sanjaya, Dhritarashtra’s son hath not seized those gifts to the Brahmanas that I had made. I hope Dhritarashtra with his sons meets in a spirit of forbearance any over­ bearing conduct on the part of the Brahmanas.</p>
+<p>I hope he never neglects to make provision for them,— that being the sole highway to heaven.</p>
+<p>For this is the excellent and clear light that hath been provided by the Creator in this world ot living beings.</p>
+<p>If like dull-headed persons, the sons of Kuru do not treat the Brahmanas in a forbearing spirit, whole­ sale destruction will overtake them.</p>
+<p>I hope king Dhritarashtra and his son try to provide for the functionaries of state.</p>
+<p>I hope there are no enemies of theirs who, disguised as friends, are conspiring for their ruin.</p>
+<p>0 sire,</p>
+<p>I hope none of these Kurus talk of our having committed any crimes ?</p>
+<p>I hope Drona and his son and the heroic Kripa do not talk of our having been guilty in any way ?</p>
+<p>I hope all the Kurus look up to king Dhritarashtra and his sous as the protectors of their tribe.</p>
+<p>I hope when they see a horde of robbers, they remember the deed of Arjuna, the leader in all fields of battle.</p>
+<p>I hope they remember the arrows shot from the Gandivct, which course through the air in a straight path, impelled onwards by the stretched bow­ string in contact with the fingers of his hand, and making a noise loud as that of the thunder !</p>
+<p>I have not seen the war­ nor that excels or even rivals Arjuna who can shoot by a single effort of his hand sixty-one whetted and keen-edged shafts furnished with excellent feathers.</p>
+<p>Do they remember Bhima also, who, endued with great activity, oauseth hostile hosts arrayed in hattlo to tremble in dread, like an elephant with rent temples agitating a forest of reeds ?</p>
+<p>Do they re­ member the mighty Sahadeva the son of Madri, who in Dantakura eouquerod the Kalingas, shooting arrows by both the left and the right hand ?</p>
+<p>Do they remember Nakula, who, O Sanjaya, was sent, under your eye, to conquer the Sivis and the rrigartas, and who brought the Western region under \~ifiy power ? The disgrace that was theirs when under evil coun­ sels they came to the woods of DivaitSvana on pretence of taking the tale of their cattle and where those wicked ones having been overpowered by.their enemies were afterwards liberated by Bhimasena and Arjuna, myself protecting the rear of Arjuna (in the fight that ensued) and Bhima protect­ ing the rear of the sons of Madri, and the wielder of the- Gandiva coming out unharmed from the press of battle hav­ ing made a great slaughter of the hostile host,— do they re­ member that ?</p>
+<p>It is not by a single good deed, O Sanjaya, that happiness can here be attained, when by all our endea­ yours we are unable to win over the son of Dhritarashtra!’ ”</p>
+<p>Section XXIII.</p>
+<p>Sanjaya said,—‘It is even so as thou hast said, O son of Pandu !</p>
+<p>Dost thou enquire about the welfare of the Kurus and the foremost ones among them ?</p>
+<p>Free from illness of every kind and in the possession of excellent spirits are those foremost ones among the Kurus about whom, O son of Pritha, thou enquirest!</p>
+<p>Know, O son of Pandu, that about Dhritarashtra’s son, there are certainly righteous and aged men, as also men that are sinful and wicked.</p>
+<p>Dhritarashtra’s son would make gifts even to his enemies; it is not likely, therefore, that he should withdraw the donations made to the Bwijimanaa.</p>
+<p>It is customary with you, Kshatriyas, to follow a rule fit for butchers, that leads you to do harm to those that bear no ill-will to y ou ; but the practice is not good. Dhritarashtm, with his sons would be guilty of the sin of in­ testine dissension were he, like a bad mau, to bear ill-will towards you who are righteous.</p>
+<p>Ho does not approve (this injury done to you) ; ho is exceedingly sorry for i t ; he grieves at his heart-the old m a n -0</p>
+<p>Yudhishthim,-for, having communicated with the Erahmanas, he hath learnt that pro­ voking iutoetine dissensions is the greatest of all sins. king ot men, they remember thy prowess on the field, and tnat of Arjuna who taketh t he lead in the field of battle. They remember Bhima wielding his mace when the sound of the «5nch-shell and the drum rises to the highest pitch.</p>
+<p>They remember those mighty car-warriors, the two sons of Madri, who on the field of battle career in all directions, shooting incessant showers of shafts on hostile hosts, and who know not what it is to tremble in fight.</p>
+<p>I believe, O king, that that which Futurity hath in store for a particular person can­ not be known, since thou, 0 son of Pandu, who art endowed with all the virtues, hast had to suffer trouble of such un­ endurable kind ! All this, no doubt, O Yudhishthira, thou wilt again make up by help of your intelligence.</p>
+<p>The sons of Pandu, all equal to Indra, would never abandon virtue for the sake of pleasure. Thou, O Yudhishthira, wilt so make it up by thy intelligence that they all, viz, the sons of Dhritarashtra and P&amp;ndu, and the Srinjayas, and all the kings who have been assembled here, will attain peace!</p>
+<p>0 Yudhishthira, hoar what thy sire Dhritarashtra, having consulted with his ministers and sons, hath spoken to me !</p>
+<p>Be attentive to the same !’ ”</p>
+<p>Section XXIV.</p>
+<p>“Yudhishthira said,—‘Here are met the Pandavas and the Srinjayas, and Krishna, and Yuvudhana and Virata, O son of the Stita Gavalgaua, tell us all that Dhritarashtra hath directed thee to say !’</p>
+<p>"Sanjaya said,-—’I greet Yudhishthira, and Vrikodara, and Dhananjaya, and the two sons of Madri, and Vasudeva the descendant of Cura, and Satyaki, and the aged ruler of the Panchalas, and Dhrishtadyumna the son of Prishata!</p>
+<p>Let all listen to the words I say from a desire for the welfare of the Kurus!</p>
+<p>King Dhritarashtra, eagerly welcoming the chance of peace, hastened the preparation of my car for this jour­ ney here.</p>
+<p>Let it be acceptable to king Yudhishthira with his brothers and sons and relations!</p>
+<p>Lot the son of Pandu prefer peace:</p>
+<p>The sons of Pritha are endowed with every virtue, with steadiness and mildness and candour.</p>
+<p>Born in a high family, they are humane, liberal, and loath to do any act w hich would bring on shame,</p>
+<p>They know what is proper to be done.</p>
+<p>A base deed is uot befitting you, for you are so high-minded, and have such a terrible following of troops! you committed a sinful act, it would be a blot on your fair name, as a drop of eollyrium oh a white cloth.</p>
+<p>Who would know­ ingly be ever guilty of an act, which would result in univer­ sal slaughter, which would be sinful and lead to hell,— an act consisting in the destruction (of men),— an act the result of which, whether it be victory or defeat, is of the self-same value ? Blessed are they that have served their relative’s cause!</p>
+<p>They are the true sons and friends and relatives (of Kuru’s race) who would lay down life, life which is liable to be abused by mis­ deeds, inorder to ensure the welfare of the Kurus !</p>
+<p>If you, ye sons of Pritha, chastise the Kurus, by defeating and slaying all your foes,— that subsequent life of yours would be equiva­ lent to death, for what, in sooth, is life after having killed all your kinsfolk ?</p>
+<p>Who, even if he were Indra himself with all the gods on his side, would be able to defeat you who are aided by Kei^ava and Chekitana, and Satyaki, and are protected by Dhrishtadyumna’s arms ?</p>
+<p>Who again, 0 king, can defeat in battle the Kurus who are protected by Drona a'id Bhishma, and A&lt;;wathaman, and Calya, and Kripa and Kama with a host of Kshatriya kings ?</p>
+<p>Who, without loss to himself, is able to slay the vast force assembled by Dhritarashtra s son ?</p>
+<p>Therefore it is, that I do not see any good either in victory or in defeat.</p>
+<p>How can the sons of Pritha, like base persons of low lineage, commit an act of unrighte­ ousness l</p>
+<p>Therefore, I appease, I prostrate myself before, Kris’ a and the aged king of the Pinchalas.</p>
+<p>I betake my­ self to you as my refuge, with joined hands, so that both the Kurus and the Srinjayas may be benefited.</p>
+<p>It is nob likely that either Krishna or Dhananjaya will not act up to these my words.</p>
+<p>Either of them would lay down his life, if besought (to do so) !</p>
+<p>Therefore, I say this for the success of my mission,</p>
+<p>This is the desire of the king and his counsellor, Bhishma, that there may be confirmed peace between you (and the Kurus)!’ "</p>
+<p>Section XXV.</p>
+<p>“ Yudhishthira said,— ‘What words from me, O Sanjaya, hast thou heard, indicative of war, that thou apprehendest war ?</p>
+<p>O sire, peace is preferable to war.</p>
+<p>Who, O charioteer, having got the other alternative, would wish to fight ?</p>
+<p>It is known to me, O Sanjaya, that if a man can have every wish of his heart without having to do anything, he would hardly like to do anything even though it might bo of the least troublesome kind, far less would he engage in war.</p>
+<p>Why should a man ever go to war ?</p>
+<p>Who is so cursed by the gods that he would elect war ?</p>
+<p>The sons of Pritha, no doubt, desire their own happiness, but their conduct is ever marked by righteousness and conducive to the good of the world. They desire only that happiness which results from righteousness. He that fondly followetu the lead of his senses, and is desir­ ous of obtaining happiness and avoiding misery, betaketh himself to action which in its essence is nothing but misery. He that hankers after pleasure causeth his body to suffer; one free from such hankering knoweth not what misery is.* As an enkindled fire, if more fuel bo put upon it, blazeth forth again with augmented force, so desire is never satiated with she a lluisltl0n of its object but gaineth force like enkindled fire when clarified butter is poured upon it.</p>
+<p>Compare all this abundant fund of enjoyment which king Dhritarashtra hath with what wc possess !</p>
+<p>He that is unfortunate never winneth victories,</p>
+<p>He that is unfortunate enjoyeth not the voice of music. Ho that is unfortunate doth not enjoy garlands and scents ; nor can one that is unfortunate enjoy cool and fragrant unguents; and .finally he that is unfortunate weareth not fine clothes.</p>
+<p>If this were not so, we would never have been driven from the Kurus!</p>
+<p>Although, however, all this is true, yet none but an unwise person would cherish desire, for desire when<sup id="fnref:p81-1"><a class="footnote-ref" href="#fn:p81-1">6</a></sup></p>
+<p>MAHA.BHAEitTA,</p>
+<p>[ San,7ATAcherished torments the heart.</p>
+<p>The king being himself in trouble seeketh protection in the might of others. This is not wise.</p>
+<p>Let him, however, receive from others the same be­ haviour that he displays towards them.</p>
+<p>The man who casteth a burning fire at mid-day in the season of spring in a forest of dense underwood, hath certainly, when that fire blazeth forth by aid of the wind, to grieve for his lot if he wisheth to escape.</p>
+<p>O Sanjaya, why doth king Dhritarashtra now bewail, although he hath all this prosperity ?</p>
+<p>It is be­ cause he had followed at first the counsels of his wicked son of vicious soul, addicted to crooked ways and confirmed in folly !</p>
+<p>Duryodbana disregarded the words of Vidura, the best of his well-wishers, as if the latter were hostile to him.</p>
+<p>King Dhritarashtra desirous solely of satisfying his sons, would knowingly enter upon an unrighteous course. Indeed, on account of his fondness for his son, he would not pay heed to Yidura who, oat of all the Kurus, is the wisest and best of all his well* &gt; iahers, possessing vast learning, clever in speech, and righte­ ous in act.</p>
+<p>King Dhritarashtra is desirous of satisfying his son who, while himself seeking honors from others, is envious and wrathful, who transgresses the rules for the acquisition of virtue and wealth, whose tongue is foul, who always follows the dictates of his wrath, whose soul is absorbed in sensual pleasures, and who, full of unfriendly feelings to many, obeys no law, and whose life is evil, heart implacable, and understading vicious.</p>
+<p>For such a son as this, king Dhritarashtra knowingly abandoned virtue and pleasure. Even then, 0 Sanjaya, when I was engaged in that game of dice I thought that the destruc- -10n °f the Kurus was at hand, for when speaking those wise and excellent wor Is Yidura obtained no praise from Dhritarashtra. Then, 0 charioteer, did trouble overtake the Kurus when they disregarded the words of Vidura.</p>
+<p>So long as they had placed themselves under the lead of his wisdom, their kingdom was in a flourishing state. Hear from me, O charioteer, who the coun­ sellors now are of the covetous Duryodhana !</p>
+<p>They are Duscasana, and Cakuni the son of Suvala, and Kama the Suta’s son » O son of Qavalgana, look at this folly of his !</p>
+<p>So I do not see, though I think about it, how there can be prosperity for the \~ Kurus and the Srinjayas when Dhritarashtra hath taken the throne from others, and the far-seeing Yidura hath been ban­ ished elsewhere!</p>
+<p>Dhritarashtra with his sons is now lookingfor an extensive and undisputed sovereignty over the whole world.</p>
+<p>Absolute peace is, therefore, unattainable.</p>
+<p>He regardeth that to be his own which he hath already goc.</p>
+<p>When Arjuna taketli up his weapons in fight, Kama believeth him capable of being withstood.</p>
+<p>Formerly there took place many great battles.</p>
+<p>Why could not Kama then be of any avail to them.</p>
+<p>It is known to Kama and Durvodhana and Drona and the grandsire Bhishma, as also to many other Kurus, that there is no wielder of the bow, comparable to Arjuna. It is known to all the Kurus, and to all the assembled rulers of the earth, how the sovereignty was obtained by Duryodhana although that represser of foes, Arjuna, was alive!</p>
+<p>Pertinaci­ ously doth Dhritarstshtra’s son believe that it is possible to rob the sons of Pandu of what is their own, although he knoweth, having himself gone to the place of fight, how Arjuna com­ ported himself when he had nothing but a bow four cubits long for his weapon of battle.</p>
+<p>Dhritarashtra’s sons are alive simply because they have not as yet heard the twang of the stretched Gandiva.</p>
+<p>Duryodhana believeth his object already gained, so long as he beholdeth not the wrathful Bhima ! sire, even Indra would forbear to rob us of our sovereign:- as long as Bhima, and Arjuna, and the heroic Nakula, and the patient Sahadeva are alive !</p>
+<p>0 charioteer, the old king with his son still entertains the notion that his son will not perish, 0 Sanjaya, on the field of battle, consumed by the . fiery wrath of Pandu’s sons!</p>
+<p>Thou knowest, O Sanjaya, what misery we have suffered!</p>
+<p>For my respect to thee, I would forgive them all ! Thou knowest what transpired be­ tween ourselves and those sons of Kuru.</p>
+<p>Thou knowest how we comported ourselves towards Dhritarashtra’s son.</p>
+<p>Let the same state of things still continue I shall seek peace as thou couns'llest me to do !</p>
+<p>Let me have Indraprastha for my king­ dom !</p>
+<p>Let this be given to me by Duryodhana. the chief of Bharata’s race !’ ” N^V .fX^y</p>
+<p>Section XXVI.</p>
+<p>“ Sanjaya said,—‘0 Pandava, the world hath heard thy con­ duct being righteous.</p>
+<p>I see it also to be so, 0 son of Pritha! Life is transient, and may end in great infamy; considering this, thou shouldst not perish!</p>
+<p>O Ajatagatru, if without war, the Kurus will not yield thy share, I think, it is better far for thee to live upon alms in the kingdom of the Andhakas and the V7rishnis than obtain sovereignty by war !</p>
+<p>Since this mortal existence is for only a short period, and greatly liable to blame, subject to constant suffering, and unstable, and t ince it is never comparable to a good name, therefore, O Pandava, never perpretrate a sin !</p>
+<p>These are the desires, 0 ruler of men, which adhere to mortal man and are an ob­ struction to a virtuous life!</p>
+<p>Therefore, a wise man should fcefore-hand kill them all and thereby gain a strainless fame i i the world, O son of Pritha !</p>
+<p>The thirst after wealth i3 but like a fetter in this world ; the virtue of those that seek it is sure to suffer.</p>
+<p>He is nose who seeketh virtue alone ; desires foc-iug increased, a man must suffer in his temporal concerns, O sire, p.acing virtue before all other concerns of life, a man Jihincth like the sun when its splendour is great. A man devoid of virtue, and of vicious soul, is overtaken by ruin, although lie may obtain the whole of this earth.</p>
+<p>Thou hast studied the Veda, lived the life of a saintly Brahmana, hast perform­ ed sacrificial rites, made donations to Brahmanas !</p>
+<p>Ever re­ membering the highest position (attainable by beings), thou hast also devoted thy soul for year s and years to the pursuit of pleasure!</p>
+<p>He who, devoting himself excessively to the pleasures and joys of life, never employeth himself in the practice of religious meditation, must be exceedingly miser­ able.</p>
+<p>His joys forsake him after his wealth is gone and his strong instincts goad him on towards his wonted pursuit of pleasure.</p>
+<p>Similarly, he who, never having lived a con­ tinent life, forsnketh the path of virtue and commiteth sin, hath no faith in (he existence of a world to come.</p>
+<p>Dull as he js after death he hath torment (for his lot).</p>
+<p>In the world to come, whether one’s deeds be good or evil, those deeds are, in no case, annihilated.</p>
+<p>Deeds, good and evil, precede Jie agent (in his journey to the world to come); the agent is sure to follow in their path.</p>
+<p>Your work (in this life) is celebrated by all as comparable to that food, savoury and dainty, which is proper to be offered with reverence to the Brahmanas—the food which is offered in religious ceremonies with large dona­ tions (to the officiating priests) !*</p>
+<p>All acts are done, so long as this body lasts, 0 son of Pritha!</p>
+<p>After death, there is nothing to be done.</p>
+<p>And thou hast done mighty deeds that will do good to thee in the world to come, and that are ad­ mired by righteous men.</p>
+<p>There (in the next world) one is free from death and decrepitude, and fear, and hunger and thirst, and all that is disagreeable to the mind ; there is nothing to be done in that place, unless it be to delight one’s senses. Of this kind, O ruler of men, is the result of our deeds! Therefore, do not from desire act any longer in this world.</p>
+<p>Do not, 0 Pandu’s son, betake to action in this world and thereby attain whether hell or heaven for ever.f</p>
+<p>Having abandoned all acts, thou shouldst not, however, take leave of truth and sobriety and candour and humanity. Thou mayst perform the Edjasuya and the Aswamedlut sacrifices, but do not approach again the vicinity of action which in itself is sin ! If after such a length of time ye sons of Pritha you now give way to hate, and commit the sinful deed, in vain for virtue’s sake did ye dwell for years and years in the woods in such misery!​<sup id="fnref:p85-1"><a class="footnote-ref" href="#fn:p85-1">7</a></sup><sup id="fnref:p85-2"><a class="footnote-ref" href="#fn:p85-2">8</a></sup> army ; for this army was entirely in your control then.</p>
+<p>And these persons who are now assisting you, have been always obedient to you,— this Krishna, and Satyaki, and Virata of the golden car, of Matsya land, with his son at the head oi martial warriors.</p>
+<p>All the kings, formerly vanquished by you would have espoused your cause at first.</p>
+<p>Possessed of mighty resources, dreaded by all, having an army, and followed be­ hind by Krishna and Arjuna, you might have slain your fore­ most of foes on the field of fight.</p>
+<p>You might have (then) brought low Duryodhana’s pride.</p>
+<p>O Pandava, why have you allowed your foes to grow so powerful ?</p>
+<p>Why have you weak­ ened your friends ?</p>
+<p>Why have you sojourned in the woods for years and years ? Why are you now desirous of fighting, ha.in^ let the proper opportunity slip ?</p>
+<p>An unwise or an um’ightecus man may win prosperity by the path of fight; but a wise and a righteous man, were he from pride to betake to fight (against his better instincts), doth only fall away from a prosperous path.</p>
+<p>0 Pritha’s sons, your understanding in­ clines not to an unrighteous course.</p>
+<p>From wrath you never committed a sinful act.</p>
+<p>Then what is the cause, and what the reason, for which you are now intent to do this deed, against the dictates of wisdom?</p>
+<p>Wrath, O mighty king, is a bitter rug, though it has nothing to do with disease ; it brings on a d.s- « ase of the head, robs one of his fair fame, and leads to sinful acts ; it is drunk up (controlled) by those that are righteous and not by those that are unrighteous!</p>
+<p>I ask you to drink it op and to desist from war. Who would incline himBelf to wrath which leads to sin ?</p>
+<p>Forbearance would he more beneficial to you than love of enjoyments where Bhishma would be elain, and Drona with his son, and Kripa, and Somadatta’s eon, and Vikamaand Vivingqati, and Karna and Duryodhana. Having riain all these, what bliss may that be, O Pritha’s son, which you will get ?</p>
+<p>Tell me th at!</p>
+<p>Even having won th entire sea-girt earth, you will never be free from decrepitude and death, pleasure and pain, bliss and misery !</p>
+<p>Knowing all this, do you not be engaged in war.</p>
+<p>If you are desirous of taking this course, because your counc illors decire the same, then give up (everything) to them, and run away.</p>
+<p>You</p>
+<p>UDYOOA PA.P.VA.</p>
+<p>shoud not fall away from this path which leads to the region of the gods !’ "</p>
+<p>Section XXVII.</p>
+<p>" Yudhishthira said,— ‘Without doubt, 0 Sanjava it is true that righteous deeds are the foremost of all our acts, as hou sayst!</p>
+<p>Thou shouldst, however, censure me having first ascertained whether it is virtue or vice that I practice.</p>
+<p>When vice assumes the aspects of virtue, and virtue itself wholly seemeih as vice, and virtue again appears in its native form, they that are learned should discriminate it by means ° their mtellcGts-</p>
+<p>So again virtue and vice, which are both ^te.-nal and absolute, exchange their aspects during seasons of distress.</p>
+<p>One should follow without deviation the duties prescribed for the order to which he belogns by birth. Know</p>
+<p>Sanjaya, that duties in seasons of distress are otherwise» hen his means of living are totally gone, the man, that “ . , tltute should certainly desire those other means by w iici he may be able to discharge the sanctioned duties of his order.</p>
+<p>One that is not destitute of his means of living as also one that is in distress, are, 0 Sanjaya, both to be blamed if they act as if the state of each were otherwise When the Creator hath ordained expiation for those Brahmanas who, without wishing for self-destruction, betake themselves ° aCt3 not sanctioned for them, this proves that people may, m seasons of disress, betake to acts not ordained for the order* ,0 wh.ch they belong.</p>
+<p>And, O Sanjaya, th.n .honld.t f»gard ae worthy thorn that adhere to the practices of oir own order in -usual times as also those that do not</p>
+<p>&gt;ere to them in seasons of distress, though thou shouldst ! r‘8Ur? thera thafc *ct otherwise in usual times while aUheremg to their ordained practices during times of disrcss.</p>
+<p>As regards men desiring to bring their minds uuer control, when they endeavour to acquire a knowledge ot self, the practices that are ordained for the best, viz the brahmanas, are equally ordained for them.</p>
+<p>As regards the». however, that are not Brahmanas and that do not endeavour to army ; for this army was entirely in your control then.</p>
+<p>And these persons who are now assisting you, have been always obedient to you,—this Krishna, and Satyaki, and Virata of the golden car, of Matsya land, with his son at the head of martial warriors.</p>
+<p>All the kings, formerly vanquished by you would have espoused your cause at first.</p>
+<p>Possessed of mighty resources, dreaded by all, having an army, and followed be­ hind by Krishna and Arjuna, you might have slain your fore­ most of foes on the field of fight.</p>
+<p>You might have (then) brought low Duryodhana’s pride.</p>
+<p>0 Pandava, why have you allowed your foes to grow so powerful ?</p>
+<p>Why have you weak­ ened your friends ?</p>
+<p>Why have you sojourned in the woods for years and years ? Why are you now desirous of fighting, having let the proper opportunity slip 1</p>
+<p>An unwise or an unrighte­ ous man may win prosperity by the path of fight; but a wise and a righteous man, were he from pride to betake to fight (against his better instincts), doth only fall away from a pr sperous path.</p>
+<p>0 Pritha’s b o d s , your understanding in­ clines not to an unrighteous course.</p>
+<p>From wrath you never committed a sinful act.</p>
+<p>Then what is the cause, and what the reason, for which you are now intent to do this deed, against the dictates of wisdom ?</p>
+<p>Wrath, O mighty king, is a bitter drug, though it has nothing to do with disease ; it brings on a dis­ ease of the head, robs one of his fair fame, and leads to sinful acts ; it is drunk up (controlled) by those that are righteous and not by those that are unrighteous!</p>
+<p>I ask you to drink it up and to desist from war. Who would incline himself to .vrath which leads to sin ?</p>
+<p>Forbearance would be more beneficial to you than love of enjoyments where Bhishma would be slain, and Drona with his son, and Kripa, md Somadatta’s son, and Vdkarna and Vivingcat;, and Kama and Duryodhana. Having slain all these, what bliss may that be, O Pritba’s son. which you will get ?</p>
+<p>Tell me that!</p>
+<p>Even having won th entire sea-girt earth, you will never be free from decrepitude and death, pleasure and pain, bliss and misery!</p>
+<p>Knowing all this, do you not be engaged in war.</p>
+<p>If you are desirous of taking this course, because your counsellors desire the same, thea give up (everything) to them, and run away.</p>
+<p>You X % L 3 l^ A liV A . j</p>
+<p>UDTOGA PARYA. shoud not fall away from this path which leads to the region of the gods !’ ”</p>
+<p>Section XXYII.</p>
+<p>“ Yudhishthira said,—‘Without doubt, 0 Sanjaya, it is true that righteous deeds are the foremost of all our acts, as thou sayst!</p>
+<p>Thou shouldst, however, censure me having first ascertained whether it is virtue or vice that I practice.</p>
+<p>When vice assumes the aspects of virtue, and virtue itself wholly seemeth as vice, and virtue again appears in its native form, they that are learned should discriminate it by means of their intellects.</p>
+<p>So again virtue and vice, which are both eternal and absolute, exchange their aspects during seasons of distress.</p>
+<p>One should follow without deviation the duties prescribed for the order to which he belogns by birth. Know, O Sanjaya, that duties in seasons of distress are otherwise! When his means of living are totally gone, the man, that is destitute should certainly desire those other means by' which he may be able to discharge the sanctioned duties of his order.</p>
+<p>One that is not destitute of his means of living, as also one that is in distress, are, O Sanjaya, both to be blamed if they act as if the state of each were otherwise, When the Creator hath ordained expiation for those Brahmanas who, without wishing for self-destruction, betake themselves to acts not sanctioned for them, this proves that people may, in seasons of disress, betake to acts not ordained for the orders to which they belong.</p>
+<p>And, O Sanjaya, thou shouldst regard as worthy them that adhere to the practices of their own order in usual times as also those that do not adhere to them in seasons of distress, though thou shouldst censure them that act otherwise in usual times while adhereing to their ordained practices during times of dis­ tress.</p>
+<p>As regards men desiring to bring their minds un­ der control, when they endeavour to acquire a knowledge of self, the practices that are ordained for the best, viz, the Brahmanas, are equally ordained for them.</p>
+<p>As regard; the; however, that are not Brahmanas and that do not endeavour to</p>
+<p>[ SaNJAYA. acquire a knowledge of self, those practices should be follow­ ed by them that are ordained for their respective orders in seasons of distress or otherwise.</p>
+<p>Even that is the path followed by our fathers and grandfathers before us and those also that had lived before them.</p>
+<p>As regards those that are desirous of Knowledge and avoiding to act?, even these also hold the same view and regard themselvs as orthodox.</p>
+<p>I do not, therefore, think that there is any other path* Whatsoever wealth there may be in this earth, whatsoever there may be among the gods, or whatsoever these may be unattainble by them,— the region of the Prajapatis, or heaven, or the region of Brahma himself, I would not, O Sanjaya, seek it by unrighte­ ous means ! Here is Krishna, the giver of virtue’s fruits, who is clever, politic, intelligent, who has waited upon the Brahmanas, who knows everything, and counsels various mighty kings! Let the celebrated Krishna say whether I should be consurablo it I dismiss all idea of peace, or whether if I fight, I should be abandoning the duties of my caste, for Krishna seeketh the welfare of both sides!</p>
+<p>This Satyaki, these Chedis, the Andhakas, the Vrishnis, the Bhojas, the Kukuras, the Srinjayas, adopting the counsels of Krishna, slay their foes and delight their friends.</p>
+<p>The Vrishnis and the Andhakas, at whose head stands Ugrasena, led by Krishna, have become like Indra, high-spirited, devoted to truth, mighty, and happy, Vabhru the king of Ka^i, having obtained Krishna that fructifies- of wishes, as his brother, and upon whom Krishna showers all the blessings of life as the clouds upon all earthly creatures when the hot season is over, hath attained the high­ est prosperity!</p>
+<p>O tire, so great is this Krishna!</p>
+<p>Him you must know as the great judge of the propriety or otherwise<sup id="fnref:p90-1"><a class="footnote-ref" href="#fn:p90-1">9</a></sup> ':%■■,..TAS^PaRTA. j</p>
+<p>UDYOOA PaRVA. of all acts.</p>
+<p>Krishna is dear to us, and is the most illustrious of men,</p>
+<p>I- never disregard what Krishna sayeth.’ ”</p>
+<p>Section XXVIII.</p>
+<p>“Krishna said,—‘I desire, O Sanjaya, that the sons of Pandu may not be ruined ; that they may prosper, and ob­ tain their wishes.</p>
+<p>Similarly, I pray for the prosperity of king Dhritarashtra whose sons are many.</p>
+<p>For evermore, 0 Sanjaya, my desire hath been that I should say to them nothing else than that they should make peace.</p>
+<p>I desire for peace because I know that peace would be acceptable to king Dhritarashtra. I also deem it proper for the sons of Pandu.</p>
+<p>A peaceaful disposition of an exceedingly rare character hath been display­ ed by Pandu’s son in this matter.</p>
+<p>When Dhritarashtra and his sons, however, are so covetous, I do not see why hostility should not run high ? Thou canst not protend, O Sanjaya, to be more versed than I am or Yudhishthira is in the niceties of right and wrong. Then why dost thou speak words of reproach with reference to the conduct of Yndhishthira who is enterprising', mindful of his own duty, and thoughtful from the very beginning of the welfare of his family, agreeably to the injunction (of treatises of morality) ?</p>
+<p>With regard to the topic at hand, the. Brahmanas have held opinions of various lands.</p>
+<p>Some say that success in the world to came depends upon work, Some declare that work should be shunned and (hat salvation is attainable by knowledge.</p>
+<p>The Brahmanas know this that though one may have a knowledge of eatable things yet his hunger will not be appeased unless he actually eats.</p>
+<p>Those branches of knowledge that help the doing of work, bear fruit, but not the others; for the fruit of work is of occular demon­ stration.</p>
+<p>A thirsty person drinks water, and by that act his thirst is allayed.</p>
+<p>This result proceeds, no doubt, front work.</p>
+<p>Therein lies the efficacy of work.</p>
+<p>If any one thinks that something else is better than work, I deem him weak, and his words meaningless.</p>
+<p>In the other world, it is by virtue of work that the gods flourish.</p>
+<p>It is by work that Wind blows, It is by virtue of work that the sleepless burya risej every day and becomes the cause of day and night; and Soma passes through the months and the fortnights and the combinations of constellations.</p>
+<p>Fire is kindled of itself and bums by virtue of work, doing good to mankind.</p>
+<p>Tne sleep­ less goddess Earth, by force sustains this very great burden, The sleepless rivers, giving satisfaction to all (organised) beings, cany their waters with speed.</p>
+<p>The sleepless Iudra, possessed of a mighty force, pours down rain, resounding the heaven and the cardinal points.</p>
+<p>Desirous of being the greatest of the gods, he led a life of austerities such as a holy Brahmana leads,</p>
+<p>Indra gave up pleasure, and all things agreeable to the heart.</p>
+<p>He sedulously cherished virtue and truth, and self-control, and forbearance, and impartiality, and humanity. It was by work that he attained a position the highest (of all).</p>
+<p>Following the above course of life, Indra attained the high sovereignty over the gods.</p>
+<p>Vrihaspati, intently and with self-control, led in a proper manner that life of austerities which Brahmana leads.</p>
+<p>He gave up pleasure and controlled his senses and thereby attained the position of the preceptor of the celestials.</p>
+<p>Similarly, the Constellations in the other world, by virtue of work, and the Ihulras, the Adityas, the Vusus, king "Sanaa, and Kuvera; and the G&amp;ndhciTVcis, the. Yakshas, and the celestial nymphs all attained their present position by work,</p>
+<p>In the other world, the saints shine, follow­ ing a life of study, austerity, and work (combined).</p>
+<p>Know­ ing, O Sanjaya, that this is the rule followed by the best of Brahmanas, and Kshatriyas, and Vaijyas, and thou being one of the wisest men,— why art thou making this endea­ your on behalf of those sons of Kuru ?</p>
+<p>Thou must know that Yudhishlhira is constantly engaged in the study of the</p>
+<p>He is inclined to the horse-sacrifice, and the Rajasuya.</p>
+<p>Again, he rides horses and elephants, is arrayed in armour, mounts a cai and lakes up the bow and all kinds of weapons. Now, if the sons of Pntha can see a course of action not involving the slaughter of the sons of Kuru, they would adopt it.</p>
+<p>Their virtue would then be saved; and an act of religious merit also would be achieved by them, even if they would have then t force Bhirna to follow a conduct marked oyhumanity.</p>
+<p>On the other hand, if in doing what their forefathers did, they should meet with death under inevitable destiny, then in trying their utmost to discharge their duty such death would even be worthy of praise.</p>
+<p>Supposing thou approvest of peace alone, I should like to hear what thou mayst have to say to this question,— Which way doth the injunction of religious law lie, viz, whether it is proper for a king to fight or not 1-—Thou must, O Saujaya, take into thy consideration the division of the four castes, and the scheme of respective duties allotted to each.</p>
+<p>Thou must hear what course of action the Pandavas are going to adopt. Then mayst thou praise or censure, just as it may please thee ! A Brahmana should1 study, offer sacrifices, make donations, and sojourn to the best of all holy places on the earth; he should teach, minister as a priest in sacrifices offered by others worthy of such help, and accept gifts from persons who are known.</p>
+<p>Similarly, a Kshatriya should protect the people in accordance with the injunctions of the law, diligently practise the virtue of charity, offer sacrifices, study the whole Ve ?a. take a wife, and lead a virtuous householder’s life.</p>
+<p>If poss­ essed of a virtuous soul, and if he practises the holy virtues, he may easily attain the region of the Supreme Being.</p>
+<p>A Yaigya should study, and diligently earn and accumulate wealth by means of commerce, agriculture, and the tending of cattle. He should so act as to please the Brahmanas and the Kshatriyas, he virtuous, do good works, and be a householder. The following arc the duties declared for a Cudra from the oldeu times.</p>
+<p>He should serve the Brahmanas, and submit to them; should not study; sacrifices are forbidden to him; he should be diligent and constantly enterprising in doing all that is for his good.</p>
+<p>The king protects all these with (proper) care, and sets all the castes to perform their respective duties.</p>
+<p>lie should not be given to sensual enjoyments.</p>
+<p>He should he im­ partial, and treat all his .subjects on an equal footing. The king should never obey the dictates of such desires as ar opposed to righteousness.</p>
+<p>If there be somebody who is more praise­ worthy than he, who is well known and gifted with all ti e virtues, he should instruct his subjects to see him,</p>
+<p>A b:i i however, would not understand this.</p>
+<p>Growing strong, and inhuman and becoming a mark for destiny’s wrath, he would cast a covetous eye on the riches of others. Then comes »var, for which purpose came into being weapons, and armour, and bowa.</p>
+<p>Indra invented these contrivances, for putting the Vasyas to death. He also contrived armours, and weapons, and bows. Religious merit is acquired by putting the Dosyas to death.</p>
+<p>Many awful evils have manifested themselves, on ac­ count of the Kurus having been unrighteous, and unmindful of law and religion.</p>
+<p>This is not right, O Sanjaya!</p>
+<p>Now, It nig Hhritarashtra with his son, hath unreasonably seized what law­ fully belonged to P^ndu’s sou.</p>
+<p>He minds not the immemorial law observable by kings.</p>
+<p>All the Kurus are following in Lis wake.</p>
+<p>A theif who steals wealth unseen and one who forcibly seizes the same, in open day-light, are both to be con­ dor, med, O Sanjaya! What is the difference between them and Dhritarashtra’s son ? From avarice he regards that to be right­ eons which he intends to do following the dictates of his wrath.</p>
+<p>The share of the Pandavas is, no doubt, fixed.</p>
+<p>Why should that share of ours be seized by that fool! This being the state of things, it would be praiseworthy for us to be even killed in fight.</p>
+<p>A paternal kingdom is preferable to sover­ eignty received from a stranger.</p>
+<p>These time-honored ^ rules of law, O Sanjaya, thou must propound to the Kurus, in the midst of the assembled kings,—I mean those dull-head fools who have been assembled together by Dhritarashtras son, and who arc already under the clutches of Death.</p>
+<p>Look once more at that vilest of all their acts,—the conduct of the Kurus in the council-hall!</p>
+<p>That those Kuru* at whose head st od Bhishma did not interfere when the beloved wife of the sons of Pandu, daughter of Drupada, of lair fame, pure lite, and conduct- worthy of praise, was seized while weeping, by that slave of lust!</p>
+<p>The Kurus all, including young and old, were present there.</p>
+<p>If they had then prevented that indignity offered to her, then I should have been pleased with Dhritarashtra’s behaviour.</p>
+<p>It would have been for the final</p>
+<p>£ood of bis aons also.</p>
+<p>Dusoasauu forcibly took Krishna mta the midst of the public hall wherein were seated h r fathersin-law!</p>
+<p><em>Scan pages 47–94 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Mahabharata_of_Krishna-Dwaipayana_Vyasa:_Ud.../nid=243303">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p53-1">
+<p>i. e. we do not know what is nest in the chapter of accidents.— T.&#160;<a class="footnote-backref" href="#fnref:p53-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-1">
+<p>passage of the</p>
+<p>sun from the winter</p>
+<p>to the</p>
+<p>summer solstice,— T. t Divination was practised by reference Vo the stars in the might.—T,&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-1">
+<p>The gri.it hero Prp.ddyumim the son of Krishna b y Rukm ini.— T,&#160;<a class="footnote-backref" href="#fnref:p74-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-2">
+<p>Both Arjuna and VSsudeva were so called on account of the corn, plexion of their skins.—T.&#160;<a class="footnote-backref" href="#fnref:p74-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p76-1">
+<p>health. I hope the aged ladies, the nr&gt;- there of the Bharata race, and the kite hen-.maidens, the bondmaids, the daughters-in-law, the&#160;<a class="footnote-backref" href="#fnref:p76-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p81-1">
+<p>The Burdwan Pnndit8 g‘ve a different reading that d o :, not a,- n, to fie correct.</p>
+<p>For yat/m pram idio na kcr oti dutMum they read yalAU prjytd-lanuhrroti M a m.</p>
+<p>The latter is not certainly so neat as !h e toiiner.— T&#160;<a class="footnote-backref" href="#fnref:p81-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p85-1">
+<p>was in vain that you went to exile, after parting with all your&#160;<a class="footnote-backref" href="#fnref:p85-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p85-2">
+<p>This portion seems to be rather obscure. But the purport appears to be that the life of Yufihishthira is of the same holy and pure and blessed churn &lt; er which attaches to the ceremony of feeding Br&amp;hmanao on an auspicious occasion when gifts are made to the priestly class.</p>
+<p>In the eye of an orthodox Hindu, the feeding of Brahmanas assumes a highly holy character, and the provider of the food is supposed to acquire animmeasurable amount of religious merit.</p>
+<p>t I am not sure that I have rendered these slokas correctly.</p>
+<p>The original is very obscure. I have, of course, followed Nilakantba.</p>
+<p>W hat Sanjaya says in effect to Yudhishthira is that hell being torment and heaven only conducive to sensual joy, Molina or Nirvan is bettor,— T.&#160;<a class="footnote-backref" href="#fnref:p85-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-1">
+<p>Those seven tlokat are very difficult.</p>
+<p>I have followed Nilakantha in translating them.</p>
+<p>I t must be conceded that that learned com­ mentator has displayed considerable skill in finding out the meaning. I am more than convinced that Nilakantha haa correctly understood the whole passage. It is needless to say that all the vernacular translators, including the Burdwan Pundits, have made a mcaa of the whole thing. A ny reader may see that the Bengalee translations of this passage are wholly unmeaning.— T.&#160;<a class="footnote-backref" href="#fnref:p90-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="adi-parva.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. ADI PARVA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. ADI PARVA
+</div>
+</div>
+</a>
+<a href="bhishma-parva.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. BHISHMA PARVA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. BHISHMA PARVA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

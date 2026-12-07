@@ -1,0 +1,698 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-ic-241622-text/chapter-v-technique.html">
+<link rel="prev" href="progress-in-western-india.html">
+<link rel="next" href="organisation.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2ead9771f8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. CHAPTER V. TECHNIQUE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-chapter-v-technique" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. CHAPTER V. TECHNIQUE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Agricultural Progress in Western India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="agricultural-progress-in-western-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+AGRICULTURAL PROGRESS IN WESTERN INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="condition-of-the-peasantry.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CONDITION OF THE PEASANTRY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="progress-in-other-countries.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. PROGRESS IN OTHER COUNTRIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="progress-in-western-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. PROGRESS IN WESTERN INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. CHAPTER V. TECHNIQUE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-v-technique.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. CHAPTER V. TECHNIQUE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-chapter-v-technique" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 CHAPTER V. TECHNIQUE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="organisation.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. ORGANISATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-human-factor.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE HUMAN FACTOR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="policy-for-western-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. POLICY FOR WESTERN INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX III
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-chapter-v-technique" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 CHAPTER V. TECHNIQUE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-chapter-v-technique">Chapter 4: CHAPTER V. TECHNIQUE<a class="headerlink" href="#chapter-4-chapter-v-technique" title="Permanent link">&para;</a></h1>
+<h2 id="41-chapter-v-technique">4.1 CHAPTER V. TECHNIQUE<a class="headerlink" href="#41-chapter-v-technique" title="Permanent link">&para;</a></h2>
+<p>T h e r e are three prominent factors in crop production, and it is upon his skill in dealing with them that the success of a farmer largely depends.</p>
+<p>The matters referred to are cultivation, manure and seed.</p>
+<p>Each particular tract will have its own problems, but these three factors are of vital importance everywhere. The general facts regarding the progress which has been made with reference to such matters in advanced agricultural countries are too well known to need repetition here.</p>
+<p>It may, however, be of interest to summarise the replies that were made a few years ago by competent authorities to inquiries as to how far the agricultural progress in various countries was due to each of the three factors mentioned above. Statistics appear to show that during the past century in Europe the outturn of wheat and other cereals has been doubled, and experts in various countries were asked to indicate the proportion of this 100 per­ cent. increase that could be ascribed to each of the following factors, viz.:— 'S&gt;" 1. Improved and increased manures.</p>
+<p>2. Better tillage.</p>
+<p>3. Improved seed.</p>
+<p>4. Better rotations.</p>
+<p>The experts consulted generally agreed that out­ turns had increased from 50 to 100 per cent, during the past century, and in some cases it was declared that the outim had been trebled.</p>
+<p>The causes of th^ improvement were assessed as follows, viz.:—</p>
+<p>England.</p>
+<p>Germany.</p>
+<p>France.</p>
+<p>Per Cent.</p>
+<p>Per Cent.</p>
+<p>Ter Cent. Improved manure</p>
+<p>Considerable</p>
+<p>50 to 70 Improved cultivation.</p>
+<p>Most of all</p>
+<p>15 to 30 Improved seed</p>
+<p>5 to 20 Improved rotation</p>
+<p>Little except indirect</p>
+<p>It will be noticed that manure secures the first place amongst the causes that have contributed to increased yields, and under the heading of manure is included not only artificial manure, but, in an even greater measure, the increased Supply of farm-yard manure due to the larger number of live stock kept, and its increased value due to the concentrated foods that are now fed to the cattle.</p>
+<p>Next in order comes improved cultivation, which secures the first place in England and the second place in Germany and France. In England, where the first place is assigned to it, the term cultivation is taken to include drainage opera­ tions.</p>
+<p>It is also noted that in many cases where the degree of cultivation has not been improved, the cost of the operations has been cheapened, and also that without good cultivation nothing like the full effects of the manure could be secured.</p>
+<p>Improved seed comes in a bad third, and it is made clear that even such limited advantage can be secured by good seed only when the cultivation and manuring are adequate. Improved rotations are held to have produced little direct results, but have rendered the wasteful practice of the bare fallow unnecessary, and, by adding greatly to the supply of fodder crops, have enabled the farmers to keep more live stock, and so have been an indirect cause of the increase in manure.</p>
+<p>Now in western India it must be remembered that climatic considerations govern the situation to a much greater extent than they do in most other countries.</p>
+<p>Take the case of the Poona district.</p>
+<p>Not only does the average annual rainfall vary from 200 inches to 30 in the course of 10 miles, and from 30 to less than 20 in the course of another 40 miles, but in a single place the rainfall may be three or four times as much one year as it is in the next.</p>
+<p>Further, the distribution of the rainfall is as capricious as its quantity.</p>
+<p>The sowing of the summer crops depends on the rainfall of June and July.</p>
+<p>During these months the total rainfall may amount to 16 inches, or only to 5.</p>
+<p>The sowing of the winter crops depends mamly on the rainfall of September and October. During these months the total rainfall may amount to 25 inches, or only to 5.</p>
+<p>In these circumstances it '-''will be realised that agricultural practices must vary enormously, and it can hardly be expected that the farmer will pin his faith to any particular system of cultivation, any definite dressing of manure or any special kind of seed.</p>
+<p>The seasonal factor dominates the situation, and the farmer is apt to be a fatalist, to cut his expenses as low as possible as regards cultiva­ tion and manure, and to sow mixed crops or mixed varieties, hoping that if one crop or variety fails, the others may succeed.</p>
+<p>Each year he must be ready to adapt his methods to the exigencies of the season, and occasionally to face a crop failure from which no skill in adaptation, no precision of system can save him.</p>
+<p>Subject to these considerations, however, experience indicates definite lines of progress. common with farmers all over the world the annual problem which confronts the Indian farmer is to con­ vert a weedy stubble into a well-tilled seed-bed.</p>
+<p>This problem largely resolves itself into a question of suit­ able implements and good teams, matters which are dealt with elsewhere.</p>
+<p>But even in this matter the question of knowledge and skill is important.</p>
+<p>It is recognised everywhere that irrigated lands must be ploughed every year; but for dry cultivation the practice varies enormously.</p>
+<p>In some tracts great efforts are made by the best cultivators to give the land substantial cultivation during the dry season; in other parts a light ploughing or harrowing at the beginning of the wet season are considered sufficient. Long experience governs these practices, and it is a fact that for dry cultivation in many tracts light tillage is all that is essential on heavy black soils which crack freely when dry, and in this way (as the saying is) “ plough themselves”.</p>
+<p>Speaking generally, however, the preparatory tillage is very defective, even from the local standpoint, and there are very large areas everywhere, and particularly in the east Deccan, which remain permanently infested with deep-rooted weeds, mainly creeping grasses, and which never receive the tillage essential to clean them for effective crop production.</p>
+<p>The necessity for clean­ ing the land is so obvious that the state of these fields cannot be attributed to lack of knowledge.</p>
+<p>Nor can it be attributed, in the main, to want of equipment; for it must be admitted that there are comparatively few cases where a resolute man could not clean his land effectively with a pick-axe in the course of a few years, and keep it clean by the exercise of a little care.</p>
+<p>The root cause of all this derelict land must be looked for in other chapters, but the facts can hardly be ignored when considering the technique of the cultivator.</p>
+<p>In the matter of after-cultivation the practices of the best cultivators are admirable.</p>
+<p>Good cultivators m Gujarat interculture their cotton crops repeatedly with a curved blade-harrow during the breaks in the rains, thus removing the weeds and making a fine mulch to conserve the soil moisture.</p>
+<p>In Khandesh the practice in this respect has greatly improved of recent years, but over much of the Deccan such operations are neglected or done in a careless manner; indeed, many cultivators sow their crops so badly that effective interculturing is almost impossible.</p>
+<p>The con­ servation of soil moisture by means of a fine mulch is the principle which underlies the practice of dry­ farming in the arid tracts of America and other countries, about which so much has been written. The conditions under which this system can he adopted to the best advantage consist of a deep, freeworking soil with good capillary powers.</p>
+<p>In the arid tracts of the middle-west States of the United States of America such soils are given very fine tillage to enable them to take up the moisture that falls.</p>
+<p>The depth of the soil facilitates the storage of much moisture, which is preserved from evaporation by a fine mulch, while the capillary power of the soil raises it to a level at which deep-rooted plants, such as wheat, can make use of it.</p>
+<p>In western India physical conditions make the conservation of soilmoisture much more difficult than in the typical dry­ farming tracts of Utah and Idaho.</p>
+<p>The soil is often shallow, and the presence of a porous sub-soil prevents the storage of much moisture.</p>
+<p>When the soils are deep and retentive, capillary action is apt to be de­ fective, and it is usually a matter of' much difficulty to secure a really fine tilth.</p>
+<p>In spite of this, however, the wheat cultivators do, during the monsoon, store up the soil moisture in this way, with the result that in a favourable year they obtain fair wheat crops during the cold s&lt; ason, even though no rain at all may fall between seed-time and harvest.</p>
+<p>This practice and the interculturing methods referred to above are based on dry-farming principles.</p>
+<p>The best cultivators make about as good a job of it as is possible with the implements at their disposal and with the conditions under which they work.</p>
+<p>It is not with regard to tillage only that this is true, but with regard to sowing and spacing the good Gujarati cultivator will get an almost ideal stand of crop by straight and thick sowing followed by careful thinning out.</p>
+<p>In many other tracts the reverse is the rule, and the crop will be found overcrowded in one place and very sparse in another, to such an extent that it is not uncommon to see a quarter of the field left blank owing to de­ fective sowing.</p>
+<p>On irrigated lands cultivation is a much more exacting problem than on dry lands.</p>
+<p>For many soils light irrigations, combined with the ridge and furrow system, will give good results, whereas the heavy surface flooding which is practised gives poor crops and ruins the texture of the soil.</p>
+<p>The cultivators of the canal tracts have much to learn in this respect.</p>
+<p>To turn now to the important question of manure. The application of some kind of manure to fields in annual cultivation is very generally recognised to be necessary for the maintenance of the soil fertility and the production of substantial crops.</p>
+<p>In many parts of India, however, both the theory and the practice of the cultivators with regard to manuring vary greatly within a small radius. Let us take some specific cases m the southern Maratha country.</p>
+<p>In the black soils of the Dharwar Taluka, with an average rainfall of 34 inches, the value of manure for unirrigated crops is fully appreciated by the cultivators, and all good cultivators apply it to their fields in such quantities as they can secure.</p>
+<p>In the Gadag Taluka of the same district, also, where the average rainfall is 24 inches, and the soil, though deep, tends to be of lighter texture, manure is in great demand.</p>
+<p>Take the case of the Athni Taluka of the Belgaum district, however, with deep, heavy soils and an average rainfall of 23 inches, and the case is quite different.</p>
+<p>Here farm-yard manure is not used except for irrigated crops, the area of which is insignificant. The cow-dung which is not used for burning is simply thrown outside the village and wasted.</p>
+<p>Speaking generally, none of the culti­ vators attempt to manure their fields ; and the reason that they assign for this is as follows: the tract is one of small and precarious rainfall, and they say that in bad years manure “ burns the crop”.</p>
+<p>There is, no doubt, much in this argument.</p>
+<p>In a year of short or badly distributed rainfall fields which have had a heavy dressing of manure will often do worse than fields which have had none.</p>
+<p>There is hardly any question that, with light dressings of farm-yard manure, well-tilled soils would in such tracts give better average outturns than unmanured lands.</p>
+<p>In these tracts, however, very little of the land is well tilled, and much of it is infested with deep-rooted grasses. such circumstances the effect of manure is lessened. \~~ another important factor is this.</p>
+<p>As a result of short and badly distributed rainfall, the average outturn in such tracts is not large.</p>
+<p>In many years the crop is so scanty that it will not do anything appreciable to exhaust the soil, while it is not uncommon for the crop to fail completely for lack of moisture.</p>
+<p>In such a year the land remains practically fallow and is able to recuperate; and if a year of good rainfall should follow a year of famine, the crops will show how much the soil has benefited from the fallow of the year before.</p>
+<p>So much for the theory of the cultivators with regard to manure in various tracts.</p>
+<p>As regards prac­ tice we will again turn to the black soils of the Dharwar Taluka.</p>
+<p>Here, though the value of manure is fully admitted by all, it is probable that at least half of the fields receive no manure for long periods.</p>
+<p>On the remainder a dressing of tons of farm-yard manure, given every alternate year to the jowari crop, is re­ garded as sufficient' to maintain fair fertility for a rotation of cotton and jowari; 5 tons every alternate year is regarded as good practice, and some of the richer men occasionally give very heavy dre sings. large number, however, have to be content with some­ thing like 1 ton every alternate year.</p>
+<p>In the case of the cultivator the difference between his theory and his practice is due to the fact that farm-yard manure sufficient to meet his requirements simply does not exist under present conditions.</p>
+<p>With a view to test the exact value of farm-yard, manure to cotton and ' jowari in the Dharwar Taluka, a series of comparative experiments was conducted on a large number of plots for a period of twelve years, and the result was to show that a dressing of farm-yard manure, to the extent of 5 tons per acre, applied every alternate year to jowari, in the two-year rotation of cotton and jowari, gave an average additional outturn as follows:—</p>
+<p>Jowari</p>
+<p>265 lb.</p>
+<p>Kadbi (jowari stalk)</p>
+<p>843 ,,</p>
+<p>Seed cotton.</p>
+<p>The value of this additional outturn is about I4s.40, and as the cost of the manure required to produce it is only Rs.15, it is clear that this investment yielded a very good profit.</p>
+<p>Looked at from another point of view, these experiments show that the outturn of jowari and kadbi can be increased from 25 per cent, to 30 per cent., and the outturn of cotton by 10 per cent, by the application of 5 tons of manure every other year.</p>
+<p>As alternatives to farm-yard manure town sweepings and poudrette * were tried, and were found to give very similar results, the" former being rather inferior to farm-yard manure, and the latter markedly superior.</p>
+<p>They are available only in the neighbour­ hood of towns of some size.</p>
+<p>In another series of experiments conducted in the same farm on many plots during a period of twelve years, to determine the best dressing of farm-yard manure for the land,<sup id="fnref:p107-1"><a class="footnote-ref" href="#fn:p107-1">1</a></sup> the results were even more striking, especially in the case of cotton, which showed an advance of 25 per cent, from the same dressing which in the previous series had accounted for an enhanced yield of only 10 per cent. It was also made clear that the effect of manure, per ton, is just about the same whether it is applied in dressings of 2£ tons, 5 tons or 10 tons, every alternate year, the enhanced outturn of crops due to 1 ton of manure being denoted by GO lb. of jowari, 150 lb. of kadbi and 15 lb. of seed cotton.</p>
+<p>The cost of 1 ton of farm-yard manure is Rs.8, while the enhanced crop value that it gives amounts to Rs.9.</p>
+<p>In a third series the increased outturns derived from a light dressing of manure were still more marked, and the general inference to be derived is that the outturn of these crops can be increased 25 per cent, by fairly good dressings of manure, and that the value of the additional outturn is about three times the present cost of the farm-yard manure applied.</p>
+<p>The lessons to be learnt from these experiments are applicable to almost the whole of the southern Maratha country, to the west Deccan, Khandesh and Gujarat, a very large part of the Bombay Presidency; and the question will naturally arise as to how the supply of farm-yard manure can be in­ creased or what substitutes for it can be found. regards the latter question the four substitutes which naturally suggest themselves are artificial manures, oil-cake, green manuring and crude night-soil.</p>
+<p>Arti­ ficial manures have been given repeated trials on a i argp variety of crops, and it has been shown that they can be applied with advantage and profit to many of the more valuable irrigated crops, such as sugar-cane, onions, potatoes, tobacco, plantains, etc. A demand for artificial manures now exists, which amounts to perhaps 1000 tons a year in the case of sulphate of ammonia for top-dressing to sugar-cane, and to a much smaller but growing quantity for complete manures for some of the other crops.</p>
+<p>For unirrigated crops, however, artificials will not pay at present prices even in the regions of good rainfall, and the only exception yet discovered to this rule is the application oi bone meal to rice, which gives ex­ cellent results on laterite soils, and the use of sulphate of ammonia for rice on the heavier soils.</p>
+<p>The case is similar in the matter of oil-cake.</p>
+<p>It can be applied with much advantage to many kinds of irrigated crops, but it does not pay to apply it to dry crops, with the possible exception of cotton in Khandesh.</p>
+<p>So, too, in the case of green manuring, this device can be used most effectively for many irrigated crops, and for sugar-cane a green manuring with san hemp (Grotalaria juncea) will replace the huge dressing of farm-yard manure which many farmers give, to the extent of 150 tons per acre.</p>
+<p>For dry crops, however, its use is limited by the fact that in most cases the farmer who adopts this expedient gets no return from the green-manured land for a year, and though he will greatly increase the fertility of the land so treated, the smallness of the holdings makes the farmers unwilling to forgo any sources of immediate gain, even if the ultimate result can be shown to be profitable. This leaves night-soil as the only practical substitute for farm-yard manure which is profitable for dry crops, and it is satisfactory to be able to record that its results are extraordinarily marked on cotton and jowari.</p>
+<p>A single heavy dressing of crude night-soil will double the outturn of the crops for several years in Khandesh, will increase it by 50 per cent, over a period of ten years in Surat, and will double the jow7ari crop in Dharwar and add materially, though to a smaller extent, to the cotton crop. At present this source of manure is available only near large towns, and there is considerable reluctance on the part of many cultivators to use it ; but if their fastidious objections could be overcome and they could be in­ duced to conserve this substance as is done so ex­ tensively in China and Japan, the manurial problem would be largely solved, and crop production would be stimulated to an extent that is hardly appreciated. Failing the use of substitutes on an adequate scale the question of improving the quantity and quality of farm-yard manure deserves careful attention.</p>
+<p>That the quality can be greatly improved by correct methods of conservation is shown by the fact that the nitrogen contents of farm-yard manure bought from cultivators was found by analysis to be only one-quarter that of the manure prepared on the experimental farm at Dharwar.</p>
+<p>If the quantity is to be increased, more live stock must be kept; and this brings us up against the difficult problem of cattle in India which is dealt with in Chapter VI. and with the organisation of the farmer which is considered in Chapter VII.</p>
+<p>It is only necessary here to emphasise the great importance of increasing the supply of farm-yard manure, upon which, in existing circumstances, the soil fertility must mainly depend for many years to come. In the matter of seed it may be stated that the better class of cultivators adopt a system of mass selec­ tion which is fairly satisfactory, and the fact that the smaller cultivators take little trouble in this respect is due to their circumstances rather than to their lack of knowledge.</p>
+<p>The ordinary food grains of the country have been selected in the course of centuries as suit­ able to the tracts in which they grow, and the varieties change from one tract' to another as the physical con­ ditions change.</p>
+<p>On the whole the adaptation of the crops to the physical conditions is admirable, and the seed supply is in general found to have a better germinating capacity * than might have been ex­ pected, and to be distinctly good except iu the case of certain pulses.</p>
+<p>It is generally recognised nowa­ days that the possibilities of pure-line selection and hybridisation are almost unlimited, and in such matters a vast field of work lies before the investigator; but even in this matter progress has been made, and fixed types of cottons have been evolved for five different tracts in the Bombay Presidency which give<sup id="fnref:p111-1"><a class="footnote-ref" href="#fn:p111-1">2</a></sup> an increase of from Rs.4 to Rs.16, per acre, in net return, over the seed which is in ordinary use. This concludes the general review of the facts con­ nected with the three main factors in agriculture, and the question will arise as to the extent to which practical results have been secured in inducing cultivators to adopt technical improvements which have been proved to give beneficial results.</p>
+<p>The exact percentages of increase that can be claimed and the exact causes to which they can be ascribed are matters of pleasing speculation, but the difficulties of estimating the increase of outturn have already been mentioned, and organised scientific work on Indian agriculture has been carried on for too short a period and on too modest a scale to make such arithmetical estimates profitable.</p>
+<p>It is only fifteen years since scientific agricultural investigation in India has been organised so as to admit of continuous effort in any direction, and circumstances have not permitted such rapid development as could' have been desired.</p>
+<p>It will, therefore, probably be of more use to en­ deavour to fix with some degree of precision the increase of outturn that is reasonably possible with reference to existing physical conditions and to the knowledge of agriculture now available, and then to consider in more general terms what progress in this direction is being achieved.</p>
+<p>The following table suggests the percentage of increase in crop outturns that might be obtained in various tracts assuming good, average, hard-working cultivators were established on suitable holdings and were in a posi­ tion to make their agricultural operations reason­ ably intensive, each cause of the hypothetical in­ crease being credited with its own share in the result.</p>
+<p>Percentage of Crop Increase Obtainable.</p>
+<p>Surat.</p>
+<p>Jalgaon.</p>
+<p>Poona.</p>
+<p>Dharwar. Manure. Cultivation Seed ! Drainage j Field embankments<sup id="fnref:p113-1"><a class="footnote-ref" href="#fn:p113-1">3</a></sup> In 1917 the Principal of the Poona Agricultural College and some of his assistants made a careful estimate of the average returns obtained by cultivators in a typical village near Poona.</p>
+<p>The following table shows how these returns compare with the average returns for five years obtained on the Poona College farm under similar physical conditions :—</p>
+<p>Value of Outturn Per Acre.</p>
+<p>Obtained by</p>
+<p>Obtained on the the Villagers.</p>
+<p>Government Farm.</p>
+<p>Its. Jowari Bajri. Wheat Ground nuts</p>
+<p>On the Government farm the results were obtained by good cultivation, adequate manure, timely opera­ tions and sound seed on a compact area upon which some protection from surface washing was afforded. In the village the results were obtained by poor agricultural practice on fragmented and unimproved holdings, and through the agency of cultivators many of whom relied on agriculture only as a secondary means of livelihood.</p>
+<p>The figures show that in the one case the outturns were more than double those in the other case. •So much for the present possibilities of the situa­ tion.</p>
+<p>We will now briefly consider what technical progress has been made.</p>
+<p>In the first place improved ploughs of various patterns have been introduced in large numbers and keenly taken up by the people. There is no doubt that they are far more efficient than the primitive wooden plough of the country, and their introduction has in many tracts resulted in a marked improvement in tillage, and large areas of weedinfested land have been cleaned.</p>
+<p>Harrows and seed-drills of western patterns have been imported and are beginning to find favour, and the seed-drills and interculturing implements of the more advanced tracts have been introduced into the backward areas. some localities the advantage of manure is now more appreciated than it formerly was, and farm-yard man­ ure is more carefully stored.</p>
+<p>The products of muni­ cipal scavenging which were formerly wasted are now in keen demand, though it must be admitted that up to the present no progress has been obtained in inducing the cultivators to make use of the village supply of this source of manure.</p>
+<p>Green manuring and the use of oil-cake for irrigated crops have been largely extended, and a small but increasing demand for artificial manures has set in.</p>
+<p>It is a sign of the times that within the last few years there have come into existence a factory for agricultural implements in the Deccan, and agencies for the supply of imple­ ments, seed and manure in many parts.</p>
+<p>More inter­ est is now taken in securing sound seed and in trying fresh varieties of standard crops; and the pure-line cotton strains evolved by the Agricultural Department are now sown on about 200,000 acres, an area likely to increase largely in the near future. In the case of particular crops many improvements have been introduced.</p>
+<p>In the matter of sugar-cane the cultivators have much to learn.</p>
+<p>In preparatory tillage, manuring, planting, irrigating and the hand­ ling of the produce many important improvements have been introduced which add to the outturn and lessen the cost of production; and these methods arcfinding favour and giving good results in common practice.</p>
+<p>Another interesting crop in India is the potato crop, its chief interest being the large number of fungoid, bacterial and insect diseases from which it suffers.</p>
+<p>Much progress has been made in the solution of these difficulties, and the cultivators show a practical appreciation of such work.</p>
+<p>It is not possible to mention in detail the many lines of technical activity along which work is proceed­ ing, but a few of the more technical branches may be mentioned.</p>
+<p>In the mycological branch practical remedies have been devised and introduced with con­ spicuous success for smut on jowari, mildew on grapes and koleroga on supari.</p>
+<p>In the matter of horticulture many problems relating to the grafting, pruning of fruit trees and the general treatment and sanitation of plantations have been worked out.</p>
+<p>Advice and assistance in such matters are freely asked for by the public and freely given by the Department.</p>
+<p>Fruit culture is now being pushed in many districts to this extent of the limited existing demand for fruit. the mechanical line also developments of much impor­ tance have taken place.</p>
+<p>Well-boring operations have located sub-artesian water of considerable volume in definite tracts in Gujarat and Thana District,.which will rise to within 20 or 30 feet of the ground level. In the Deccan such water is found in less quantity and with much less certainty.</p>
+<p>The potential value of the land in the more favoured tracts has largely risen, and the demand for well-boring is far in excess of the capacity of the thirty boring machines owned by the Department.</p>
+<p>It can hardly be long before private enterprise steps in to.fill the gap.</p>
+<p>The lifting of water by power-driven pumping plants is a matter which has a great future, since ■there are many rivers which retain throughout the year water which now remains unused through lack of mechanical appliances, or which, if used, can only be raised to the fields by the extraordinarily laborious device of surmounting the slope by five or six vertical lifts.</p>
+<p>Many pumping plants have been designed and erected for land-owners'by the Department, and in some cases the result has been successful.</p>
+<p>Speak­ ing generally, this work has not obtained the success that it deserved owing to the prevailing lack of mechanical skill in the country parts, the absence of repairing shops, and want of business aptitude on the part of the ordinary cultivator, who can be seldom brought to understand that, if an expen­ sive machine is to be made to pay its way, it must be worked for all it is worth</p>
+<p>Time will cure these .vX&amp;y' \~ defects.</p>
+<p>Power-driven crushers for sugar-cane have also had a limited success, though the obstacles noted above apply to them also.</p>
+<p>Mechanical cultivation has not been neglected.</p>
+<p>It has been shown that the heavy lands in the south of the Presidency, now infested with deep-rooted grasses, can be effectively cleaned by steam-ploughing them to a depth of 10 inches, at a cost of 11s.30 per acre; and the demand for this work is so great that it can hardly be doubted that a private company could undertake such opera­ tions .at a good profit.</p>
+<p>Motor ploughs of different types have been tried and found to give a light plough­ ing at a cost of about Rs.7 per acre, but for the reasons already noted the immediate future for such tractors is probably not great.</p>
+<p>This concludes the necessarily brief statement of the results obtained by departmental activities and propaganda.</p>
+<p>Substantial technical progress has been made, but the results secured are very small as com­ pared with the results that might be secured if certain economic obstacles did not block the way.</p>
+<p>It will be noticed that the important question of live stock has been omitted altogether.</p>
+<p>This will be considered in the next chapter.</p>
+<p>CHAPTER VI.</p>
+<p>EQUIPM ENT. I t is not proposed to go into details with regard to the implements and appliances with which the farmer in western India carries on his operations.</p>
+<p>These have been described in detail elsewhere.*</p>
+<p>It may, however, be briefly stated that, apart from a cart, their value is less than-Rs.50 in the case of the smaller cultivators.</p>
+<p>They are often ingenious and certainly have the merit of being cheap; but as regards efficiency, the man who ploughs his field with a log of wood and two weak bullocks finds himself, when compared with the man who uses the imple­ ments and teams common in western countries, at as great a disadvantage as the pedestrian is to the man on a bicycle.</p>
+<p>It is sometimes said that the Indian cultivator cannot afford to buy up-to-date implements, but it is quite certain that he cannot afford to go without them if he is to compete with the growers of cotton, sugar-cane, oil-seeds and wheat in the more advanced countries.</p>
+<p>The nature of the implements<sup id="fnref:p119-1"><a class="footnote-ref" href="#fn:p119-1">4</a></sup> \~Avhich he needs has already been indicated, and the means whereby he is enabled to finance such pur­ chases will be mentioned in Chapter VII.</p>
+<p>All that need be stated here is that his equipment is very defective both as regards implements and as regards fixtures such as sheds, cattle byres and fencing. Improvement in all such matters is essential and will take place slowly as conditions permit.</p>
+<p>The culti­ vator is aware of his deficiencies in this respect. His capital is certainly short, but it is due at least as much to defective organisation as to lack of capital or credit that his equipment remains so poor.</p>
+<p>The question of live stock introduces more funda­ mental and more difficult problems which it is now proposed to consider.</p>
+<p>In doing so the case of cattle * only will be dealt with, since they are of much more importance than all other kinds of live stock. Europe cattle are kept solely for profit and their treatment is governed by this consideration. In India they are the objects of religious veneration and customary observance which set a limit to their uses and modify their treatment.</p>
+<p>Some people, are averse to castrating bulls, others object to selling cows, and no Hindu may use a cow for draught purposes or countenance the slaughter of cattle.</p>
+<p>This naturally reduces the profits of cattle-keeping.</p>
+<p>A bullock is useful only for draught, a cow only for the purpose of<sup id="fnref:p120-1"><a class="footnote-ref" href="#fn:p120-1">5</a></sup> producing male calves and, in the case of some breeds, for giving a little milk.</p>
+<p>A lame bullock or a sterile cow has to be kept alive even though it is useless, and when it dies the village Mahars claim the hide.</p>
+<p>Add to these considerations the serious risk of epizootic diseases and the heavy mortality amongst the young stock, and it will be realised that it is not an easy matter to make a profit out of cattle breeding. Profits can be made when abundant free grazing is available, or when care and skill are displayed in breeding fine animals which command a high price. What, then, is the meaning of the large number of inferior cows which support life in localities where fodder is deficient, and upon whose breeding and feed­ ing no care is taken ?</p>
+<p>They exist simply in virtue of the free grazing which is available.</p>
+<p>It would not pay to provide them with expensive fodder, so they remain half-starved.</p>
+<p>It would not pay to incur trouble or ’ expense on the breeding of such starvelings, so they are allowed to breed promiscuously.</p>
+<p>They are inci­ dental and uneconomic and may be excluded from the picture.</p>
+<p>There are many tracts, however, in which the physical conditions are excellently suited to cattle breeding.</p>
+<p>Breeding depends on the principle of selection in mating, which may be effected by castra­ tion in the case of males and by the elimination of the unfit in the case of females.</p>
+<p>Hindu sentiment makes the former difficult and the latter impossible. These are the fundamental obstacles to improvement in cattle breeding. Another serious problem arises as regards fodder. In some localities fodder is habitually short, and every hot season the cattle are reduced to a pitiable con­ dition.</p>
+<p>They are small in size and breed at very irregular intervals.</p>
+<p>These qualities are most unde­ sirable from the point of view of economic farming, but under existing circumstances they have a great survival value for the animal, and it is futile to at­ tempt any improvement in breeding until the fodder supply has been improved.</p>
+<p>In other tracts there is a fair supply of fodder in normal years, and it is only in years of scarcity that the pinch is felt. Such years, however, occur with distressing frequency. When the failure of rain is local it is possible to deal with the situation by importing fodder into the affected tracts, though the transport of fodder is a costly matter, whether the cost be defrayed by the people or by Government; but when the failure of rain is widespread the loss of cattle is great.</p>
+<p>The famines of 1897 and 1918 each caused a loss of 1,000,000 cattle to the Bombay Presidency, and the famine of 1899-1900 caused a loss of 2,000,000 head; and it was only due to the elaborate measures taken by Government to provide fodder for the affected districts that the loss was not much heavier.</p>
+<p>As regards meat production the striking fact is that India is the only country in the world with an enormous supply of cattle from which no profit is obtained by slaughter.</p>
+<p>The Bombay Presidency contains 9,000,000 cattle, at least 20 per cent, of Which are valueless for anything but slaughter. the slaughter of cattle were practised, the normal, annual supply to the butcher would represent at least 10 per cent, of the total number of animals.</p>
+<p>These facts are the more remarkable at the present time when the price of meat all over the world has gone up to double of what it was a few years ago. countries where cattle are regularly slaughtered the products of slaughter consist of the meat, hides, horns, hooves, bones, sinews and blood.</p>
+<p>In India the hides and a limited quantity of bones bring in some profit. The other products are wasted, except in so far as the very restricted operations of butchers in a few large centres are concerned.</p>
+<p>The loss resulting to the Bombay Presidency from the neglect to utilise these products amounts to crores of rupees annually, and the loss does not end with the potential value of the otherwise useless animals; for the latter continue to eke out a miserable existence and consume the fodder required for the support of the useful animals. Further, it is only by the slaughter of unfit animals that selection of the best animals can be satisfactorily made for breeding purposes, and the race improved. In the absence of slaughter adequate selection becomes impossible.</p>
+<p>With Hindus religious sentiment in this matter outweighs all other considerations.</p>
+<p>The eco­ nomic facts, however, remain, though they may be ignored.</p>
+<p>In striking contrast to the absence of demand for meat in India, the demand for milk and milk products is unlimited, and in the larger towns at any rate, this demand is effective.</p>
+<p>As a result of the causes noted above the supply is very deficient.</p>
+<p>In some rural tracts milk is fairly plentiful and cheap, but in the towns it is scarce and dear, much of it is dirty and most of it is heavily adulterated.</p>
+<p>As a result of this it is probable that about 60 per cent, of the population of the larger towns obtain no milk at all except the little that they purchase for their children, and the quality of the milk that can be obtained by the casual purchaser is almost invariably very bad.</p>
+<p>In China and Japan the people consume no milk, and regard the use of milk or milk products as a disgusting habit; but in India people regard milk as a valuable food, as indeed it is, and there is no reason why, with proper organisation, the milk supply should not he greatly improved.</p>
+<p>As compared with the dairy farmer in Europe the Indian dairy farmer is at a disadvantage from the fact that the cows and buffaloes in India give far less milk than is given by any cow whose existence would be tolerated in Europe.</p>
+<p>Another difficulty is the absence of any succulent fodder during the dry season, except where irrigation facilities occur.</p>
+<p>To improve matters the obvious technical remedies are to breed pedigree cattle, carefully selected for milk production, and to introduce the use of ensilage.</p>
+<p>These meas­ ures have revolutionised the dairy industry in other countries, and in India there is room for enormous progress in this respect.</p>
+<p>But the problem of milk supply to large towns requires special measures. The present system in India is that of the town dairyman who keeps a herd of milk animals in or near the town for which the milk supply is required. This system was once in force in England, but has now disappeared as a result of effective arrangements for the transport of milk.</p>
+<p>It is fairly suitable for a small town which is essentially rural in character. The supply of the local gaoli (milkman), supple­ mented by small quantities carried in from the im­ mediately surrounding villages, will meet the demand fairly well in such a case ; but for a city like Bombay with over 1,000,000 inhabitants such an arrangement is quite inadequate, apart from the other disadvan­ tages involved.</p>
+<p>The town gaoli has his merits and his defects, but in the absence of. effective arrange­ ments for the transport of milk he is a necessity.</p>
+<p>His merits are that he meets a demand for milk which, with present arrangements, could not otherwise be met, and makes it possible for a customer, who takes the trouble to see the milk drawn, to satisfy himself that he is getting pure milk.</p>
+<p>His defects are as follows:—</p>
+<p>(a) By keeping a large number of animals in a densely populated area, his operations are in some cases inimical to the sanitary requirements of the locality and conduce to the contamination of his milk by pathogenic bacteria. (h) Being a dairyman, pure and simple, and not a farmer, he has to purchase all the fodder and concern trated food for his cattle at the enhanced prices which such articles always fetch in towns, and is seldom in a position to obtain any considerable amount of graz­ ing, free or otherwise, for his cattle.</p>
+<p>The expenses thus incurred necessarily send up the price of the milk which he retails, and sometimes drive him to feed his cattle on foul horse litter.</p>
+<p>The animals are kept in unnatural conditions with accommodation which is often insufficient and inferior to that which is usually provided in rural parts.</p>
+<p>This is apt to react unfavourably on the health of the animals, prevents regularity in breeding, and makes it unprofitable to rear the calves that are born in such conditions.</p>
+<p>(&lt;T) Much of the manure produced by the city herds fails to find its way back to the fields where it is needed.</p>
+<p>The alternative system is to produce the milk in rural parts and to transport it to the citie-j where the demand for it exists.</p>
+<p>Along the railway line in Gujarat milk is now produced on a large scale, and separators are to be found in many villages.</p>
+<p>The trade is well organised within certain limits and there is a large export of cream to Bombay for butter mak­ ing.</p>
+<p>This indicates the limitations of the present arrangements.</p>
+<p>Milk would command a much higher price in Bombay than its cream equivalent, but in a hot country milk cannot be transported for long distances without proper handling.</p>
+<p>It must be pasteurised and kept cool and clean.</p>
+<p>This involves lihe use of capital and the exercise of efficient super­ intendence.</p>
+<p>Several companies formed with this object have started work in recent years with moder­ ate success, and others are now projected.</p>
+<p>The diffi­ culties of this business are considerable, but they will have to be surmounted if the milk supply of the larger towns is to be provided for.</p>
+<p>It is probable that a good deal could be done in Gujarat by agencies which would collect milk in small lots, pasteurise it and transport it to Bombay in bulk ; and the Poona milk supply might in a similar way be provided for from the tract of country lying round Sangli; but a dairy company which trusts entirely to the purchase of its milk from others, and produces none itself, is liable to find the quantity of milk available much less than was anticipated, and the seasonal fluctuations very difficult to deal with: while in a year of scarcity the supply may almost reach vanishing point.</p>
+<p>To meet this difficulty various schemes have been worked out for the establishment of large dairy farms to provide for the larger towns.</p>
+<p>Given adequate capital and the requisite skill, it is difficult to see how a carefully devised scheme of this kind could fail to pay, at anything like present prices. To secure a suitable site for such a dairy farm some measure of compulsory acquisition would probably be necessary, and it is in this direction that Government can help most effectively.</p>
+<p>The com­ pulsory acquisition of land is always unpopular, but there are few people who would not agree that some such action would be justified, i£ it can be shown that it is the only way to pieet the existing defects in the milk supply of large towns.</p>
+<p>The consideration of dairying problems is some­ what remote from the subject-matter of this chapter; but cattle must form an important part of the equip­ ment of the Indian farmer, whether they are kept for milk or for draught purposes,, and it is now proposed to note briefly the measures that are being taken for their improvement.</p>
+<p>Amongst the millions of non­ descript cattle to be found in the Bombay Presidency five excellent breeds stand out prominently, and steps are being taken to breed pedigree stock of each distinct breed.</p>
+<p>Kankreji cattle are being bred for draught purposes and for milk production, Karachi cattle for milk and Mysore cattle for draught. the near future it is proposed to deal with the Khillari and the Krishna valley breeds.</p>
+<p>Considerable pro­ gress has been made in the case of Kankrejis, which are an excellent breed for dual utility.</p>
+<p>Selected bulls so produced are put out with breeders on the ‘ premium ” system, and as the number of premium bulls increases this system is bound to improve the village herds.</p>
+<p>Delhi buffaloes are being bred at- Sukkur, and the breeding of Gujarati buffaloes will shortly be taken up.</p>
+<p>All sources of fodder are being explored and feeding problems studied, hay making by modern methods demonstrated and the use of ensilage introduced. In the matter of fodder it is not so much that new kinds of fodder are required.</p>
+<p>Many excellent varieties exist, notably Jcadbi or jowari stalk.</p>
+<p>Much of this Jcadbi grows so coarse that cattle can hardly tackle the hard nodes and the flinty cuticle, and entirely reject the lower part of the stalk.</p>
+<p>As a result of this it is common to see half of this admirable feed wasted. This waste can be entirely prevented by the use of a circular chaff cutter, and the fodder made to go twice as far as it did before.</p>
+<p>The use of such chaff cutters is being widely advocated and slowly adopted by the larger cattle owners.</p>
+<p>Lucerne, guinea grass, and shevari (sesbania egyptica) are being introduced as subsidiary sources of fodder into tracts where they were before unknown, and the problems of improving poor pastures are being worked out with considerable success.</p>
+<p>To help the owners of cattle to preserve their cattle through the periodic fodder famines which occur, Government maintain reserves of fodder to provide for the opening stages of difficulty, and or­ ganise extensive measures for the cutting, baling and transport of forest grass to tide over the famine period. Reserves of baled grass and shredded and baled Jcadbi are also maintained by the Agricultural Department in various localities, which are designed to provide for the occasional necessities of the better class of cattle breeders who are working with bulls supplied by the Department.</p>
+<p>In times of scarcity, also, steps arc taken to organise the preparation and use of prickly pear for feeding purposes, which makes a useful emergency fodder when the thorns have been liurnt off.</p>
+<p>Further, Government maintain a large veterinary staff, and veterinary hospitals, are now within the reach of most cattle owners, while pre­ ventive inoculation for rinderpest, black quarter and hiemorrhagic septicaemia has now been organised on a large scale.</p>
+<p>Such measures minimise the loss from epizootic diseases, but the risks from this source are serious.</p>
+<p>It is probable that in time it will be possible for the veterinary authorities to obtain earlier informa­ tion of outbreaks of cattle disease and to secure more active support from the people.</p>
+<p>This will be all to the good ; but so long as Hindu sentiment prevents the adoption of measures against cattle disease which have proved effective in other countries, the fear of cattle disease will always remain a nightmare to the • cattle owner.</p>
+<p>The cow-keepers round Karachi and the buffalokeepers of the Charotar (Gujarat) are experts at feeding milch animals.</p>
+<p>In parts of Sholapur and Satara the Khillari and Krishna valley cattle are carefully fed; but over most of the Bombay Presi­ dency the feeding and treatment of cattle are very defective.</p>
+<p>This is due in great measure to the fact that the profits from underbred, nondescript cattle are very small at the best, and all that the average cultivator aims at is to get some slight return in this respect from a minimum of effort and expendi­ ture.</p>
+<p>It has already been noted that the religious observ­ ances of the Hindus with regard to cattle are a serious obstacle to progress in breeding, and limit the sources of profit to be derived from the existing animals. may also be mentioned that the system of free pasturage on common grazing lands, though it certainly is a convenience to small holders, is as great an obstacle to progress in India as it was in England two centuries ago.*</p>
+<p>The result is that the cattle industry in India, which should be a source of im­ mense profit to the country, rests on an uneconomic basis and is far less productive than it might be. As common grazing lands come under the plough, methods of feeding are slowly improving; but until the rigid Hindu attitude towards cattle changes prog­ ress must of necessity be restricted.</p>
+<p>Even in this matter, however, signs of change are apparent, and it may be noted that quite recently the Patidars of south Gujarat have modified their caste rules so as to<sup id="fnref:p131-1"><a class="footnote-ref" href="#fn:p131-1">6</a></sup><sup id="fnref:p131-2"><a class="footnote-ref" href="#fn:p131-2">7</a></sup></p>
+<p>CHAPTER YH. E very business man knows full well that the' success of any manufacturing enterprise depends on economic considerations as much as it does on technical skill. The projector of a new industrial concern will, ac­ cordingly, arrange the scope and magnitude of his enterprise in accordance with general business prin­ ciples and with the peculiar economic facts of the case.</p>
+<p>The supply of raw material must be adequate and the market secure; the industry must be of sufficient size to bear the cost of efficient management, the engines large enough to supply the requisite power; the machinery efficient, the buildings properly .designed, and the working capital adequate; by­ products must be fully utilised, and there must be no avoidable waste of material or time.</p>
+<p>When the factory has been suitably located, designed, equipped and financed, the primary requirements for suece-s will have been secured, and the outcome will then depend on capable management and technical skill.</p>
+<p>In peasant agriculture it is, from the nature of the case, impossible that the same precision of organisation</p>
+<p>123</p>
+<p><em>Scan pages 98–132 of the <a href="https://www.indianculture.gov.in/rare-books/title=Agricultural_Progress_in_Western_India/nid=241622">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p107-1">
+<p>This substance is the product of scavenging mixed with dry earth,&#160;<a class="footnote-backref" href="#fnref:p107-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p111-1">
+<p>Vide Bulletins, No«. 37, 43, 49, 60 and 66 of tho Bombay Agricultural Department.&#160;<a class="footnote-backref" href="#fnref:p111-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-1">
+<p>Total</p>
+<p>The above figures are based on the experience obtained at the experimental farms situated at the places mentioned, and indicate the results that can be obtained by good tillage, timely operations of sowing and interculture, adequate manure, sound seed and protection from surface washing.</p>
+<p>The exact figure is, of course, a matter of personal opinion, and in suggesting such figures no claim is made for scientific accuracy, but as evidence that the figures are not excessive the case of the Government experi­ mental farms may be taken, on which the outturns have been doubled in the course of a few years by the ordinary methods of good farming indicated above. Another instance that may be cited is the following.&#160;<a class="footnote-backref" href="#fnref:p113-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-1">
+<p>“ Rural Economy in the Bombay Deccan,” Chapter N. (Long­ mans, 1912).</p>
+<p>110&#160;<a class="footnote-backref" href="#fnref:p119-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p120-1">
+<p>For full details of the conditions under which the cattle of the Bombay Presidency are bred and fed, edo Bulletin No. 85 of the Bombay Agricultural Department.&#160;<a class="footnote-backref" href="#fnref:p120-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p131-1">
+<p>permit the castration of bulls.&#160;<a class="footnote-backref" href="#fnref:p131-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p131-2">
+<p>Vide pp. 24, 25.&#160;<a class="footnote-backref" href="#fnref:p131-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="progress-in-western-india.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. PROGRESS IN WESTERN INDIA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. PROGRESS IN WESTERN INDIA
+</div>
+</div>
+</a>
+<a href="organisation.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. ORGANISATION">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. ORGANISATION
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

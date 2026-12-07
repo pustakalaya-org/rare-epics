@@ -1,0 +1,627 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-ic-240444-text/the-field-and-its-knower.html">
+<link rel="prev" href="the-way-and-the-bhakta.html">
+<link rel="next" href="above-the-gunas.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2ead9771f8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>12. THE FIELD AND ITS KNOWER - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#121-the-field-and-its-knower" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+12. THE FIELD AND ITS KNOWER
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Essays on the Gita (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-i-the-synthesis-of-works-love-and-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+PART I THE SYNTHESIS OF WORKS, LOVE AND KNOWLEDGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-synthesis-of-works-love-and-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE SYNTHESIS OF WORKS, LOVE AND KNOWLEDGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-synthesis-of-devotion-and-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE SYNTHESIS OF DEVOTION AND KNOWLEDGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-supreme-divine.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE SUPREME DIVINE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-secret-of-secrets.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE SECRET OF SECRETS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-divine-truth-and-way.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE DIVINE TRUTH AND WAY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="works-devotion-and-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. WORKS, DEVOTION AND KNOWLEDGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-supreme-word-of-the-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE SUPREME WORD OF THE GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="god-in-power-of-becoming.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. GOD IN POWER OF BECOMING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-theory-of-the-vibhuti.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE THEORY OF THE VIBHUTI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vision-of-the-world-spirit.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE VISION OF THE WORLD-SPIRIT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-way-and-the-bhakta.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE WAY AND THE BHAKTA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+12. THE FIELD AND ITS KNOWER
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-field-and-its-knower.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+12. THE FIELD AND ITS KNOWER
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#121-the-field-and-its-knower" class="md-nav__link">
+<span class="md-ellipsis">
+12.1 THE FIELD AND ITS KNOWER
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="above-the-gunas.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. ABOVE THE GUNAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-three-purushas.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE THREE PURUSHAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-fullness-of-spiritual-action.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. THE FULLNESS OF SPIRITUAL ACTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="deva-and-asura.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. DEVA AND ASURA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-gunas-faith-and-works.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE GUNAS, FAITH AND WORKS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-gunas-mind-and-works.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE GUNAS, MIND AND WORKS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="swabhava-and-swadharma.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. SWABHAVA AND SWADHARMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="towards-the-supreme-secret.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. TOWARDS THE SUPREME SECRET
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-supreme-secret.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. THE SUPREME SECRET
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-core-of-the-gita-s-meaning.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. THE CORE OF THE GITA'S MEANING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-message-of-the-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE MESSAGE OF THE GITA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#121-the-field-and-its-knower" class="md-nav__link">
+<span class="md-ellipsis">
+12.1 THE FIELD AND ITS KNOWER
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-12-the-field-and-its-knower">Chapter 12: THE FIELD AND ITS KNOWER<a class="headerlink" href="#chapter-12-the-field-and-its-knower" title="Permanent link">&para;</a></h1>
+<h2 id="121-the-field-and-its-knower">12.1 THE FIELD AND ITS KNOWER<a class="headerlink" href="#121-the-field-and-its-knower" title="Permanent link">&para;</a></h2>
+<p>Sutras which will give us the rational and philosophic analysis.</p>
+<p>The Gita contents itself with a brief practi­ cal statement of the lower nature of our being in the terms of the Sankhya thinkers. First comes the indiscriminate unmanifest Energy; then, the objec­ tive evolution from it of the five elemental states of matter; next, the subjective evolution of the senses, intelligence and ego;</p>
+<p>last, the five objects of the senses, or rather five different ways sense cognizance the world, powers evolved the universal energy order to deal with all the forms of things she has created from the five elemental states assumed by her original objective substance,—organic relations by which the ego endowed with intelligence and sense acts on the formations of the cosmos: this is the constitution of the kshetra.</p>
+<p>Then there is a general consciousness that first informs and then illumines the Energy in its works ; there is a faculty of that consciousness by which the Energy holds together the relations of objects; there is too a conti­ nuity, a persistence of the subjective and objective relations of our consciousness with its objects. These</p>
+<p>227 are the necessary powers of the field; all these are common and universal powers at once of the mental, vital and physical Nature. Pleasure and pain, liking and disliking are the principal deformations of the kshetra. from the Vedantic point of view we may say that pleasure and pain are the vital or sensational deformations given by the lower energy to the spon­ taneous Ananda or delight of the spirit when brought into contact with her workings. And we may say from the same view-point that liking and disliking are the corresponding mental deformations given by her to the reactive Will of the spirit that determines its response to her contacts.</p>
+<p>These dualities are the positive and negative terms in which the ego soul of the lower nature enjoys the universe. The negative terms, pain, dislike, sorrow, repulsion and the rest, are perverse or at the best ignorantly reverse responses; the positive terms, liking, pleasure, joy, attraction are ill-guided responses or at the best in­ sufficient and in character inferior to those of the true spiritual experience.</p>
+<p>All these things taken together constitute the fundamental character of our first transac­ tions with the world of Nature, but evidently not the whole description of our being; it is our actuality but not the limit of our possibilities. There is something beyond to be known, jneyam, and it is when the knower of the field turns from the field itself to learn of himself within it and of all that is behind its appearances that real knowledge ^^'■SHBegins, jndnam,—the true knowledge of the field no less than of the knower. That turning inward alone delivers from ignorance. For the farther we go in­ ward, the more we seize on greater and fuller real! ties of things and grasp the complete truth both of God and the soul and of the world and its move­ ments. Therefore, says the divine Teacher, it is the knowledge at once of the field and its knower, kshetra-kshetTajnayor jndnam, a united and even unified self-knowledge and world-kn owledge, which is the real illumination and the only wisdom. For both soul and nature are the Brahman, but the true truth of the world of Nature can only be discovered by the liberated sage who possesses also the truth of the spirit.</p>
+<p>One Brahman, one reality in Self and Nature is the object of all knowledge.</p>
+<p>The Gita then tells us what is the spiritual know­ ledge or rather it tells us what are the conditions of knowledge, the marks, the signs of the man whose soul is turned towards the inner wisdom</p>
+<p>These signs are the recognised and traditional characteristics of the sage,—his 3trong turning away of the heart from attachment to outward and worldly things, his inward and brooding spirit, his steady mind and calm equality, the settled fixity of his thought and will upon the greatest inmost truths, upon the things that are real and eternal.</p>
+<p>First, there comes a certain moral condition, a sattwic government of the natural being.</p>
+<p>There is fixed in him a total absence of wordly pride and arrogance, a candid soul, a tolerant,</p>
+<p>229 ^ - forig-suffering and benignant heart, purity of mind and body, tranquil firmness and steadfastness, self-control and a masterful government of the lower nature and the heart’s worship given to the Teacher, whether to the divine Teacher within or to the human Master in whom the divine Wisdom is embodied,— for that is the sense of the reverence given to the Guru,</p>
+<p>Then there is a nobler and freer attitude of perfect detachment and equality, a firm removal of the natural being’s attraction to the objects of the senses and a radical freedom from the claims of that constant clamorous ego-sense, ego idea, ego motive which ty rannises over 'he normal man. There is no longer any clinging to the attachment and absorp­ tion of family and home.</p>
+<p>There is instead of these vital and animal movements an unattached will and sense and intelligence, a keen perception of the defective nature of the ordinary life of physical man with its aimless and painful subjection to birth and death and disease and age, a constant equalness to all pleasant or unpleasant happenings,—for the soul is seated within and impervious to the shocks of external events,—and a meditative mind turned to­ wards solitude and away from the vain noise of crowds and the assemblies of men. Finally, there is a strong turn within towards the things that really matter, a philosophic perception of tire true sense and large principles of existence, a tranquil conti­ nuity of inner spiritual knowledge and light, the Yoga of an unswerving devotion, love of God, the heart’s deep and constant adoration of the universal and eternal Presence.</p>
+<p>The one object to which the mind of spiritual knowledge must be turned is the Eternal by fixity in whom the soul clouded here and swathed in the mists of Nature recovers and enjoys its native and original consciousness of immortality and transcend­ ence.</p>
+<p>To be fixed on the transient, to be limited in the phenomenon is to accept mortality; the constant truth in things that perish is that in them which is inward and immutable.</p>
+<p>The soul when it allows itself to be tyrannised over by the appear­ ances of Nature, misses itself and goes whirling about in the cycle of the births and deaths of its bodies.</p>
+<p>There, passionately following without end the mutations of personality and its interests, it can­ not draw back to the possession of its impersonal and unborn self-existence.</p>
+<p>To be able to do that is to find oneself and get hack to one’s true being, that which assumes these births but does not perish with the perishing of its forms.</p>
+<p>To enjoy the eternity to which birth and life are only outward circumstances, is the soul’s true immortality and transcendence.</p>
+<p>That Eternal or that Eternity is the Brahman.</p>
+<p>Brahman is That which is transcendent and That which is universal: it is the free spirit who supports in front the play of soul with nature and assures behind their imperishable oneness; it is at once the mutable and the immutable, the All that is the One.</p>
+<p>In his highest supracosmic status</p>
+<p>231 Brahman is a transcendent Eternity without origin or change far above the phenomenal oppositions of existence and nonexistence, persistence and transi­ ence between which the outward world moves. But once seen in the substance and light of this eternity, the world also becomes Other than it seems to the mind and senses; for then we see the universe no longer as a whirl of mind and life and matter or a mass of the determinations of energy and sub­ stance, but as no other than this eternal Brahman. A spirit who immeasurably fills and surrounds all this movement with himself-—-for indeed die move­ ment too is himself—and who throws on all that is finite the splendour of his garment of infinity, a bodi­ less and million-bodied spirit whose bands of strength and feet of swiftness are on every side of us, whose heads and eyes and faces are those in­ numerable visages which we see wherever we turn, whose ear is everywhere listening to the silence of eternity and the music of the worlds, is the uni­ versal Being in whose embrace we live.</p>
+<p>All relations of Soul and Nature are circum­ stances in the eternity of Brahman; sense and quality, their reflectors and constituents, are this supreme Soul’s devices for the presentation of the workings that his own energy in things constantly liberates into movement.</p>
+<p>He is himself beyond the limitation of the senses, sees all things but not with the physical eye, hears all things but not with the physical ear, is aware of all things but not with V2l'-3ffie limiting mind—mind which represents but can­ not truly know.</p>
+<p>Not determined by any qualities, he possesses and determines in his substance all qualities and enjoys this qualitative action of his own Nature.</p>
+<p>He is attached to nothing, bound by nothing, fixed to nothing that he does; calm, he supports in a large and immortal freedom all the action and movement and passion of his universal Shakti.</p>
+<p>He becomes all that is in the universe; that which is in us is he and all that we experience outside ourselves is he.</p>
+<p>Tire inward and the out­ ward, the far and the near, the moving and the un­ moving, all this he is at once.</p>
+<p>He is the subtlety of the subtle which is beyond our knowledge, even as he is the density of force and substance which offers itself to the grasp of our minds.</p>
+<p>He is indivisible and the One, but seems to divide himself in forms and creatures and appears as all these separate existences.</p>
+<p>All things can get back in him, can return in the Spirit to the indivisible unity of their self-existence.</p>
+<p>AH is eternally bom from him, up­ borne in his eternity, taken eternally back into his oneness.</p>
+<p>He is the light of all lights and luminous beyond all the darkness of our ignorance.</p>
+<p>He is knowledge and the object of knowledge.</p>
+<p>The spiritual supramental knowledge that floods the illu­ mined mind and transfigures it is this spirit manifest­ ing himself in light to the force-obscured soul which he has put forth into the action of Nature.</p>
+<p>This eternal Light is in the heart of every being; it is</p>
+<p>233 x*^&#36;*e who is the secret knower of the field, kshetrajna* and presides as the Lord in the heart of things over this province and over all these kingdoms of his manifested becoming and action.</p>
+<p>When man sees this eternal and universal Godhead within himself, when he becomes aware of the soul in all things and discovers the spirit in Nature, when he feels all the universe as a wave mounting in this Eternity and all that is as the one existence, he puts on the light of Godhead and stands free in the midst of the worlds of Nature. A divine knowledge and a perfect turning with adoration to this Divine is the secret of the great spiritual liberation.</p>
+<p>Freedom, love and spiritual knowledge raise us from mortal nature to immortal being.</p>
+<p>The Soul and Nature are only two aspects of the eternal Brahman, an apparent duality which founds the operations of his universal existence.</p>
+<p>The Soul is without origin and eternal Nature too is without origin and eternal; but the modes of Nature and the lower forms she assumes to our conscious experience have an origin in the transactions of these two entities.</p>
+<p>They come from her, wear by her the out­ ward chain of cause and effect, doing and the results of doing, force and its workings, all that is here transient and mutable.</p>
+<p>Constantly they change and the soul and Nature seem to change with them, but in themselves these two powers are eternal and always the same.</p>
+<p>Nature creates and acts, the Soul enjoys her creation and action; but in this inferior</p>
+<p>234 ^-S-^form of her action she turns this enjoyment into the obscure and petty figures of pain and pleasure. Forcibly the soul, the individual Purusha, is attracted by her qualitative workings and this attraction of her qualities draws him constantly to births of all kinds in which he enjoys the variation and vicissitudes, the good and evil of birth in Nature,</p>
+<p>But this is only the outward experience of the soul mutable in conception by identification with mutable Nature. Seated in this body is her and our Divinity, the supreme Self, Paramatman, the supreme Soul, the mighty Lord of Nature, who watches her action, sanctions her operations, upholds all she does, commands her manifold creation, enjoys with his universal delight this play of her f</p>
+<p>“s of his own being.</p>
+<p>That is the self-knowledg</p>
+<p>/hich we have to accustom our mentality befor m truly know uuise»vt. as an ete nal portion ferndi.</p>
+<p>Once that is fixed, uo nmuc. ’now the so^ us may com­ port itself outwardly in its transactions with Nature, whatever it may seem to do or to assume this or that figure of personality and active force and embodied ego, it is in itself free, no longer bound to birth because one through impersonality of self with the inner unborn spirit of existence.</p>
+<p>That im­ personality is our union with the supreme egoless I of all that is in cosmos.</p>
+<p>This knowledge comes by an inner meditation through which the eternal self becomes apparent to us in our own self-existence.</p>
+<p>O r it comes by the</p>
+<p>2 3 5 Yoga of the Sankhyas, the separation of the soul from nature.</p>
+<p>Or it comes by the Yoga of works in which the personal will is dissolved through the opening up of our mind and heart and all our active forces to the Lord who assumes to himself the whole of our works m nature.</p>
+<p>The spiritual knowledge may be awakened by the urging of the spirit within us, its call to *'"*s or that Yoga, this or that way of oneness.</p>
+<p>CVf&gt;r nay come to us by hearing of the truth from</p>
+<p>* ^and the moulding of the mind into the sen^ty)/ tf-s to which it listens with faith and concent</p>
+<p>7% ‘ Avut however arrived at, it carries us beyond death to immortality.</p>
+<p>Knowledge shows us high above the mutable transactions of the soul with ' the mortality nature our highest Self as the supreme Lon er actions, one and equal in all objects and c not born in the taking up of a body, not death in the perishnS these bodies.</p>
+<p>.at is the true seeing, the seeing of that in us which is eternal and immortal.</p>
+<p>As we perceive more and more this equal spirit in all things, we pass into that equality of the spirit; as we dwell more and more in this universal being, we become ourselves universal beings; as we grow more and more aware of this eternal, we put on our own eternity and are for ever.</p>
+<p>We identify ourselves with the eternity of the self and no longer with the limitation and distress of our mental and physical ignorance'.</p>
+<p>Then we see that all our works are .an evolution and operation of Nature and our real</p>
+<p>236</p>
+<p>E ■ iEy ‘ self not the executive doer, but the free witness and lord and unattached enjoyer of the action.</p>
+<p>All this surface of cosmic movement, is a diverse becoming of natural existences in the one eternal Being, all is extended, manifested, rolled out by the universal Energy from the seeds of her Idea deep in his exis­ tence; but the spirit even though it takes up and enjoys her workings in this body of ours, is not affected by its mortality because it is eternal beyond birth and death, is not limited by the personalities which it multiply assumes in her because it is the one supreme self of all these personalities, is not changed by the mutations of quality because it is itself undetermined by quality, does not act even in action, Tartar am api akflrtararn, because it supports natural action perfect spiritual freedom from its effects, is the originator indeed of all activities, but in no way changed or affected by the play of its Nature.</p>
+<p>As the all-pervading ether is not affected or changed by the multiple forms it assumes, but remains always the same pure subtle original substance, even so this spirit when it has done and become all possible things, remains through it all the same pure immutable subtle infinite essence.</p>
+<p>That is the supreme status of the soul, para gatih, that is the divine being and nature, madbhava, and whoever arrives at spiritual knowledge, rises to that supreme immor­ tality of the Eternal.</p>
+<p>This Brahman, this eternal and spiritual knower</p>
+<p>237 of the field of his own natural becoming, this Nature, his perpetual energy, which converts herself into that field, this immortality of the soul in mortal nature,—these things together make the whole reality of our existence.</p>
+<p>line spirit within when we turn to it illumines the entire field of Nature with his own truth in all the splendour of its rays.</p>
+<p>In the light of that sun of knowledge the eye of knowledge opens in us and we live in that truth and no longer in this ignorance.</p>
+<p>Then we perceive that our limitation to our present mental and physical nature was an error of the darkness, then we are liberated from the law of the lower Prakriti, the law of the mind and body, then we attain to the supreme nature of the spirit.</p>
+<p>That splendid and lofty change is the last, the divine and infinite becoming, the putting off of mortal nature, the putting on of an immortal existence.</p>
+<p>238</p>
+<p>XIV</p>
+<p>ABOVE THE GUN AS*</p>
+<p>The distinctions between the Soul and Nature rapidly drawn in the verses of the thirteenth chapter by a few decisive epithets, a few brief but packed characterisations of their separate power and func­ tioning, and especially the distinction between the embodied soul subjected to the action of Nature by its enjoyment of her gunas, qualities or modes and the Supreme Soul who dwells enjoying the gunas, but not subject because it is itself beyond them, are the basis on which the Gita rests its whole idea of the liberated being made one in the conscious law of its existence with the Divine.</p>
+<p>1 hat liberation, that oneness, that putting on of the divine nature, sadharmya, it declares to be the very essence of spiritual freedom and the whole significance of immortality.</p>
+<p>This supreme importance assigned to sadharmya is a capital point in the teaching of the Gita.</p>
+<p>To be immortal was never held in the ancient spiritual teaching to consist merely in a personal survival of the death of the b o d y a l l beings are immortal in that sense and it is only the forms that perish.</p>
+<p>The souls that do not arrive at liberation, live through the returning aeons; all exist involved</p>
+<p>* Gita XIV.</p>
+<p>239 or secret in the Brahman during the dissolution of the manifest worlds and are born again in the appearance of a new cycle.</p>
+<p>Pralaya, the end of a cycle of aeons, is the temporary disintegration of a universal form of existence and of all the individual forms which move in its rounds, but that is oi...} a momentary pause, a silent interval followed by an outburst of new creation, reintegration and re­ construction in which they reappear and recover the impetus of their progression.</p>
+<p>Our physical death is also a pralaya,—the Gila will presently use the word in the sense of this death, pralayam yati dehabhrit, “ the soul bearing the body comes to a pralaya,” to a disintegration of that form of matter with which its ignorance identified its being and which now dissolves into the natural elements.</p>
+<p>But the soul itself persists and after an interval resumes in a new body formed from those elements its round of births in the cycle, just as after the interval of pause and cessation the universal Being resumes his endless round of the cyclic aeons.</p>
+<p>This immorta­ lity in the rounds of Time is common to all embodied spirits.</p>
+<p>To be immortal in the deeper sense is some­ thing different from this survival of death and this constant recurrence.</p>
+<p>Immortality is that supreme status in which the Spirit, knows itself to be superior to death and birth, not conditioned by the nature of its manifestation, infinite, imperishable, lrnmuta y eternal,— immortal, because never being born it liever dies*</p>
+<p>The divine Purushottama, who is the supreme Lord and supreme Brahman, possesses for ever this immortal eternity and is not affected by his taking up a body or by his continuous assumption of cosmic forms and powers because he exists always in this self-knowledge.</p>
+<p>His very nature is to be un­ changeably conscious of his own eternity; he is self-aware without end or beginning.</p>
+<p>He is here the inhabitant of all bodies, but as the unborn in every body, not limited in his consciousness by that mani­ festation, not identified with the physical nature which he assum es; for that is only a minor circums­ tance of his universal activiaed play of existence. Liberation, immortality is to live in this unchange­ ably conscious eternal being of the Purushottama.* But to arrive here at this greater spiritual immorta­ lity the embodied soul must cease to live according to the law of the. lower nature; it must put on the law of the Divine’s supreme way of existence which is in fact the real law of its own eternal essence. In the spiritual evolution of its becoming, no less<sup id="fnref:p245-1"><a class="footnote-ref" href="#fn:p245-1">1</a></sup> than in its secret original being, it must grow into the likeness of the Divine.</p>
+<p>And this great thing, to rise from the human into the divine nature, we can only do by an effort of God ward knowledge, will and adoration, for the soul sent forth by the Supreme as his eternal portion, his immortal representative into the work­ ings of universal Nature is yet obliged by the charac­ ter of those workings, avagam pranter vagat, to identify itself in its external consciousness with her limiting conditions, to identify itself with a life, mind and body that are oblivious of their inner spiritual reality and of the innate Godhead.</p>
+<p>lo get back to self-knowledge and to the knowledge of the real as distinct from the apparent relations of the soul with Nature, to know God and ourselves and the world with a spiritual and no longer with a physical or externalised experience, through the deepest truth of the inner soul-consciousness and not through the misleading phenomenal significances of the sense-mind and the outward understanding, is an indispensable means of this perfection.</p>
+<p>Per­ fection cannot come without self-knowledge and God-knowledge and a spiritual attitude towards our natural existence, and that is why the ancient wisdom laid so much stress on salvation by knowledge,— not an intellectual cognizance of things, but a grow­ ing of man the mental being into a greater spiritual consciousness.</p>
+<p>Fhe soul s salvation cannot come without the soul’s perfection, without its growing</p>
+<p>242 m to the divine nature; the im partial G odhead will</p>
+<p><em>Scan pages 231–246 of the <a href="https://www.indianculture.gov.in/rare-books/title=Essays_on_the_Gita/nid=240444">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p245-1">
+<p>Mark that nowhere in the Gita is there any indication that dissolution ot the individual spiritual being into the unmamiest, in­ definable or absolute Brahman. «vy a kta rn a n i 'J d h y a m , in the true meaning or condition of immortality or the true aim of Yoga. On the contrary it describes immortality later on as an indwelling m * ie Ishwara in his supreme status, m a tji n i m M y n M , p a ra m dh&amp; m a, and here as u 'id h a rm ya , par&amp; m m d d h irn , a supreme perfection, a becoming of one law of being and nature with the Supreme, persi‘ent still in existence and conscious of the universal movement hot above it, a* all the sages still exist, munayah saroc, not bound to birth n t * creation, not troubled by the dissolution of the cycles.&#160;<a class="footnote-backref" href="#fnref:p245-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-way-and-the-bhakta.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 11. THE WAY AND THE BHAKTA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+11. THE WAY AND THE BHAKTA
+</div>
+</div>
+</a>
+<a href="above-the-gunas.html" class="md-footer__link md-footer__link--next" aria-label="Next: 13. ABOVE THE GUNAS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+13. ABOVE THE GUNAS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

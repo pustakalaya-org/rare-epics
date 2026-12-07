@@ -1,0 +1,866 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-ic-243303-text/ashramavasika-parva.html">
+<link rel="prev" href="mahaprasthanika-parva.html">
+<link rel="next" href="moksha-dharma-parva.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2ead9771f8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>10. ASHRAMAVASIKA PARVA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#101-ashramavasika-parva" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+10. ASHRAMAVASIKA PARVA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Mahabharata of Krishna-Dwaipayana Vyasa: Udyogaparva (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="adi-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ADI PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="udyoga-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. UDYOGA PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bhishma-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. BHISHMA PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="drona-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. DRONA PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karna-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. KARNA PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="shalya-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. SHALYA PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="savarni-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. SAVARNI PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mausala-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. MAUSALA PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mahaprasthanika-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. MAHAPRASTHANIKA PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+10. ASHRAMAVASIKA PARVA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="ashramavasika-parva.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+10. ASHRAMAVASIKA PARVA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-ashramavasika-parva" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 ASHRAMAVASIKA PARVA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="moksha-dharma-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. MOKSHA DHARMA PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xxxiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Section XXXIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-cxlix.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Section CXLIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-clxxxvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Section CLXXXVI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-ashramavasika-parva" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 ASHRAMAVASIKA PARVA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-10-ashramavasika-parva">Chapter 10: ASHRAMAVASIKA PARVA<a class="headerlink" href="#chapter-10-ashramavasika-parva" title="Permanent link">&para;</a></h1>
+<h2 id="101-ashramavasika-parva">10.1 ASHRAMAVASIKA PARVA<a class="headerlink" href="#101-ashramavasika-parva" title="Permanent link">&para;</a></h2>
+<p>any of them !— And thus addressed byr them, the king asked those Brahmanas, saying,— Where unay those two heroes be found ?</p>
+<p>In what race are they born ?</p>
+<p>What feats have they .achieved ? And who are they ?— And the Brahmanas answered him, saying, -It hath been heard by us that those two per­ sons are ascetics, called Nara and Narayana.</p>
+<p>They have both taken their birth in the race of man. Go and fight rvith them, O king!</p>
+<p>It is said that that illustrious pair, Nara and Narayana, are now practising the severest of penances in some hidden region of the mountains of Gandhamadana ’— Hearing these words of the Brahmanas, that king speedily mustered his large army consisting of six kinds of forces,-* and unable to bear their reputation marched to the spot where those unvan­ quished ascetics were.</p>
+<p>And arrived at rhe rugged and fright­ ful mountains of Gandhamadana, he began to search after those Rishis and at last came upon them concealed within the woods.</p>
+<p>And beholding those two best of persons emaciated with hunger and thirst, their veins swollen and visible, and themselves much afflicted with cold winds and the hot rays of the sun, he approached them, and touching their feet, enquired after their welfare.</p>
+<p>And the two Rishis received the king hospitably, with fruits and roots, and a seat, and water.</p>
+<p>And they then enquired after the king’s business, saying,— Let it be done!—And thus addressed by them, the king said unto them the same words that he was in the habit of saying Unto all. And he said,—The whole earth has been conquered by the might of my arms !</p>
+<p>All my foes have been slain !</p>
+<p>Desiring a battle with you both, I have conic to this mountain.</p>
+<p>Give mo this hospitality.</p>
+<p>I have been cherishing this wish from a long time !— Thus addressed, Nara and Narayana said,— O bcut of kings, wrath and covetousness have no place in this retreat!</p>
+<p>How pan a battle, therefore, be possible hero ? Thor; are no weapons here, and nothing of unrighteousness and malice !</p>
+<p>Seek battle elsewhere.</p>
+<p>There are main</p>
+<p>Ksbatriyas on earth !— ’<sup id="fnref:p325-1"><a class="footnote-ref" href="#fn:p325-1">1</a></sup></p>
+<p>‘ Rama continued,— ‘Although thus addressed, the king still pressed them for giving him battle.</p>
+<p>The Risk is, however, continually soothed him and overlooked his importunity. King ..Oambhodbhava, still desirous of battle, repeatedly summoned shose Rishie to fight.</p>
+<p>Nara, then, O Bharata, taking up ti handful of grass-blades, said,—Desirous of battle as thou art, come, 0 Kshatriya, and fight!</p>
+<p>Take up all thy arms, and array thy troops !</p>
+<p>I will curb thy eagerness for battle here­ after !—Dambhodbhava then said,—If, O ascetic, thou thinkesfe this weapon of thine fit to be used against us, I shall fight with thee though thou mayst us that weapon, for I have come hither desirous of fighting !— Sajing this, Dambhodbhava with all his troops, desirous of slaying that ascetic, covered all sides with a shower of arrows. That ascetic, however, by means of those blades of grass, baffled all those terrible shafts of the king that were capable of mangling the bodies of hostile warriors.</p>
+<p>The invincible Rishi then let off towards the king his own terrible weapon made of grass-blades and which was incapable of being counteracted.</p>
+<p>Aud highly wonderful waa tl 'it which happened, for that ascetic, incapable of missing his »u:n pierced and cutoff, by those grass-blades alone, the eyes and carsj’and noses of the hostile warriors, aided also by his power of illusion !</p>
+<p>And beholding the entire welkin whitened by those grass-blades, the king fell at the feet of the Rishi and said,- -L 't me be blessed !—Ever inclined to grant protec­ tion unto nose that sought it, Nara then, O king, said unto that inona: h,--Be obedient to the Brahmanasand be virtuous! Never do so again !</p>
+<p>0 king, O tiger among monarchs, a coupmror of hostile towns, a Kshatriya mindful of the duties of his own order, should never, within even his heart, be as thou art!</p>
+<p>hilled with pride, never insult anybody on any</p>
+<p>\:dou, be he inferior or superior to thee ' Even such conduct i, iu ‘ befit thee! A paring wisdom, abandoning covetousness uni pruib, controlling thy soul, restraining thy passions, prac­ tising forgiveness and humility, and becoming amiable, go, 0 king, and era. ish thy subjects !</p>
+<p>Wit.nout ascertaining the</p>
+<p>Htreng.’o vid weakness of m u, never insult any one under any ire iinstance j !</p>
+<p>Blessed be thou, and with cur leave, go ^frbnce, and never again behave in this way !</p>
+<p>At our command, enquire thou always of the Brahinanas as to what is for thy good!— The king then, worshipping the feet of those two illustrious Riskis, returned to his city, and from that time began to practise righteousness.</p>
+<p>Great, indeed, was that feat achieved of old by Nara !</p>
+<p>Narayana, again, became superior to Nara in consequence of many more qualities. * Therefore, O king, before such weapons as Kakudika, puka, Nctkcc, Akshi-santarjana, Santitna, Nartana, Ghora, and Asyamo~ daka, are placed on the string of that best of bows called Gdndiva, go thou unto Dhananjaya, laying aside thy pride !* Struck with these weapons, men always yield up their lives. Indeed, these weapons have other names corresponding with the eight passions, such as lust, wrath, covetousness, vanity, insolence, pride, malice, and selfishness. Struck with them, men are confounded, and move about frantically, deprived of their senses.</p>
+<p>Under their influence persons always sleep heavily, cut capers, vomit, pass urine and excreta, weep, and laugh incessantly.</p>
+<p>Indeed, that Arjur.a is irresistible in fight who hath for his friend Narayana— the Creator and Lord of ail the worlds— fully acquainted with the course of everything!​<sup id="fnref:p327-1"><a class="footnote-ref" href="#fn:p327-1">2</a></sup> W io is there in the three worlds, 0 Bharata, who would venture to vanquish that hero— the ape-bannered Jishnu— who hath no equal in battle ?*</p>
+<p>Countless are the virtues that reside in Parfcha !</p>
+<p>Janarddana again is superior to him ! Thou art thyself wrell acquainted with Dhananjaya the son of Kunti 1</p>
+<p>They that were Nara and Narayana in days of yore n: o now Arjuna and Kecava !</p>
+<p>Know then, 0 great king, who those brave and foremost of persons are !</p>
+<p>If thou be­ liever in this and dost not mistrust me, adopt thou a virtu­ ous resolution and make peace with the sons of Pandu! thou regardest this as thy good, viz, that there should be no disunion in thy family, then make peace, 0 foremost of Bharata’s race, and do not set thy heart upon battle!</p>
+<p>O thou that art foremost of Kuru’s line, the race to which thou belongest is highly regarded on earth !</p>
+<p>Let that regard continue to be paid to it !</p>
+<p>Blessed be thou, think of what conduces to. thy own welfare !’ ”</p>
+<p>S ection XCVI</p>
+<p>Yai5ampa.y6.na said.— “Having listened to the words of Jamadagna, the illustrious Eishi Kanwa also.said these words unto Duryodh&amp;na iu that assembly of the Kurus !</p>
+<p>“Kanwa said,— Brahman, the grandsire of the universe, is indestructible and eternal.</p>
+<p>Those illustrious Eiahid, Nara and Narayana, are of the same character.</p>
+<p>Of all the sons of Aditi, Vishnu alone is eternal.</p>
+<p>He alone is unconquerable<sup id="fnref:p328-1"><a class="footnote-ref" href="#fn:p328-1">3</a></sup><sup id="fnref:p328-2"><a class="footnote-ref" href="#fn:p328-2">4</a></sup> and indestructible, existing for ever, the Lord of all, and the possessor of divine attributes.</p>
+<p>All others, such as the sun and the moon, earth and water, wind, fire and firmament, planets and stars, are liable to destruction.</p>
+<p>All these, when the end of the universe cometh, take leave of the three worlds. They are destroyed and created, again and again.</p>
+<p>Others also, such hs men and animals and birds, and creatures belong­ ing to other orders of living existence,--indeed, all that move on this world of men,— are endued with short lives. And as regards kings, all of them, having enjoyed great prosperity, reach at last the hour of destruction and aie icborn in order to enjoy the fruits of good and evil deeds. It behoveth thee then to make peace with Yudhishthira !</p>
+<p>Let the Paudavas and the Kauravas both rule this earth ! Suyodhana, one should not think in this way, viz,</p>
+<p>I am strong !—for, 0 bull among men, it is seen that there are persons stronger than those generally regarded strong ! son of Kuru’s race, physical strength is scarcely regarded as strength by those that are really strong.</p>
+<p>As regards the Pandavas, endued as they all are with prowess equal to that of the celestials, they also are regarded as strong ! * this connection is cited an old story as an example, the story, viz, of Matali searching for. a bridegroom upon whom to' bestow his daughter.</p>
+<p>The king of the three worlds (Indra) hath a charioteer, named Matali, whom he dearly loves.</p>
+<p>Unto him was boru a daughter celebrated over the world for beauty.</p>
+<p>Endued with celestial beauty, that daughter of Matali was known by the name of Gunake&#36;i.</p>
+<p>And, indeed, in both loveliness and symmetry of person, she far excelled other members t her sex.</p>
+<p>Knowing that the time for giving^ her away had come, Matali with his wife became very anxious, thinking 0 monarch, of what he was to do next.</p>
+<p>And bo thought withia hill me If,-— Alas, the birth of a daughter in the families of those that arc well-behaved and high-born and endued with fame and humility of character, is always attend­ ed with evil results!</p>
+<p>Daughters, when bore in respectable f:e uli alv.ays emdaim r the hor o of three famil.es, toe,</p>
+<p>1 And not ths Kurus alone their maternal and paternal families and the family into which they are adopted by marriage.</p>
+<p>Glancing with my mind’s eye over the worlds of gods ami men, I have searched both, but no eligible bridegroom have I found !— ’</p>
+<p>“Kamva continued,— ‘And it so happened that amongst the gods, the Daityas, the Gandharvas, men, and numerous Rishis, none was regarded by Matali as an eligible husband for his daughter.</p>
+<p>And having held a consultation then in the night with his wife Sudharma, Matali set his heart upon mak­ ing a journey to the world of the Nagas.</p>
+<p>And he thought within himself,— Amongst both gods and men I have not found a husband fit, in respect of beatify, for my Gunaketji! • Surely, . one may be found amongst the N ag as !—And saying this, ho took his wife’s leave and smelling the head of his daughter, Matali entered the nether region.’ ”</p>
+<p>S ection X C V II.</p>
+<p>"Kamva said,— ‘When Matali was wending his way he saw the great Rislii Narada proceeding at his pleasure to pay a visit to Varuna (the gt&gt;d of the waters).</p>
+<p>And behold­ ing Matali, Narada asked him, saying,— "Whither dost thou</p>
+<p>Is it, 0 charioteer, on any mission of thy owd, or is it at Catakratu’s command, that this journey of thine is under­ taken ?—Thus addressed on the way by Narada who was proceeding towards his destination, Matali duly informed Narada oi his mission.</p>
+<p>And the Rishi, informed of every­ thing, then said unto Matali,— We will go together! regards myself, it was to see the Lord of the waters that I was ■proceeding, having left the heavens.</p>
+<p>Searching the nether regions, I will tell you everything.</p>
+<p>After a good search there, v. e will select a bridegroom, 0 Matali!— And penetrating then into the nether regions, that illustrious couple, Matali and</p>
+<p>Narada, beheld that Regent of the world— the Lord &lt;&gt;! 'ho waters.</p>
+<p>And th re Narada received worship duo to ’ a c ile-uial Rishi, and Matali r -eived that equal to what is mV- red to the groat Iudra.</p>
+<p>And both of them skilled in bujims:., informed Varuna of their purpose, and obtamiu Ins leave they began to wander in that region of the Ho gas. And Narada who knew all the residents of the nether regions then began to describe in detail unto his companion all about the dwellers of the Hdga world.</p>
+<p>“ 'And Narada said.,—Thou hast, 0 charioteer, seen Vanina surrounded by his sons and grandsons.</p>
+<p>Behold the dominions of the Lord of the waters!</p>
+<p>It is delightful all round and full of riches !</p>
+<p>Even this is the sou, endued with great wisdom, of Varuna the Lord of the Ocean !</p>
+<p>He is much distinguished for his conduct and disposition and for his holiness.</p>
+<p>Possessed of eyes like lotus leaves, this Pushkara is, indeed, Varuna’s much-loved sou.</p>
+<p>Endued with great beauty and delightful to behold, he has been chosen by Soma’s daughter as her husband ! That daughter of Soma,-equal in beauty unto a second Sree, is known by the name of Jyotsnakali.</p>
+<p>Indeed, it is said that she had once before chosen the eldest and foremost of Aditi’s sons as her lord!</p>
+<p>Behold now, 0 companion of the Lord of the celestials, that abode, made entirely of gold, of the wine called Vdruni !</p>
+<p>Indeed, having obtained that wine, the gods ac­ quired their godheads.*</p>
+<p>These blazing weapons also of every kind that thou seest, belonged, 0 Matali, to the Duityas who have been deprived of their sovereignty.</p>
+<p>These weapons are incapable of deterioration, and when hurled at the foe always return into the band that hurleth them.</p>
+<p>Obtained by the gods as the booty of war, they require considerable mental energy to be used against foes.</p>
+<p>Here dwelt in days of yore many tribes of Kakshasas and Daityas possessed of many kinds of celestial weapons but who were all vanquished by the gods.f</p>
+<p>Behold, there in Varuna’s hike is that lire of blazing flames, and that discus of Vishnu surrounded by the<sup id="fnref:p331-1"><a class="footnote-ref" href="#fn:p331-1">5</a></sup> lustrous splendour of mighty caloric !</p>
+<p>Behold, there lieth that knotty bow that was created for the destruction of the world ! It is always protected with great vigilance by the gods, and it is from this bow that the one wielded by Arjuna hath taken its name !</p>
+<p>Endued with the strength of a hundred thousand bows, the power it assumes at the hour of battle* is indes­ cribably great.</p>
+<p>It punishes all unpunishable wicked kings endued with the nature of Rakshasas.</p>
+<p>This fierce weapon was first created by Brahman the utterer of the Veda.</p>
+<p>The great preceptor Cukra hath said that this weapon is a terrible one in respect of all kings.-)*</p>
+<p>Endued with great energj7, it is held by the sons of the Lord of waters.</p>
+<p>Behold, there in the umbrella room is the mighty umbrella of the Lord of the waters !</p>
+<p>It droppeth refreshing showers like the clouds.</p>
+<p>The water dropped from this umbrella, though pure as the moon, is yet enveloped by such darkness that it cannot be seen by anybody.</p>
+<p>Tnere, in these regions, O Matali, innumerable are the wonders to be seen !</p>
+<p>Your business, however, will suffer if we spend more time here.</p>
+<p>We will, therefore, leave this region soon !— ’ ”</p>
+<p>S ection XCVIII.</p>
+<p>“ ‘I&gt;’ arada continued,— Here in the very centre of the world of the Nagas is situate the city known by the name of Rat alum. Celebrated over all the universe, it is worshipped by the Daityas and the Danavas.</p>
+<p>Creatures inhabiting the earth, if brought hither by force of the water’s current, shriek loudly, afflicted with fear.</p>
+<p>Here the fire known by the name of the A8nrarfire,&#36; and which is fed by water, continually blazeth forth.</p>
+<p>Held fast by the fiat of the celestials, it moveth not, regarding itself as bound and confined ! It was here that the gods, having first vanquished and slain their foes, quaffed the Am vita and d -posits d the residue.</p>
+<p>It is from this place that<sup id="fnref:p332-1"><a class="footnote-ref" href="#fn:p332-1">6</a></sup><sup id="fnref:p332-2"><a class="footnote-ref" href="#fn:p332-2">7</a></sup><sup id="fnref:p332-3"><a class="footnote-ref" href="#fn:p332-3">8</a></sup> the waning and Waxing of the moon are seen.</p>
+<p>It is here that that son of Aditi, the Horse-headed (Vishnu), on the recurrence of every auspicious occasion, riseth, filling at such times the universe, otherwise called Siovarna * with the sound of Vcdia hymns and Mantras. And because all watery forms such as the Moon and others shower their waters on this region, therefore hath this excellent region been called Pcrtala.f It is from here that the celestial elephant Airavata, for the benefit of the uni­ verse, taketh up cool water in order to impart it to the clouds, and it is that water which Indra poureth down as rain.</p>
+<p>Here dwell diverse kinds of aquatic animals, of various shapes such as the Timi and others, which subsist on the rays of the moon.* O charioteer, here are many kinds of creatures that die during the day, being pierced by the rays of the sun, but all of whom revive in the night, the reason being that the moon, rising here every day, laving" those deceased creatures with amrita, by means of his rays that constitue his arms, resuscitate them by that touch !</p>
+<p>Deprived of their prosperity by Vasava, it is here that many sinful Diinavas live confined, defeated by him and afflicted by Time.§</p>
+<p>It was here that the Lord of all creatures— the great Master of all created things—Mahadeva — had practiced the severest of ascetic austerities for the benefit of all creatures.</p>
+<p>Here dwell many regenerate and great Rishis addicted to vows called Go and emaciated with the reoitatoin and study of the Vedas, and who, having sus­ pended the vital air called Prcina, have attained to heaven by force of their austerities.</p>
+<p>A man is said to adopt the vow<sup id="fnref:p333-1"><a class="footnote-ref" href="#fn:p333-1">9</a></sup> called Cro when he sleepeth wherever he listcth, and when he subsisteth on anything that others place before him, and is clad •with robes that others may supply.</p>
+<p>Here in the race of the celebrated elephant Supratika were born those best of ele­ phants known by the names of Airavana, Vamana, Kumuda, and Anjana, the first being the king of his tribe.</p>
+<p>Look, O Matali, if there be any bridegroom here that is distinguished bj' the possession of superior merits, for then I will go to him for respectfully soliciting him to accept thy daughter ! hold, here lieth an egg in these waters, blazing with beauty 1 From the comencement of the creation it is here.</p>
+<p>It moveth not, nor doth it burst.</p>
+<p>I have never heard anybody speaking of its birth or nature.</p>
+<p>Nobody knoweth who its father or mother is.</p>
+<p>It is said, O Matali, that when the end of the world cometh, a mighty fire bursts forth from within it and spreading consumeth the three worlds 'with all their mobile and immobile population'—Hearing these words of Narada, Matali answered him, saying,— No one here seems to me to be eligible.</p>
+<p>Let us go hence, therefore, without delay !— ’</p>
+<p>S ection XCIX.</p>
+<p>“ Narada said,— Here is that spacious and clebrated cily of cities, called Hiranyapura, belonging to the Daily as and D&amp;nanas possessing a hundred diverse kinds of illusion.</p>
+<p>Hero in these regions called Patala, it hath been built with great care by the divine artificer and planned by the Dtinava Maya. Endued with great energy and heroism, many D inavas, having obtained boons (from Brahman) in days of old, lived here, exhibiting a thousand different kinds of illusion.</p>
+<p>They were incapable of being vanquished by Cakra or any other celestial, that is, by either Yarna, or Varuna, or the Lord of treasures</p>
+<p>(Kuvera).</p>
+<p>Here dwell, 0 Matali, those A suras called Kalakhanjue who sprang from Vishuu, and those Rdkshasas also called Ydiu.dk iiias who sprang from the feet of Brahman.</p>
+<p>All of them am endued with frightful teeth, terrible impetus, the '. peed and prowess &gt;f the wind, and great energy depending</p>
+<p>Nivdtalcavachas who are invincible in battle, have their abode here.</p>
+<p>Thou knowest how Cakra is unable to vanquish them.</p>
+<p>Many times, O Matali, thou, with thy s o d. Gomukha, and the chief of the celestials and lord of Cachi along with his son, hadst to retreat before them !</p>
+<p>Bc-hold their homes, O Matali, that are all made of silver and gold and well-adorned with decorations applied according to the rules of art.</p>
+<p>All those mansions are decked with lapis lazuli and corals, and made effulgent with the lustre of the Arlcasphatika* and the radiance of the gem called Vajrasara. Aud many of those palatial residences seem as if they are made of shilling earth, or of those gems called Padmaragas, or of bright marble, or of excellent wood.</p>
+<p>And they are also possessed of the radiance of the sun or blazing fire.</p>
+<p>And all the edifices, adorned with gems and jewels, are very high and stand close to one another.</p>
+<p>Ot spacious proportions and great architectural beauty, it is impossible to say of what material these mansions are built or to describe their style of beauty. Iudeed, they are exceedingly beautiful in consoquouce of their decorations.</p>
+<p>Behold these retreats of the Daityaa for re­ creation and sport, these beds of theirs for slcpp, these costly utensils of theirs set with precious stones, and these seats also for their use !</p>
+<p>Behold these hills of theirs looking like clouds, these fountains of water, these trees also that move of their own will and that yield all fruits and flowers that one may ask.-f</p>
+<p>See, O Matali, if any bridegroom may be had hero,<sup id="fnref:p335-1"><a class="footnote-ref" href="#fn:p335-1">10</a></sup> 'acceptable to thee !</p>
+<p>If no one can be found, we will, if thou likest, go hence to some other part of the world ’— Thus addressed, Matali answered Narada, saying,— 0 celestial JRishi, it hehoveth me not to do anything that may be disagreeable to the dwellers of heaven!</p>
+<p>The gods and the Danavas, though brothers, are ever at hostility with each other. How can I, therefore, make an alliance with those that are our enemies ? Let us repair, therefore, to some other place.</p>
+<p>It behoveth me not to search among the Danavas!</p>
+<p>As regards thyself, I know that thy heart is ever set on fomentingquarrels !— ’ ”</p>
+<p>S ection C.</p>
+<p>“ ‘Narada said,— This region belongeth to the birds all of . horn possess excellent feathers.</p>
+<p>They all subsist on snakes. .1 hc-y never feel any fatigue in putting forth their prowess, or in making journeys, or in bearing burthens.</p>
+<p>This race. O charioteer, hath multiplied from the six sons of Gadura. They are Sumukha, Sunaman, Sunetra, Suvarchas, Surucli, and that prince of birds called Suvala.</p>
+<p>Born of Katjyapa’s line and enhancing the glory of Vinata’s race, many winged creatures, the foremost of their species, have by begetting children founded and increased a thousand dynasties of birds ad endued with nobility of blood.</p>
+<p>All these creatures are endued with great prosperity, have the auspicious whirl called Nrerwitm, possess great wealth, and are inspired with great might.</p>
+<p>By their acts they may be said to belong to the K&amp;hatriya order, but they are all without any compassion, subsisting ns they do on snakes.</p>
+<p>They never attain to spiritual 1 ilightcnraent in consequence of their preying on their kinsni-n.*</p>
+<p>I will now enumerate the chiefs by their names, listen 1" in</p>
+<p>0 Matali!</p>
+<p>This race is much regarded in consequence of the favor that is shown to it by Vishnu.f</p>
+<p>They all wor-<sup id="fnref:p336-1"><a class="footnote-ref" href="#fn:p336-1">11</a></sup><sup id="fnref:p336-2"><a class="footnote-ref" href="#fn:p336-2">12</a></sup> ship Vishnu, and Vishnu is their protector.</p>
+<p>Vishnu always dwelleth in their hearts, and Vishnu is their great refuge. These then are their names:— Suvarnachuda, Naga^in, Da­ nina, Chandatundaka, Anila, Amtla, Viealaksha, Kundalin, Pankajit, Vajravishkambha, Vainateya, Vamana, Vatavega, Diqachakshu, Niraisha, Animisha, Trirava, Saptarava, Valmiki, Dipaka, Daityadwipa, Saridwipa, Sarasa. Padmaketana, Sumuhka, Chitraketu, Chitravara, Anagha, Meshahrit, Kumuda, Daksha, Sarpanta, Somabhojana, Gurubhara, Kapota, Suryanetra, Chirantaka, Vishnudharman, Kumara, Parivarha, Hari, Suswara, Madhuparka, Hernavarna, Malaya, Mataricwan, JSTieakara, and Divakara !</p>
+<p>These sons of Gadura that I name dwell in only a single province of this region.</p>
+<p>I have men­ tioned those only that have won distinction by might, fame, and achievements.</p>
+<p>If thou Iikest none here, come, we will go hence, 0 Miltali!</p>
+<p>I will take thee to another region where thou mayst find an eligible husband for thy daughter !— ’ ”</p>
+<p>S ection Cl.</p>
+<p>‘Narada said,— The region where we now are is called Jlascitahi and is the seventh stratum below the Earth.</p>
+<p>Here dwelloth Surabhi the mother of all kine, she who was born of the Amrita.</p>
+<p>She always yieldeth milk which is the es­ sence of all the best things of the earth, and which, excellent as it is and the one taste, springeth from the essunee of the mx different kinds of tastes (that are talked of).</p>
+<p>The faultless Suravi herself sprang in days of old from the mouth of the Grandsiro gratified with drinking the A m rita and vomitting the host of things*</p>
+<p>A single jet only of her milk, falling on the earth, created what is known as the sacred and the excellent</p>
+<p>Milky ocean. ’</p>
+<p>The verge of that ocean all round is always covered with white foam resembling a belt of flowers.</p>
+<p>Those best of ascetics that are known by the name of the / o.un-drinkers dwell around this ocean, subsisting on that foam only. They are called Foam-drinkers because they f. the ctn ami the Uiahinaii.t.—T the practiclalofThens f 1QS f°am'</p>
+<p>Engaged in known to fear then ' Ve,esr 0 austenfcles, the very gods are Mafcali e</p>
+<p>Fl°m herare bora four other kine, O ca lled h e P0 ' ”g,the fM" '1Ua''lerS » “ 4 therefore, are they</p>
+<p>° f i h °</p>
+<p>(D ikpali).</p>
+<p>Bora of Siirnni'</p>
+<p>Wh° S“ P!&gt;orletb the ™tcm quarter is called</p>
+<p>Z , Sb» " b« »"PP»«c.h the southern quarter is called whf hafc iHustnous cow, 0 Matali, of universal form L t r r r the western *«•« ^ comnri</p>
+<p>° f Subhadr*-</p>
+<p>The northern quarter pns ng the regxon of virtue, and called after Kuvera the d1l aS,lr! 8' is supported by the cow named Sarvaktmthe gods&gt; urufclng the Asuras, and making the y ,a.mount“ ° their pole, churned the waters of the ocean P r t t T</p>
+<p>"'iae Call6d V'~m i ’ and (^ e goddess of • 1 n &gt; aad Grace called) Laksmi, and Amrita, and that prince oi steeds called Uchai5ravas, and that best of gems -.a led Kanstubha.</p>
+<p>Those waters, 0 Matali, that yielded these precious things had all been mixed with the milk of those four</p>
+<p>As regards Surabhi, the milk she yieldeth becometh W A S unto those that live on Sudha, Swadhd unto those that live on Swadha, and Am rita unto those that live on A m n ta.f</p>
+<p>The couplet that was sung by the dwellers of , ‘satxla m days of old is still heard to be recited in the world by persons of learning.</p>
+<p>That couplet is this,-N eith er in the r y w of the Ndgas, nor in Suwrga, nor in Vimdna, nor in 1 npishtapa is residence so happy as in Hasdtala !— ’ »<sup id="fnref:p338-1"><a class="footnote-ref" href="#fn:p338-1">13</a></sup><sup id="fnref:p338-2"><a class="footnote-ref" href="#fn:p338-2">14</a></sup></p>
+<p>S ectio n. CII.</p>
+<p>‘“ Narada said,— This foremost of cities that thou beholdest and which resembles the Amaravati of the chief of the celestials himself, is known by the name of Bhogavati.</p>
+<p>It is ruled over by Vasuki, the king of the Nagas.</p>
+<p>That Cesha dwclleth here who in consequence of his ascetic austerities of the foremost order is able to support this earth with all her greatness.</p>
+<p>His body is like that of the White mountain. is decked in celestial ornaments.</p>
+<p>He hath a thousand heads. His tongues are blazing like flames of fire, and he is endued with great strength.</p>
+<p>Tnere dwell in happiness innumerable Nagas—sons</p>
+<p>Surasa— possessed of diverse forms and decked in ornaments of diverse kinds, bearing the signs of gems, Swastika, circles, and drinking vessels.</p>
+<p>All of them are endued with great strength and are by nature fierce. Some have a thousand heads, some five hundred, some hundred, and some three.</p>
+<p>And some have two heads, and some five, and some have seven faces !</p>
+<p>Aud all of them are possessed of huge bodies that resemble the mountains stretching over the earth.</p>
+<p>Millions and tens of millions are they, in fact, uncountable, even as regards those of them that belong to a single race !</p>
+<p>Listen, however, to me ns I name a few of the more famous ones amongst them.</p>
+<p>They are A asuki, Inkshaka, Karkotaka, Dhananjaya, Kaliya, Nahusha. Kamvala, A&lt;;watara, Vahyakuuda, Maui, Apurnna, Khagn, Vamnnp,, Elapatra, Kukura, Kukuun , Aryaka, Naudaka. Kalaca. Pot aka, Kailasnka, Piujarnka, Airavata, Sumanmukha. Dudhimukhn, Cankha, Narnia, Upanandaka, Apta, Kctaraka, Cil.hi, Nish thuraiia, Tittiri, Hastibhadra Kumuda, Miylapind&amp;ka, the two Padmas, Pundarika, Pushpa, Mudgaraparuaka, Karavira, Pitharaka, Samvritta, Vritta, Piudara, A’ilwapatra</p>
+<p>Mushii.ada, Cirishaka, Dili pa, C&amp;ukha-tprsha, Jyoti;hi a, A pa raj it a, Kauravya, Dhritaraslstra Kuhara, Km a mi Virajas, Dharana, Suva.hu, Mukltara, Jaya, Vadhiiw, Audha, Visuudi, A irasa, and Surasa.</p>
+<p>Those and many other? the: • are amongst the i na m a h a b h a iu t a.</p>
+<p>[R baqavat. °f Ka^yapa !</p>
+<p>See, 0 Matali, if there is anybody here whom thou canst elect!— ’</p>
+<p>Kanwa continued,— ‘Matali meanwhile had been looking attentively at a person that stood by.</p>
+<p>And after Narada had ceased speaking, the celestial charioteer with a gratified mien asked the Rishi, saying,— Of what race is he the delighterthat comely youth of great radiance— who standeth before iiyaka</p>
+<p>Kauravya’s line ?</p>
+<p>Who is his father, and whe his mother ?</p>
+<p>Of what Naga’s race is he ?</p>
+<p>Indeed, of what line doth he stand as a nigh flagstaff?</p>
+<p>In consequence of his intelligence, his patience, his beauty, and his youth, my heart, O celestial Riahi, hath been attracted towards him 1</p>
+<p>That youth will make the best of husbands for my Guuakeiji!— ’</p>
+<p>“Kanwa continued,— Beholding Matali’s gratification at seeing the Naga called Sumukha, Narada informed him of the nobility ot his parentage and his feats.</p>
+<p>And he said,— Born in the race of Airavata, this prince of Nagas is named Sumukha.</p>
+<p>He is the favourite grandson of Ary aka and the daughtar’s-son of Vamana.</p>
+<p>The father of this youth was, O Matali, the Naga called Chikura !</p>
+<p>Not long before was ho slain by Vinata’a son '— Hearing this, Matali became highly pleased, and addressing Narada, the charioteer said,— This beat of Na/as is, O sire, very acceptable to me for a son-in-law !</p>
+<p>M me an endeavour to secure him, for I am highly pleased at the thought of bestowing on this Naga, 0 Muni, my dear daughter !— ’ ”</p>
+<p>S ection CIII.</p>
+<p>“ 'Narada then said,—This one is a charioteer of the name of Matali,</p>
+<p>He is, besides, a dear friend of Cakra.</p>
+<p>Pure in conduct, he hath an excellent disposition and possesses numerous virtues.</p>
+<p>Endued with strength of mind, lie hath groat energy and great might.</p>
+<p>He is the friend, counsellor, and charioteer of Cakra.</p>
+<p>It has been seen in every battle that small is the difference that exists between him and V&amp;suva as regards prowess and strength,</p>
+<p>Iu all the battles, .vS&amp;y' between the gods and the /Uuras, it is this Matali that driveth, by his mind alone, that ever-victorious and best of ears belonging to Indra which is drawn by a thousand steeds ! Vanquished by Matali by his management of the steeds, the enemies of the gods are subjugated by Vasava by the use of his hands !</p>
+<p>Defeated beforehand by Matali, the Asuras are subsequently slain by Indra !</p>
+<p>Matali hath excellent daughter who in beauty is unrivalled in the world.</p>
+<p>Truthful and well-behaved and possessed of every accomplishment, she is known by the name of Gunakegi.</p>
+<p>He was carefully searching the three worlds for an eligible bride-groom. thou that art possessed of the splendour of a celestial, thy grandson Sumukha hath become acceptable to him as a husband for his daughter.</p>
+<p>If, O best of serpents, this pro­ posal be acceptable to thee, quickly make up thy mind, Q Aryaka, to take his daughter in gift for thy grandson ! Lakshmi in Vishnu’s house, or Swaha in that of Agui, so let the slender-waisted Gunakeji be a wife in thy race !</p>
+<p>Let Guuakegi, therefore, be accepted by thee for thy grandson, like G’achi for Vasava who deserveth her.</p>
+<p>Although this youth hath lost his father yet we choose him for his virtues, and for the respectability of Airavata and thy own.</p>
+<p>Indeed, it is in aonsequeuce of Sumukha’s merits, his disposition, purity, self-restraint, and other qualifications, that Matali hath cmie himself, desirous of giving away his daughter unto him ! It behoveth thee, therefore, to honor Matali !—’</p>
+<p>“Kanwa continued,— ‘Thus addressed by Narada, Aryaka, beholding his grandson elected as a bridegroom and remem­ bering the death of his son, was filled with delight and sorrow at the same time.</p>
+<p>And he then addressed Mirada and said,— How, O celestial JRishi, can I desire Gunakegi for a daugbferiu-law ?• It cannot bo, O groat RLihi, that thy words are not highly honored by me, for who is there that would not desire an alliance with the friend of Indra !</p>
+<p>I hesiiaro, however, O great Mu-ni, in consequence of the instability ot the very cause that would make that alliance lasting !</p>
+<p>O thou of great effulgence, the author of this youth’s being, my son, hath been devoured bj CUduru !</p>
+<p>Wo arc afflict'd with sorrow on that account.</p>
+<p>But worse still, O lord, Vinata’s 6on, at the time of leaving these regions, said,— A fter a month I vnll devour this Swmukha also!— Surely, it will happen as he hath said, for we know with whom we have to deal.</p>
+<p>At these words, therefore, of Suparna, we have become cheerless !— ’</p>
+<p>“ Knmva continued,— ‘Matali then said unto Aryaka,— I have formed a plan.</p>
+<p>This thy grandson is elected by me as my son-in-law !</p>
+<p>Let this Ndga then, proceeding with me and Aiarada, come to the Lord of heaven, the chief of the celestials, O best of Ndgas !</p>
+<p>I shall then endeavour to place obstacles in the way of Suparna, and as a last resource we will ascertain the period of life that hath been vouchsafed to Sumu­ kha.</p>
+<p>Blessed he thou, O Ndga, let Sumuka, therefore, come with me to the presence of the Lord of the celestials!— Saying this, they took Sumukha with them, and all the four, endued with great splendour, coming to heaven, beheld Cakra the chief of the gods seated in all his glory !</p>
+<p>And it so happened that the illustrious Yishnu also, of four arms, wa3 present there.</p>
+<p>Narada then represented the whole story about Matali and his choice !’</p>
+<p>“Kanwa continued,— ‘Hearing all that Narada said, Yishnu directed Purandara the Lord of the universe, saying,— Let Amrita be given to this youth, and let him be made immortal like the gods themselves !</p>
+<p>Let Matali, and Narada, and Sumukha, 0 Vasava, all attain their cherished wish through thy grace !—Purandara, however, reflecting on the prowess of Yinata’s son, said unto Yishnu,— Let Am rita be given unto him by thee!— Thus addressed, Vishnu said,— Thou art the Lord of all mobile and immobile creatures !</p>
+<p>Who is there, (&gt; lord, that would gainsay a gift that may be made by thee !</p>
+<p>At these words, Cakra gave unto that Ndga length of days. The slayer of Vala and Vritra did not make him a drinker ot Amrita.</p>
+<p>Sumukha, having obtained that boon, became SuravMfi* (in reality) for his face was suffused with marks of joy.</p>
+<p>And having married Matali’s daughter, he cheerfully returned home,</p>
+<p>Aud Narada and Aryaka also, filled with<sup id="fnref:p342-1"><a class="footnote-ref" href="#fn:p342-1">15</a></sup> delight at the success of their object, went away, after having worshipped the glorious chief of the celestials.’ ”</p>
+<p>S ection C IV.</p>
+<p>“Kamva said— ‘Meanwhile, 0 Bharata, the mighty Cladura heard wlint had happoued, viz, the bestowal by Cakra ot length of days on the Nag a Sumukha.</p>
+<p>And inflamed with great anger, that ranger of the firmament, Suparna, obstruct­ ing the three worlds by the hurricane caused by the flapping of his wings, quickly came to Yasava.</p>
+<p>And Go dura said,— 0 illustrious one, disregarding me why hast thou interfered with my sustenance !</p>
+<p>Having granted me a boon of thy own will, why dost thou now withdraw it ? The Supreme Lord of all creatures hath, from the beginning, ordained what my food is to be !</p>
+<p>Why dost thou then obstruct that ordinance ?</p>
+<p>I had selected this great Ndga, and had made an appointment in respect of time, for with the meat of his body, O god, I had intended to offer sustenance to my numerous progeny !</p>
+<p>When he, therefore, hath obtained a boon from thee and hath become unslavable by me, how can I henceforth dare kill another of his species ?</p>
+<p>Dost thou port thus, O Yiisava, as thou listoat ?</p>
+<p>I, however, shall have to die, as also the members of my family, and the servants whom I have engaged in my house !</p>
+<p>That will, I think, gratify thee, 0 Vastfr.’a ! Indeed, O slayer of Yala and Vritra, 1 deserve all this, nay moro, since being the lord of the three worlds in might I yet consented to become the servant of another 1</p>
+<p>O monarch of the three worlds, Vishnu, however, is not the only cause of my inferiority, for though, O Vasava, I am quite thy equal yet the sovereignty of the three worlds rosteth in thee, O chief of the celestials!</p>
+<p>Like thee, I also have a daughter of Dal - h i for my mother and Kagyapa for my father</p>
+<p>Like thee, I also can without any fatigue, bear the weight of the three worlds!</p>
+<p>I havt strength that is immeasurable and incapable of being resisted by any creature,</p>
+<p>In the war wilh the Daityas I also achieved grand feats.</p>
+<p>Crut;u;ri. and Crutasena, and ivpswat. and Rocbanamukhn, and J'lasrutn and Kalakaksha amongst the sons of Diti were slain by me !</p>
+<p>Perching yet on the flagstaff or thy younger brother’s car, I carefully protect it in battle, and sometimes also I bear that brother of thine on my back.</p>
+<p>It is, perhaps, for this that thou disregardest m e!</p>
+<p>Who else in the universe is there that is capable of bearing such heavy burthens ?</p>
+<p>Who is there that is stronger than myself ?</p>
+<p>Superior though I am, I yet bear on my back this younger brother of thine with all his friends ! When, however, disregarding me thou hast interfered with my food, thou hast, O Vasava, inflicted disgrace on me like this younger brother of thine that had hitherto been disgracing me by making me bear him on my back !</p>
+<p>As regards thyself, O Vishnu, amongst all those endued with prowess and strength that have been born of Aditi’s womb, thou art superior in strength i Yet thee I bear without any fatigue on only one of my feathers !</p>
+<p>Think coolly then, O brother, who amongst us is stronger !— ’</p>
+<p>“Kanwa continued,— ‘Hearing these proud words of that bird foreshadowing danger, the bearer of the discus, provok­ ing Tarkshya still more, said unto him,— Though so very weak, why dost thou, 0 Gadura, yet regard thyself strong ! O oviparous creature, it ill behoveth thee to vauut thus in our presence!</p>
+<p>The three worlds united together cannot bear the weight of my body !</p>
+<p>I myself bear my own weight and thine also!</p>
+<p>Come now, bear thou the weight of this one right arm of mine !</p>
+<p>If thou canst bear even this, thy boast would be regarded as reasonable-Saying this the holy one placed his arms on Gadura’s shoulders.</p>
+<p>Thereupon the latter full down, afflicted with its weight, confounded, and deprived of his senses.</p>
+<p>And Gadura felt that the weight cf that one arm of Vishnu was as great as that of the entire Earth with her mountains !</p>
+<p>Endued with might infinitely greater, Vishnu, however, did not afflict him much.</p>
+<p>Indeed, Achyuta did not take his life.</p>
+<p>That ranger of the sky, afflicted then by that immense weight, gasped for breath, ond began to cast off his feathers.</p>
+<p>With every limb weaken­ ed and utterly confounded. Gadura was almost deprived of</p>
+<p>The winged off-pring of Vmata then, thus con- Cy...founded and almost deprived of his senses, and rendered Utterly helpless, bowing unto Vishnu with bent head, feebly addressed him, saying,— 0 illustrious Lord, the essence of that strength which sustains the universe dwelleth in this body of thine !</p>
+<p>What wonder, therefore, that 1 should be crushed down to the earth by a single arm of thine stretched out at thy pleasure!</p>
+<p>It behoveth thee, 0 divine Lord, to forgive this winged creature that perches on thy flagstaffthis fool intoxicated with pride of strength* but now ren­ dered utterly helpless !</p>
+<p>Thy great strength, O divine Lord, was never known to me before !</p>
+<p>It was for this that I regard­ ed my own might to be unequalled !— Thus addressed, the illustrious Vishnu became gratified, and addressing Gadura with affection, said,— Let not thy behaviour be such again __ And saying this, Upendra threw Sumukha with the toe of his foot upon Gadura’s breast.</p>
+<p>And from that time, O king, Gadura hath ever lived in friendship with that snake.</p>
+<p>It was thus, O king, that the mighty and illustrious Gadura the son of Vinata, afflicted by the might of Vishnu, was cured of his pride !’</p>
+<p>“Kanwa continue 1,— ‘In the same way, O son of Gfindhari, thou livest, O son, as long as thou approachest not the heroic sons of Pandu in battle !</p>
+<p>Who is there whom Bhima, that foremost of smiters, that mighty son of Vayu, and Dhannnjaya the son of Indrn, cannot slay in battle !</p>
+<p>Vishnu him­ self, and Vayu, and Cakra, and Dharma, and the A^wins,— these gods are thy enemies ! Let alone an encounter with them, thou art not competent to even look at them on the field ! Therefore, O prince, do not set thy heart upon war; let peace be made through the agency of Vasudova !</p>
+<p>It behoveth thee to save thy race thus !</p>
+<p>This great ascetic Narada witnessed with his own eyes the incident (I have related to thee) about the greatness of Vishnu, and know that this Krishna is that<sup id="fnref:p345-1"><a class="footnote-ref" href="#fn:p345-1">16</a></sup><sup id="fnref:p345-2"><a class="footnote-ref" href="#fn:p345-2">17</a></sup></p>
+<p><em>Scan pages 325–345 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Mahabharata_of_Krishna-Dwaipayana_Vyasa:_Ud.../nid=243303">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p325-1">
+<p>Car*, elephants, horse, infantry, vehicles other than oarr nni V -Triors fighting from the backs of cairn-) ..&#160;<a class="footnote-backref" href="#fnref:p325-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p327-1">
+<p>Kakadilca—a weapon that makes car-warriors and elephant-war* riora fall down senseless ou the cara and elephants from which they fight. ThiB weapon is also known by the Mine of Praswdpana.</p>
+<p>Cujca is that weapon which, when shot, makes steeds and elephants unable to walk, all of them being entrapped like birds in a spring. This is also known by the name of Mohana.</p>
+<p>Naka is that weapon by which the person etruck is made to behold the heavens, i. e, that which maddens a person and deprives him of his senses.</p>
+<p>Akshi-sarUarjana is scarcely a physical weapon, being only a Mantra.</p>
+<p>When recited, a mere look of the reciter makes all hostile warriors tremble in fright.</p>
+<p>Santana include*</p>
+<p>the oeler.tial weapons called Aindrat, &amp;.e,.</p>
+<p>It helps to create a ceaseless/low of weapons although only a single weapon is shot</p>
+<p>Nartana is th.is weapon by which the person struck is made to dance about in a frantic way.</p>
+<p>It is also called the Pa tcha weapon.</p>
+<p>OKora, called .also the Pd tihata, creates a terribl* havoa, or a ceaseless slaughter of hostile warriors.</p>
+<p>Asyamodaka t also eallrd Y&amp;mya.</p>
+<p>When shot (with the help</p>
+<p>th.- r:i‘.on ciru i:; 1 inueli :tek.i death tn scni^ frightful form.—T.&#160;<a class="footnote-backref" href="#fnref:p327-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p328-1">
+<p>f a tiidkwaja—having the image of the ape on liis banner.</p>
+<p>It is suwayt, difficult to render these words introduced in the midst of a sen- Knee'.viOi'cl resorting to a construction that is certainly slovenly; on the&#160;<a class="footnote-backref" href="#fnref:p328-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p328-2">
+<p>1 her hand, compounds in</p>
+<p>English, like ape-bannered, are rc j • !y admissible in any writing that pretends to be classical. English tiarsUiorn, however, from Sanskrit are often obliged to use such com* j;eu..ds, whether they arc admissible or not, to avoid slovenliness of cowtruotioti.</p>
+<p>Amongst others, i find that Air.</p>
+<p>Dav’es, the learned tram later of the BhagavadgitA, uses the; word. Professor Wilson is for nsuig wolds of this kind.—T.&#160;<a class="footnote-backref" href="#fnref:p328-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p331-1">
+<p>Xtis impossible to render the elegance and chastity of the original when the whole meaning depends, as lure, on an ctvmoiigieal connec­ tion of the words used.</p>
+<p>The fact is, the wine called I druni is known by the name of Surd.</p>
+<p>The gods also are called the Suras.</p>
+<p>Tlio true ety­ mology of the word Sura is one having or owning Sura.</p>
+<p>Literally ren­ dered, the passage would road,—“The Suras hav. - ttaiued to their state of being Sura owing to this Sura."- -T.</p>
+<p>I 1 read A’lrjitds for Nirmitas. - T&#160;<a class="footnote-backref" href="#fnref:p331-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p332-1">
+<p>JJt.&#160;<a class="footnote-backref" href="#fnref:p332-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p332-2">
+<p>when the hour of action cometh.—T.&#160;<a class="footnote-backref" href="#fnref:p332-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p332-3">
+<p>( jirofer to rend, with t-h* bunlwau ruiidit; Cnkrtna fox’ Chakrc after if a hat.—T. I Calluil aUo iho Yadavd-Jim,— T.&#160;<a class="footnote-backref" href="#fnref:p332-3" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p333-1">
+<p>The allusion is to the incarnation of Vishnu as the Ilorte-neclod. Nilalantha explains SuvanUlkhyam Jar/at to be I ciiu prupuneha, i, a, the wholu Vadu-s with all their contents</p>
+<p>According to him, the sense of the passage is that Vishnu in that form swells with his own voice the Vtdin notes chauuted by the Bnihmanas.—T.</p>
+<p>t Patanti Jalarn sravantiti pv.altim.</p>
+<p>Thus Is'ilakautha.—T.</p>
+<p>t '■ o. water, which is supposed to be tin rays i f the moon, the moon itself, in Hindoo cosmogony, having a watery origin.— T.</p>
+<p>S This expression is frequently used to signify misfortune or ill-luck. Ouii ia said to be “afflicted by Tune when he is overwhelmed by mufoi tune or adversity.— T. nil powers of illusion, Besides these, another ' lass of Udnuvas&#160;<a class="footnote-backref" href="#fnref:p333-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p335-1">
+<p>Arka-sph&lt;xtik&lt;i is sometime* employed to signify the flower c.iIlH Akanda which is very white and which belongs to the natural order Cu-lotropis Gigantca.</p>
+<p>I prefer, however, to read it as a compound, not signifying the euu and the crystal, but a gem called by that name._T.</p>
+<p>T Kii mcxhdr in at and AdniipushpapJialdn.</p>
+<p>The first word, literally rendered, would mean “moving at will.”</p>
+<p>But at win -o will 1 doubt, Hindoo poets often speak of trees moving of their own wd. Jiut I oti:«pect the ancient (...cts allude, in (Iivm- inMaitr. , to</p>
+<p>i.'Kflv plants oh movable tubs.</p>
+<p>I offer the suggi .tion for what it I.. worth. £ Initial !v, K-i... ipoth/wp/i</p>
+<p>&lt;•&gt;, li.tually moaning '.Molding Unwcr.i ami fruits at will, refer- to those lice that vici.l fruits and *’ .v...i. ;u ,,u tsMons of the year. -T&#160;<a class="footnote-backref" href="#fnref:p335-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p336-1">
+<p>For the snakes are the kinsmen of the birds</p>
+<p>The former arc the na of [Skt.]</p>
+<p>by bin wife Kadru, while the latter are the children cf the Clinic father by bis other wife Vinata.—T.&#160;<a class="footnote-backref" href="#fnref:p336-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p336-2">
+<p>fi.olnrn who in the founder of the »ae«, be&amp;relh Viehma, and also fill' ii "i» tlu fligntall -f Vinlmn .; cu r—T.&#160;<a class="footnote-backref" href="#fnref:p336-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p338-1">
+<p>♦ t he construction of the original is so idiomatic that I have been Mdiged to render thesetwoJ&amp;foa rather freely.</p>
+<p>A literal rendering would be so roundabout that tl.e reader would scarcely catch the moaning.—T&#160;<a class="footnote-backref" href="#fnref:p338-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p338-2">
+<p>Hy S‘M d ia mrallt *'he</p>
+<p>; by Smdhd, the food oi the PUrU ; and by Aomta, the food of the gods.</p>
+<p>What these things wen? it is Huaiocly possible to _m. _X.&#160;<a class="footnote-backref" href="#fnref:p338-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p342-1">
+<p>Tut, one that hath a beautiful or excellent face.—&#160;<a class="footnote-backref" href="#fnref:p342-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p345-1">
+<p>bearer of the discus and the mace !’ ”&#160;<a class="footnote-backref" href="#fnref:p345-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p345-2">
+<p>Vv.'zdxfpavidogdk-xtya (omitting the genetiw suffix) is lit., *Von- Mimed with</p>
+<p>of strength,” Some te&amp;U road ' which u inooiTect* —T*&#160;<a class="footnote-backref" href="#fnref:p345-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="mahaprasthanika-parva.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 9. MAHAPRASTHANIKA PARVA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+9. MAHAPRASTHANIKA PARVA
+</div>
+</div>
+</a>
+<a href="moksha-dharma-parva.html" class="md-footer__link md-footer__link--next" aria-label="Next: 11. MOKSHA DHARMA PARVA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+11. MOKSHA DHARMA PARVA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

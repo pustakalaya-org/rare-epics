@@ -1,0 +1,820 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-ic-243303-text/adi-parva.html">
+<link rel="prev" href="contents-4.html">
+<link rel="next" href="udyoga-parva.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=2ead9771f8"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. ADI PARVA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-adi-parva" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. ADI PARVA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Mahabharata of Krishna-Dwaipayana Vyasa: Udyogaparva (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. ADI PARVA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="adi-parva.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. ADI PARVA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-adi-parva" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 ADI PARVA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="udyoga-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. UDYOGA PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bhishma-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. BHISHMA PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="drona-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. DRONA PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karna-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. KARNA PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="shalya-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. SHALYA PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="savarni-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. SAVARNI PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mausala-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. MAUSALA PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mahaprasthanika-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. MAHAPRASTHANIKA PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ashramavasika-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. ASHRAMAVASIKA PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="moksha-dharma-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. MOKSHA DHARMA PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xxxiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Section XXXIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-cxlix.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Section CXLIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-clxxxvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Section CLXXXVI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-adi-parva" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 ADI PARVA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-adi-parva">Chapter 1: ADI PARVA<a class="headerlink" href="#chapter-1-adi-parva" title="Permanent link">&para;</a></h1>
+<h2 id="11-adi-parva">1.1 ADI PARVA<a class="headerlink" href="#11-adi-parva" title="Permanent link">&para;</a></h2>
+<p>by war, but it may be gained by conciliation, and by this means also it may be gained onduringly !’ ”</p>
+<p>Vaicjampayana continued.— “While that valiant scion of Madhu’s race was even continuing his speech, the gallant sou of the race of Cini suddenly rose up and indignantly con demned the words of the former by these words of his.”</p>
+<p>S ection III.</p>
+<p>“ Satyaki said,—‘Even as a man’s heart is, so doth he speak ! Thou art speaking in strict conformity with the nature of thy heart.</p>
+<p>There are brave men, and likewise those that are cowards.</p>
+<p>Men may be divided into these two well-defined classes.</p>
+<p>As upon a single large tree there may be two boughs one of which beareth fruits while the other doth not, so from the self-same line of progenitors may spring per­ sons that are imbecile as well as those that are endowed with great strength.</p>
+<p>O thou bearing the sign of a plough on thy banner, I do not, in sooth, condemn the words thou hast spoken, but I simply condemn those, O son of Madhu who are listening to thy words!</p>
+<p>How, indeed, can he who unhlushingly dares attach even the slightest blame to the virtuous king Yudhishthira be permitted to speak at all in the midst of this assembly ? Persons clever in the game of dice challenged the magnanimous Yudhishthira unskilled as he is in play, and confiding in them he was defeated! Can such persons bo said to have virtuously won the garao ? If they had come to Yudhishthira while playing in his house with his brothers and defeated him there, then what they would have won would have been righteously wou.</p>
+<p>Put they challenged Yudhishthira who was bound in conscience to follow the rules observed by the military caste,* and they won by a trick.</p>
+<p>What is there in this conduct of their? that is righteous ?</p>
+<p>And how can this Yudhishthira hero, hating performed to the utmost the stipulations entered into by<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">1</a></sup> way of stakes in the play, freed from the promise of a so­ journ in the forest, and therefore entitled to his ancestral throne, humble himself ? Even if Yudhishthira coveted other people’s possessions still it would not behove him to beg! How can they be said to be righteous and not intent on usurping the throne when, although the Pandavas have lived out their sojourn of concealment unrecognised, they still say that the latter had been recognised ?</p>
+<p>They were besought by Bhishma and the magnanimous Drona, but they would not yet consent to give back to the Pandavas the throne that belongeth to them by right of birth.</p>
+<p>The means with which I would beseech them would be sharp arrows. shall fight and with a strong hand force them to prostrate themselves at the feet of the illustrious son of Kunti.</p>
+<p>however, they do not fall at the feet of the wise Yudhishthira, then they and their partisans must go to the regions of Yama. When Yuyudhana (myself) is enraged and resolved to fight, they, to be sure, are unequal to with­ stand his impetus, as mountains are unable to resist that of the thunderbolt!</p>
+<p>Who can withstand Arjuna in fight, or him who hath the discus for his weapon in battle, or myseli us well ?</p>
+<p>Who can withstand the unapproachable Bhima ?</p>
+<p>And who, having regard for his life, would come near th twin brothers who firmly grasp their bows and resemble the death-dealing Yama in intelligence ? Who would approach Dlirishtadyumna the son of</p>
+<p>Dropada, or those live - .iv' of the Pandavas who have added bistro to Draupadi's name, rivalling their fathers in valour, equal to them in every respect, and full of martial pride; or him of the powerfull bow, Subh&amp;dra’s son, irresistible by even the gods them­ selves; or Oada, or Pradyumna, or Camva, resembling Yama or the thunderbolt or fire?</p>
+<p>We shall slay Dhritarashtra’s son and Cak ni and Kama in battle, and place the Pandava on the throne!</p>
+<p>There is no sin in slaying them that are bent on slaying us; but to be a beggar before foes is both impious and infamous '■</p>
+<p>I ask you to be diligent in doing that •vrnTi i • heru lii , d--&lt;ir-.d by Yudhishthira.</p>
+<p>Let Pandu’s son get bad. the kingdom resigned by Dhritarashtra</p>
+<p>Either Tlldhishthira should get back his kingdom this very day or all our enemies shall lie down on the earth, slain by me !'</p>
+<p>S ection III.</p>
+<p>“Drupada said,— ‘0 mighty-armed one, it will, without doubt, be even as thou hast said !</p>
+<p>Never will Duryodhana give up the kingdom by peaceful means, and Dhritarashtra, who doats on his son, will follow him in his wish.</p>
+<p>And so will Bliishma and Drona from imbecility, and Kama and Cakuni from folly.</p>
+<p>The words of Valadeva commend themselves to my judgment ; the course pointed out by him should, indeed, be followed by a man who desires peaceful settle­ ment.</p>
+<p>But Duryodhana should never be addressed in mild words. Vicious by nature, he, I believe, cannot be brought io reason by mildness.</p>
+<p>In respect of an ass, mildness is in place, but in respect of animals of the bovine specie*, severity should be resorted to.</p>
+<p>If any one were to speak mild words to Duryo­ dhana, vicious by nature that wicked wight would consider the speaker to be an imbecile person. If a mild course is adopt­ ed towards him, the fool will think that he has won.</p>
+<p>Let us do even this, let us make preparations; let us send word to o.ir friends that they may collect an army for us.</p>
+<p>Bet speedy messengers go to Calyu, and Dhrishtaketu, and Jayatsena, and the prince of the Kekayas. Duryodhana also, on his part, will send word to ull the kings. Right-minded persons, how­ ever, respond to the request of those that first beseech them. Therefore, I ask you to make haste in first preferring your suit to these rulers of men.</p>
+<p>Meseums that a great undertaking is awaiting us.</p>
+<p>Quickly send word to Calya, and to the kings under him, and to king Bhagudatta of immeasurable vn! utr residing on the eastern sea-coast, and to the fierce Hirdikya, and Ahuka, and the king of the Malta s of powerful understand­ ing, and Rochama &gt;.</p>
+<p>Lot Vrihauta be summered and king Scnavindir and Vahlika and Munjake&lt;ja, and the ruler of the Chedis, and Snparyva, and Suvahu ; and that great hero, Paurava ; and also the kings of the Cal.as, the Puhjavas, and the Daradas, and Surari, and Nadija, and king Karimu -hta auiTNila, and the Valiant king Viradharmau ; and Durjaya, and Dantavakra, and Rukmi, and Janamejaya; and Ashada, and Vayuvega, and king Purvapali; and Bhuritejas, and Devaka, and Ekalavya with his sons; and also the kings of the Karusha race, and the valiant Kshemamurti, and the kings of the Kamboja and the Richika tribes, and of the western seaeoast; and Jayatsena, and the king of Kashi, and the rulers of the land of the five rivers, and the proud son of Kratha, and the rulers of the mountain regions, and Janaki, andSu^arman, and Hanirnan, and Potimatsyaka, and the valiant Dhrishtaketu, and the ruler of the kingdom of Pancju; and Paundra, and Dandadhara, and the brave Vrihatsena; and Aparajita, and Nishada and Crenimat and Vasumat; and Vrihadvala of great strength, and Yahu the conqueror of hostile cities; and the warlike king</p>
+<p>Samudrasena with his son; and {Jdbhava, and Kshemaka, and king Vatadhana; and Crutayus, and Dridhayus, and the gallant son of Calwa; and the king of the Kalingas, and Kumara, unconquerable in battle !* Speedily send word to these.</p>
+<p>This is what recommends itself to me. And let this my priest, a learned Brahmana. be sent, O king, j o Dhritarashtra!</p>
+<p>Tell him the words he is to say and what Duryodhaua should be told; and how Bhishma is to be ad­ dressed, and how Drona, that best of car-warriors !’ ”</p>
+<p>S ection IV.</p>
+<p>"Krishna said,—‘These words are worthy of the chief of the Somaka tribe, and are calculated to promote the inter­ ests of Pandu’s son of immeasurable strength.</p>
+<p>As we are desirous of adopting a politic course, this is, no doubt, our first duty; a man acting otherwise would be a great fool. But our relationship to both the Kurus and the Pandas equal, howsoever these two parties may behave with each other.</p>
+<p>Both you and we have been invited here on the occasion oi a marriage.</p>
+<p>The marriage having now been celebrated, let us go home, well-pleased,</p>
+<p>You are the<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">2</a></sup> \:*fto.5. Pahva. ]</p>
+<p>UDYOGA PARVA, foremost of kings, both in years and learning; and here we all, no doubt, are as if your pupils,</p>
+<p>Dhritarashtra has always entertained a great respect for you ; and you are also a friend of the preceptors Drona and Kripa.</p>
+<p>I, therefore, ask you to send a message (to the Kurus) in the interests of the Pandavas.</p>
+<p>We ail resolve even upon this that you should send a message (unto them).</p>
+<p>If that chief of the Kuru race should make peace on equitable terms, then the brotherly feelings between the Kurus and the Pandus will sustain no injury.</p>
+<p>If, on the other hand, the son of 1 'hvitarashtra should wav haughty and from folly refuse to make peace, then, having summoned others, summon us too.</p>
+<p>The holder of Gandiva then will be .fired with wrath and the tlull-headed and wicked Duryodhaua, with his partisans and friends, will meet his fate.’ ”</p>
+<p>Vai(;ampayana said.-—“King Virata, then, having honored Krishna, sent him home with his followers and relatives.</p>
+<p>And after Krishna had set out for Dwarak'i, Yudhishthira and his followers, with king Virata, began to make preparations for war.</p>
+<p>And Virata and his relatives sent word to all the monarchs, and king Drapada also did the same. And at the re-que it of those lions of the Kuru race, as also of the two kings of the Matsyas and the Panchalas, many lords of the earth, poss­ essed of great strength, came to that place with cheerful hearts. And when the sons of Dhritarlshtra heard ihat the Pandavas had collected a large army, they also assembled many rulers of the earth.</p>
+<p>And, O king, at that time the whole land became thronged with the rulers of the earth who were marching to espouse the cause of either the Kurus or the Pandavas. And the land was full of military bands composed of four kinds of forces.</p>
+<p>And from all side? iK forces of those heroes began to pour in.</p>
+<p>And the goddess Earth with hor mount­ ains and forests seemed to tremhl beneath their tread And the king of the Panchalas, having consulted the wishes of Yudhishthira, despatched to the Kurus his own pries i who was old both iu years and understanding.</p>
+<p>S ection V.</p>
+<p>“Drupada said,— 'Of beings those that are endowed with life are superior.</p>
+<p>Of living beings those that are endowed with intelligence are superior.</p>
+<p>Of intelligent creatures men are superior.</p>
+<p>Of men the twice-born are superior.</p>
+<p>Of the twice-born, students of the Veda are superior.</p>
+<p>Of students o. the Veda those of cultured understanding are superior. O f cultured men practical persons are superior.</p>
+<p>And finally, of practical men those knowing the Supreme Being are superior.</p>
+<p>You, it seems to me, are at the very top of those that are of cultured understanding.</p>
+<p>You are distinguished both for age and learning.</p>
+<p>You are equal in intellect to either Cukra or Vrihaspati the son of Angiras.</p>
+<p>You know what kind of man the chief of the Kuru race is, and what kind of man also is Yudhishthira the son of Kunoi. It was with Dhritarilshtra’s knowledge that the Pandavas were deceived by their opponents.</p>
+<p>Though instructed by Vidura he yet follows ln3 sou ! Cakuni advisedly challenged Yudhishthira to a gambling match although the latter was unskilled in gambling while the former was an adept in it! Unskilled in play, Yudhishthira was guileless and firm in following the rules of the military order.</p>
+<p>Having thus cheated the virtuous king Yudhishthira. they will, by no means, voluntarily yield up the kingdom. you speak words of righteousness unto Dhritarashtra, you will certainly gain the hearts of his fighting men. Vidura also will make use of those words of yours and will thus alienate the hearts of Bhishma, and Drona, and Kripa, and others. When the officers of stale are alienated and the fighting men are backward, the task of the enemy will be to gain back their hearts.</p>
+<p>Tn the meantime the Pandavas will, with ease and with then- ..hole hearts, address themselves in preparing the army and in collecting stores.</p>
+<p>And when the enemy’s adhemuts at estranged, and while you are hanging about them, they v d) surely pot be able to make adequate preparations for war.</p>
+<p>This course seems expedient in this wise.</p>
+<p>On your meeting with Dhritarashtra it u possible that Dhritarashtra may ao what you say.</p>
+<p>And as you arc virtuous, you, there­ fore, must act virtuously towards them.</p>
+<p>And to the com­ passionate, you must descant upon the various hardships that the Pandavas have endured.</p>
+<p>And' you must estrange the hearts of the aged persons by discoursing upon the family usages which were followed by their forefathers. I do not? entertain the slightest doubt in this matter.</p>
+<p>Nor need you be apprehensive of any danger from them, for you are a Brahmana, versed in the Vedas; and you are going thither ae an ambassador, and more especially, you are an aged man. Therefore, I ask you to set out without delay towards the Kauravas with the object of promoting the interests of the Pandavas, timing your departure under the</p>
+<p>(astrological) combination called Pushy a and at that part of the day called Jay a.' ”</p>
+<p>Vaisampayana continued.— “Thus instructed by the magna­ nimous Drupada, the virtuous priest set out for the city c di­ ed after the elephant. And that learned man, well-versed in I lie principles of the science of politics, started with a folloy ing of disciples towards the Kurus for the sake of promoting the welfare of Pandu’s sou3.’ ”</p>
+<p>S ection V L</p>
+<p>Vaigampiyana said.— “Having despatched the priest to the city called after the elephant, they sent messengers to the kings of various countries.</p>
+<p>And having sent messengers other places, the Kuru hero</p>
+<p>Dhananjaya, that bull among men and sort of Kunti, himself set out for Dwaraka. And after Krishna, and Vnladeva the descendant of Madhu, bad both departed for Dvaraka with all the rib! hi, the Andhakas, and the Bhojas, by hundreds, the royal son of Dhritarashtra had, by sending secret emissaries, furnished himself with information of all the doings of the Pimlaou, And learning the i Krishna was on his way, the prince went to the city of D. araka by means of tine horns possess iug the speed of the wind, and taking wall him a small number of troops.</p>
+<p>And on that very day the son oi Kunti</p>
+<p>Panclu, Dhan&amp;njaya, also speedily arrived at the beauti­ ful city of the Anarata laud. And the two scions of the Kuril nice, those tigers among men, on arriving there saw that Krishna was. asleep, and drew near him as he lay down. And us Krishna was sleeping, Uuryodhana entered the room, and sat down on a fine seat at the head of the bed.</p>
+<p>And after him entered that wearer of the diadem the magna­ nimous Arjuna,</p>
+<p>And he stood at the back of ine bed, bowing and joining his hands.</p>
+<p>And when the descendant of Vrislmi, Krishna, awoke, he first cast his eyes on Arjuna,</p>
+<p>And hav­ ing asked them as to the safety of their journey, and having fitly bestowed , his greetings upon them, the slayer of Madhu questioned them as to the occasion of their visit. Then Duryodhana addressed Krishna, with a cheerful counte­ nance, saying,— It behoveth you to lend me your help in the impending war.</p>
+<p>Arjuna and myself are both equally your friends.</p>
+<p>And, O descendant of Madhu, you also bear the same relationship to both of us. And today, 0 slayer of Madhu, I have been the first to come to you.</p>
+<p>Right-minded persons take up the cause of him_who comes first t&lt;&gt; them.</p>
+<p>This how the ancients acted.</p>
+<p>And, O Krishna, you. stand nl the very top of all right-minded persons in this world, and are always respected.</p>
+<p>I .ask you to follow the rule of conduct observed by right-minded men!’</p>
+<p>Thereat Krishna replied,</p>
+<p>‘That you have come first, 0 king, I do not in the least doubt.</p>
+<p>But, O king, the son of Kunti, Dhananhae been first beheld by. me.</p>
+<p>On account of yout fiiot arrival, and on account of my having beheld him first, I Bhatl, no doubt, lend my assistance, 0 Suyodhana, to both. But it is said that those who are junior in years should have the fust choice.</p>
+<p>Therefore, Bhananjaya the son of Kunti, is entitled to the first choice.</p>
+<p>There is a largo body of cowherds numbering ten crores, rivalling me strength and known as the Nariyanas, all of whom are able to tight iu the thick ox battle.</p>
+<p>These soldiers, irresistible in battle, shall be sem, to one of you. and I alone, resolved not to fight on the field, and laying down my arms, will go to the other,</p>
+<p>¥ounx.xy,.Q son of Kunti, first select whichever of ,^hese two commends itself to you.</p>
+<p>For, according to law, you have the right to the first choice !’ ”</p>
+<p>Vaiijampayana continued.— “ Thus addressed by Krishna, Dhananjaya the son of Kunti selected Ke?ava who was not to fight on the battle-field, even Narayana himself, the slayer of foes, increate, born among men at his own will,— the foremost of all Kshatriyas and above all the gods and the Danavas.</p>
+<p>And Duryodhana selected for himself that entire army (composed of the Narayauas).</p>
+<p>And, O descendant of Bharata, having obtained those troops numbering thousands upon thousands, he was exceedingly delighted, although he knew that Krishna was not on his side.</p>
+<p>And having secured that army possessed of terrible prowess, Duryodhana went to the son of Rohini, of great strength, and explained to him the object of his visit.</p>
+<p>That descendant of Cura in reply addressed the following words to Dhritaiaslnra’s son,— ‘Thou shouldst remember. O tiger among men, all that I said at the marriage ceremony celebrated by Virata!</p>
+<p>O thou de­ lighter of the race of Kuru, for thy sake I then contradicted Krishna and spoke against his opinions.</p>
+<p>And again and again I alluded to the equality of our relationship to both the parties.</p>
+<p>But Krishna adopted not the views I then expressed; nor can I separata myself from Krishna for even a sing’e moment.</p>
+<p>And seeing that I cannot act against Krishna, oven this is the resolution formed by me, viz., that I will fight neither for Ivunti’s sons nor for you !</p>
+<p>And, O bull of the Bharatas, bom as thou art in Bharata’s race the. is honored by all the kings, go and fight in accordance with the rules of propriety !’ ”</p>
+<p>Valeampayana continued.—“ Thu addressed, Duryudhana embraced that hero wielding a plough for his weapon of battle, and although knowing that Krishna had been taken away from his side, he yet regard' d Arjuna as already vanquished.</p>
+<p>And the royal son of Dhritarashbra the went to Kritavamian.</p>
+<p>And Kritavarman gave him a body of troops numbering an Alslumhini.</p>
+<p>And surrounded by that military host, tcmblc to be­ hold, the Kaurava marched forth di lighting his friends.</p>
+<p>And after Duryodhana had departed, the Creator of the world. Krishna, clad in yellow attire, addressed Kiritin, saying,— ‘For what reason is it that you have selected me who will not fight at all ?’ ”</p>
+<p>“Thereupon Arjuna answered,— 'I question not that you are able to slay them all. I also am alone capable of slaying them, O best of men!</p>
+<p>But you are an illustrious person in the world; and this renown will accompany you.</p>
+<p>I also am a suitor for fame ; therefore, you have been selected by me. hath been always my desire to have you for driving my car. therefore, ask you to fulfil my desire cherished for a long time.’</p>
+<p>“ Vasudeva’s son thereupon said,— ‘It beseems thee well, O Kunti’s son, that thou measurest thyself with me !</p>
+<p>I will act as thy charioteer ; let thy wish be fulfilled.’ ”</p>
+<p>Vaitjampayana continued.— “Then with a glad heart, Kunti’s son, accompanied by Krishna as well as by the flower of the Dajarha race, came back to Yudhishtnira,’ ”</p>
+<p>S e c t io n YU.</p>
+<p>Vai9ampayana said.—“ O king, having learnt the news from the messengers, Calya, accompanied by a large body of troops and by his sous, all of whom were mighty in battle, was coming to the Pandavas.</p>
+<p>His encampment covered an area of one and a half Yojana, so large was the force owned by that best of men.</p>
+<p>He was the master, 0 king, of an Akshaukini and had great prowess and valour.</p>
+<p>And there were in his army heroes bearing armour of various colors, with diverse kinds of banners and bows and ornaments and cars and animals, all wearing excellent garlands, and various robes and o: la­ ments.</p>
+<p>And many foremost of Kshatriyas were the leaders of his troops, dressed and decorated in the manner of then native land by hundreds and thousands.</p>
+<p>And lie proceeded by slow marches, giving rest to hia troops, towards the place where the I’andava was.</p>
+<p>And the creatures of the earth felt oppressed and the earth trembled under the tread of his troops.</p>
+<p>And king Duryodhana, hearing that that magnanimous and mighty huo was on his way, hastened towards him and paid him honors, O best of the P.harata race!</p>
+<p>And he caused finely de­ corated palaces of entertainment to be constructed at different spots for his reception, on beautiful sites, and whither many artists were directed to entertain the guests.</p>
+<p>And those pavi­ lions contained garlands and meat and the choicest viands and drinks, and wells of various forms, capable of refreshing the heart, and tanks of various forms, and edibles, and roomy apart­ ments. And arriving at those pavilions, and waited upon like a very god by the servants of Duryodhana located at differ­ ent spots, Calya reached another house of entertainment resplendent as a retreat of the celestials.</p>
+<p>And there, greet­ ed with choice creature-comforts fit for beings superior to man, he deemed himself superior even to the lord him­ self of the gods and thought meanly of Indra as compared with himself. And that foremost of Kshatriyas, well-pleased, asked the servants, saying,—‘Where are those men of Yudhishlhira, who have prepared these places of refreshment ? Let those men who made these be brought to me. I deem them worthy of being rewarded by me. I must reward them, let it so please the son cu Kunti!’</p>
+<p>The servants, surprised, submitted the whole matter to Duryodhana. And when Calya wTas exceedingly pleased, and ready to grant even his life, Duryodhana, who had remained concealed, came foward and showed himself to his maternal uncle. And the king of the Madras saw him and understood that it was Duryodhana who had taken all that trouble to receive him.</p>
+<p>And Calya embraced Duryodhana and said,— ‘Accept something that you may desire f</p>
+<p>“ Duryodhana thereupon said,—‘0 thou auspicious one, let thy word be true, grant mo a boon 1</p>
+<p>I ask thee to be the leader of all my army 1’ ”</p>
+<p>Vai9an.1pa.yana continued.— “ And hearing this, Calya sail'. —‘Be it so!</p>
+<p>What else is to be done ?’</p>
+<p>And the son of Candhari repeated again and again,—‘It is done!’</p>
+<p>And Calya said,—‘0 Duryodhana, 0 best of men, go to thy o n city. I shall proceed to pay a visit to Yudhishthira, the sub­ duer of foes. O king, I shall speediy conic back, O ruler of men! That best ot men, PAndu’s son Yudhishthira, must, ly all mean®, be visited by me !’</p>
+<p>Aud hearing this, Duryodhana said,—‘0 lei</p>
+<p>O ruler of the earth, having seen the PSndava, come speedily back!</p>
+<p>I depend entirely upon thee, O king of kings !</p>
+<p>Remember the boon that thou hast granted</p>
+<p>And Calya answered,—‘Good betide thee !</p>
+<p>I shall come speedily back.</p>
+<p>Repair to thy cwn city, O protector of men !’ And then those two kings, Calya and Duryodhana, embraced each other. And having thus greeted Calya, Duryodhana came back to his own city.</p>
+<p>And Calya went to inform the sons of Kunti of that proceeding of his.</p>
+<p>And having reached Upaplavya, and entered the encampment, Calya saw there all the sons of Pandu.</p>
+<p>And i’ o mighty-armed Calya, having met the sons of Pandu, accepted as usual water for washing his feet, and the customary gifts of honor including a cow.</p>
+<p>And the king of the Madras, that slayer of foes, first asked them how they were, and then with great delight embraced Yudhishthira, and Bhima, and Arjuna, and the sons of his sister the two twin-brothers. And when all had sat down, Calya spoke to Yudhishthira, the son of Kunti, saying,—‘O tiger among kings, O thou delighter of the race of Kuru, is it all well with thee?</p>
+<p>O best of victors, how fortunately hast thou spent the term of thy residence in the wilderness !</p>
+<p>O king, O k.rd of monarchs, it was an exceedingly hard task that th ju hast performed by dwelling in the wilderness together with thy brothers and this noble lady here!</p>
+<p>An awfully difficult task again was that sojourn of thine,— the period of concealment,— which task also thou hast performed.</p>
+<p>O dee Cendant of Bharata, for one pulled down from a throne it is nothing but hardship that awaits him.</p>
+<p>Where is there any happiness for him,</p>
+<p>O king!</p>
+<p>O afflicter of thy foes, in compensation for all this vast misery wrought by Dhritara.-:h Ira’s son, thou wilt attain to proportional happiness after having killed thy foes!</p>
+<p>great king, O lord of men, die ways of the world are known to thee! Therefore,</p>
+<p>O my son, thou art never guided by avarice in any of thy dealings!</p>
+<p>O descendant of Bharata, do thou tread on the foot-prints of ancient saintly kings !</p>
+<p>My son, Yudhishthira, be steady in the path of liberality, and self-abnegation, and truth'</p>
+<p>And, Qroval Yudhishthira, mercy and self-control.</p>
+<p>Our beloved countryman,</p>
+<p>We, the students of the Senior B. A. class, Cental College, have raised subscrintions among ourselves (as mentioned below).</p>
+<p>We have sent you today the amount of Rs 10 in the form of r, money order in the name of our class-mate, T. M. Ramiah. We beg you o be kind enough to accept it as our humble help towards the coat of your patriotic undertaking i. e. the English translation you are publishing of the noblest of our national Epics, the Mahabharata of Vyasa. From the bottom of our hearts we pray to God to enable you to succeed in your sacred task.</p>
+<p>We arc</p>
+<p>Yours faithfully the Students of the Senior B. A. class,</p>
+<p>Central College, Bangalore.</p>
+<p>lie. Ana</p>
+<p>Rs- Ana. Mr. Dasanna</p>
+<p>Mr. C. Chokkannah</p>
+<p>L. Jaya Rao</p>
+<p>“ B. N. Nanjundiah</p>
+<p>V. Naraainha Iyengar 8</p>
+<p>“ K. Anantha Iyengar</p>
+<p>Srinivasa Rao</p>
+<p>“ B. Subba Rao “ T. Ramaswamy Iyengar11</p>
+<p>“ P. T. Krishnaswamy Naidu 4</p>
+<p>Duggappiah S. N.</p>
+<p>“ M. S. Rama Chariar “</p>
+<p>M. Lakskraana Sastry</p>
+<p>“ S. Scetha Ramiah</p>
+<p>M. 6. Nsnunnda Itao “</p>
+<p>“ M. Kegaviah</p>
+<p>M. Kegava Rao</p>
+<p>“ M. Kristna Rao</p>
+<p>Ahobala Bharti</p>
+<p>“ D. BhujangaRao</p>
+<p>Biilaji Rao</p>
+<p>“ C. Srinivasa Rao</p>
+<p>Vcnkatesa Iyengar</p>
+<p>“ N. Kristna Iyengar “ C. M. Vijaya Raghava Char 2</p>
+<p>“ Srinivasa Char</p>
+<p>N. T. Oopala Iyengar</p>
+<p>“ Yenkatesiah</p>
+<p>N. R. Venkata Rao<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">3</a></sup><sup id="fnref:p37-2"><a class="footnote-ref" href="#fn:p37-2">4</a></sup> V'^S«rajvU donation^ ware td me. move enrtmfaging than the larger tnbutions I received. Altogether they amounted to a very respectable sum, and but for them I could never have completed what I had be­ gun. The power of small subscriptions in a country like India is very great. I have on several occasions experienced it in connection with my enterprise.</p>
+<p>Although I have thanked the students of the Central College, Banga­ lore, while acknowledging their contribution, I repeat those thanks pub­ licly. The entire co3ts of two such editions of the English translation of the MaliO.hha.rata may be got together if the example set by these students of Bangalore he followed generally by my countrymen. Nay, the funds necessary for giving stability to the B/utrata Kdrydlaya itself and make it a permanent instrument for diffusing the treasures of old Aryan thought, may easily be "raised in India only by such a method, and nobody feel the poorer for it.</p>
+<p>PROTAP CHANDRA ROY.</p>
+<p>The d-parture of the Hon’ble C. P. Ilbert from these shores has been definitely announce..., and although every native of India is rejoiced at the thought of the prospects that await Mr. Ilbert in the land of his birth, for be leaves the Law-membership of the Viceregal Council for the office of -Tumor Parliamentary Counsel, yet there is nothing but sadness and sorrow in every native heart at the thought of the severance of India’s connection with a person of bis stamp. In him India loses a true fjbiend, an official of broad sympathies, an able lawyer, a thorough gentleman whose influence was distinctly felt in society, and above all, an Eng­ lishman of the noblest type.</p>
+<p>Great, however, as the loss is to India, that to this poor I nstitution is still greater, for in him the Karyalaya loses one of it 5 kindest patrons. While passing his days in England amid the smiling faces of friends and relatives and amid the pleasant associations of earlier years, may he still continue to take an interest in the affairs of this poor country ! The native papers have truly given voice to the national sentiment in desiring to do something for perpetu­ ating his memory in this country.</p>
+<p>India would be ungrateful if sho did otherwise.</p>
+<p>C, ROY.</p>
+<p>Printed and published by Protnp Chamha Hoy, at ‘107, Upper Chitporo Hoad. Calcutta. B3P Part</p>
+<p>XXVII, *^3 THE MAHABHARATA</p>
+<p>KRISHNA-DWAIPAYANA VYASA</p>
+<p>TRANSLATED</p>
+<p>INTO</p>
+<p>ENGLISH PROSE. Published and distributed chiefly gratis P R O T A P C H A N D R A RO Y.</p>
+<p>U D YOG A P A R V A.</p>
+<p>(Sections V III—ICXXII.)</p>
+<p>CALCUTTA</p>
+<p>BHARATA PRESS.</p>
+<p>No. 367, UPPER CHITPORE r o a p.</p>
+<ol>
+<li>( Th* right of translation is reserved. )</li>
+</ol>
+<p>From the Am&amp;ricavi Bookseller, New York,</p>
+<p>August 15ih, 1886, ••We have received from Mr. W® Emmettc Coleman, a copy of an Appeal issued by Babu Boy, a learned Indian scholar, to obtain funds for an issue of a faithful English translation of the Mahdbhdrata, the great Sanskrit epic. The Babu is an enthusiast in regard to this great religious work ; he lias already issued a prose translation in Bengali, and finally resolved to establish a permanent society for distributing gratuitously the great works of ancient India.</p>
+<p>This society lias distributed nearly 18,000 copies of the Bengali version. Encourage success, the Babu now is anxious to publish an English version, of which a number of copies will be sold to deserving students at ^ Bupees a copy, and also to raise a fund to make the sooi-ty for diffusion of Indian literature as permanent as the Bible societies.</p>
+<p>It must not be for a moment supposed that this scheme has anything to do with the nonsense which the Oleotts and Blavatskvs call Buddhism, esoteric or exoteric, nor even with Buddhism in its truer aspect, as iu The Light of Asia ’. The Mahdbhdrata represents the thoughts of men who extir­ pated Buddhism from the peninsula, and reflects the philosophy and morality of the golden days of India. - The time will come,» writes Max Muller, “ when every educated native will be as proud of the Mahdbhdrata as the Greeks are of IlomerT The circular issued by the Babu is well worth reading, and will bo a revelation to many of t le extent to which the great Indian poems are printed and gratuitously circulated by the princes and chiefs of India.’’</p>
+<p>From the Riligio-Philosophical Journal, Chicago,</p>
+<p>Illinois, August 31st, 1S8G.</p>
+<p>It is believed that nothing approximating a complete translation of exists in any European language, except the defective French version of M. Fauche ; the importance, therefoie, of a faithful English translation of this great epic can scarcely be over-estimated. As'the native Hindus—princes, scholars, and people—have contributed so liberally in aid ef the accomplishment of the gigantic task of publi­ shing—mostly for gratuitous distribution—an English version of their greatest epic., it has been deemed not unlikely that the Orientalists of</p>
+<p>America and Europe would gladly avail themselves of the opportunity of rendering, to their Aryan brethren in India, such measure of assistance as may be in their power, in furtherance of the magnum opu» which they have t zealously undertaken.”</p>
+<p>p tt aria truth and universal sympathy, and everything wonderful in this world, arc to bo found in thee !</p>
+<p>Tliou art mild, muniliificont, roligiouB, and liberal, and thou regardest virtue as the highest good !</p>
+<p>0 king, many arc the rules of virtue that prevail amongst men, and all those are known to thee ! my son, 0 afflicter of foes, thou knowest in fact every thing relating to this world, O king !</p>
+<p>O best of Bharata s race, how lucky it is that thou hast come out of this difficulty of thine ! How lucky, O king, O formost of monarchs, O lord, it is that I see thee, so virtuous a soul, a treasure-house of righteous­ ness, freed with thy followers from this !’ ”</p>
+<p>Vaiqampayana continued.— “Then, 0 descendant of Bharata, the king spoke of his meeting with Duryodhana and gave a detailed account regarding that promise of his and that boon granted by himself.</p>
+<p>And Yudhishthira said,— ‘O valiant king, it has been well done by thee that being pleased at heart thou hast plighted thy truth to Duryodhana.</p>
+<p>But, good betide thee, O ruler of the earth, I ask thee to do one thing only. 0 king, 0 best of men, thou wilt have to do it solely for my sake, though it may not be proper to be done, O valiant one ! Hear, what I submit to thee, O great king.</p>
+<p>Thou art equal to Krishna on the field of battle.</p>
+<p>When, O best of kings, the single combat between Kama and Arjuna will take place, 1 have no doubt thou wilt have to drive Kama’s car.</p>
+<p>On that occasion, if thou art inclined to do good to me, thou must protect Arjuna, 0 king!</p>
+<p>Thou must likewise so act that the Suta’s sou Kama, may be dispirited and the victory may be ours.</p>
+<p>Improper it no doubt is ; but, O my uncle, for all that thou must do it !’</p>
+<p>Calya said,— ‘Good betide thee !</p>
+<p>listen, O son of Pandu !</p>
+<p>Thou tellst me to so act that the vile son of the Suta may be dispirited in fight.</p>
+<p>To be sure, I shall be his charioteer on the field, for he always considers me equal to Krishna.</p>
+<p>O tiger-like descendant of Kuru, I shall certainly speak to him, when desirous of fighting on the field of battle, words contradictory and fraught with harm to him, so that bereft of pride and valour, he may be easily slain by His antagonist.</p>
+<p>This I tell thee truly.</p>
+<p>Asked by thee to do it, this I am determined to do, 0 my son !</p>
+<p>Whatever else I may be able to bring about, I shall do for thy good, Whatever troubles were suffered thee together with Draupadi on the occasion of the game at dice,— the rude in­ human words uttered by the Swta’s son, the misery inflicted by the Asura Jata and by Kichaka, O illustrious one, all the miseries experienced by Draupadi, like those formerly ex­ perienced by Damayanti,—will all, O hero, end in joy ! Thou shouldst not be aggrieved at this; for Destiny is all-powerful in this world; and, O Yudhishthira, high-minded persons have to endure miseries of various kinds, nay, even the god3 themselves, 0 king, have suffered misfortunes ! 0 king, O descendant of Bharata, it is narrated that the high-minded Indrn, the chief of the celestials, had to endure together with his wife very great miseiy, indeed !’ ”</p>
+<p>' S e c t io n V I I I.</p>
+<p>“Yudhishthira said,—‘O foremost of monarchs, I wish to kimw how it was that great and unparalleled misery had to bo ■m lured by the illustrious Indra together with his queen.’ ”</p>
+<p>“ Calya said,— ‘Listen, O king, to me as I relate this ancient story of the events of former days,—how, O descendant of Bharata, misery befel Indra and his wife !</p>
+<p>Once Twashtri, ho lord of creatures and the foremost of celestials, was engag­ ed in practising rigid austerities.</p>
+<p>And it is said that from antipathy to Indra he created a son having throe heads.</p>
+<p>And that being of universal form possessed of great lustre hankcied after Iudra’s seat.</p>
+<p>And possessed of those three awful faces resembling the sun, the moon, and the fire, he read the Vedas wBh one mouth, drank wine with another, and looked with the third as if he would absorb all the cardinal points.</p>
+<p>And given ic the practice of austerities, and mild, and self-controlled, n was intent upon a life of religious practices and austerities. '-■ dlus practice of austerities, 0 subduer of foes, was rigid<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">5</a></sup> How may he be made to addict himself to sensual enjoy­ ments; how may he be made to cease his practice of such rigid austerities ?</p>
+<p>For were the three-headed being to wax strong, ho would absorb the whole universe —And it was thus that Iudra pondered in his mind; and, O best of Bharata’s race, endued with intelligence, he ordered the celestial nymphs to tempt the son of Twashtri.</p>
+<p>And he commanded them, saying, - —Be quick, and go without delay, and so tempt him that the three-headed being may plunge himself into sensual enjoyments to the utmost extent.</p>
+<p>Furnished with captivating hips, array yourselves in voluptuous attires, and decking your­ selves in charming necklaces, do ye display gestures and blandishments of love.</p>
+<p>Endued with loveliness, do ye, good betide you, tempt him and alleviate my dread.</p>
+<p>I feel restless iu my heart, O lovely damsels.</p>
+<p>Avert, ye ladies, this awful peril that hangs over me J-m’</p>
+<p>‘Then the Nymphs said,— O Indra, O slayer of Vala, we shall so endeavour to allure him that thou wilt have to fear nothing at his hands.</p>
+<p>That very receptacle of austerities, sitting now as if scorching everything with his eyes, Q god, we arc going together to tempt.</p>
+<p>We shall try to bring him under our control, and to put an end to your fears.—</p>
+<p>“ Calya continued,—‘Commanded by India, they then went to the three-headed being.</p>
+<p>And arriving there, those lovely damsels tempted him with various gestures of love, displaying' their fine figures.</p>
+<p>But engaged in the practice of exceedingly Geverc austerities, although he looked at them, yet he was not influenced by desire. Of subdued senses, he was like the ocean, full to the brim, in gravity. And the nymphs, after having tried their best, came back to Indra. And they all with joined hands spoke to the lord of the celestials, saying —0 lord, that un­ approachable being is incapable of being disturbed by us, O highly gifted being, thou mayst do what now may seem proper to thee!— The high-minded Indra honored the nymphs and then dismissed them, reflecting, O Yudhishthira, solely upon other means of destroying hri foe. And endued with intelligence, he fixed upon a contrivance for destroying the three-h aded being.</p>
+<p>And he said,—Let me today hutl my thunderbolt at him.</p>
+<p>By this means he will speedily be kill'ed. Even a strong person should not overlook a rising foe, contemptible though he may be.—And thus reflecting upon the lessons inculcated in treatises of learning, he was firmly resolved upon slay­ ing that being. Then Indra, enraged, hurled at the three-head­ ed being his thunderbolt which looked like fire and was terrible to behold, and which inspired dread.</p>
+<p>And forcibly struck by that thunderbolt, he was slain and fell down as falls on the earth the loosened summit of a hill.</p>
+<p>And beholding him slain by the thunder-bolt, and lying down huge as a hill, the chief of the celestials found no peace, and felt as if scorched by the effulgent appearance of the dead; for though slain, he had a blazing and effulgent appearance and looked like one alive.</p>
+<p>And, strange to say, though lifeless, his heads seemed to be alive as they were beheld lying low on the field.</p>
+<p>And exceedingly afraid of that lustre, Indra remain­ ed plunged in thought.</p>
+<p>And at that time, O great king, bearing an axe on his shoulder, a carpenter came to the forest and approached the spot where lay that being.</p>
+<p>And Indra, the lord of Cachi, who was afraid, saw the carpenter come there by chance.</p>
+<p>And the chastiser of Paka said unto him immediately,—Do this my behest.</p>
+<p>Quickly cut off this one’s heads,—The carpenter thereupon said,— His shoulders are broad • this axe will not be able to cut them off.</p>
+<p>Nor shall I be able to do what is condemned by righteous persons.__And Indra said,—Do not fear, quickly do what I say.</p>
+<p>At my command thy axe shall equal the thunderbolt.— The carpenter - aid,— Whom am I to take thee to be who hast done this frightful deed today?</p>
+<p>This I wish to learn, tell me the exact truth!—And Indra said,— 0 carpenter, I am Indra, the chief of the gods.</p>
+<p>Let this be known to thee.</p>
+<p>Do thou act just as I have told thee. Do not hesitate, O carpenter!— The carpenter said,— O Indra, how is it that thou art not ashamed of this thy inhuman act ?</p>
+<p>How is it that thou hast no dread of the sin of slaying a Brahmana, after having slain this son of a saifit ?-In dra said,— I shall afterwards perform some religious ceremony of a rigorous kind to purify myself from this taint.</p>
+<p>This was a powerful enemy of mine wiiom I have killed with my thunderbolt.</p>
+<p>Even now I am uneasy, O carpenter. I, indeed, dread him even now. Do thou quickly cut of his heads ! I shall bestow my favor upon thee. In sacrifices, men will give thee the head of the sacrificial beast as thy share.</p>
+<p>This is the favor I confer on thee. thou quickly perform what I desire !— ’</p>
+<p>“Calya said,— ‘Hearing, this, the carpenter, at the request of the great Indra, immediately severed the heads of the throe-headed being by means of his axe.</p>
+<p>And when the heads were cut off, out flew therefrom a number of birds, viz., partridges, quails, and sparrows.</p>
+<p>And from the mouth where­ with he used to recite the Vedas and to drink the Soma juice, out came partridges in quick succession.</p>
+<p>And, O king, O son of Pandu, from the mouth with which ho used to look at the cardinal points as if absorbing them all, a number of quails came forth.</p>
+<p>And from that mouth of the three-headed being which used to drink wine, out flew a number of sparrows and hawks.</p>
+<p>And the heads having been cut off, Indra was freed from his trepidation, and went to heaven, glad at heart.</p>
+<p>And the carpenter also went back to his house.</p>
+<p>And the slayer of A suras, having killed his foe, considered his object gained. Now when the lord of creatures, Twashtri, heard that iris son had been slain by Indra, his eyes became red with ire, and he spoke the following words:—Since Indra hath killed my son who had committed no offence at all, who was constantly engaged in the practice of austerities, who was merciful, possessed of self-control, and of subdued passions, therefore, for the destruction of Indra, I will create Yritra!</p>
+<p>Let the worlds behold what power I possess, and how mighty is the practice of austerities!</p>
+<p>Let that inhuman, wicked-nun led lord of the gods also witness the same!— And saying this, that enraged one, famous for his austerities, washed his mouth with water, made offerings on the fire, created the terrible Vritra, and spake to him, saying.— O destined slayer of Indra, grow in might even from the strength of my austere riles ! — And that Asara grew in might, towering towards the firmament, and resembling the sun or fire.</p>
+<p>And he asked,— Risen like the doomsday sun, what am I to do ?— Kill Indra!— . vS&amp;s' was the reply.</p>
+<p>And then he departed towards the celestial regions.</p>
+<p>And next ensued a great fight between Vritra and Indra both fired with wrath.</p>
+<p>And there took place a terrible combat, 0 best of Kuru’s race !</p>
+<p>And the heroic Vritra seized the celestial lord who had performed a hundred sacrifices. And filled with wrath, he whirled Indra and threw him into his mouth.</p>
+<p>And when Indra was swallowed up by Vritra, the terrified senior gods, possessed of great might, created Jrvrribhika* to kill Vritra.</p>
+<p>And as Vritra yawned and his mouth opened, the slayer of the Asura Vala contracted the different parts of his body, and came out from within Vritra’s mouth. And thenceforth the yawn attaches itself to the living breath of animated beings in the three worlds. And the gods rejoiced at the egress of Indra.</p>
+<p>And once again commenced the terrible fight between Vritra and Indra, both full of ire.</p>
+<p>And it was waged for a long while, 0 best of Bharata’s race.</p>
+<p>And when Vritra, inspired with the mighty spirit of Twashtri and himself endowed with strength, got the upper hand in fight, Indra turned back.</p>
+<p>And on his retreat, the gods became ex­ ceedingly distressed. And all of them together with Indra were overpowered by the might of Twashtri.</p>
+<p>And they all consulted with the saints, O descendant of Bharata. And they deliberat­ ed as to what was proper to be done, and were overwhelmed with dread.</p>
+<p>And seated on the top of the Mandara mountain, and bent on killing Vritra, they inly bethought themselves of Vishnu, the indestructible One.’ ”</p>
+<p>(Se c t io n IX.</p>
+<p>“ 'Indra said.—TVs whole indestructible universe, O gods, hath hi on pervaded by Vritra!</p>
+<p>There is nothing that can be equal to the task of opposing him.</p>
+<p>I was capable of yore, but now I am incapable.</p>
+<p>What, good betide you, can I do ? I believe him to be unapproachable.</p>
+<p>Powerful and magnani­ mous, possessing immeasurable strength in fight, he would be able to swallow up all the three worlds with the gods, the<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">6</a></sup></p>
+<p><em>Scan pages 25–46 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Mahabharata_of_Krishna-Dwaipayana_Vyasa:_Ud.../nid=243303">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p25-1">
+<p>Every member of the Kshatriya order is bound to respond to a challenge at dice an foi a ingle combat.— T.&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>These names are variously given in various texts.—T,&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>D- Saka Ram Rao</p>
+<p>Thatha Iyengar&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-2">
+<p>T. Ramiah</p>
+<p>Babu Protap Chandra Roy, &amp;.c.</p>
+<p>The above letter will speak for itself.</p>
+<p>I have accepted the dona­ tion most thankfully. 1 admire the feeling that prompted it. While en­ gaged in lari ngiug out the second edition of the B o vleo .Munuh’ri:.t (the first of the scries for gratuitous distribution), 1 issued an appeal tor pecuniary aid. That appeal was answered, and promptly anawered, by even s.-me of the ladies of Bengal. The sums I received were never large, the circumstances of the donors not being very favorable.</p>
+<p>Bat these&#160;<a class="footnote-backref" href="#fnref:p37-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-1">
+<p>terrible and of an exceedingly severe character.</p>
+<p>A n d beholding the austerities, courage, and truthfulness of this one</p>
+<p>d &lt; f immeasurable energy, Indra became anxious, fear­ ing lest that being should take his place. And Indra reflected,-.&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>The A m ra through whose influence creatures yawn,— T,&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents-4.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS (4)">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS (4)
+</div>
+</div>
+</a>
+<a href="udyoga-parva.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. UDYOGA PARVA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. UDYOGA PARVA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
