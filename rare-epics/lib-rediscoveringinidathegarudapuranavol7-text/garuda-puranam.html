@@ -1,0 +1,811 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-rediscoveringinidathegarudapuranavol7-text/garuda-puranam.html">
+<link rel="prev" href="preface.html">
+<link rel="next" href="chapters-vvi.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=f411fd7ce7"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. GARUDA PURANAM - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-garuda-puranam" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. GARUDA PURANAM
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Rediscovering inida the garuda purana (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rediscovering-india-the-garuda-purana.html" class="md-nav__link">
+<span class="md-ellipsis">
+REDISCOVERING INDIA / THE GARUDA PURANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. GARUDA PURANAM
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="garuda-puranam.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. GARUDA PURANAM
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-garuda-puranam" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 GARUDA PURANAM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapters-vvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTERS V–VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Chapter VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Chapter VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Chapter IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-xxi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTERS X–XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Chapter XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Chapter XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Chapter XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Chapter XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Chapter XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Chapter XVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xix.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xx.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Chapter XX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxi.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Chapter XXI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Chapter XXII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Chapter XXIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Chapter XXIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxv.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Chapter XXV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Chapter XXVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. Chapter XXVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. Chapter XXVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxix.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. Chapter XXIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxx.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. Chapter XXX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxi.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. Chapter XXXI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. CHAPTER XXXII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-xxxiiixxxiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. Chapters XXXIII–XXXIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-xxxvxxxvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. CHAPTERS XXXV–XXXVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. Chapter XXXVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-xxxviiixl.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. Chapters XXXVIII–XL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xli.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. CHAPTER XLI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-xliixliv.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. CHAPTERS XLII–XLIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xlv.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. Chapter XLV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xlvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. Chapter XLVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xlvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. CHAPTER XLVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xlviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. Chapter XLVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xlix.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. Chapter XLIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-lliii.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. Chapters L–LIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-liv.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. CHAPTER LIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-lvlvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. CHAPTERS LV–LVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-lviilviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. Chapters LVII–LVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-lix.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. CHAPTER LIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-lx.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. CHAPTER LX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-lxilxiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. CHAPTERS LXI–LXIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-lxiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. Chapter LXIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-lxv.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. Chapter LXV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-lxvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. Chapter LXVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-lxviilxix.html" class="md-nav__link">
+<span class="md-ellipsis">
+49. CHAPTERS LXVII–LXIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-lxx.html" class="md-nav__link">
+<span class="md-ellipsis">
+50. Chapter LXX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-lxxi.html" class="md-nav__link">
+<span class="md-ellipsis">
+51. Chapter LXXI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-lxxiilxxiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+52. Chapters LXXII–LXXIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-lxxiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+53. Chapter LXXIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-lxxv.html" class="md-nav__link">
+<span class="md-ellipsis">
+54. Chapter LXXV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-lxxvilxxvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+55. CHAPTERS LXXVI–LXXVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-lxxviiilxxix.html" class="md-nav__link">
+<span class="md-ellipsis">
+56. CHAPTERS LXXVIII–LXXIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-lxxx.html" class="md-nav__link">
+<span class="md-ellipsis">
+57. CHAPTER LXXX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-garuda-puranam" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 GARUDA PURANAM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-garuda-puranam">Chapter 1: GARUDA PURANAM<a class="headerlink" href="#chapter-1-garuda-puranam" title="Permanent link">&para;</a></h1>
+<h2 id="11-garuda-puranam">1.1 GARUDA PURANAM<a class="headerlink" href="#11-garuda-puranam" title="Permanent link">&para;</a></h2>
+<p>I SALuTE that One Supreme, without birth, decay nr end, identical with knowledge, great, auspicious free from impuri¬ ties, without beginning, devoid of elemental body and actions, stationed in all creatures, Hari, freed from impurity and illusion and present everywhere. With mind, speech and actions I do always salute Hari, Rudra, Brahma, the lord of Ganas and the goddess Saraswati. Having adored and lauded the poet Suta, well-versed in Puranas, of a quiet nature, the master of all scriptures, devoted to Vishnu and high-souled when he came to the forest of Naimisha while making a pilgrimage to sacred shrines and seated on a holy seat was meditating on the sinless Vishnu, the great Rishls, Sounaka and others, dwelling in the forest of Naimishi, having asceticism for their wealth, of quiescent souls, efful¬ gent like the sun and ever engaged in the celebration of acrihccs, said.</p>
+<p>The Rishis said:—O Suta, thou art informed' of every thing and therefore we ask you “ Amongst the .celestial ■who is Iswara and who is worthy of adorations ? Who should be meditated on ? Who is the creator of the universe ? Who protects it and who destroys it? From whom proceeds religion ? Who suppresses the wicked ? With what vowed observances is he pleased ? By what yoga can he be obtained ? What are his incarnations and what is his family ? Who has instituted the various castes and orders apd who pro¬ tects them? O Suta, O thou of great intellect, do thou describe unto us, all this and every thing else, the most excellent themes about Narayana.</p>
+<p>SuTA said:—I will describe the Garuda Purana, the essence of all accounts relating to Vishnu. Formerly Garuda described it to Kashyapa and I myself had heard it from Vyasa. The Lord Narayana alone is the lord of all the lords of the deities, the great. soul and the great Brahma; from him proceeds birth &amp;c. For the protection of the universe Vasudeva, without birth and death, assumes various incarnations by his body, namely that of Koumara and others. Having undertaken the incarnation of Koumara and lived in the celestial region the first deity Hari, O Brahman, practised the most difficult vow of celebacy with¬ out any bi£ak. Secondly having assumed the Boar-form the lord of sacrifices, for the general well-being, released and held up the earth sunk deep under the nether region. Thirdly for the creation of the Rishis, he, assuming the form of a Brahma Rishi, performed Sattwik (pervaded by the.quality of goodness) actions from which alone proceed desireless actions. Then for protecting righteousness, Hari, assum¬ ing the form of Nara Narayana, practised hard penances. He was then adored by the celestials and Asuras. His fifth incar¬ nation was Kapila, the lord of Siddhas* who expounded unto<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">1</a></sup> the celestials the Sankhya,* which ascertains the Tattwas or elementary particles which had been lost in time. Ia his sixth incarnation he was born as the son of Atri ana com¬ municated ;to Alarka, Pralhada and others, the knowledge of Anwikshiki (metaphaysics) obtained by him from AnastdL His seventh incarnation, in the Sayambhuva Manwantara, wars Yajna, the will-begotten child of Akuti, who performed sacrifices in :he company of the celestials. In his eighth incarnation he was born as the powerful son of Nabhi from MerudevySL. Adored of all the orders he pointed out to men the real road. Solicited by Rishis he assumed the body of Prithu as his ninth incarnation and the Branmanas and other creatures were revived by him with the milk of herbs. When the Earth was submerged under water in the end of the Ch&amp;kshusa Manwantara he assumed the form of a Fish and saved the Manu Vaivaswata by placing him on a boat. In his eleventh incarnation the Lord, in the shape of a tortoise, held on his back the mount Mandara with which the celestials and Asuras churned the ocean. In his twelfth incarnation as well as in the thirteenth in che form of a woman he stuplfied the Asuras and pleased the celestials. Assuming the form of a man-lion in his fourteenth incarnation he subdued the Daitya chief by cutting his entrails with his fierce claws. Assuming the form of a dwarf in his fifteenth incarnation he went to the Sacrifice of Bali and praying for room for his three feet obtained it. Beholding the kings aggrandise the Brahmanas in his sixteenth incarnation, he, filled with anger, divested the earth of the Kshatriyas for twenty one times. Ia his seventeenth incarnation he was begotten on Satyavati by 'Parasara (as Veda-Vyasa); and seeing the feeble intellect of the people he divided the Vedas. Then for accomplishing<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">2</a></sup> the work of the celestials he was born as a king (Rama), built a bridge ovfer the ocean and performed other feats, in his nineteenth and twentieth incarnations the Lord was born as Rama and Krishna and relieved the earth of hef burden. Then at the junction of the Kali yuga, for stupefying the enemies of the celestials he was bom as Buddha, the son of Jina. In the period of the eighth junction (change of cycles)r when all the kings will be on the verge of destruction, he will be bom as Vishnujasa's son Kalki, the lord of the world. Innumerable are the incarnations of Hari/the mine of Sattwa, O twice-bcm ones. The prime Manus, the knowers of the Vedas, are all said to have originated from Vishnu. From them proceeded the work of creation. And they should be adored with vowed observances and other rites. This Garuda Purana consisting of eight thousand and eight hundred verses Vyasa formerly narrated to me.</p>
+<p>CHAPTER IL</p>
+<p>The Rjshis said:—Why did Vyasa describe to yon the Garuda Purana ? Do thou describe thus the most excellent theme relating to Vishnu.</p>
+<p>The Suta said:—In the company of the ascetics I had gone to the hermitage of Vadarika. There I saw Vyasa meditating on the great Ishwara. Having bowed unto him I took my seat and accosted that foremost of ascetics saying:—</p>
+<p>0 Vyasa, relate unto me the form of Hari from which has emanated the creation of the universe. Methinks, while thou dost meditate on th^ Lord/thou must be knowing it.5'</p>
+<p>Hear, O Vipras,what be did relate on being thus accosted by me.</p>
+<p>Vyasa saidHear,. O Suta, I will recount the Purana Guruda which Brahma described to me in the company of NArada, Daksha and others.</p>
+<p>The Suta said:—How did Brahma relate the sacred Purana Garuda, describing the true essence, unto thee when united with Daksha, Narada and others.</p>
+<p>VYASA said:—Having saluted BrahmS who Wu3 residing in the Brahmaloka, myself, Daksha, Narada, Bhrigu and others said to him. ,c Describe unto us the quintessence (of the sacred lore).”</p>
+<p>BRAHMA said:—O Vyasa, I will recount to you, the Garuda Purada, the cream of sacred learning which Vishnu described to me and Rudra formerly while in the company of other celestials.</p>
+<p>VYASA said:—O Brahman, describe to me the Garuda Purana, pregnant with great significance, the essence of all, which Hari formerly described to Rudra while in the com¬ pany of other celestials,</p>
+<p>Brahma said:—With Indra and other celestials I had gone to the mount Kailasha. There I saw Rudra engaged in the meditation of the great station. Having saluted him I addressed him, saying:—“O Shankara, on what art thou meditating? Save thee, I do not know of a greater deity. Do thou therefore describe unto me [the subject of thy medita¬ tion] the quintessence [of the sacred learning] who, along with the celestials, am anxious to listen to it.”</p>
+<p>RUDRA said:—I meditate on Vishnu, the great soul, the Demiurgus, who gives all, who is present everywhere and who resides in the hearts of all creatures. O grand-father, my body is besmeared with ashes and my hairs have b**en clotted. All my vowed observances are intended for the adoration of Kshnu. I will describe him unto you, the essence of all, on whom I mteditate^ I meditate on the deity Han, Vishnu, Jishnu, who is lotus-navelled and shorn of a body; who is purity, the source of purity; who is the im¬ personal self and the individual soul; who is the great Ishwara and unites ail souls with himself. In him exist all the worlds and elements and into him they enter. All the gunas (qualities) and elements exist in that lord of elements as pearls are strung by a thread, fie has a thousand eyes, a thousand heads, a thousand thighs and a most beautiful face. He is the minutest of the minute, the firmest of the firm, the heaviest of the heavy and the best of all that is good. In the words, letters, principal and minor sacred lores and in the true Saman he is lauded as truth and the author of true deeds. He is called the ancient Purusha and BrahmS. amongst the twice-born. He is called SankarsLana in destruction. I therefore adore him in whom all these worlds shine us the Shakula fishes in the water. He is the dmne law, the word (Om), Brahma, the that, the existent and non-existent and the supreme. The celestials, the Yakshas, the kak3hasas and the Pannagas adore him. Fire is his mouth, the heaven is his head, the sky is his navel and the earth is his feet and the sun and moon are his two eyes. I meditate on Mm. I meditate on that deity whose breaths are the wind, in whose belly the three worlds exist and whose arms are the divisions of the time. I meditate on that deity in whose hairs are the clouds, and in the joints of whose body are the four oceans. I meditate on that deity who is above time, who is above sacrifices, who is above the existent and non¬ existent and who is the beginning and end gf the universe. I meditate on that deity from whose mind emanates the moon, fawn whose eyes the sun and from whose mouth the fire. I meditate on that deity from whose feet the earth is produced, fawn whose ears the directions and from whose head the Div (celestial. region). I meditate on that deity from whom have the works of principal and minor creations, the y®rious races, Manwantaras, and histories of the We will proceed to him, to witness the true essence, on whom I do meditate.</p>
+<p>Brahma said:—I was thus formerly addressed by Rudra. Having lauded and saluted Vishnu, the dweller of the white island (Shweta-dwipa) we sat calmly desirous of listening to (the subject). From amongst us Rudra said to Vishnu, the great Iswara:—tc Describe to us the most essential of all essence; we salute thee.” What, O Vyasa, you have asked me the Lord Bhava asked Vishnu in the hearing of myself and other celestials.</p>
+<p>Rudra said:—O Hari, O king of gods, tell us who is the god of gods; who is Iswara; who should be meditated on; who should be adored; with what vowed observances, the great is propitiated?- With what religious observances, with what process of self-restraint, with what form of adoration and with what sort of conduct is He pleased ? What is his form ? From what deity the universe has emanated and whi protects it? What are his incarnations? In whom the world is dissolved ? From what deity proceed the works of principal and minor creations, the various families and Manwantaras ? In whom do all these exist ? Do thou describe all this and every thing else, O Hari.1</p>
+<p>Then Hari described to Rudra the glories of the great Iswara, the Yoga and eighteen sorts of learning.</p>
+<p>Hari said:—Hear, O Rudra, I will describe it, along with BrahmS. and other celestials.</p>
+<p>I am the god of gods, the lord of all the worlds. I am the object of meditation and adoration and am lauded by the celestials with panegyric verses. When I am worshipped by men with self-restraint, vowed observances and good conduct O Rudra, I grant them the most excellent stage.</p>
+<p>I am the seed of the preservation of the world and I am also the destroyer of the universe, O Shiva. O Hara, I am also the suppressor of the wicked and the protector of religion- With fish and other incarnations I do protect the earth. I am the import of the mystic formula and am en¬ gaged in adoration and meditation. I am the creator of heaven and I am myself tfte heaven, 8cc. I am the knower, the hearer, the speaker and the object of speech. I am all and the deity identical with all. I am the source of worldly enjoyments and emancipation. I am the presents ui meditation and adoration-; I am the Mandalas, the itihasas, 0 Rudra. 0 Shiva, I am all the deities. O Shambhu, I am all the forms of knowledge. Lam at one with Brahma, 0 Shiva. I am Brahma, all the regions, and identical with all the deities. I am the personification of righteous conduct and the religion of Vishnu. I am the Varnas (castes) and Ashramas (orders) and I am the ancient religion. I am the process of regulation, that of self-restraint anr, the various vowed observances, O Rudra. I am the sun, that moon, and all the auspicious things. Formerly with asceticism the bird Garuda had worshipped me on earth. Pleased with him I asked him to pray for a boon ; and he too prayed for a boon.</p>
+<p>Garuda said :—0 Hari, my mother Vinata, had been made a slave, by the Nagas. Do thou so order, that I ftiay bring ambrosia after vanquishing the celestials, that I may release her from slavery ard that I may be thy carrier. Do thou so order that I may be highly powerful, greatly strong, omni¬ scient, the afflidter of the Nagas, and the author of Puranas and Samhitas.</p>
+<p>Vishnu said:-?—What you have said, O Garuda, will all be accomplished. You will release your mother Vinata from the Nagas. Having vanquished all the deities and others you will bring ambrosia. You will be the highly powerful carrier. By my favour you will be the author of the Pijrana, describing my glories and forms- By your name it will be celebrated on earth as Garuda. O son of Vinata, as I am the God of gods and Shree is celebrated so the Garuda Purana will be celebrated amongst all the Puranas. As I am worthy of being lauded so thou shalt be. Meditating on me by your mind do you describe this Garuda Purana by your bird mouth.” Thus accosted, O Rudra, Garuda described it to Kashyapa. Hearing the Garuda Purana Kashyapa revived the burnt tree. Hearing yourself with fixed attention do you revive others with your learning. “ The bird, Om, Um, Swaha”—This is the great learning of Garuda. Hear, O Rudra, the great Garuda Purana narrated by Garuda.</p>
+<p>CHAPTER III.</p>
+<p>SuTA said:—Thus did Rudra hear it from Vishnu; Brahma from Rudra; from Brahma the ascetic Vyasa; and myself from Vyasa. And I relate it to you, 0 Shounaka, in the forest of Naimisha. In the assemblage of the ascetics have been described by me, the creation and the adoration of the deities, the various sacred shrines, the wealth of the world and the Manwantaras ; the duties of the various Vamas (castes) and Ashramas (orders); the gifts, the regal duties, the laws, vowed observances, families and the medical science with a diagnosis of diseases; the various auxiliary sciences, the universal dissolution; religious profit, desire, worldly profit and the most excellent knowledge. . The illusory deeds, and those beyond the range of illusion, of Vishnu have all been narrated in Garuda Purana. This Garuda is Bhagavan.* By the favour of VSsudeva he has been endued with great strength. Having become the<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">3</a></sup> carrier of Hari he is the instrument of creation &amp;c. Havingvanquished the celestials Garuda brought *«&gt;hrosia, by which the appetite of the universe, lying in the belly of Hari, was appeased. His very sight or recollection destroys the serpents. Through Garuda Kashyapa revived all the burnt trees. Garuda is Hari. He related it unto Kashyapa. The auspicious Garuda Purana, when read, gives piety and all objects. Hear, 0 Shounaka, how Hari describe it unto Rudra.</p>
+<p>CHAPTER IV.</p>
+<p>RUDRA said:—O JanSrddana, do thou described the primary and scondaiy creations, the families, Manwantaras as well as the histories of the families.</p>
+<p>Hari said:—Hear, O Rudra, I will describe the old sport of Vishnu, consisting of creation, preservation and destruc¬ tion, which destroys all sins.</p>
+<p>The Lord VSsudeva, void of passion, JNara-NirSyana, is the great Soul, Para Brahma, the creator and the destroyer of the universe. All this exists in Him as both manifest nnmanifest. He exists in the form of Purusha (male-being) and KSla (Time). Vishnu is both manifest and unmanif^t- He is Purusha and Kltia. Understand, his actions are like those of a sportive child. He is without beginning, the Creator; He 's without end and Purusottama (the most exalted of male beings). From him originate the unmani¬ fest as well as the soul. From him emanate the intellect, mind, the Tattwas (principles) ether, air, fire, water and earth. O Rudra, He is the golden egg and is himself his own end: The Lord assumes a body for the creation. Having assumed the body of Brahma with' four mouths, parvaded by the quality of Rajas (darkness) he creates the entire world, moveable and stationery. This entire universe consisting of the celestials, Asuras and human beings lies inside the egg. As Creator he creates the universe; as Vishnu he protects it; and hea destroys it in the end. Hari himself is the destroyer. Having assumed the body of BrahmSL Hari creates the universe and as Vishnu he protects it. And assuming the form of Rudra the Lord destroys the universe at the end of a Kalpa. When BrahmS, was engaged in the work ot creation, He, assuming the form of a boar, held up with his tusks the. earth sunk under water. Hear, O Shankara, I will describe all in short beginning with the first creation of the deity.</p>
+<p>The first creation is Mahat or intellectual principle; it fc simply a metamorphosis of Brahma. The second creation is that of Tanmatras or the subtle elementary particles. This is known as the creation of elements. The third is called Vaikirika or the creation of organs. This is th» (PrSLkrita) material or elementary creation originating from intellect. The fourth is the primary creation—and all the stationery bodies are known as primary creations. The next is Tiryyaksrotas* * * § who are otherwise called Tiryyakjonya u e. beasts &amp;c. The sixth is the Urdhasrotasa which is called the creation of the celestials. The seventh is the creation of ArvakasrotasX or human beings. The eighth is the creation of Anugrahas pervaded by the qualities of Sattwa (good¬ ness) and Tamos (ignorance).<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">4</a></sup></p>
+<p>These ire the five orders of the Vaikarika (organic) creation. There are three orders of the elementary and organic creation. Koumara makes the ninth. O Rudra, there are four orders of creation beginning with the celestials and ending with the stationery creation.</p>
+<p>While engaged in the work of creation Brahma first procreated his mind-born sons. Then desirous of creating the four classes of beings, vi* the celestials, Asuras, Pitris ard human beings, all, going under the name of Amva he adored his own self.* As the lord of beings, although himself of unfettered soul, concentrated hir soul, being desirous of creating, passion overspread him and first from forth his hips came out the Asuras. And then he renounced his person surcharged with Tama or darkness; and his dark¬ ness, on being renounced by him, O Shankara, was converted into Night. Having assumed another body he became desi¬ rous of creating and felt delight. Then 0 Hara, came out from the mouth of Brahma, the celestials surcharged with the quality of Sattwa (goodness) On being renounced by him his body, surcharged with the quality of Sattwa, was converted into Day. Therefore it is that the Asuras are powerful in the night and the celestials during the day. He then assumed a person fraught with the quality of goodness and then sprang from him the ancestors. And that body, on being renounced by him, became Twilight remaining between day and night. Then having assumed a body fraught with the quality of Rajas (darkness) he created human beings. And on being renouned by him that form became moon-light which is termed Praksandhya.f Moonlight, Night, Day and Twilight are his bodies. And then he assumed another body<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">5</a></sup><sup id="fnref:p30-2"><a class="footnote-ref" href="#fn:p30-2">6</a></sup> from him and from hunger wrath. Brahma then create« Rakshasas exercised with hunger. [Those that said 1 Sav&lt; him1] are called Rakshas and those [that said ‘ We shall ea him up] are called Yakshas from Yakshana eating. Anc from the movement (Sarpana) of his hairs sprang the serpents. Waxing wroth he generated some beings of wrathful temper. O sinless, then the Gandharvas came out singing. All these beings were created by him.</p>
+<p>He created goats from his mouth, the kine from his belly and sides; the horses, elephants, asses and camels from his feet, and medicinal herbs furnished with fruts and roots from the hairs of his body. Fair complexloned male sheep, horses, mules and asses are called gr&amp;mya or household animals. Hear, I will describe the wild ones. [They are] the beasts of prey, the cloven-hoofed, elephants, monkeys, and fifthly., birds and sixthly, acquatic animals and seventhly, reptiles. From his eastern and other mouths he created the Rik and other Vedas. The Brahmanas originated from his mouth, the Kshatryas from his arms, the Vaishyas from his thighs and the Shudras from his feet. The region of Brahma is for the Brahmahas, that of Shakra for the Kshatryas, that of Marat (wind-god) for the Vaishyas and that Gandharvas for the Shudras. Those practising the Brahmacharya injunctions attain the region of Brahma. The householders, performing duly their duties, repair to the region of the Creator. Those, living in the forest, acquire the region of the seven Rishis. The sphere of the Yatis, going at will, is the eternal region.</p>
+<p><em>Scan pages 19–31 of the <a href="https://archive.org/details/RediscoveringInidaTheGarudaPuranaVol7">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p20-1">
+<p>Inspired seers. A' Siddha is a semi-divine being supposed to be •f treat purity and holiness characterised by Siddhis or ebht super¬ natural faculties or perfections.&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>It is a system of philosophy ascribed to Kaptla- It is called Sankhya because it enumerates twenty-five Taitwas or principles. Ac¬ cording to this s&gt; stem final liberation is obtained by a true knowledge of these principles.&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>It is an epithet applied to a god or demi-god or a great ascetic. Literally the word means one endued with six qualities,—prosperity, might, glory, splendour, wisdom and dispassi'on.&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>Lit the stream of beings living according to nature, f Lit the stream of beings tending upwards. t Cf. And as these eat by swallowing down they are' called A rvaraskotasas. [Skt.] A class of deities. fraught with the quality of darkness and thereat sprung hunger&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>The passage is not clear. Perhaps by the expression "adored his own self1* the author means that Brahma was engaged in the process of mental retrospection.&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-2">
+<p>Meaning giving hr fore twilight*&#160;<a class="footnote-backref" href="#fnref:p30-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="preface.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: PREFACE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+PREFACE
+</div>
+</div>
+</a>
+<a href="chapters-vvi.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. CHAPTERS V–VI">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. CHAPTERS V–VI
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
