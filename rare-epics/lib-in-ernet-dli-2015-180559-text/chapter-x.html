@@ -1,0 +1,825 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-in-ernet-dli-2015-180559-text/chapter-x.html">
+<link rel="prev" href="chapter-ix.html">
+<link rel="next" href="chapter-xi.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=f411fd7ce7"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>9. CHAPTER X - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#91-chapter-x" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+9. CHAPTER X
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Bhagavad Gita (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-bhagavad-gita-or-the-lord-s-lay.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE BHAGAVAD GITA OR THE LORD'S LAY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTERS I–II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+9. CHAPTER X
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-x.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+9. CHAPTER X
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-chapter-x" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 CHAPTER X
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER XVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CHAPTER XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="synopsis.html" class="md-nav__link">
+<span class="md-ellipsis">
+SYNOPSIS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-chapter-x" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 CHAPTER X
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-9-chapter-x">Chapter 9: CHAPTER X<a class="headerlink" href="#chapter-9-chapter-x" title="Permanent link">&para;</a></h1>
+<h2 id="91-chapter-x">9.1 CHAPTER X<a class="headerlink" href="#91-chapter-x" title="Permanent link">&para;</a></h2>
+<p>RIGHT KNOWLEDGE OF DIVINE POWERS. The mystery of the being of the</p>
+<p>Deity was declared the</p>
+<p>From the standpoint of pure reality the Deity is seventh chapter. absolute and attributeless.</p>
+<p>But in consequence of the unsearchable power of the Deity there is an apparent relation between the Absolute Deity and conditions and attributes. The the Blessed</p>
+<p>Lord concerning the declaration of</p>
+<p>Divine power, commenced in the seventh chapter, is interrupted in the eighth and resumed in the ninth, and is continued in this chapter. The power of the Deity comprehends and yet transcends the is nothing but the power of the Deity, universe</p>
+<p>; for the universe</p>
+<p>If the Deity be the same as the but the Deity is not the universe. universe, then it is a mere multiplication of words without meaning to speak of universe and Deity.</p>
+<p>If the universe were different from the</p>
+<p>Deity, and both real, there would be a higher reality embracing the Deity and the universe.</p>
+<p>as well as Deism must be Pantheism</p>
+<p>‘^Moveless rejected. and profound, neither light nor darkness, without name and mani-</p>
+<p>The festation, a mysterious the Deity</p>
+<p>Himself.</p>
+<p>reality,” universe is a portion of the Divine power</p>
+<p>; yet there is another portion, by reason of which the Deity is not the universe.</p>
+<p>The unsearchable power of the Deity is declared in the present chapter for the devout meditation of the worshipper.</p>
+<p>The Blessed Lord spoke: I. Even again, O thou of mighty arms, listen to my supreme ^ words, which to thee, rejoicing,* I am going to declare, desiring thy welfare.<sup id="fnref:p185-1"><a class="footnote-ref" href="#fn:p185-1">1</a></sup><sup id="fnref:p185-2"><a class="footnote-ref" href="#fn:p185-2">2</a></sup></p>
+<p>I59 The reason for the repetition of the subject by the Blessed Lord himself is given next. 2. My lordly' power ^ the godly synod does not know, great sages ; ^ because I am the Job xxxn. aa, source ® of gods and great sages. 3. Whoever knows Me, the unborn,^ beginningless, supreme lord of the worlds, he among men, R01n.vu1.14 becomes liberated from all sins.* knowledge,^ 4. Subtle perception,® right spiritual judgment, forgiveness, truth, external and internal self-pain, prosperity and mastery, pleasure, adversity, fear and serenity,</p>
+<p>Inoflfensiveness, even-mindedness, satisfaction, Rom. ix. aa, as; s^raint of body and mind, almsgiving, fame I Cor. xii. 6-11.</p>
+<p>righteousness, and unrightill-fame for</p>
+<p>Iqj. eousness, become from Me the various® conditions of creatures.</p>
+<p>is as His nature, but He Not only does God possess all that also the knower of all, the ruler of all, and the pervasive influence. 6. The ancient Manus seven, and great sages the four, of whom this world the offspring, AcuxviLaS.</p>
+<p>pervaded by my power and born my mind.<sup id="fnref:p186-1"><a class="footnote-ref" href="#fn:p186-1">3</a></sup><sup id="fnref:p186-2"><a class="footnote-ref" href="#fn:p186-2">4</a></sup><sup id="fnref:p186-3"><a class="footnote-ref" href="#fn:p186-3">5</a></sup><sup id="fnref:p186-4"><a class="footnote-ref" href="#fn:p186-4">6</a></sup><sup id="fnref:p186-5"><a class="footnote-ref" href="#fn:p186-5">7</a></sup><sup id="fnref:p186-6"><a class="footnote-ref" href="#fn:p186-6">8</a></sup><sup id="fnref:p186-7"><a class="footnote-ref" href="#fn:p186-7">9</a></sup></p>
+<p>TNB BHACAVAD GItA: The seven sages are the primeval teachers of our race, «id whatever spiritual knowledge exists in the world has been and preserved by the spiritual descendants of these seven, the archetype of teachers, as the ancient Manus, or primeval kings, are the archetype of kings. According to one authority ** four” does not refer to the number of Manus, but to the four sons of Brahmi, — Sanaka, Sanandana, Saddnanda, and Sanatkumara.</p>
+<p>These sons of Brahmil, in a pre. vious epoch of the world’s history, worked for final liberation by identification with the Deity, but did not attain to the supreme goal, and so are, in this epoch, the preservers of the path to Nirv&amp;na. The powers of these super-human personages exist in consequence of the omnipotence and omniscience of the</p>
+<p>Deity, as they</p>
+<p>“ Born of my mind ” have no independent power.</p>
+<p>signifies that the unsearchable Deity, as the creator Brahmi, thought, and the sages and Manus started into being.</p>
+<p>In the subsequent work of creation the agency fell to these elder-born sons of God. The fruit of realizing these powers of the Deity is next given. 7. Whoever knows these perfectly manifestations,^ the power to cause them, becomes united? to and of this there is no doubt wavering right perception; The power of the Deity to modify the Divine power into these</p>
+<p>It must not be thought that is here emphasized. manifestations the Deity is forced by some extraneous powers to produce these, is also a power to exercise these or any other manifestations</p>
+<p>; the Deity need not create unless He chooses to do so. powers The nature of unwavering right perception is described.</p>
+<p>owing to Me</p>
+<p>I am the source ^ of all;</p>
+<p>all things work</p>
+<p>; knowing this,® the wise, full of love,* CoLL i6;m.i7.</p>
+<p>worship Me.</p>
+<p>ayr<sup id="fnref:p187-1"><a class="footnote-ref" href="#fn:p187-1">10</a></sup><sup id="fnref:p187-2"><a class="footnote-ref" href="#fn:p187-2">11</a></sup></p>
+<p>l6l ** Owing to Me all things work ” teaches that the continuance or destruction of creatures depends entirely On the Deity; for although it would appear that these processes require some co-operation on their part, in reality it is not so. When the worshippers have this above-mentioned conviction, what are they to do? 9. With heart and life gone into Me,' enlightening one declaring Me* another* and they always, Col. Ui. 15, 16.</p>
+<p>want no more* and find enjoyment. 10. To them, ever attached to Me, worshipping Me in love,® I give that union to knowledge by which they come to Me.® 11. To grant them grace, I, remaining in their hearts,^ destroy the darkness born of ignorance * by the brilliant lamp of knowledge.</p>
+<p>The lamp The lamp of knowledge is the perception of truth.</p>
+<p>; the air that keeps is Divine grace is the passionless heart its oil it burning is the breeze of love that blows between man and God and the boisterous wind from which it is protected is the desire for things perceived by sense or mind.<sup id="fnref:p188-1"><a class="footnote-ref" href="#fn:p188-1">12</a></sup><sup id="fnref:p188-2"><a class="footnote-ref" href="#fn:p188-2">13</a></sup><sup id="fnref:p188-3"><a class="footnote-ref" href="#fn:p188-3">14</a></sup><sup id="fnref:p188-4"><a class="footnote-ref" href="#fn:p188-4">15</a></sup><sup id="fnref:p188-5"><a class="footnote-ref" href="#fn:p188-5">16</a></sup> 162 Having heard of the form with attributes and of the attributeless Absoluteness of the Deity, Aijuna longs to hear more about the first aspect, as the other is incomprehensible.</p>
+<p>Arjijna said: 12. The Supreme BrahmS, the Supreme power, Sa-</p>
+<p>Supreme</p>
+<p>Thou, cred^ and the</p>
+<p>Eternal, the primeval</p>
+<p>God,® the unborn, the Divine,^ the all-pervading, 13. Thee, thus they call, the sages every one, the celestial sage * Nirada, Asita, Devala, Vyfisa, and thou sayest the same to me. 14. All that thou sayest to me I believe to be true, 0 is indeed not known to gods Lord;</p>
+<p>thy majesty® demons. 15. O thou Supreme Spirit,® by thyself thou knowest all, God of thyself,^ thou Creator of all, thou Lord of fully H gods, and Master of the universe. 16. Thou art worthy declare divine powers, by which powers thou pervading art these worlds. 17. How</p>
+<p>I, constantly thinking of thee, know shall thee,® 0</p>
+<p>Lord thou of mysterious powers;</p>
+<p>what<sup id="fnref:p189-1"><a class="footnote-ref" href="#fn:p189-1">17</a></sup><sup id="fnref:p189-2"><a class="footnote-ref" href="#fn:p189-2">18</a></sup><sup id="fnref:p189-3"><a class="footnote-ref" href="#fn:p189-3">19</a></sup><sup id="fnref:p189-4"><a class="footnote-ref" href="#fn:p189-4">20</a></sup><sup id="fnref:p189-5"><a class="footnote-ref" href="#fn:p189-5">21</a></sup><sup id="fnref:p189-6"><a class="footnote-ref" href="#fn:p189-6">22</a></sup><sup id="fnref:p189-7"><a class="footnote-ref" href="#fn:p189-7">23</a></sup></p>
+<p>163 axt thou, O Lord, upon by to be meditated t^rms^ roe? 18. O Jan&amp;rdana, declare again at length thy powers and manifested forms, since there is no satiety for me in thy ambrosial words.</p>
+<p>The Blessed Lord spoke: ig. Now then shall I declare to thee, the chief among manifestation, O best of Kuru’s the forms of Divine* is no end to the variety of my manifested there sons; forms. First is declared what the Deity really is apart from the conceptions of men. 20. 0 conqueror of sleep,® I am the Ego seated in<sup id="fnref:p190-1"><a class="footnote-ref" href="#fn:p190-1">24</a></sup><sup id="fnref:p190-2"><a class="footnote-ref" href="#fn:p190-2">25</a></sup><sup id="fnref:p190-3"><a class="footnote-ref" href="#fn:p190-3">26</a></sup><sup id="fnref:p190-4"><a class="footnote-ref" href="#fn:p190-4">27</a></sup><sup id="fnref:p190-5"><a class="footnote-ref" href="#fn:p190-5">28</a></sup><sup id="fnref:p190-6"><a class="footnote-ref" href="#fn:p190-6">29</a></sup></p>
+<p>THS BHAGAYAD OtrAt gods Indra, among senses and organs the manas;</p>
+<p>I am the conscious existence. creatures</p>
+<p>** Conscious existence ’’ is used here in a peculiar sense ; it does not mean the true Ego which being identical with the Deity cannot be classed among his manifested forms, but the peculiar form o{ Buddhi or intellect which is manifested in the relation of cause and effect, the cognitive faculty.</p>
+<p>23. Among Rudras^ 1 amCankara; among Yakshas^</p>
+<p>I am the lord of wealth ; among Vasus and Rakshas ® I am</p>
+<p>Fdvaka; among high-peaked</p>
+<p>1 am mountains Meru.* 24. Among the priests of kings know me, O^son of of leaders of hosts Prithd, as the highest, Brihaspati; am Skanda ; ® of expanses of water I am the ocean. 25. Among</p>
+<p>1 am Bhrigu; among the great sages words I am the monosyllable Om</p>
+<p>; among sacrifices am the sacrifice through the repetition of sacred texts;* of things that move not I am the Himalaya. 26. Among</p>
+<p>I am</p>
+<p>Asvattha;</p>
+<p>trees celestial all sages I am Ndrada</p>
+<p>; among Gandharvas</p>
+<p>I aq| Chitra-</p>
+<p>I am the sage ratha; among those perfect from birth Kapila. There are three classes of perfectly illuminated sages</p>
+<p>First, those who are born so without any reference to any prior event; second, those who are bom perfect in consequence of perfection third, those who become perfect after birth in previously attained consequence of illumination attained during life.</p>
+<p>Kapila, the re* vealer of S&amp;nkhya philosophy, belonged to the first class ; with him<sup id="fnref:p191-1"><a class="footnote-ref" href="#fn:p191-1">30</a></sup><sup id="fnref:p191-2"><a class="footnote-ref" href="#fn:p191-2">31</a></sup><sup id="fnref:p191-3"><a class="footnote-ref" href="#fn:p191-3">32</a></sup></p>
+<p>innate ^Knowledge,</p>
+<p>Virtue, and Dispasaion.</p>
+<p>Powers</p>
+<p>(See urere Sfokhya Kftriki, Aph. XLIIL) 27. Among horses khow me to be Uchchai^ravi,</p>
+<p>; among elephant-kings Air4vata born from ambrosia among men as lord of men. 28. Among weapons I am the thunder; among cows, the cow of plenty</p>
+<p>; among causes of production I am the god of love; among serpents ^ I am V^suki. 29. Among nAgas®</p>
+<p>I am Ananta; among things of the sea 1 am Varuna ; among the ancestors I am Aryamd; among rulers I am Yama.^ 30. Among daityas*</p>
+<p>I am</p>
+<p>Prahlida; among those</p>
+<p>I am Time</p>
+<p>I am lion among wild that reckon the</p>
+<p>I am animals; among</p>
+<p>Garuda.^ birds 31. Among</p>
+<p>I am the Air; among those sanctifiers that bear arms 1 am R4ma; among fishes I am Makara; among flowing streams I am the Ganges. 32. Among that which is produced I am, 0 Arjuna, even the beginning, the middle, and the end ; among all</p>
+<p>I am</p>
+<p>I am the knowledge of the knowledge the ascertainment, through discussion, of the meaning those who teachings are from spiritual free passion. The</p>
+<p>** knowledge of the Spirit”</p>
+<p>is that form of the perceptive</p>
+<p>** ascertainment ” denotes faculties in which no illusion exists, and the questions and answers by which a pupil learns spiritual philosophy from his master, as opposed to controversy and discussion among ordinary people*<sup id="fnref:p192-1"><a class="footnote-ref" href="#fn:p192-1">33</a></sup><sup id="fnref:p192-2"><a class="footnote-ref" href="#fn:p192-2">34</a></sup></p>
+<p>TH&amp; BBAGAVAD CtrA 166 33. Among letters I am the vowel A</p>
+<p>; ' among com* pound words 1 am Dvandva;^</p>
+<p>1 am the endless 1 am the all-faced regulator.*</p>
+<p>I am the all-snatching Death»^ and the causer of creatures ; ® among women well-being of future</p>
+<p>I am Fame/</p>
+<p>Speech, Memory,</p>
+<p>Fortune,</p>
+<p>Intelligence,® tience, and Forgiveness. 35. Among the hymns of the S^maveda, again,</p>
+<p>I am the Brihat Saman;® among metres^® I am the G^yatri; among months I am M^rga^trsha;^ amdng seasons I am Spring, the source of flowers. 36. Of the deceitful I am the dice;</p>
+<p>I am the power</p>
+<p>I am victory, 1 am determination, 1 am of the powerful the goodness in the good.^® 37. Among the sons of Vrishni I am VAsudeva ; among the Pindavas I am the conqueror of wealth;</p>
+<p>among<sup id="fnref:p193-1"><a class="footnote-ref" href="#fn:p193-1">35</a></sup><sup id="fnref:p193-2"><a class="footnote-ref" href="#fn:p193-2">36</a></sup><sup id="fnref:p193-3"><a class="footnote-ref" href="#fn:p193-3">37</a></sup><sup id="fnref:p193-4"><a class="footnote-ref" href="#fn:p193-4">38</a></sup><sup id="fnref:p193-5"><a class="footnote-ref" href="#fn:p193-5">39</a></sup><sup id="fnref:p193-6"><a class="footnote-ref" href="#fn:p193-6">40</a></sup> those who understand the meaning of the Vedas I am Vy&amp;sa ; ^ among the end-seeing I am the seer Ugand.*</p>
+<p>1 am the sanction of the representatives of the</p>
+<p>I am the policy of those desiring to conquer; law;® secret,^ I am the wisdom of the am the silence of the wise. 39. That am I which also is the seed® of all things, animate or inanimate, 0 Arjuna;</p>
+<p>thing, that not, is without Me. which 40. 0 harasser of thy is of my foes, no end there a part only of the indivine manifestations; jobxxvu 14.</p>
+<p>manifestations is thus declared by Me.</p>
+<p>Whatever creature there is, possessed of lordly power, of good fortune, or of power of determination, know all such as born of a portion^ of my power. 42. Or, 0 Arjuna, of what avail is it for thee to know one much hold with portion^ this?</p>
+<p>this like all universe. The powers of the Deity are beyond description and enumeration; yet both description and enumeration are needed for the</p>
+<p>For that devotee, however, who can con-<sup id="fnref:p194-1"><a class="footnote-ref" href="#fn:p194-1">41</a></sup><sup id="fnref:p194-2"><a class="footnote-ref" href="#fn:p194-2">42</a></sup><sup id="fnref:p194-3"><a class="footnote-ref" href="#fn:p194-3">43</a></sup><sup id="fnref:p194-4"><a class="footnote-ref" href="#fn:p194-4">44</a></sup><sup id="fnref:p194-5"><a class="footnote-ref" href="#fn:p194-5">45</a></sup></p>
+<p>Tm SffAGAVAD GirAi tenth, called the “ Right</p>
+<p>Thus ends chapter the</p>
+<p>Knowledge</p>
+<p>Divine</p>
+<p>Powers,** the blessed Bhagavad GIta, the sacred lore, the the book of divine divine wisdom, union, the</p>
+<p>Krishna between the blessed colloquy and in the Bhtshma Parvan</p>
+<p>Arjuna, and contained of the blessed MahAbhArata, which is a collection of one hundred thousand verses by Vyasa. Having declared the manifestations of the Deity which the mind it is finally shown that the infinite Majesty of the Deity can grasp, is infinitely beyond the manifestation called the universe.</p>
+<p>If from infinity, infinity is taken, infinity still remains. Salutation to Krishna, who, for the benefit of those whose minds still wander out through the gates of sense, has declared his divine manifestations for the meditation of the devotee.</p>
+<p>169</p>
+<p>CHAPTER XL VISION OF THE DEITY AS THE SOUL OF THE UNIVERSE, The Blessed Lord having declared, in the last chapter, that be</p>
+<p><em>Scan pages 185–195 of the <a href="https://archive.org/details/in.ernet.dli.2015.180559">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p185-1">
+<p>Stti»eme,*' because relating to the supreme truth.&#160;<a class="footnote-backref" href="#fnref:p185-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p185-2">
+<p>Rejoicing ; ” the rAson for my speaking is the jgreat joy With which thou art receiving my words.&#160;<a class="footnote-backref" href="#fnref:p185-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p186-1">
+<p>“ Lordly power ” might also mean</p>
+<p>origin.”</p>
+<p>sages, sons of Brahml the&#160;<a class="footnote-backref" href="#fnref:p186-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p186-2">
+<p>“ Great sages</p>
+<p>is, the seven primeval</p>
+<p>that creator.&#160;<a class="footnote-backref" href="#fnref:p186-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p186-3">
+<p>“ Source ; ” that</p>
+<p>Is, causing power, and the material forms, the gods,</p>
+<p>etc. The Supreme God being the cause of the gods is not known to them.&#160;<a class="footnote-backref" href="#fnref:p186-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p186-4">
+<p>“ Unborn,” therefore beginningless.&#160;<a class="footnote-backref" href="#fnref:p186-4" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p186-5">
+<p>“ All sins ; ”</p>
+<p>is, whether knowingly or unknowingly committed.</p>
+<p>that&#160;<a class="footnote-backref" href="#fnref:p186-5" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p186-6">
+<p>” Subtle perception ” is the perception of thihgs not comprehended by the ordinary mind. ^ “ Spiritual knowledge ” applies to the nature of that which</p>
+<p>is beyond the Kach of</p>
+<p>internal and external senses.&#160;<a class="footnote-backref" href="#fnref:p186-6" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p186-7">
+<p>“ Various/* that</p>
+<p>is, different according to the difference in the character kdividuals.&#160;<a class="footnote-backref" href="#fnref:p186-7" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p187-1">
+<p>« Manifestations ;» that is, various modifications of Divine power, such as the sages and Manus just mmtioned. a « Source,” is the Maker.&#160;<a class="footnote-backref" href="#fnref:p187-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p187-2">
+<p>“ Knowing this.”</p>
+<p>The conviction of the emptiness of the world without the Deity fits a man to be a real worshipper. e “ Full of love ; ” God is the only joy In existence, but throi^sh the darknesn wlfich envelope our nature things seem attractive which aire notGod, and therefore</p>
+<p>The wocihip of God is not an obligation, but a priyOege end [Skt.] not joy.&#160;<a class="footnote-backref" href="#fnref:p187-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p188-1">
+<p>“ Heart and life gone into me</p>
+<p>is, the whole nature of man la at rest&#160;<a class="footnote-backref" href="#fnref:p188-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p188-2">
+<p>that</p>
+<p>is of no value without the Deity; In the Deity, from absence of desire.</p>
+<p>Life this consciousness is described by the expression, " gone into me.*’</p>
+<p>Enlightening one another ; ”</p>
+<p>that is, communicating to one another spk^ itual knowledge accompanied by faith in the truth declared.</p>
+<p>Declaring Me,” that is, instructing one another in the mystery of the Dl« vine Spirit. ^ “ Want no more; ” cessation of vmnt may be produced by conviction of the</p>
+<p>Worshippers of the Deity hopelessness of the desire or by its full gratification. vrant nothing, because they are full of enjoyment in God.&#160;<a class="footnote-backref" href="#fnref:p188-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p188-3">
+<p>” WorsMpping Me in love ; ” wonjiipping for no object that</p>
+<p>wish to attain.&#160;<a class="footnote-backref" href="#fnref:p188-3" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p188-4">
+<p>“ Come to Me</p>
+<p>that is, they recognize the Deity as the Self.</p>
+<p>devotees being</p>
+<p>Remaining in</p>
+<p>is, the hearts</p>
+<p>of the</p>
+<p>their hearts,”</p>
+<p>that completely at rest in the Deity, He appears in their hearts as the spirit of iltntnlnation.&#160;<a class="footnote-backref" href="#fnref:p188-4" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p188-5">
+<p>“ Darkness bom of ignorance</p>
+<p>darkness bom of belief in falsdiood, which, h true, would make God faliei</p>
+<p>The unsearchable God ie true, therefore all this that we now cMl true is really dark and false.&#160;<a class="footnote-backref" href="#fnref:p188-5" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p189-1">
+<p>" Sacred,*’ that is, undefiled by any touch of change.&#160;<a class="footnote-backref" href="#fnref:p189-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p189-2">
+<p>“ The Divine,” being seated where the universe is not&#160;<a class="footnote-backref" href="#fnref:p189-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p189-3">
+<p>Primeval G(^,” that is, the only God who remsdns witness to the birth and dissolution of those whom men call gods.&#160;<a class="footnote-backref" href="#fnref:p189-3" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p189-4">
+<p>Celestial sage,” that is, a celestial being who becomes a sage, renouncing •U the glory of his state.&#160;<a class="footnote-backref" href="#fnref:p189-4" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p189-5">
+<p>Majesty ; ” absoluteness.&#160;<a class="footnote-backref" href="#fnref:p189-5" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p189-6">
+<p>Supreme Spirit,” the possessor of the acme of vdsdom, majesty, and power. The other epithets are marks of great love. t ” By thyself</p>
+<p>. thyself ; ” that is, thou art the mily !nsttiict«r about thyself Therefore ^ thou art worthy to declare fulty thy divine powers.**&#160;<a class="footnote-backref" href="#fnref:p189-6" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p189-7">
+<p>How shall I</p>
+<p>is, after the pnrifioitioA of my</p>
+<p>. know thee,” that Is aocompiisbed.&#160;<a class="footnote-backref" href="#fnref:p189-7" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p190-1">
+<p>am the beginning, middle, the hearts of all creatures.^ and end of all creatures. 21. Among [Skt.] I am Vishnu; among those who illuminate I am the Sun, possessed of rays.</p>
+<p>I am Ma-</p>
+<p>; [Skt.] among the orbs of heaven I richi among the Maruts am the Moon. 22. Among the Vedas ^ I am the Sdmaveda, among&#160;<a class="footnote-backref" href="#fnref:p190-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p190-2">
+<p>In what forms;</p>
+<p>is the practice among&#160;<a class="footnote-backref" href="#fnref:p190-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p190-3">
+<p>for the facility of meditation</p>
+<p>their minds on some emblematic mystics to concentrate</p>
+<p>representation of the Divine Spirit, and then gradually to efface the imagined figure from the mind, part by p^, until at last the mind can render itself perfectly pure, for the rising of the spirit of illumination in the clear sky.</p>
+<p>Divine ; " that is, independent, not produced by any secondary cause.&#160;<a class="footnote-backref" href="#fnref:p190-3" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p190-4">
+<p>**0 conqueror of sleep” implies that this Supreme Deity</p>
+<p>is only approach* able by one who has awaked from the sleep of delusions. ^ “ I am the Ego</p>
+<p>. creatures ; ” this is the form in which it is best to medi* tate on me ; but failing that, the forms hereinafter set forth may be meditated on, Ijecause « I am the beginning, middle, and end of atf creatures,” and as such may also be meditated upon.&#160;<a class="footnote-backref" href="#fnref:p190-4" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p190-5">
+<p>Aiiiyas are the twelve sun*gods who bring about the universal conflagns tton by their simultaneous appmuance.&#160;<a class="footnote-backref" href="#fnref:p190-5" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p190-6">
+<p>Afaruis^ the gods of air. ^ Vidas^ the four Vedas,— tUk, SAma, Yajur, and Atharva.&#160;<a class="footnote-backref" href="#fnref:p190-6" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p191-1">
+<p>Xmdras are the twelve sods of knowledge from whose power the seven great sages are bom. i Yakthas^ an order of spirits not malignant</p>
+<p>nature, but extremely sensual</p>
+<p>an ovder of evU spirits.&#160;<a class="footnote-backref" href="#fnref:p191-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p191-2">
+<p>Afsrw, the celestial mountain where the gods dwelt*</p>
+<p>the leader of celestial hosts.&#160;<a class="footnote-backref" href="#fnref:p191-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p191-3">
+<p>because Involving Injury to no one* &lt;&lt; Sacrifice through</p>
+<p>. texts; a “ Serpents, that is, poisonous reptilea? s ASf/si are serpents without poison.&#160;<a class="footnote-backref" href="#fnref:p191-3" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p192-1">
+<p>Yama is the ruler of the dead, the judge of all judges.&#160;<a class="footnote-backref" href="#fnref:p192-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p192-2">
+<p>Haityas are an order of superhuman beings. ft “ Time," the great reckoner of all. ft Qarwlat the celestial bird attending upon Vislmo.&#160;<a class="footnote-backref" href="#fnref:p192-2" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p193-1">
+<p>The vowel A,” because according to the sacred authorities this sound is the basis of all others, which are but its modifications. s Dvandvuy a peculiar form of compound words in Sanskrit, such as R&amp;ma* Krishnauh, meaning R&amp;ma and Krishna.</p>
+<p>is superior to all others because preserves the independent meaning of both the words entering into [Skt.] compound.</p>
+<p>; " not time that is counted by months, years, centuries, etc., &lt; “ Endless Time but the power of causing succession.</p>
+<p>I attach the les^timate effect to all causes that are</p>
+<p>All-faced regulator;** jumittced in the universe.&#160;<a class="footnote-backref" href="#fnref:p193-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p193-2">
+<p>AlUnatching Death,** which produces universal dissoluUon.&#160;<a class="footnote-backref" href="#fnref:p193-2" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p193-3">
+<p>"Future</p>
+<p>is, those who</p>
+<p>will deserve well-being</p>
+<p>in future</p>
+<p>creatures,’* that periods of creation.&#160;<a class="footnote-backref" href="#fnref:p193-3" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p193-4">
+<p>Fame,** the goddess presi(hng over great deeds of righteousness.&#160;<a class="footnote-backref" href="#fnref:p193-4" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p193-5">
+<p>” Intelligence,** the goddess presiding over the right understanding of sacred writings.&#160;<a class="footnote-backref" href="#fnref:p193-5" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p193-6">
+<p>MtiAm SStnan reveals the path to Nirvgna. w “ Metres,’* that is, the Vedic mantras or hymns ; among these theGSyatri is tiie best because it confers Brahmanhood</p>
+<p>Marga^rsha is the month consisting of parts of November and December. It is the best of months bdbause in it the harvest ripens.</p>
+<p>is, absence of the liability to have one’s commands success* IS " Power,** that fully opposed. le « Good,** possessed of the quality of Saitva^ or goodness, whidt Is manifested US righteousness, wisdoni, dispassion, and other similar fonoaS!. U " Conqueror of weidth ” is Arjuna. benefit of the devotee. ceive of the infinite universe as though it were only a portion of the power of the Deity, no such helps to the budding spiritual perception are needed. ^ VyiUa^ the author of the Mah&amp;bhftrata, of which the Bhagavad GttiL is a part ^ U^anAy the first teacher of ethics and politics.&#160;<a class="footnote-backref" href="#fnref:p193-6" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p194-1">
+<p>Representatives of the law;*’ that is, those whose duty it is to keep men</p>
+<p>the law, and by punishment bring back those who go straight on the path of astray.&#160;<a class="footnote-backref" href="#fnref:p194-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p194-2">
+<p>“ The secret,” those who through maturity of spiritual knowledge have gone lieyond the need of speech ; and “ silence ” is the wUdbm of such beings.&#160;<a class="footnote-backref" href="#fnref:p194-2" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p194-3">
+<p>“ Seed,” the first cause ; the reflection of consciousness on objectivity.&#160;<a class="footnote-backref" href="#fnref:p194-3" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p194-4">
+<p>“ Portion j ”</p>
+<p>it must not be supposed that the Divine Power is liaUe to be portioned, but It seems as though It were portioned.&#160;<a class="footnote-backref" href="#fnref:p194-4" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p194-5">
+<p>Hold with one portion ; ” because die universe does not manifest the divine power by which It can be destroyed.&#160;<a class="footnote-backref" href="#fnref:p194-5" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-ix.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 8. CHAPTER IX">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+8. CHAPTER IX
+</div>
+</div>
+</a>
+<a href="chapter-xi.html" class="md-footer__link md-footer__link--next" aria-label="Next: 10. CHAPTER XI">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+10. CHAPTER XI
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,824 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-in-ernet-dli-2015-180559-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="chapters-iii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=f411fd7ce7"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Bhagavad Gita (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-bhagavad-gita-or-the-lord-s-lay.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE BHAGAVAD GITA OR THE LORD'S LAY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapters-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTERS I–II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER XVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CHAPTER XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="synopsis.html" class="md-nav__link">
+<span class="md-ellipsis">
+SYNOPSIS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>Let us pause and reflect before entering upon our</p>
+<p>Let us be sure of the spirit in our hearts before work. we enter the Temple of the Lord.</p>
+<p>For the truth in the Scriptures is indeed the Temple of the declared Lord in which His</p>
+<p>Spirit dwells. The Scriptures of the nations are the most glorious all the temples that can enshrine that Spirit which is the life of our life, and the light that shineth in the darkness of our minds and hearts. May we all feel that we come to worship, and not to read. The reading of holy books is the fulfilling of the duty which we owe to Him whose name they whisper in our</p>
+<p>Yes, they whisper His name in our ears as they ears.</p>
+<p>all names,— beyond both proclaim Him to be beyond thought and speech. In reading the Scriptures we touch the hem of the garments of those who have stood at the altar and have looked into the light of God and seen Him.</p>
+<p>face, and— let us speak by Yes, seen Him face to Bilencc, nay, let us shout it to the heavens, let it echo back from hell, let it sweep over the broad bosom of the earth— found Him as the Self.</p>
+<p>May we is nothing which feel that there is our all Self but God.</p>
+<p>Let us lay down all our burdens at the Gate of the Temple and enter it clothed in the dignity of our hu-</p>
+<p>Let us enter the Temple as nien, unqualified manity. by adjectives which degrade the manhood they pretend easier for the son to be the to elevate.</p>
+<p>father's father, than for adjectives to ennoble the substance, man for all adjectives originate in the mind of man.</p>
+<p>is only thus that we can stand alone before the Master whose voice we are to hear. Finally, let us never forget that no one has discharged full duty until his heart responds to each word cl his</p>
+<p>Master, who lives and must the always</p>
+<p>His live Word. All Indian authorities agree in pronouncing the Bhagavad G!ti to be the essence of all sacred writings. They call it an Upanishad,— a term applied to the wisdom, as distinguished from the ceremonial, portion of the Ve^as, and to no books less sacred. In the book itself Krishna declares:</p>
+<p>Whoever shall colloquy to those who expound this most mysterious for me doubt come have love shall without mci</p>
+<p>Than he having obtained unifying love for me.</p>
+<p>thett?</p>
+<p>to me among is no better performer of what is dear men, nor shall there ever be on earth any one more</p>
+<p>And whoever shall study beloved unto me.</p>
+<p>this' (bh he wofshippod in the sacrifice through lu^owledge; ^ Idquy^ whkh makes for righteousness, by him</p>
+<p>WTROWCno^. is my 0^.</p>
+<p>The man who shall listen to</p>
+<p>It in faith without a and even from cavilling freed spirit, sins, shall obtain the blessed abodes of those who work righteousness, liberated from evil.”</p>
+<p>** The</p>
+<p>Lord’s Song being well Elsewhere said, sung, what use is there in other and voluminous Scrip* tures?” The revered SankarichArya, in the beginning of his calls the sacred GM “ the commentary, collected sence of all the Vedas.” The influence of this book upon the spiritual life of India can be estimated by the fact that within the last twelve hundred years no great teacher has lived who has not commented upon</p>
+<p>Frequent references are also found to earlier commentaries which are no longer available. Beyond doubt the Bhagavad G!td is the best book in existence for the study of the spiritually-minded;</p>
+<p>for b suited to all conditions of men;</p>
+<p>it is comit is short;</p>
+<p>and not ambiguous;</p>
+<p>speaking plete direct, pupil, and thus is not friend to friend or teacher to col&lt;fly impersonal;</p>
+<p>the teaching preserved the very words of Krishna, the few introductory verses being the production of the sage Vydsa. The great author of the G!t&amp; lays down a very wise its study;— rule as to “This must never be declared by thee to one w^|p do^ not perform penance, has no devotion,^ and is un^* willing to serve this spiritual superior;^ and also not unto one who reviles me”® May we therefore realize what He says; “With their hearts in me, and</p>
+<p>Acuities and their<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">1</a></sup><sup id="fnref:p31-2"><a class="footnote-ref" href="#fn:p31-2">2</a></sup> senses lost in me, enlightening one another and declare ing me to one another, they are ever in peace and ever</p>
+<p>To them, ever attached to me" and worrejoicing. shipping me in love, I give that wisdom by which they come to me.” ^</p>
+<p>III. Ye are the temples of God.®</p>
+<p>This true in letter</p>
+<p>The power of man to entertain the angel and spirit. of Religion distinguishes him from</p>
+<p>His the animal. power sun which gaze the illumines the outstretched finger of religion enthrones him as the king</p>
+<p>We have heard, indeed, of the angels of all that exist. who dwell on glistening heights unconcerned with the ills of this mortal sphere and unconscious of the battles in the human</p>
+<p>But have ^e not also that rage breast. heard that the angels never have the ecstasy of hearing that shout ofjoy with which great Nature enthrones as her lord the liberated man in Nirvina?</p>
+<p>Let us realize it again and again,— man is the lord of all that exist; his crown of thorns is his crown of glory.®</p>
+<p>That which elevates man above all other beings is his capacity for suffering, and the consequent power of asking for its absolutely and</p>
+<p>But Nature works extinction forever. in perfect symmetry; every unit in a crystal is a perfect</p>
+<p>The evolution of the embryo crystal is a minitself. iature reproduction of the* progress of the ego through the various kingdoms; and the race of man presents a perfect picture of the different orders of beings.</p>
+<p>These types are eternal and not subject to evolution, although individuals evolve frpm one class to another.<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">3</a></sup></p>
+<p>mTRODUCTION.</p>
+<p>Is the vegetable-like man who only responds There to a few of the possibilities in him;</p>
+<p>like the tree, he can</p>
+<p>Next only assimilate food and perpetuate his species. is the animal-like man who can assimilate mental food called experience, and develop the quality of prudence. To the third class belongs the godlike man who is hospitable to Universal, — to the laws of morality which</p>
+<p>This marks the turning-point in the are absolute.</p>
+<p>life history of the ego;</p>
+<p>is beginning to disentangle itself from the bonds of mere experience, and places its happiness in a region which no mortal eye can penetrate. He is learning to worship;</p>
+<p>in his breast the infant Faith is opening her meek eyes to gaze upon a mystery.</p>
+<p>But he has not yet grasped the meaning of his personality. The relation between the finite and the is per-</p>
+<p>Infinite ceptible to him, but still an awful mystery to be contemplated with fear and trembling;</p>
+<p>to be borne mind in order that his personality may acquire possessions that he imagines will secure him happiness. is a suitor before the throne of God, but not an adorer.</p>
+<p>is one of reward and punishment, not of His religion love and but yet he rejoicing;</p>
+<p>religious. Last of all is the divine man,— the lover and knower of God.</p>
+<p>not glance the wonderfully casts varied powers of God ; he will none of them ; they are as ashes without their possessor, the God himself. him is born that love which casteth out fear, and to him God is void of attributes, while to others he possesses the very infinitude of attributes. “ I but know that I love Thee,” is the language of his spirit We have asked Thee again and again what is Thy name, and have laid our faces on the earth for an an-</p>
+<p>Our question has come back from the whole swer.</p>
+<p>THE BBAQAVAI^ 0tTA, universe,— fram expanse of the above, from beknvi from the middle regions, but no answer;</p>
+<p>in our hearts alone we have heard, — Silence is Thy name^</p>
+<p>He who thinks that he knows Thee, by him Thou</p>
+<p>He who does not think that he knows art not known.</p>
+<p>“ I do not think that I know Thee, knows Thee indeed.</p>
+<p>I do not know.”</p>
+<p>Whoever knows the well, nor that meaning of this paradox knows well indeed. But we know that He is Sweetness, and of this Sweetness the infinitude of creatures are enjoying but an atom. Who would have moved, who would have breathed, if tiiis Sweetness had not pervaded all space?</p>
+<p>true worshipper God the attributeless; indeed is the sublime and supreme paradox. He possesses all attributes and yet is attributeless.</p>
+<p>This paradox is the language of the soul;</p>
+<p>its culmination is comprehension of Divine love. Consider for a moment what it is to love.</p>
+<p>That baby whose infant form you have seen in the cradle, whose feeble cry you have soothed, grows to be a creeping</p>
+<p>He catches the hem of your babe, all smiles and tears. garment, and stands and falls and stands.</p>
+<p>The falls, same child becomes a man; he sways senates by his voice, armies tremble before his sword, and the world is submerged by the sky-defying billows of his fame.</p>
+<p>But where are all his attributes when, sitting by his side, you take his hand and look into the eyes of your own &#36;on^ As below, so above ; Go4 is infinite in attributes and is the God whom the yet devoid of attributes.^</p>
+<p>This Bhagavad Qti the God whom proclaims;</p>
+<p>this the all nations proclaim,— the God who Scriptures of die true and only Self in aU creatures.^ i^noi)ucTioi^. ^'1 shall declare that which is to be kaown; knowing which a man attains "deathiessness,— the Supreme Brahm^, leaving no beginning, and said to be neither subject to affirmation nor to negation ” (because He beyond all attributes).</p>
+<p>hands and are everywhere; ‘'His everywhere feet His eyes, heads, and mouths ; His ears everywhere in the enveloping everything He dwells.” ^ worlds; “ Manifested all organs and facin the operations of ulties, yet devoid of organs and faculties.</p>
+<p>Unattached, He supports all.</p>
+<p>Though devoid of attributes, He is the experiencer of all attributes.”* “ He is the within and without of all beings, moving</p>
+<p>Unrealizable on account of His sub-and stationary.* afar, He tlety; though near”^ (to the illuminated man who realizes Him as the true Self). “Though undistributed, He, appears to dwell as disthe same that which creatures;</p>
+<p>to be tributed known supporter of creatures, the is the devourer and producer.” * “ He is the light of lights, is said to be beyond darkis knowledge, that which is to be known ness.® and that which is the ultimate end of knowledge,^ and</p>
+<p>Chap. XIIL ia-17. is seated in the hearts of all.” The relation between the finite and the</p>
+<p>Infinite religion, in the true sense of the word.</p>
+<p>Its application to words and acts, in some way touching upon this rela-</p>
+<p>^Every man who tion, is a figure of speech.</p>
+<p>feels the need of God</p>
+<p>This need, however, can be is religious. felt in two ways: one may want God for the sake of the ^ Ptitoi enocbi. 7-17.</p>
+<p>Piw.xv.l,<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">4</a></sup><sup id="fnref:p35-2"><a class="footnote-ref" href="#fn:p35-2">5</a></sup><sup id="fnref:p35-3"><a class="footnote-ref" href="#fn:p35-3">6</a></sup> benefits He can confer;</p>
+<p>or hf may want God purely</p>
+<p>We want for Himself, simply because God is Himself. Him because not to want Him</p>
+<p>Those impossible. who feel the need of God in the first way are godlike for Him men;</p>
+<p>those who hunger and in the thirst other way, are divine. According to the nature of these needs, religion has a twofold aspect, presenting the path of action and the path of cessation of action, or work and</p>
+<p>Those rest. who follow the first path live in the veiled light of God,</p>
+<p>The ever working and ever having work.</p>
+<p>other path leads to the attainment of God, having obtained whom there</p>
+<p>; having become is nothing else to attain whom there</p>
+<p>The is nothing else to be.</p>
+<p>result yielded by the is the acme of bliss, which to religion of rest human imagination appears the cessation all suffering. The nature of the path of action is easily understood.</p>
+<p>something for my personality, I want for the permanence of which I am also craving. A desire for anything in the future involves the desire for the continuance of this end by any</p>
+<p>I cannot personal secure identity. effort of my mind or my muscle;</p>
+<p>therefore turn to superhuman means,— in short, I am not only worldly,</p>
+<p>I am seeking but other-worldly.</p>
+<p>clear, far, it happiness by changing the Infinite towards the finite, myself.</p>
+<p>is the other, path,— that which leads to But what God, Nirvdna, or Eternal Life?</p>
+<p>reality we are all absolutely identical In the supreme with God and with one another.</p>
+<p>The difference which appears to us as real is but a seeming;</p>
+<p>in truth it is not</p>
+<p>For this reason the seeming reality is called fact,^ illusion, error, disorder, disobedience, a mysteiy, in</p>
+<p>INTRODUCTlOlf.</p>
+<p>If it could be, it a something which cannot be defined.</p>
+<p>Being the will of would not have been false, but true.</p>
+<p>it cannot bear God absolutely free and unconditioned, the limitation implied by saying “ It is this.</p>
+<p>is the dawn of faith.</p>
+<p>of this truth The perception One fact should ever be borne in mind,— that this mys-</p>
+<p>For time itself re-terious power did not begin in time.</p>
+<p>its existence, and variety cannot exist quires variety for</p>
+<p>Hence it is plain Aat unless supported by this power.</p>
+<p>will not destroy this illusion.</p>
+<p>lapse of time the mere attain Nirvlna by merely drifting on the No one can stream of evolution.</p>
+<p>Action Neither can action deliver us from bondage.</p>
+<p>action, as animals can only reproduce can only lead to the stuff only</p>
+<p>The consisting actor kind. their called illusion, his action cannot transcend illusion.</p>
+<p>for a suspended illusion can be supposed to the the place, inasmuch action can take moment, no is the actor, will disappear. actor, in so far as he is a state of which we are conclear that as bondage scious, some other state of consciousness alone can illusion, or</p>
+<p>The state of consciousness called move it. false knowledge. wiU not exist in the state of consciousness called right knowledge.</p>
+<p>“Those whose sins are washed away by knowled^ attmnto rest from conditioned existence.” i — Chap. V.</p>
+<p>The Buddhahood of Buddha consUts in the Bodhi</p>
+<p>Bo-trw.</p>
+<p>under the him arose knowledge that life eternal, that tiiey nug^ Christ says, “And this know Thee, the only true God, and Jesus Chnst whom Thou hast sent”*<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">7</a></sup> This knowledge is not an discpansion of the fnteltect, but the annulment of the</p>
+<p>Saint</p>
+<p>Paul intellect.</p>
+<p>says, ^ When that which is perfect is conxe, then that which is in part shall be done away.”</p>
+<p>is an interior state of illumination as independent of us as is our present concept that ” I am this.” Such being the case, we are compelled to ask, How are we to act (since act we must, whether inwardly or outin harmony with the goal of our wardly) so as to be life, the pole toward which the magnet of our soul ever turns, “ to know even as we are known” ?</p>
+<p>The answer acts are performed with the full conis, that if all one’s viction that they are of no value to the actor, but are to be done simply because they have to be done,— in other words, because it 'is in our nature to act,— then the perin us will grow weaker and weaker sonality or egotism it comes to rest, permitting the knowledge revealuntil</p>
+<p>But ing the true Self to shine out its splendor.</p>
+<p>all this path of pure, spiritual knowledge is hard to tread. Those alone fit to enter upon the path are therefore of pure philosophy whose hearts are disentangled from the bonds of worldly attachment.^</p>
+<p>Greater is the suffering of those whose hearts arc</p>
+<p>Those having self-identiattached to the attributeless. fying consciousness of the body find devotion to the attribttteless painful indeed.”</p>
+<p>Chap. Xll. 5.<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">8</a></sup> ftual perceptions have hprtie them beyond the sphere in which the majority of our race are wandering blindly, slaves to their passions, and with hearts bound to things</p>
+<p>What hope is there for such? of the earth earthy. Will the majority of men perish in the valley of the</p>
+<p>Is there no hand to save us from the shadow of death? Slough of Despond, no light to illumine the stagnant gloom of our souls? When the cry of the soul goes out in waves of agony to the God of mercy, Religion descends to us as the</p>
+<p>We then perceive that gentle companion and friend. God is the embodiment of infinite mercy, ever ready to</p>
+<p>Have we not seen that the inspired dispense His grace.</p>
+<p>artist has dreamed of the Deity with and illuminated the palm of His hand turned toward us as if in the act</p>
+<p>We also feel that the giver is not the same of giving?</p>
+<p>The giver fills a want, but the opas the oppressor. pressor gives without regard to the want of the receiver. We most therefore learn to ask of God.</p>
+<p>He is infinitely merciful, and will not inflict a flash of pain upon any</p>
+<p>If you have a single wish other soul in the universe. than the desire for God, He will not deny you that wish, but you will reap fruits such as will be impossible when once you become identical with God.</p>
+<p>Let every man learn to want God only for His own sake; when that learned, there is no more to be known. ** Those, however, who worship me, having abandoned actions m me, regarding^ me as the Supreme, and all fixing their hearts upon me without clinging to anything beside,— whose hearts have entered into me,— for them I become before long the rescuer from the ocean of death and changeful existence.”*'— Chap. XII. 6, 7. This teaches us that we learn to ask only when ouf</p>
+<p>% John V. 94;</p>
+<p>Isaiah xhr. aa. souls are fixed upon God to the exclusion of all things that appear as separate from Him. Away with asceticism;</p>
+<p>All false useless.</p>
+<p>all</p>
+<p>Our emotional things are from God, and so must live.</p>
+<p>but we must bend brain, longings are not to be crushed; heart, and muscle to secure their eternal gratification. We must be infinitely ambitious desiring that beyond which is nothing more, and in which there</p>
+<p>If we crave for beauty, we everything that can exist. must know that there can be no beautiful object which</p>
+<p>For how can that in beauty by God. is not excelled exist in a finite object which is not in the Infinite,— All,</p>
+<p>The yet One?</p>
+<p>entire beauty the Universe but reflection of the absolutely beautiful God whom the obscures and hides; and so to every othef regard longing of our hearts.</p>
+<p>Infinity from still Infin||y remains.</p>
+<p>take If 1</p>
+<p>Infinity,</p>
+<p>I can so glory as I can in this,— What exists in which is, and that He and that God</p>
+<p>I are one;</p>
+<p>and that all this wonderfully complex existence contains no other like me, or even unlike me, when</p>
+<p>I resign everything to</p>
+<p>I say that asceticism for its own sake God?</p>
+<p>Therefore is a delusion and a snare.</p>
+<p>that deluded men *‘The enjoyment objects feel that are transitory,— may that enjoyment never depart from my heart when my mind ceaselessly dwells on Thee.”— Vishnu Purana, Part</p>
+<p>II. Chap. II. 17. “ He always sees himself, kingdom, wealth, as also wife</p>
+<p>Lord.”— Mahabharata, and equipages,— all as of the ^Book X Chap,</p>
+<p>12718.</p>
+<p>cccxxxvii. If God destroys me, my enjoyment will increase, since it is He who destroys me, and not another.</p>
+<p>1 do not to know what is to happen next wish the either moment or during millions of ages from now*</p>
+<p>It is the im^noDucTioi^^. will of God that is to bo done.</p>
+<p>I do not wish Him to do anything for my sake that would not have been done</p>
+<p>I do not even wish to be saved did I not exist at all; for from what am 1 to be saved?</p>
+<p>Is there anything ill the universe outside of God ?</p>
+<p>is the supreme possession of It is true that this love it is also true that this love can only exist as the soul; gift of the Holy</p>
+<p>As mere men, we are not capable of receiving even a ray of it, however much we</p>
+<p>We are poor in that calmness of spirit may long for it. which alone is the fit habitation of God. Faith must have grown to some extent before desire if my what then shall I do can turn inward;</p>
+<p>faith weak, if external attractions are so strong as to prevent life and</p>
+<p>The cure of turning inward for light? this such a state cannot come to a man through his deluding himself the belief that the inner into citadel won by a mere outgoing repression of the forcible tendencies. “The man of deluded soul, who, having restrained the organs of action, remains dwelling upon objects of sense in his mind, is called a hypocrite."— Chap. “And the hypocrite^s hope shadl perish: whose hopes shall be off, and whose cut shall be a spider’s trust web." — Job viii. 13, 14. The right thing is to work on, but to to do, then, work with a different motive.</p>
+<p>I must no longer work for the gain of any benefit, temporal or spiritual, but</p>
+<p>|aw of being which</p>
+<p>fulfil the is the righteous will of God,— to finish the day's work in order to acquire.^ eternal communion</p>
+<p>Gdd, leisure identity with for who dweila in eveiy human breast;</p>
+<p>that the Father in live, move, and have my being may be in me as I am in Him. Whatever there is to do has to be done, but not for</p>
+<p>Let me work the sake of enjoying the fruit of action.</p>
+<p>like a slave ; not that He wants it of me, but for God because He has blessed me with the wish to serve Him. If I am not able thus to dedicate to God every thought let me at least do some specific things for and deed, Him;</p>
+<p>if I cannot give Him the twenty-four hours, at least let me give Him one.</p>
+<p>But let me not forget the lesson of the widow’s mite. Beings below are not yet this for religious fit life. They must look to morality as the highest ideal of existence, and follow the birth-throes dictates until its of a new life are felt within them;</p>
+<p>until they know that sublime discontent which distinguishes man from ani-</p>
+<p>“ Come unto me, all ye that labour and are heavymals. laden, and I will give you rest,** says the Master (Matt, xi. 28). This, in brief, is the teaching of the Bhagavad</p>
+<p>Gltd, all books</p>
+<p>Beyond and indeed of that are holy.</p>
+<p>all doubt and cavilling, this is the truth declared to us by in whose mouths there was no those</p>
+<p>In truth, guile. this is the eternal revelation of God to man, the eternal oath that He has sworn.</p>
+<p>This truth requires no proof</p>
+<p>; man cannot even touch it with falseof its truthfulness</p>
+<p>Left to himself, man hood, by observation or inference. has not light enough to fabricate even a lie about God and the mystery of His relations with man. As soon as I open the Bhagavad Git&amp; it seems to seizi upon my very soul.</p>
+<p>I am face to face with antiquity. How many are the centuries that have passed since were tittered and written the words of eternal life I amibout</p>
+<p>INTRODUCTION,</p>
+<p>The remainder of my life on this earth will to read ! not be more than a mere fraction of that time.</p>
+<p>The this book that -was enshrined five thousand truth years ago is as necessary to me as it was to him who perhaps more so.</p>
+<p>heard</p>
+<p>I need further first require to be proof that truth abides forever? told that there is a something in man that neither grows nor dies? These words were uttered by him who is one with</p>
+<p>He who first listened to God, and so is God.</p>
+<p>it was fore-most among the royal warriors who assembled on the</p>
+<p>The prowess of his mighty battlefield of Kurukshetra. arms was known alike to men, gods, and demons. Among of men present more than two millions in that festival of battle there was not one whose name and fame</p>
+<p>His superiority was so unexcelled those of Arjuna, doubted that he thought it a religious duty to find foemen worthy of his steel.</p>
+<p>Taking a position between the hostile ranks, he beholds the flower of Indian chivalry drawn up in battle array; and what does he see? He there beholds uncles and grand-uncles, sons and and and grandsons, brothers teachers well-friends, wishers prepared fight, one with another, unto the</p>
+<p>The claims of blood and friendship assert very death. their sway over him.</p>
+<p>assailed by strange</p>
+<p>His heart and</p>
+<p>His proud heart emotions.</p>
+<p>warrior conflicting quails under them, his courage kisses the ground before grief, and knows fear.</p>
+<p>His limbs for the first time great bow drops hair stands on quake, end, his his from his hand, and his skin begins to burn. The strong faith of the royal warrior in his duty to is shaken by his love of kindred and friend, and fight</p>
+<p>Of what avail is the unshaken doubts divide his mind. throne on earthg without the near and dear ones for charms?</p>
+<p>Far</p>
+<p>Prosperity has her whose sake alone better feed upon the beggar’s alms than enjoy blood-</p>
+<p>The sense of duty implanted in the stained success. warrior's breast by the traditions of a divine ancestry and the teaching of venerable sages struggle for still quoted to allay the mastery, and texts are scriptural qualms of a sensitive and educated conscience.</p>
+<p>The source is with man.</p>
+<p>it always Alas!</p>
+<p>thus</p>
+<p>Egotism deludes us with the feeling evil is within us.</p>
+<p>is nothing to possefa.</p>
+<p>This of possession where there is the great enemy,— the my-ness in me.</p>
+<p>This is the giant weed whose roots lie deep in the human heart The Bhagavad Gtti is the epic which sings the death is a great poem,—-a of this hydra-headed monster.</p>
+<p>author must be both poet and prophet poem whose It closes with the glorious vision of the victor standingfirm in his glory: — “ O Thou unshaken one</p>
+<p>! by thy favor my delusion</p>
+<p>I have recognized myself ; my doubts are destroyed.</p>
+<p>I am firm, and shall do Thy bidding." gone.</p>
+<p>close the book the Vedic hymn reverberates through my innermost being: — is the knot of the heart, removed ate all</p>
+<p>Destroyed doubts, extinct are all hidden longings of the man, on seeing Him, Supreme and not-Supreme I The machinery of the poem is deeply impressive. is enshrined in the great Indian national epic, which has preserved for us the last rays of the Sun of India's ancient glory as he sank below the horizon* Of idl the royal families riiat flourished in Ihattime,^ suzerain^ rested with the princes || the</p>
+<p>Iiujp|a at introduction:</p>
+<p>The king of that family bore the proud lunar d5masty. title of R&amp;ja Chakravartin,— ** the Emperor from sea to</p>
+<p>His’ capital was near the site of modern Delhi. sea/* Yes, when the stranger approaches this charmed spot in northern India, tongueless voices will call to him, —</p>
+<p>1 for thy tread is on the dust of many empires “ Stop</p>
+<p>Kurus and P^davas, Rathors and Chohans, Fathans and Moguls have flourished on that spot and have then disappeared into the dark insatiable maw.</p>
+<p>! and reflect on night of Time’s</p>
+<p>Stop, friend thyself,— thy hopes, thy disappointments, and thy hopes again renewed.”</p>
+<p>** As we look our life fades away</p>
+<p>Youth decays as day follows day</p>
+<p>The days that go ne’er come again,</p>
+<p>And Time devours the Universe.</p>
+<p>Fortune flies as ripples break upon the sea</p>
+<p>We flash through life as lightning on the sky.”</p>
+<p>TramlaUdfrom the SamkrU, Forgetful of this truth, one line of the royal house of Hastinflpura— as Delhi then was called— sought to rob sovereignty, and a battle was another rightful its fought at Kurukshetra, a place sanctified by the pious deeds of their common ancestor Kuru, whose Kshetra,</p>
+<p>At the time of this battle it was called.</p>
+<p>the field, royal family was divided into two branches, descended from two brothers. Dhritatishtra, the elder brother, was born blind, and</p>
+<p>He and hi9» hundred sons, of whom was living.</p>
+<p>still</p>
+<p>The Duryodhana was the chief, were called Kauravas. other branch consisted of the five sons of Pdndu, the younger brother, and these were descendants;</p>
+<p>their called P^ndavas, from the name of their ancestor. Although Dhritarflshtra was the elder, by the Brahmanical law he was not competent to sit upon the thronei on account of his blindness;</p>
+<p>so P&amp;ndu, and after him son</p>
+<p>The eldest</p>
+<p>Yudhisthira, ruled the country. his Kauravas, by fraud and other wicked means* forced the five Pindavas to expatriate themselves in order to keep their pledged word, and then deprived them of their royal rights. After thirteen years of absence the Pdndavas returned, having dutifully fulfilled their promise.</p>
+<p>But the Kauravas refused to restore to them their kingdom without bloodshed, the a battle.</p>
+<p>avoid brothers were five ready to give up their rights in exchange for five vil-</p>
+<p>But the Kaurava chief would not give them as lages. much earth as could be raised on the point of a sharp</p>
+<p>Accordingly the needle, without a contest.</p>
+<p>chivalry of India, consisting of more than two millions of men, assembled on the field of Kurukshetra to pay the debt of duty in battle. The blind king</p>
+<p>Dhritardshtra was led, through palove, to approve of wrong and wickedness.</p>
+<p>The rental great sage Vydsa, the poet of the Mah^bhArata, as well merciful men and as other well-wishers of the royal house, tried to awaken his conscience, but in vain.</p>
+<p>The asked Dhritar^shtra if he desired sage then sight order to witness the carnival of slaughter about to take place on account of the wickedness of his sons.</p>
+<p>gift of sight promised by the holy man declined the of wisdom, and begged that superhuman perception</p>
+<p>Sanjaya, who might bestowed on •his charioteer would acquaint him with all that came to pass. INDIVIDUAL</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0047.jpg" alt="Page 47 of the scan: a picture, a plate or a page with little text." loading="lazy" width="494" height="789">
+<figcaption><strong>Scan page 47.</strong> Page 47 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0048.jpg" alt="Page 48 of the scan: a picture, a plate or a page with little text." loading="lazy" width="494" height="789">
+<figcaption><strong>Scan page 48.</strong> Page 48 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 29–48 of the <a href="https://archive.org/details/in.ernet.dli.2015.180559">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p31-1">
+<p>X Thtts. . xa, 13.</p>
+<p>&gt; MftttsiO. xo-i6»&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-2">
+<p>BCatt xli. 31.&#160;<a class="footnote-backref" href="#fnref:p31-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>1 then. V. ix-iS.</p>
+<p>s 1 Cor. vl. 19.&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>Iniah xlv. la, 13.&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-2">
+<p>Psalms cxlv. iS.&#160;<a class="footnote-backref" href="#fnref:p35-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-3">
+<p>Owi hr. 39.&#160;<a class="footnote-backref" href="#fnref:p35-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>Jobn »vU. 3.</p>
+<p>i Prof. vlil. 33-35*&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>Among thousands of men, one perhaps strives after</p>
+<p>even ambng</p>
+<p>those who</p>
+<p>and perfection;</p>
+<p>strive</p>
+<p>after perfection perhaps but one knows me traly.*^</p>
+<p>Chap. But among the sons of men there are few indeed k whom all passions are dead, and whose awakened</p>
+<p>S PtelflM UH.</p>
+<p>I I Klqgt lii. Tf, IS.&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="chapters-iii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. CHAPTERS I–II">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. CHAPTERS I–II
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
