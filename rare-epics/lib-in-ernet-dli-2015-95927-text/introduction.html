@@ -1,0 +1,1046 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-in-ernet-dli-2015-95927-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="the-explanation-of-the-epic.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=f411fd7ce7"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Mystery Of The The Mahabharata (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-explanation-of-the-epic.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE EXPLANATION OF THE EPIC
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="i-adi-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. I. ADI PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-sabha-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. II. SABHA PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Chapter XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CHAPTER XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvii-iii-vana-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Chapter XVII. III. VANA PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. CHAPTER XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xix.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. CHAPTER XIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xx.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. CHAPTER XX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxi.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. CHAPTER XXI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. CHAPTER XXII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. CHAPTER XXIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. CHAPTER XXIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapters-xxvxxvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. CHAPTERS XXV–XXVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. CHAPTER XXVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. CHAPTER XXVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxix-iv-virata-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. Chapter XXIX. IV. VIRATA PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxx.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. CHAPTER XXX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxi.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. CHAPTER XXXI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. CHAPTER XXXII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>Hinduism, as the ancients conceived it, was a where they studied great University of Religions, Nature in a scientific and systematic form, founded their schemes of Philosophy essential its</p>
+<p>Religion on reared their sj'^stems laws, both, . and applied them to the use of the average man in</p>
+<p>They believed that there was his work-a-day life.</p>
+<p>one Law made a Science of Life, that there was manifest in many forms, governing the universe;</p>
+<p>the Known and so, by extending the truths</p>
+<p>Unknown, the they constructed their world,—comprethis and theories of the other the human mind hending that can underall</p>
+<p>And he who stand or imagine.</p>
+<p>entered the portals of this great University and studied the Law and manner,</p>
+<p>Life in systematic scientific was</p>
+<p>Hindu.</p>
+<p>from doubt;</p>
+<p>All truth arises ask questions when we think all know-</p>
+<p>; and knowing, we born when, not wish ledge know.</p>
+<p>.We .begin doubt, and with denial to come to end with conviction of truth but conclusion we must pass through a number this must thought.</p>
+<p>This stages necessarily when we attempt the whole study and and end the universe, origin things. The problem that cannot vast,</p>
+<p>; and examined from the point of view single make ways which can the different of Hindu different schemes the attempt, give</p>
+<p>We might deny Pliilosophy and</p>
+<p>Religion.</p>
+<p>of God doubt even the existence might, associate him with Nature the creation him regard the the sole creator life, universe,—bxit as we make attempt so long study the question in a proper manner, we are</p>
+<p>And so atheists and agnostics, dualists, Hindus.</p>
+<p>Monists,—Jainas, and pure</p>
+<p>Monists, qualified</p>
+<p>Vaishnavites—are and Buddhists,</p>
+<p>(Saivites all Hindus, because they all belong to one brotherhood of thought, and their systems of religion constitute</p>
+<p>Truth but different stages in attainment the and systematic form.</p>
+<p>scientific great University we have</p>
+<p>Faculties and different and courses study, examinations different mark degrees, the scholar’s attainments, matriculation, the</p>
+<p>Intermediate the stage, and and Bachelor’s</p>
+<p>Master’s degrees, finally doctorate,— and all students, from the the low-rung the ladder the highest landing, est claim the University for their alma even mater,</p>
+<p>Hinduism so was it was with originally those who</p>
+<p>; and conceived belonged to this all</p>
+<p>Life and great</p>
+<p>University were; prepared study its problems under were proper discipline</p>
+<p>Those, however, who were Hindus.</p>
+<p>outside its pale, were not even though</p>
+<p>Hindus, they might accept its because they could not conclusions, through which understand the stages different we must pass to attain to the ultimate</p>
+<p>Truth. Hinduism is perhaps the oldest existing religion in the world and has passed through many vicissitudes through its and long chequered history, and should hardly cause that surprise its through been has altered conception original</p>
+<p>But its systems</p>
+<p>Philosothe lapse of years.</p>
+<p>Sacred the and described phy</p>
+<p>Religion,</p>
+<p>; and, though actual still unchanged Books, are principles, we conform practice can seldom find in the daily worship of the Hindus may still ideas to-day the basis of originallj^'</p>
+<p>essential the religion</p>
+<p>Indeed, there is conceived.</p>
+<p>which receives the atheist and agnosthe world equally into</p>
+<p>(lod tic as well a believer because atheism leads</p>
+<p>; and that its fold and dualism and the latter agnosticism, and end in to qualified Monism, thence we rise sole supreme creator of the belief in God as the</p>
+<p>This is the fundamental idea of Jainism universe.</p>
+<p>as we and Buddhism, /Saivism and</p>
+<p>Vaishnavism have explained.</p>
+<p>But is it possible to study Religion in a scien-</p>
+<p>We are often</p>
+<p>Religion tific manner told that matter that ends, were</p>
+<p>Science begins of faith and not reason, and that it impossible to reconcile things that are contradictory in their</p>
+<p>But the ancients fundamental • conception. believed that the human mind cannot satisand</p>
+<p>Philosophy</p>
+<p>Religion</p>
+<p>Science, unless fied are harmonized into one great whole,—the univerconception and their sal Law of that</p>
+<p>Life</p>
+<p>Eternal Religion, which</p>
+<p>Sanatana Dharma or rise from atheism and agnostiteaches us how to in God.</p>
+<p>Indeed, other to pure belief cism world can convert atheist religion in the do we belief in God nor get into agnostic proper definition of God anywhere else.</p>
+<p>The ancients believed that there is one great, fundamental, creative energy of Life, making itself manifest in five different ways,—(1) Super-electric energy, (2) Heat, (3) Electric energy,</p>
+<p>(4) Magnetic and energy with a north, or south-seeking, pole, (5) Magnetic energy with a south, or north-seek-</p>
+<p>The higher transformed the into ing, pole.</p>
+<p>and to complete the whole cycle of energy, lower the last is again merged in the first, and life conti-.</p>
+<p>They nues without end.</p>
+<p>held that these five energies constitute all forms of manifest life in the and in Man they correspond universe, his of Know- Soul, (2) Buddhi,</p>
+<p>(3) Mind,</p>
+<p>Senses ledge and</p>
+<p>(5) Sen he*- o</p>
+<p>Action, respectively.</p>
+<p>they the basis these reared their five five</p>
+<p>PhilosojAy,—Vedanta,</p>
+<p>Yoga, great systems V’^aiseshika, Nyaya and Sankhya, with</p>
+<p>Parva the</p>
+<p>;—and Mimansa as a connecting link between them constructed, according to their scope and range of thought, their four great systems</p>
+<p>Religion,</p>
+<p>Buddhism and Vaishnavism,</p>
+<p>Jainism,</p>
+<p>-Saivism, with the Tantra or /Sakti worship as connecting link between them.</p>
+<p>It is these five</p>
+<p>, creative energies that are personified in the Gods hymned in the and the same idea is expressed in different Vedas, ways in</p>
+<p>Books</p>
+<p>Sacred</p>
+<p>Hindus.</p>
+<p>all other the This has been explained in the previous Volumes but it is necessary for the reader to bear it clearly in mind, because it is this that is rendered in the Mahabharata</p>
+<p>The whole idea has in Story-form. been explained to be as follows;</p>
+<p>North</p>
+<p>Heat</p>
+<p>South-</p>
+<p>Super-</p>
+<p>Electricity Creative</p>
+<p>Polo</p>
+<p>Polo Energies electric</p>
+<p>Maga etism</p>
+<p>Magnetism</p>
+<p>Energy</p>
+<p>Mind</p>
+<p>Buddhi</p>
+<p>Senses of</p>
+<p>Senses of Energies</p>
+<p>Soul IN Man</p>
+<p>Knowledge</p>
+<p>Action</p>
+<p>Budra and Two Asvins</p>
+<p>Varuna</p>
+<p>Agni and VedIC Gods Vishnu and</p>
+<p>Soma</p>
+<p>Vayu and.Dyavaand</p>
+<p>Indra</p>
+<p>Pnthvt</p>
+<p>Vritra</p>
+<p>Sankhya</p>
+<p>Yoga</p>
+<p>Nyi/ya Systems of</p>
+<p>Vaiseshika</p>
+<p>Vedrtnta</p>
+<p>(Monism)</p>
+<p>(Dualism) (Agnosticism) (Atheism)</p>
+<p>(QunliBed iSiLOSOPHY</p>
+<p>Monism) Systems of Religion VaISHNAVISM Vedfinta.</p>
+<p>. .Yoga</p>
+<p>Vaiseshika</p>
+<p>Yoga Saivism</p>
+<p>Vaiseshika.</p>
+<p>. Nj’^aya</p>
+<p>. Ny^ya Buddhism</p>
+<p>Vai.veshika.</p>
+<p>(Mahrtyana) (Hinajvma)</p>
+<p>Ny^ya Jainism</p>
+<p>S^^nkbya</p>
+<p>(5vetambara) (Digambara</p>
+<p>We have observed that the ancients reconciled</p>
+<p>Philosophy and Religion, Science with and it important to remember how this was done.</p>
+<p>If we study Nature aright, we see that it has unmeasured vastness and limitless power ; at the same time is governed by a Law which is uniform, beneficent, just, and makes for and and contithe creation nuance what without end.</p>
+<p>This the life ancients described in one word and</p>
+<p>Sacrifice,</p>
+<p>If we this is the essence</p>
+<p>God.</p>
+<p>their idea believe in Sacrifice in connection with Nature, we</p>
+<p>In other words, God may transform it into God.</p>
+<p>Nature characterized by be defined</p>
+<p>Sacrifice;</p>
+<p>this means and it was by they harmonized that Science with Philosophy and Religion.</p>
+<p>University wo have different great methods of imparting knowledge, so have Hinduism or the University of Religions in their bearing on Life. We may have a scientific and systenjatic treatment of the whole subject of inquiry, or we might vary the method according to the chaand the racter the subject the capacity</p>
+<p>Hence make use might studemt.</p>
+<p>direct symbols explanation,</p>
+<p>Art, or</p>
+<p>Story-form. The last is perhaps the simplest and most popular, though not without dangers peculiar to the method, and we still attempt to the children interest truths of Science by means stories adapted for the purpose in our own days. The Pura/ias and the Epics of Ramayaua and the Mahabharata are just such attempts to impress the fundamental truths of Science, Philosophy, and Religion in Storj’^-forra; and the reader can now see himself bow far for the true the case is really least this Mahabharata.</p>
+<p>In order to assist the reader arriving at a conclusion on the subject, it might be convenient to suggest a few that might be applied to tests the work. The Mahabharata is said to be a picture of all system s of Hindu Philosophy and</p>
+<p>Religion rendered in Story-form, making use of the ancient method of Letter-analysis and symbolism the all that occurs in the Sacred Books o^ the Hindus.</p>
+<p>should make sure Hence, the reader the that description of the method</p>
+<p>Letter-analysis, given in the First Volume, is correct, and it is properly applied in interpreting terms in this and the</p>
+<p>The fundamental following Volume.</p>
+<p>idea all</p>
+<p>Hindu and systems</p>
+<p>Philosophy</p>
+<p>Religion the Second Volume, and there we have given in the Ascending and Descending Scales of Thought by means of which we can go and down the</p>
+<p>The reader shopl’d whole range of these systems.</p>
+<p>and we have that this description is correct, see a proper picture of it in the Epic.</p>
+<p>description of the symbolism used in the Upanishads and other the Hindus is given in the Third Sacred Books of and the reader should satisfy himself as Volume, and proper application in the its correctness Mahabharata.</p>
+<p>In other words, he should see that (1) the names of persons and things properly are method analysed according the ancient Letter-analysis, and really give us ideas</p>
+<p>Philosophy and Religion; that (2) these ideas can supported by the authority</p>
+<p>Sacred Books the themselves; that (3) the whole scheme is a picture and consistent from beginning to of Philosophy, that (4) the same name of a hero end or god, Krishna, Arjuna, Vanina, Vishnu, Indra, has etc. the same significance throughout all Sacred Books,</p>
+<p>(6) we from</p>
+<p>Vedas downwards and the that begin from the lowest system of thought and rise by stages to the highest, and then, to complete the of thought, come down whole cycle the same only when manner once more.</p>
+<p>the reader himself and on all these has satisfied points that can come conclusion that the Epic is the of Hindu really a picture systems</p>
+<p>Philoall is now sophy and</p>
+<p>Religion</p>
+<p>Story-form. possible for him to decide the question for himself.</p>
+<p>The</p>
+<p>Method</p>
+<p>Letter-analysis has been</p>
+<p>Volume, and detail in the First explained reference has been made to it in the</p>
+<p>Third. depends meanings application the for its of the attaching to</p>
+<p>Sanskrit alphabet, letters to give them here once more. would be convenient to have an elementary know; It is also necessary tell us how rules, which</p>
+<p>Sandhi vowels ledge and consonants are changed in combination; but if is not aware of these, might the reader trust that this part of the work has been properly done.</p>
+<p>Vowels.</p>
+<p>or Buddhi</p>
+<p>God,</p>
+<p>Heart-energy,</p>
+<p>Soul, its first manifest form</p>
+<p>; a particle of negation.</p>
+<p>A little; leading to or associated with;</p>
+<p>; a sign of feminine like, related to gender.</p>
+<p>Mind; to arise from, approaching to.</p>
+<p>A sign of feminine gender.</p>
+<p>^’he Senses of Knowledge; and.</p>
+<p>Woven with.</p>
+<p>The Senses of Action.</p>
+<p>Ri, Ri</p>
+<p>Nature universal</p>
+<p>Lri, luri mother, characterized by creative action.</p>
+<p>To come near.</p>
+<p>is usually broken</p>
+<p>E, Ai its component vowels, A and into</p>
+<p>Ai is the elongated form of E).</p>
+<p>O, Au</p>
+<p>Water,</p>
+<p>Nature.</p>
+<p>usually broken into its component vowels A and its lengthened form).</p>
+<p>Consonants.</p>
+<p>The first creative energy of life, Puru-</p>
+<p>(Nature);</p>
+<p>sha</p>
+<p>(God)</p>
+<p>Soul; Buddhi</p>
+<p>; body.</p>
+<p>Mind, the Senses of Knowledge. The Sfensea of Knowledge. The Senses of Action. The objects of the senses. The Mind, the Moon. Chh of Knowledge; tremu- Ether;</p>
+<p>Senses lous. The of Action; place of mani-</p>
+<p>Senses festation or birth. Wind; Action. Ether; a jingling sound. The Senses of Knowledge; sound. The</p>
+<p>Senses of Action; the objects of the senses. Air; Prakritic or physical energy of the</p>
+<p>Heart; Prakrit! or Nature. An object of the senses; a dog. Heart-energy conceived as physical or</p>
+<p>God; Buddhi</p>
+<p>Soul</p>
+<p>Prakritic;</p>
+<p>characterized by strength. The Senses of Action; that which. Food, support, preservation. An offering, a Sacrifice; to give. Mind; keeping, holding. The Senses of Knowledge. Wind; Action; the objects of the senses. Prakrit!, manifest life. Water; Prakriti (Nature^.</p>
+<p>(name</p>
+<p>Mind;</p>
+<p>Venus); i 24</p>
+<p>Sankhya.</p>
+<p>topics of the</p>
+<p>The</p>
+<p>Knowledge;</p>
+<p>Senses</p>
+<p>Minc^</p>
+<p>Moon;</p>
+<p>knowledge;</p>
+<p>topics</p>
+<p>Philosophy; the Soul.</p>
+<p>Buddhi; he who.</p>
+<p>Buddhi; Mind</p>
+<p>Desire; the Senses of</p>
+<p>Action.</p>
+<p>The</p>
+<p>Knowledge and ten</p>
+<p>Senses</p>
+<p>Action; the five Senses</p>
+<p>Action and their five objects.</p>
+<p>Water or Prakriti.</p>
+<p>The</p>
+<p>Knowledge;</p>
+<p>Mind;</p>
+<p>Senses</p>
+<p>Buddhi; resting place.</p>
+<p>The Mind; the number six.</p>
+<p>energy made</p>
+<p>God; Soul; Heart manifest as Mind; he who.</p>
+<p>creation,—God or</p>
+<p>The last energy</p>
+<p>, Prakriti, more generally the latter;</p>
+<p>Buddhi.</p>
+<p>Visarga A symbol of Purusha or God.</p>
+<p>Destruction.</p>
+<p>Anusvara A symbol expressive of the union</p>
+<p>Purusha and Prakriti, or God and</p>
+<p>. Nature.</p>
+<p>A perusal</p>
+<p>. of these pages will show how far the • Mahabharata is really a picture all systems</p>
+<p>Nor can there be Hindu Philosophy and Religion.</p>
+<p>to be so by it was any doubt that intended its for we the veT^ ^Utbor or authors;</p>
+<p>are told opening chapter of the Epic that Vyasa composed holy history after arranging the Vedas and this other Sacred Books of</p>
+<p>Hindus, and there it is the said that it contains the truths of, and fs to be understood as a great commentary on, all of them. The whole work is divided into 18 Parvas sections,- and each Parva sub-divided into minor again</p>
+<p>A Parva</p>
+<p>Sanskrit means Parvas;</p>
+<p>knot,* •joint, limb, member;</p>
+<p>break, pause, division;' Section;- the step of a stair-case, etc. etc.’* It will be that a Parva has all these' found examination meanings in the Epic.</p>
+<p>It is k section book; it marks a division of a system thought; a link or knot between different systems; and a step by means of which we can go up and down</p>
+<p>The original the stair-way of thought.</p>
+<p>Parvas the Epic are but different steps indicate definite stages in the progress of Man from one system of thought to another, and we have followed them explaining idea strictly picture its Philosophy.</p>
+<p>We have observed that the Mahabharata is a a harmony conflict as well as systems all Philosophy and Religion. There are five great systems of</p>
+<p>Philosophy, and, in order to explain their connection and they are grouped conflict, into,</p>
+<p>Religion,—Vaishnavism,, systems great four /Sajvism, Buddhism and Jainism, The first conflict is between Jainism and Buddhism, for the former corresponds to Sankhya-Nyaya, and the latter ta Nyaya-Vaiseshika, and so they have both thair points of contact and conflict. Then the secoiid' pair* is Buddhism and</p>
+<p>Buddhism</p>
+<p>^Saivism</p>
+<p>; but, to Nyaya-Vaiseshika, and ^Saivism to corresponds J^yaya-Vaiseshika-Yoga, there can be no rea]</p>
+<p>conand we flict between them, get rather a division</p>
+<p>The (of the kingdona) of thought between them.</p>
+<p>^Saivism and and next pair after that is</p>
+<p>Jainism, there can easily be a between them, and conflict contest between Man and his second that is the</p>
+<p>Gambling</p>
+<p>Match</p>
+<p>The opponents</p>
+<p>( the next, and Vaishnavism but pair is /Saivism there very little fundamental between them.</p>
+<p>conflict Then the get greatest opposition lastly between Buddhism and Jainism on one side, and Vaishnavism on the</p>
+<p>; and that other the last</p>
+<p>“ war ”</p>
+<p>Kurukshetra great</p>
+<p>( the</p>
+<p>Battle between Man and his enemies. Vaishnavism corresponds to Vedanta-Yoga-Vaiseshika, and Buddhism and</p>
+<p>Vaiseshika-Nyaya-ASankhya; and</p>
+<p>Jainism so they have contact and both their points be found on examination that conflict.</p>
+<p>will it is this that</p>
+<p>Story pictured the the</p>
+<p>; and here Mahabharata would convenient brief summary to give the</p>
+<p>)vhole explained in this and the following Volume.</p>
+<p>^DI PARVA.</p>
+<p>We begin with a brief reference to the essential</p>
+<p>), and then of the Epic proceed idea to per-</p>
+<p>Purusha and the sonify different whole idea is to be systems of thought, the for as we have understood in their</p>
+<p>Then, light (II).</p>
+<p>*The figures in brackets refer to Chapters in this and the following Volume. to show how Man can rise from the lowest to the highest stage of thought, we must personify the birth of Man on our planet</p>
+<p>But</p>
+<p>Earth.</p>
+<p>prior Man, or the Animal Kingdom, is the birth the</p>
+<p>Kingdom, and Vegetable that has to be personified, especially gives the basis the Sankhya the creative energy</p>
+<p>( III and IV).</p>
+<p>thought</p>
+<p>Then we have system personify different systems</p>
+<p>Philosophy and as we must begin always Religion, and, the scale, we bottom of the have deal first of all and</p>
+<p>Buddhism (V)</p>
+<p>and we with</p>
+<p>Jainism see that the idea is the connecting</p>
+<p>Sacrifice link</p>
+<p>Then Man has to between them (VI).</p>
+<p>from start Jainism and come up</p>
+<p>Buddhism</p>
+<p>(VII).</p>
+<p>to understand the connection and order, however, between systems different thought, conflict place Man we must and</p>
+<p>Jainism, oppohis while Man</p>
+<p>Buddhism nents then, should to higher systems thought, his opponents rise</p>
+<p>Man now should remain where they has are.</p>
+<p>Buddhism opponents his but risen like Buddhism is ,a part of tSaivism, and so he wishes that system.</p>
+<p>. prevent this, his rise send him back opponents desire to</p>
+<p>Jainism, the system of his birth; and this is the first conflict</p>
+<p>But Man knows between Man and his opponents.</p>
+<p>to Buddhism through how to rise from Jainism Sacrifice, and so cannot be confined</p>
+<p>Jainism (VIII).</p>
+<p>Buddhism is a part of ^Saivism, and Man rises to the latter system through the idea</p>
+<p>Sacrifice.</p>
+<p>to V aishnavism, As &lt;Saivism is a stepping stone</p>
+<p>As Man he gets an idea of this system too (IX). is now which established includes</p>
+<p>/Saivism, the kingdom thought Bxiddhism, divided</p>
+<p>Man him and between</p>
+<p>, opponents his to understand the character realizes that he needs and functions of Prana or vital Breath. (XT), after which he thinks that he is properly established in /Saivism (XII).</p>
+<p>SABHA PARVA.</p>
+<p>Man has understood the whole structure and now that he -Saivism (XIII), it is necessary relation to both Buddhism examine should and though</p>
+<p>Jainism</p>
+<p>(XIV).</p>
+<p>that, finds Buddhism is included in &lt;Saivism,</p>
+<p>Jainism is radiand between contest different cally Jainism and the former that</p>
+<p>/S'aivism,</p>
+<p>(XV). The Digambara school succeeds of Jainism holds that all actions, including those conceived a Sacrifice, must renounced.</p>
+<p>Jainism opponents of</p>
+<p>Man, allowed the prevail, who are Buddhists, must renounce their own faith,, for they too believe in</p>
+<p>Hence, if they</p>
+<p>Sacrifice. wish to hold their own, they cannot allow Jainism to succeed against /Saivism, and must agree that should be performed (XVI). acts of Sacrifice</p>
+<p>VANA PARVA.</p>
+<p>III.</p>
+<p>But Man has not proved the truth</p>
+<p>(Saivisra by means of direct evidence, and so he must go out into the world to seek for fresh facts in his support.’</p>
+<p>Sacrifice may IJe can hold that acts pera.nd that is the Nyaya point of view. formed, has to .begin from this and try higher rise</p>
+<p>From Nyaya he must reaches of thought (XVII). go to the Vaiseshika (XVIII), and thence to Yoga, first as the highest limit of &gt;Saivi.sm or Yoga-Vaiseshika-Nyaya and</p>
+<p>(XIX), then the centre of Vaishnavism</p>
+<p>Vedanta-Yoga-Vaiaeshika, and</p>
+<p>Monism jbhat is Visishmdvaita or qualified Then he must realize not only the true character of Buddhi, Mind and the of the Soul, but</p>
+<p>Senses too, in the light of this system (XXI);</p>
+<p>after which he would be in a position to take stock of the progress he has made (XXII).</p>
+<p>Man is now established in Yoga, Yoga-Vedanta, or qualified Monism, where Buddhi is identified for</p>
+<p>But Buddhi is practical purposes with the Soul. al.30 spoken of as Mahat and regarded as the first</p>
+<p>What manifest form of Prakriti in the Sankhya.</p>
+<p>between two forms is the these difference Buddhi</p>
+<p>(XXIII).</p>
+<p>whole that the see and so it difference relates to the idea of Sacrifice, if the pure Sankhya admits is necessary to see Sacrifice in any measure or form</p>
+<p>(XXIV).</p>
+<p>After that we need to examine the idea</p>
+<p>Sacrifice in Buddhism and Jainism, as distinguished from its counterpart in Vaishnavism (XXV).</p>
+<p>prevent confusion, Man must make any further himself thoroughly conversant with the idea of Sacrifice in</p>
+<p>Vaishnavism,—that range whole the Vaiseshika, Yoga, and Vedanta (XXVI).</p>
+<p>Then we how the idea of Sacrifice in the pure Sankhya can be linked up with its counterpart in</p>
+<p>Vedanta (XXVII); and knowledge this concludes the Man established qualified Monism or .Yoga- Vedanta (XXVIII).</p>
+<p>VIR^T’A PARVA.</p>
+<p>After Yoga-Vedanta, Man must attain to pure Vedonta (XXIX), and explain how the idea Sacrifice in this system is different from what it is in Buddhism and its allied systems (XXX).</p>
+<p>Then he would prove a position to the truth of Vedanta (XXXI).</p>
+<p>But pure</p>
+<p>Vedanta belongs to the realm of the unmanifest; and in the region of the manifest Man has to remain satisfied with qualified Monism or Yoga-Vedanta (XXXII).</p>
+<p>UDYOGA PARVA.</p>
+<p>But it is not possible for all to accept the truth of Man’s position without question, for there are other rival sj^stems with equal claim.</p>
+<p>examine necessary their therefore, different points of view (XXXIII).</p>
+<p>In ordei* to understand them aright, us consider the points of agreelet</p>
+<p>We see that it is ment between them</p>
+<p>(XXXIV).</p>
+<p>least some Buddhists to convert possible Vaishnavism, for Buddhism believes certain measure in God (XXXV) ; but it is not possible to</p>
+<p>(XXXVI).</p>
+<p>once therefore, satisfy all and for this necessary to have a full-dress debate, its own each system must preserve individuality itself to be merged and another not allow into</p>
+<p>We begin with the idea of without definite proof.</p>
+<p>We have seen how it can be harmonized Sacrifice. with its counterpart in Vedanta, but we must not allow this to be done at this stage (XXXVIT);</p>
+<p>nor must we admit that Food, energy of the creative Prakriti in the Sankhya, can be offered as a</p>
+<p>Sacriof Man</p>
+<p>Vedanta fice to the Soul established now (XXXVIII).</p>
+<p>examine have the different systems of Philosophy and and</p>
+<p>Religion, it would be convenient review their different view (XXXIX). points</p>
+<p>BH/SHMA, DROA^A, KARAA, AND VI-IX.</p>
+<p>SAhYA PARVAS.</p>
+<p>We have now to examine all systems</p>
+<p>Philosophy and Religion from different points view, and so must prepare for a full-dress debate Once again it would be convenient to make a brief survey of all, and contact and see the points them between</p>
+<p>Buddhism and</p>
+<p>(XLI). conflict Jainism arrayed</p>
+<p>Yoga-Vedanta.</p>
+<p>are against Nyaya of Buddhism is the and</p>
+<p>Jainism centre (Sankhya-Nyaya- Vaiseshika), and so the fixst conflict is between Nyaya and Yoga-Vedanta, and we</p>
+<p>After Nyaya see that the latter succeeds (XLII). comes the Vaiseshika, and against this too Yoga- Vedanta succeeds (XLIII).</p>
+<p>by a</p>
+<p>This is followed contest between the creative energy</p>
+<p>Prakriti In the Sankhya and Yoga-Vedanta, and here too it the latter that wins (XLIV).</p>
+<p>The systems, three Sankhya, Nyaya, and Vaiseshika—have been amined separately in relation to Yoga-Vedanta or qualified Monism, and now they are combined into as Sankhya-Nyaya (Jainism)</p>
+<p>and</p>
+<p>Nyaya-. pairs</p>
+<p>Yoga-Vedanta and</p>
+<p>(Buddhism), Vaiseshika comes out victorious against both (XLV-XLVI),</p>
+<p>SAUPTIKA PARVA.</p>
+<p>that we rise from a lower to a higher see system by means of the idea of and</p>
+<p>Sacrifice, it from it is necessary to examine points all view (XLVII).</p>
+<p>STRJ PARVA.</p>
+<p>This enables us to see Prakriti relation God in its proper light (XLVIII).</p>
+<p>SAmi PARVA.</p>
+<p>XIT.</p>
+<p>great debate is over, it is advisable</p>
+<p>After the to review all the great systems of Philosophy and Religion once more. We begin with Jainism, then go up to Buddhism; after that we rise to iSaivism, and understand</p>
+<p>Vaishnavism relation its (XLIX).</p>
+<p>ANU5ASANA PARVA.</p>
+<p>XIII.</p>
+<p>this we must understand the essence of</p>
+<p>After Vaishnavism, culminating in pure Vcdanta(L).</p>
+<p>ASVAMEDHA PARVA.</p>
+<p>XIV.</p>
+<p>yet once more that the essence of the see idea of God lies in Sacrifice (LI).</p>
+<p>.4.SfRAMAV.4SIKA PARVA.</p>
+<p>This completes the Ascending Scale of Thought from Sankhya to Vedanta</p>
+<p>Jainism</p>
+<p>Vaish» naAHsm, and now we must grasp the idea the Descending Scale as well, and see how, when we abandon of Sacrifice, we decline from a the idea</p>
+<p>The first lapse is from higher to a lower system. Vaishnavism to /Saivism in this waj’^ (DII).</p>
+<p>MAUSALA PARVA,</p>
+<p>XVI.</p>
+<p>if wc</p>
+<p>Then, the idea of Sacrifice still reject more, we decline from *Saivism to Buddhism and when the very idea of God Jainism, as the chief creator of the universe is destroyed, and we hold that it is Prakriti who creates (LIII).</p>
+<p>MAHAPRA.STHJNA PARVA.</p>
+<p>XVII.</p>
+<p>Man has gone through both the Ascending and Descending Scales of Thought, and now it is time for him to pass (LIV).</p>
+<p>SVARGAROHANIKA PARVA.</p>
+<p>XVIII.</p>
+<p>There is a higher world than ours, and though here Man may decline to Buddhism and Jainism, and see things awry, there at least Truth live.s for ever in its essence as it is, and Man beholds last in the bosom of God</p>
+<p>I do</p>
+<p>This, in brief, is the essence of the Epic. not think it is necessary to apologise for publishing</p>
+<p>My only regret is that all the Volumes this work.</p>
+<p>The work could not be issued simultaneously. was conceived as a whole, but could only be published in parts; but now the whole can idea</p>
+<p>Mahabharata grasped in its the entirety.</p>
+<p>Philosophy and of systems picture really</p>
+<p>Hindus</p>
+<p>Books Religion, all other Sacred the must same light, and it interpreted the would to realize the effect of this on difficult</p>
+<p>Hinduism our thoughts and theories of life. universal Religion, expressive of the Law of</p>
+<p>Life;</p>
+<p>here we have and</p>
+<p>Truth, sweet and simple as a</p>
+<p>And now fairy tale.</p>
+<p>Let Truth alone prevail,</p>
+<p>Bv Life’s eternal Law. mh. July, 1934.</p>
+<p>N.V.T.</p>
+<p><em>Scan pages 22–41 of the <a href="https://archive.org/details/in.ernet.dli.2015.95927">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="the-explanation-of-the-epic.html" class="md-footer__link md-footer__link--next" aria-label="Next: THE EXPLANATION OF THE EPIC">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+THE EXPLANATION OF THE EPIC
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
