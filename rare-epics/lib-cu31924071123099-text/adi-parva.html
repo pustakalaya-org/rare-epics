@@ -1,0 +1,912 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-cu31924071123099-text/adi-parva.html">
+<link rel="prev" href="translators-preface.html">
+<link rel="next" href="section-vii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=f411fd7ce7"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. ADI PARVA. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-adi-parva" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. ADI PARVA.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Mahabharata (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mahabharata.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE MAHABHARATA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-short-history-of-the-datavta-bharat-karyixt-its-origin.html" class="md-nav__link">
+<span class="md-ellipsis">
+A SHORT HISTORY OF THE DATAVTA BHARAT KARYiXT^, / ITS ORIGIN AND OPERATIONS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="translators-preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLATORS PREFACE.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. ADI PARVA.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="adi-parva.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. ADI PARVA.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-adi-parva" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 ADI PARVA.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="section-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Section VII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Section XVIII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Section XXII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xxvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Section XXVII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xxxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Section XXXII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xxxiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Section XXXIII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xxxiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Section XXXIV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-lxix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. SECTION LXIX:
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xliv.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Section XLIV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-liii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Section LIII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-lv.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Section LV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-lvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Section LVII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-lix.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Section LIX.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-lx.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Section LX.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-lxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Section LXII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-lxiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Section LXIV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-lxy.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Section- LXY.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-lxxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Section LXXII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-lxxx.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Section. LXXX.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-lxxxvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Section LXXXVI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-lxlit.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. Section LXLIT.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-lxlix.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. Section LXLIX.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-cltl.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. Section CltL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-cxiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. Section CXIII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-cxvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. Section CXVII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-cxviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. Section CXVIII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-oxix.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. Section OXIX.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-cxxv.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. Section CXXV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-cxxxv.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. Section CXXXV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-cxlii.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. Section CXLII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-cxxxv-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. Section CXXXV. (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-cxlii-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. Section CXLII. (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-clviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. Section CLVIII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-clxxv.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. Section CLXXV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-clxxviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. Section CLXXVIII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-clxix.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. Section CLXIX.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-clxxxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. Section CLXXXII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-clxlv.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. Section CLXLV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-ccii.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. Section CCII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="skction-covin.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. skction covin,
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-ocix.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. Section OCIX.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-ccxl.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. Section CCXL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-ccxiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. Section CCXIII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-cxxit.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. Section CXXIT.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-ccxxxvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. Section CCXXXVI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="parts-iiiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+Parts II–III.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-hi.html" class="md-nav__link">
+<span class="md-ellipsis">
+Part HI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+Part IV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ft-rt-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+ft[RT V,
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="punr-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+pUnr VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rabt-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+rABT , VII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="psm-vin.html" class="md-nav__link">
+<span class="md-ellipsis">
+psm vin.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-adi-parva" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 ADI PARVA.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-adi-parva">Chapter 1: ADI PARVA.<a class="headerlink" href="#chapter-1-adi-parva" title="Permanent link">&para;</a></h1>
+<h2 id="11-adi-parva">1.1 ADI PARVA.<a class="headerlink" href="#11-adi-parva" title="Permanent link">&para;</a></h2>
+<p>THE MAHABHARATA.</p>
+<p>Section 1.</p>
+<p>Om ! Having bowed down to Narayana and Nara, the most exalted male being, and also to the goddess Saraswati, must the word success be uttered.</p>
+<p>Ugra-srava, the son of Lomaharshana, sumamed Sauti, well versed in the Puranas, bending with humility one day approached the great sages of rigid vows, sitting at their ease who had attended the twelve yeajs' sacrifice of Saunaka, sumamed Kulapati, in the forest of Naimisha. Those ascetics, wishing to hear his wonderful narrations, presently began to address him who had thus arrived at that recluse abode of the inhabitants of the forest of Naimisha. Having been entertained with due respect by those holy men, he saluted those Munis (sages) with joined palms, even all of them, and inquired of the progress of their asceticism. Then all the ascetics, being again seated, the son of Lomaharshana humbly occupied the seat that was assigned to him. Seeing that he was comfortably seated and recovered from fatigue, one of the Rishis, beginning the conversation, asked him " Whence comest thou, O lotus-leaf-eyed Sauti, and where hast thou spent the time ? Tell me, who ask thee, in full ?"</p>
+<p>Accomplished in speech, Sauti, thus questioned, gave, in the midst of that spacious assemblage of contemplative Munis, a full and proper answer, in words consonant with their mode of life.</p>
+<p>Sauti said: "Having heard the diverse sacred and wonderful stories composed in his Mahabharata by Krishna-Dwaipayana, and which were recited in full by Vaisampayana at the Snake-sacrifice of the high-souled royal sage Janamejaya and in the presence also of that chief of princes, the son of Parikshita; having wandered about, visiting many sacred waters and holy shrines, I journeyed to the country venerated by the Dwijaa (twice-born) and called Samantapanchaka, where formerly were fought the battles between the children of Kuru and Pandu, and all the chiefs of- the land ranged on either side. Thence, being anxious to see you, I anl com&amp; into your presence. Ye reverend sages, all of whom are to me as Brahma ; ye greatly blessed, who shine in this place of sacrifice with the splendour of the solar fire ; ye who have performed ablutions and are pure ; ye who have concluded the silent meditations and have fed the holy fire ; and ye who are sitting without care ; what, 0 ye Dwijas, (twice^bom) shall I repeat ? Shall I recount the sacred stories collected in the Puranas containing precepts of religious duty and of worldly . profit, or the acts of illustrious !©,ints and sovereigns of mankind ? "</p>
+<p>The Rishis replied : — "The Purana, first promulgated by the gr^at Rishi Dwaipayana, and which after having been heard both by the gods and the Brahmarshia was highly esteemed, which ia the most eminent narrative that exists diversified both indictioij and division, possessing subtile meanings logically combined, and embellished from the Vedas, is a sacred work. Composed in elegant language, it includeth the subjects of other books. It is elucidated by other Sastras, and comprehendeth the sense of the four Vedas. We are desirous of hearing that history, also called Bfmnita, the holy composition of the wonderful Vyasa, which dispelleth the fear of evil; just as it was cheerfully recited by the Uishi Vaishampayana, under the direction of Dwaipayana himself at the snake-sacrifice of Raja Jananaejay ?"</p>
+<p>Sauti then said : — " Having bowed down to the primordial male being Isana, to whom multitudes make offerings, and who is adored by the multitude ; who is the true incorruptible one, Brahma, perceptible, imperceptible, eternal ; who is both a non-existing and an existing-non-existing being ; which is the uni? verse and also distinct from the existing and non'Oxisting- universe ; who is the creator of high and low ; the ancient, exalted, inexhaustible one ; who is Tishnu, the beneficent and beneficence itself, worthy of all preference, pure and immaculate ; who is Hari, the ruler of the faculties, the guide of all things moveable and immoveable ; I will declare the sacred thoughts of ■the illustrious sage Vyasa, of marvdlous deeds and worshipped here by all. Some bards have already published this historjf. some are now teaching- it, and others, in like manner, will hei'eafter promulgate it upon the earth. It is a great source of knowledge, established throughout the three regiobs of the world. It is possessed by the twice-born both in defedled and compendious fdrms- It is the delight of the Earned for being embellished with elegabt expressions, conversations human and divine, and a variety of poetical measures.</p>
+<p>"In this world, when it was : destitute of brightness and light, and enveloped all around in total darkness, there came intb being, as the .primal cause o£ creation, a jniiffhty egg, the one inexhaustible seed of all created beings. It is called MahadivjrSi, and was formed at the begipning of the Yuga, in which, we are told, was th6 true light Brahma, the eternal one, the wonderful and inconceivable being present alike in all places; the invisible and subtile cause, whose nature partaketh of entity and nonentity. From this egg came the lord Pitamaha^ Brahma, the one only Prajapati ; with Suraguru and Sthanu ; so Manu, Ka, and Parameshti ; also Pracheta and Daksha, and the seven sons of Daksha. Then also appeared the twenty-one Prajapatis, and the man of inconceivable nature whom all the Kishis know; so the Visva/'devaiS, the Aditym,thQ Vams, and the twin A^winas ; the Yakshas, the Sadhyas, the Pisachas, the Guhyakas, and the Pitris, After these We^e produced the wise and most holy Brahmarshis, and the numerous JJoyar-sA^s distinguished by eVery noble quality. So the waters, the heavens, the e^th, the air, the sky, . the points of the heavens, the years, the seasons, the months, the. fortnights, called Pakshas, with day and night in due succession. And thus were produced all things which are known to mankind.</p>
+<p>"Ahd what is seen in the universe, whether animate or in^ animate, of created things, will, at the end of the world, aiid after the expiration of the Yuga, be again confounded. Arid, at the commelicement of other Yugas, all things will be renovated; and, like the various fruits of the earth, succeed each othei^ in the due order of th6ir seasons. Thus continueth perpetually to revolve in the world, without beginning and without end, this wheel which causeth the destruction of all things.</p>
+<p>"The generation of Devas, as a brief example, was . thirty-three thousand thirty- three hundred and thirty-three. The son* of Biv were Brihadbhanu, Chakshush, Atma, Vibhavasu, Savita Richika, Arka, Bhanu, Ashabaha, and Bavi. Of these Vivaawana of old, Mahya was the youngest whose son was Deva-brata. The latter had for his son, Su-brata, who, we learn, had three sons,— r Dasa-jyoti, Sata-jyoti, and Sahasra-jyoti, each of them producing numerous offspring. The illustrious Dasa-jyoti had ten thousand, Sata-jyoti ten times that number, and Sahasra-jyoti ten times the number of Sata-jyoti's offsprings. From these are descended the family of the Kv/rm, of the Tadu8, and of Bhdrata ; the family of Yayati and of Jkshwdku ; also of all the Rajarshis. Numerous also were the generations produced, and f ery abundant were the creatures and their places of abode,- the mystery which is threefold, — the Vedas, Yoga, and Vijnana,- Dharma, Artha, and Kama, — also various books upon the subject of Dharma, Artha, and Kama, — ^also rules for the conduct of mankind, — ^also histories and discourses, with various srutis all of which having been seen by the Bishi Vyasa are here in due order mentioned as a specimen of the book.</p>
+<p>"The Bishi Vyasa published this mass of knowledge in both a detailed and an abridged form. It is the wish of the learned in the world to possess the detail and the abridgment. Some jread the Bharata beginning with the initial mantra (invocation) others with the story of Astika, others with Uparichara, while some Brahmanas study the whole. Men of learning display their various knowledge of the institutes in commenting on the composition. Some are skilful in explaining it, while others in remembering its contents.</p>
+<p>"The son of Satyavati haviag, by penance and meditation, analysed the eternal Veda, afterwards composed this holy history. And when that learned Brahmarshi of strict vows, the noble Dwaipayana Vyasa, offspring of Farasara, had finished this greatest of narrations, he began to consider how he might teach it to his disciples. And the possessor of the six attributes, Brahma, the world's preceptor, acquainted with the anxiety of the Rishi Dwaipayana, came in person to the place where the latter was, for gratifying the saint, and benefitting the people, And when Vyasa, surrounded by all the tribes of Miinis, saw him, he was surprised ; and standing with joined palms, he bowed and he ordered a seat to be brought. And Yyasa having gone round him who is called Hiranyagarbha seated on tha.t distinguished seat, stood near it ; and being commanded by Brahma Parameshti, he sat down near the seat, full of aflfecfction and smiling in joy. Then the greatly glorious Vyasa, addressing Brahma Parameshti, said, ' 0 divine Brahma ,by me a poem hath been composed which is greatly respected. The mystery of the Veda, and what other subjects have been explained by me ; the various ritual of the Vedas and of the Upanishada with the Angas ; the compilation 6f the Puranas and history formed by me and named after the three divisions of time, past, present, and future ; the determination of the nature of decay, death, fear, disease, existence, and non-existence ; a description of creeds and of the various modes of life ; rules for the four castes, and the import of all the Puranas ; an account of asceticism and of the duties of a religijous student ; the dimen? sions of the sun and moon, the planets, constellations, and stars, together with that of the four ages ; the Rik, Sama, and Tajur Vedas ; also the Adhyatma ; the sciences called Nyaya, Orthoepy, and treatment of disease ; charity and Pasupata ; birth, celestial and human, for particular purposes ; also a description of places pf pilgrimage and other holy places ; of rivers, mountains, forests, and the ocean ; of heavenly cities and the kalpas ; the art of war ; the different kinds of nations and language ; and what is the nature of the manners of the people ; and the all-pervading spirit ; all these have been represented. But, after all* no writer of this work is to be found on earth. '</p>
+<p>" Brahma said: ' I esteem thee, for thy knowledge of divine mysteries, before the whole body of celebrated Munis distin^ guished for the sanctity of their live?. I know thou hast revealed the divine word, even from its first utterance, in the language of truth. Thoii hast called thy present work a poem, wherefore it shall be a poem. There shall be no poets whose works may equal the descriptions of this poem, even as the three other modes, called Asramas, are ever unequal in merit to the domestic Asrama. Let Ganesa be thought of, 0 Muni, for the purpose of writing the poem, ' ".</p>
+<p>Sauti said, " Brahma having thus spoken to Vy£usa, retirefl to his own abode. Then Vyasa began to call to his remembrance Ganesa. And Qanesa, obviator of obstacles, ready to fulfil the desires of his votaries, was no sooner thought of, than he repaired to the place where Vyasa was seated^ And when he had beea saluted, and was seated, Vyasa addressed him thus :— ' 0 guide ■of the gcmas ! be thou the writCT of the Bhdrata which I have formed in my imagina,tion, and which I am about to repeat. '</p>
+<p>" Ganesa, upon hearing this address, thus answered :— ' I will become the writer of thy work, provided my pen do not for a moment cease Writing. ' And Vyasa said unto that divi^ nity, ' "VVherever there be any thing thou dost not comprehend cease to continue writing. ' Ganesa having signified his assent, by repeating the word Om ! proceeded to write ; and Vyasa began ; and, by way of diversion, he knit the knots of composition exceeding close ; by doing which, he dictated this work according to his engagement. ■ ,.•...</p>
+<p>"I am (continued Sauti) acquainted with eight thousand eight ■ hundred verses, and so is Suha, and, perhaps, Scmfoych From the nlysteriousness of their meaning, 0 Muni, no one is able, to this day, to penetrate those closely knit difficult slokas. Even the omniscient Ganesa took a moment to consider ; while Vyasa, however, continued to compose other verses in great abundances</p>
+<p>" The wisdom of this work, like unto an instrument for applying collyrium, hath . opened the eyes of the inquisitivfe world, blinded by the darkness of ignorance. As tliie sua dispelleth the darkness so doth the Sharata by its discourses on religion, profit, pleasure and final release, dispell the ignorance' of men. As the full moon by its mild light expandeth the buds of the water-lily, so this Puran, by exposing the light of the Sruti hath acpanded the human intellect. By the lamp of history, which destroyeth the darkness of ignorance, the whole mansion of the womb of nature is properly and completely illuminated.</p>
+<p>"This work is a tree, of which the chapter of contents is the seed; the divisions called Pa/uloma and AsUk&amp; are the root; the part caWed Sambhava is the trunk ; the books called Sabha and Aranya. are the roosting perches ; the book called Aram is the knitting knots ; the books called Virata snd Udyo^a, the pith ; the book named Bhishma, the main branch ; the book called Brona, the leaves ; the book called Kama, the fair powers ; the book named Saiya, their sweet smell ; the books entitled Stri and Aiehika, the refreshing shade ; the book called Somti, the mighty fruit ; the book called Aswamedha, the immortal sap ; the book denominated AsramavasiksL, the spot where it grOweth ; and the book called Mansala, is an epitome of the Vedsis and held in great respect by the virtuous Brahmana. The tree of the Bharata, inexhaustible to mankind as the clouds, ahall be as a source of livelihood to all distinguished poets."</p>
+<p>Sauti continued, "1 will now speak of the undying flowery and fruitful productions of this tree, possessed of pure and pleasant ISaste, and not to be destroyed even by the immortals. Fomierly, the spirited and virtuous Krishna Dwaipayana, by the injunctions ©f ' Vishma, the wise son of Ganga and of his own mother, became the father of three boys, who were like the three fires, l&gt;y the two wives of Viohitra-virya ; and having thus raised up Dhritarashtra, Pandu and Vidura, he returned to his recluse abode to prosecute his religidus exercises.</p>
+<p>"It was not till after these were born, grown up, and departed on the supreme journey, that the great Rishi Vyasa published the Bharata in this the region of mankind ; when being solicited by Jctna/rmjaya and thousands of Brahmans, he instructed his disciple Vaisampayana, who was seated near him ; and he, sitting together with the Sadasyas, recited the Bharata, during the intervals of the ceremonies of the sacrifice, being repeatedly urged to proceed,</p>
+<p>"Vyasa hath fully represented the greatness of the house of Kwrw, the virtuous -principles of Gandhari, the wisdom of Vidura, and the constancy of Kunti. The noble Bishi hath also described the divinity of Vasudeva, the rectit.ude of the sons of Pandu, and the evil practices of the sons and partir sans of Dhritarrashtra.</p>
+<p>"Vyasa executed the compilation of the Bharata, exclusive of the episodes, originally in twenty-four thousand verses.; and so much only is called by the learned as the Bharatcf,. Afterwards he composed an epitome in one hundred and fifty verses, consisting of the introduction with the chapter of contents. This he first taught to his son Suka ; and afterwards. ha r"&gt;,v8 it to others of his disciples who were possessed of the same qualifications. After that he executed another compilation, consisting of six hundred thousand verses. Of these, thirty hundred thousand are known in the world of the Devas ; fifteen hundred thousand in the world of the Pitris ; fourteen hundred thousand among the Gandharvas, and one hundred thousand in the regions of mankind. Narada recited them to the Devas, Devala to the Pitris, and Suka published them to the Gandharvas, Yakshas, and Eakshasas ; and in this world they were recited by Yaisampayana, one of the disciples of Yyasa, a man of just principles and the first among all those acquainted with the Yedas. Know that I, Sauti, have also repeated one hundred thousand verses.</p>
+<p>"BitT^odhana is a great tree formed of passion, KarrM is its trunk; Sakuni is its branches ; DusahasaTia, its full-grown fruit and flowers; and the weak-minded Raja Bhrita-rashtra, its roots.</p>
+<p>" Tudhiah-thira is a vast tree, formed of religion and virtue; Arjuna is its trunk ; Bhima-sena, its branches ; the two sons of Madri are its full grown fruit and flowers ; and its roots are Krishna, Brahma, and the Brahmanas.</p>
+<p>"Pandu, after having subdued many countries by his wisdom and prowess, took up his abode with the Munis in a certain forest as a sportsman, where he brought upon himself a very severe misfortune for having killed a stag coupling with its mate, which served as a warning for the conduct of the princes of his house as long as they lived. Their mothers, that the ordinances of the law might be fulfilled, admitted as substitutes to their embraces the gods Dharma, Yayu, Sakra, and the divinities the twin Aswinas. And when their offsprings were grown up, under the care of their two mothers, in the society •of ascetics,, in the midst of sacred groves and holy recluse abodes of religious men, they were conducted by Eishis into the presence of Dhrita-rashtra and his sons, following as students in the habit of Brahmacharis, having their hair tied in knots on their heads. 'These our pupils,' said they, 'are as your sons, your brothers, and your friends ; they are Faudavas, ' Saying -this, that Munis disappeared, '</p>
+<p>" When the Kauravas saw them introduced as the sons of Pandu, the distinguished class of citizens shouted exceedingly for joy. Some, however, said, they were not the sons of Pandu; others said, they were ; while a few asked how they could be his ofifspring, seeing he had been so long dead. Still on all sides voices were heard crying, 'They are on all accounts welcome! Through divine Providence we behold the family of Pandu ! •Let their welcome be j»oelaimed !' As these acclamations tjeased, the plaudits of invisible spirits, causing eyery point of the heavens to resound, were tremendous. There were showers of sweet-scented flowers, and the sound of shells iand kettle-drums. Such were the wonders that happened on the arrival of the young princes. The joyful noise of all the citizen?, in expression of their satisfaction on the occasion, was so great that it reached the very heavens in magnifying plaudits.</p>
+<p>" Having 'studied the whole of the Vedas and sundry other shastras, the Pandavas resided there, respected by all and without apprehension from any one.</p>
+<p>" The principal men were pleased with the purity of Yudishthira, the fortitude of Bhima-sena, the courage of Arjuna, the submissive attention of Kunti to her superiors, and the humility of the twins Nakula and Sahadeva ; and all the people rejoiced because of their heroic virtues.</p>
+<p>"After a while, Arjuna obtained the virgin Kirshna a;t the sivayamvara, in the midst of a concourse of Baj^, bjy performing a very difficult feat of archery. And from this time he became very much respected in this world among all bowmen ; and in fields of battle also, like the sun, he was hard to be beheld by foe-men. And having vanquished jail tl^e neighbouring princes and every considerable tribe, he accomplished all that was necessary for the Raja (his eldest brother) to perform the great sacrifice called Bajasuya.</p>
+<p>" Yudhishthira, after having, through the ,p?e counsels of' Vasudeva and by the valor of Bhima-sena and Arjuna, slgpiip Jarasandha (the king of Magadha) and the proud Chaidy^, acquired the right to perform the grand sacrifice of Rajasujia -abounding in provisions and offerings a,nd fraught with trans- '-cende;at merits. And Duryodhana came to this sacrifice ; aad when he beheld the vast wealth of the Pandavas scattered all -around ; the offerings ; the precious stones, gold, and jeweb; the wealth in cows, elephants, and horses ; the curious textures, garments, and mantles ; the precious shawls and furs, with carpets made of the skin of the Ranku ; he was filled with envy and became exceedingly displeased. And when he beheld the hall of assembly elegantly constructed by Maya (the Asura ^architect) after the fashion of a celestial court, he was inflamed with rage. And having started in confusion at certain architectural deceptions within this building, he was derided by Bhima-sena in the presence of Vasudeva, like one of mean descent.</p>
+<p>" And it was represented to Dhrita-rashtra that his son, while partaking of various objects of enjoyment and diverse precious things, was becoming meagre, wan, and pale. And Dhrita-rashtra, Bometime after, out of affection for his son, gave his consent to their playing (with the Panda vas) at dice. And Vasudeva coming to know of this, became exceediing wroth. And being dissatisfied, he did nothing to prevent the disputes, but overlooked the gaming and sundry other horrid unjustifiable transactions arising therefrom ; and in spite of Vidura, Bhishma, Brona, and Kripa the son of Sharadwan, he made the Kshetriaa kill each other in the terrific war that ensued.</p>
+<p>" And Dhrita-rashtra hearing the ill news of the success of the Pandavas and recollecting the resolutions of Duryodhana, Kama, and Sakuni, pondered for a while and addressed Sanjaya the following speech : —</p>
+<p>' Attend, O Sanjaya, to all I am about to say, and it will not become thee to treat me with contempt. Thou art well versed in the shastras, intelligent, and endued with wisdom. My inclinations were never for war, nor did I delight in the destruction of my race. I made no distinction between my own children and the children of Pandu. My own sons were prone to wilfulness and despised me because I am old. Blind as I am, because of my miserable plight and through paternal affection, I bore it all. I was foolish after the thoughtless Duryodhana ever growing in folly. Having been a spectator of the riches of the mighty sons of Pandu, my son was 'Jerided for his awkwardness while ascending the hall. Unable to bear it all and unable himself to overcome the sons of Pandu in the field, and though, a soldier, unwilling yet to obtain good fortune by his own exertions, with the help of tha king of Gandhara, he concerted an unfair game at dice.</p>
+<p>' Hear, 0 Sanjaya, all that happened thereupon and came to my knowledge. And when thou hast heard all I say recollecting everything as it fell out, thou shalt then know me for one with a prophetic eye. When I heard that Arjuna, having bent the bow, had pierced the durious mark and brought it to th&amp; ground, and bore away in triumph the maiden Krishna, in the. sight of the assembled princes, then, 0 Sanjaya, I had no hope; of success. When I heard that Subhadra of the race of Madhu had, after forcible seizure, been married by Arjuna in the city of Dwaraka, and that the two heroes of the race of Vrishni (Krishna and Balarama, the brothers of Subhadra) without resenting it; had entered Indraprastha as friends, then, 0 Sanjaya, I had no hope of success. When I heard that Arjuna, by his celestial arrows preventing the down-pour by Indra the king of the gods^ had gratified Agni by making over to him the forest of Khandava,. then, 0 Sanjaya, I had iio hope of success. When I beard that the five Pandavas with their mother Kunti had escaped from the house of lac, and that Vidura was engaged in the accoinplisfament of, their designs, then, 0 Sanjaya, I had no hope of success. When I heard that Arjuna, after having pierced the mark in the arena had won Draupadi, and that the brave Panchalas had joined the Pandavas, then, O Sanjaya, I had no hope of success. When I heard that Jariasandha, the foremost of the royal line of Magadha and blazing in the midst of the Kshetrias,, had been slain by Bhima with his bare arras alone, then,. 0 Sanjaya, I had no hope of success. When I heard that in their general campaign the sons of Panda had conquered the. chiefs of the land and performed the grand sacrifice of the Rajasuya, then, 0 Sanjaya, I had no hope of success. When 1 heard that Draupadi, her voice choked with tears and heart full of agony, in the season of impurity and with but one. raiment on, had been dragged into court and though -she had protectors had been treated as if she had none, then, 0 Sanjaya, I had no hope of success. When I heard that the '.wicked wretch. Dushaahana, in striviiag to strip her of that single garment, had= 6nly drsiwn from hor person a large heap of cloth without being^ *ble to arrive at its end, then, O Sanjaya, I had no hope of success. When I heard that Yudhishthira, beaten by Saubala at the game of dice and deprived of his kingdom as the consequence thereof, had still been attended upon by his brothers, of incomparable prowess, then O Sanjaya, I had no hope of success. When I heard that the virtuous Pandavas weeping if ith affliction had followed their elder brother to the wilderness and exerted themselves variously for the mitigation of his discomforts, then, O Sanjaya, I had no hope of success.</p>
+<p>' When I heard that Yudhishthira had been followed into the wilderness by Sifiatakas and noble-minded Brahmanas who live upon alms, then, O Sanjaya, I had no hope of success. When I heard that Arjuna, having in combat pleased the god of gods, Tryamhako) (the three-eyed) in the disguise of a hunter, obtained the great weapon Pasupata, then, O Sanjaya, I had no hope of success. When I heard that the just and renowned. Arjuna, having been to the celestial regions, had there obtained celestial weapons, from Indra himself then, O Sanjaya, I had no hope of success. When I heard that afterwards Arjuna had vanquished the Kalakeyas and the Paulomas proud with the boon they had obtained and which had rendered them invulnerable even to the celestials,, then, O Sanjaya, I had no hope of success. When I heard that Arjuna, the chastiser of enemies, having: gone to the regions of Indra for the destruction of the Asuras, had returned thence successful, then, O Sanjaya, I had no hope of success. When I heard that Bhima and the other sons of Pritha (Eunti) accompanied by Vaisravana had arrived at that country which is inaccessible to man, then, O Sanjaya, I had no hope of success. When I heard that my sons, guided by the counsels of Kama, while on their journey of Ghosayatra had been taken prisoners by the Gandharvas and were set free by Arjuna, then, O Sanjaya, I had no hope of success. When I heard that Dharma (the god of justice) having come under the form of a Yaksha had proposed certain questions to Yudhishthira then, O Sanjaya, I had no hope of success. When I heard that my sons had failed to discover the Pandavas under their disguke while residing with DrauiJadi in the dominions of Virata, then^ O Sanjaya, I had no hope of success. When I heard that the principal men of my side had all been vanquished by the noble Arjuna with a single chariot while residing in the dominions of Virata, then, O Sanjaya, I had no hope of success. When I heard that the king of Matsya had offered his virtuous daughter Uttara to Arjuna and that Arjuna had accepted her for his son, then, O Sanjaya, I had no hope of success. When I heard that Yudhishthira, beaten at dice, deprived of wealth, exiled and separated from his connections, had assembled yet an army of seven AhkoMhinis, then, O Sanjaya, I had no hope of success. When I heard that Vasudeva of the race Madhu, who covered this whole earth by one foot, was heartily engaged in the welfare of the Fand'avss, then, O Sanjaya, Z had no hope of success. When I heard Narada declare that Krishna and Arjuna were Nara and Narayana and he (Narada) had seen them together in the regions of Brahma, then, O Sanjya, I had no hope of success. When I heard that Krishna for the welfare of mankind, anxious to bring' about peace, had repaired to the Kurus, and went away without having been able to effect his purpose, then, O Sanjaya, I bad no hope of success. When I heard that Kama and Duryodhana resolved upon imprisoning Krishna but that Krishna displayed in himself the whole universe, then, O Sanjaya," I had no hope of success. When I heard that upon the departure of Krishna, Pritha (Kunti) standing full of sorrow near his chariot received consolation from him, then, O Sanjaya, I had no hope of success. When I heard that Vasudeva and Bhisma the son of Santanu were the counsellors ' of the Pandavas andDrona the son of Bharadwaja pronounced blessings on them, then, O Sanjaya, I had no hope of success. When Kama said unto Bhisma— I will not fight when thou art fighting — and quitting the army went away, then, O Sanjaya, I had no hope of success. When I heard that Vasudeva and Arjuna and the bow gandiva of immeasurable prowess, three beings of dreadful energy, had come together, then, O Sanjaya, I had no hope of success. When I heard that upon Arjuna having been seized with compunction on his chariot and ready to sink, Krishna showed him all the worlds within his body, then, O Sanjaya, I had no hope of success. When I heard thatBhistna, the desolator of foes, killing ten-thousand charioteers every day in the field of battle, had not slain any amongst the (Pandavas) of note, then, O Sanjaya, I bad no hope of success. "When I heard that Bhisma the righteous son of Ganga had himself indicated the means of his death in the field of battle, and that the same were accomplished by the Pandavas with joyfulness, then, 0 Sanjaya, I had no hope of success. When I heard that Arjuna having placed Sikhandi before himself in his chaHot, had wounded Bhisma of infinite courage and invincible in battle, then, 0 Sanjaya, I had no hope of success. When I heard that ancient hero' Bhisma, having reduced the numbers of the race of' s^omaJfea' to a fewj overcome with various wounds was lying on a bed of arrows, then, O Sanjaya, I had no hope of success. When I' heard that upon Bhisma's lying on the ground distressed for water, Arjuna, being requested, had pierced the ground and allayed his thirst, then, O Sanjaya, I had no hope of success. When Vayu together with Indra and Surya united as allies for: the success of the sons of Kunti, and the beasts of prey (by their inauspicious presence) were puttying us in fear, then, 0 Sanjaya, I had no hope of success. When the wonderful warrior Drona, displaying various modes of fight in the field, did not slay any of the superior Papdavas, then, 0 Sanjaya, 1 had no hope of success. When I heard that the MakaraOuk Sarisaptakas of our army appointed for the overthro:w of Arjuna were all slain by Arjuna himself, then, 0 Sajnaya, I had no hope of success. When I heard that our disposition of forces, im-: penetrable by others, and defended by Bharadwaja himself well-armed, had been singly forced arid entered by the brave son of Subhadi-a, then, O Sanjaya, I had no hope of success. When I heard that our Maharathas, unable to overcome Arjuna, bore the face of joy after having jointly surrounded and .slain the boy Abhimanyu, then, O Sanjaya, I had no hope of success. Wben I heard that the blind Kauravas were shouting for joy' after having slain Abhimanyu and that thereupon ^juna in anger made his celebrated speech referring to Saindhava, then 0 Saajayft, I liad no hope of success. When I heard that Arjuna had vowed the death of Saindhava and fulfilled his vow in the presence of his enemies, then, 0 Sanjaya, I had no hope of success. When I heard that upon the horses of Arjuna being fatigued, Vasudeva releasing them made therii drink water and bringing them back and re-harnessing them continued to guide them as before, then, 0 Sanjaya, I had no hope of success. When I heard that while his horses were fatigued, Arjuna staying on his chariot checked all his assailants, then, O Sanjaya, I had no hope of success. When I heard that Yuyudhana of the race of Vrislmi, after having thrown into confusion the army of Droha rendered unbearable in prowess owing to the presence of elephants, retired to where Krishna and Arjuna were, then, 0 Sanjaya, I had no hope of success. When I heard that Kama even though he had got Bhima within his power allowed him to escape after only addressing him in contemptuous terms and dragging him with the end of his bow, then, O Sanjaya, I had no hope of success. When 1 heard that Drona, Kritavarma, Kripa, Kama, the son of Drona, and the valiant king of Madra ( Salya ) suffered -Saindhava to be slain, then, O Sanjaya, I had no hope of success. When I heard that the celestial Sakti given by Indra (to Kama) was by Madhava's machinations caused to be hurled upon the Rakshasa G-hatotkacha of frightful countenance, then, O Sanjaya, I had no hope of success. When I heard that in the encounter between Kama and Ghatotkacha, that Sakti was hurled against Ghatotkacha by Kama, the same which was certainly to have slain Arjuna in battle, then, 0 Sanjaya, I had no hope of success. When I heard that^ Dhristadyumna, transgressing the laws of battle, slew Drona while alone in his chariot and resolved on death, then, 0 Sanjaya, 1 had no hope of success. When I heard that Nakula, the son of Madri, haidng in the presence of the whole army engaged in single combat with the son of Drona and showing himself equal to him drove his chariot in circles around, then, O Sanjaya, I had no hope of success. When upon the death of Drona, his son misused the weapon called Narayana but failed to achieve the destruction of the Pandavas,.. then. O Sanjaya, I had no hope of success. When I heard that Bhima-sena drank the blood of his brother Dushshana ia the field of battle withotxt anybody being able to prevent him, then, O Sanjaya, I had no hope of success. When I heard ■that the infinitely Tirave Kama, in-vincible in battle, was slain (by Arjuna in that war of brothers mysterious to even the |[oda, then, O Sanjaya, I had no hope of success. When I heard that Yudishthira the just overcame the heroic stm of Brona, •Dushshana, and the fierce Kritavarma, then, O Sanjaya, -I had no hope of success. When I heard that t^e brave king of Madra who ever dared Krishna in battle was slain ;by Yudhishthira, then, G Sanjaya, I had no hope of success. When I heard that the wicked Sauvala of magic power, the root of the gaming and the feud, was slain in battle .by Sahadeva the son of Pandu, then, 0 Sanjaya, I had no hope of success. When I heard that Duryodh^ia, spent with fatigue, having gone to a lake and made a rdfuge for himself within its waters, was lying there alone, his strength gone and without a chariot, then, O Sanjaya, .1 had no hope of success. When I heard that the Pandavas having gone to that lake accompanied hf Vasudeva and standing on its beach began to address contemptuously my son who was incapable of putting up with afifronts, then, O Sanjaya, I had no hope of success. When I heaiA that while displaying in circles a variety of curious modes (of attack and defence) in an encounter with clubs, ^ was unfairly slain according to the counsels of Krishna, then, 0 Sanjaya, I had no hope of success. When I heard that the son of Drona and others by slaying the Panchalas and the sons of Draupadiin their sleep, perpetrated a horrible and infamous deed, then, 0 Sanjaya, I had no hope of success. When I heard that Aswatthama while being pursued by Bhima-sena had discharged the first of weapons called AisMka, by which the embryo in the womb (of Uttara) was wounded, - then, G Sanjaya, I had no hope of success. When I heard that the weapon Brahmashma (discharged by AswaitthamsO was repelled by Arjuna with another weapon over which he had pronounced the word "Sasti" and that Aswatthamahad to give up the jewel-like excrescence on his head, then, O Sanjaya, I had no hope of success. When I heard that upon the embryo in the womb of Virata's daughter being wounded by Aswatthama with a mighty weapon, Dwaipayana and Krishna denounced curses on him, then, 0 Sanjaya, I had no hope of success,</p>
+<p>' Alas ! Gandhari, destitute of children, grand-children, parents, brothers, and kindred; is to be pitied. Difficult is the task that hath been performed by the Pandavas : by them bath a kingdom been recovered without a rival.</p>
+<p>' Alas I I have heard that the war hath left only ten alive three of our side, and of the Pandavas, seven ; in that dreadful conflict eighteen Akshauhinis of Kslietrias have been ^lain! All around me is utter darkness, and a fit of swooo assaileth me : consciousness leaves me, O Suta, and taj mind is distracted.' "</p>
+<p>Sauti said, " Dhrita-rashtra, bewailing his fate In these words, was overcome with extreme anguish and for a time deprived of sense ; but being revived, he addressed Sanjaya in the following words:</p>
+<p>* After what hath come to pass, O Sanjaya, I wish to abandon life without delay ; I do not see the least advantage in cherishing it any longer.' "</p>
+<p>Sauti said, — " the wise son of Gavalgana, (Sanjaya) then addressed the distressed lord of Earth while thus talking and bewailing, sighing like a serpent and repeatedly fainting, in these words of deep import : —</p>
+<p>* Thou hast heard, O Raja, of the greatly powerful men of vast exertions, spoken of by Vyasa and the wise Narada; men born of great royal families, resplendent with worthy qualities, versed in the science of celestial arms, and in glory emblems of Indra ; men who having conquered the world by justice and perfornaed sacrifices with fit offerings (to the Brahmans), obtained renown in this world and at last succumbed to the sway of time. Such were Saivya ; the valiant Mahratha j Srinjaya, great amongst conquerors ; Suhotra; Ranti-Deva, and Kakshivanta great in glory ; Valhika, Damana, Saryati, Ajita, and Nala ; Yiswamitra the destroyer of foes ; Amvarisha, great in strength ; Marutta, Mann, Ikshaku, Gaya, and Bharata ; Rama the son of Dasaratha; Sasavindu, and Bhagiratha ; Kritavirya the greatly fortu- 'late, and Janamejaya too ; and Yayati of good deeds wha performed sacrifices being assisted therein by the celestials themselves, and by whose sacrificial altars and stakes this earth; with her habited and uninhabited regions hath been marked all over. These tWenty-fOur Rajas were formerly spoken of by the celestial Rishi Narada unto Saivya'when much afflicted for the loss of his children. Besides these, other Rajas had gone before, still more powerful than they, mighty charioteers, iioble in mind, and resplendent with every worthy quality. These were Purri, Kuru, Yadu, Sura, and Viswagaswa of great glory ; Anuha, Yuvanaswa, Kakutstha, Vikrami, and Raghu ; Vijaya, Vitihotra, Anga, Bhava, Sweta, and Vrihadguru; Usinara, Sata-ratha, Kanka, Duliduha, and Druma; Dambhodbhava, Para. Vena, Sagara, Sankrita, and Nimi; Ajeya, Parasu, Pundra, Sambhu, and the holy Deva-Vridha ' Devahwuya, Supritima, Stipritika, and Vrihad-ratha ; Mahof*- saha, Vinitatma, Sukratu, and Nala the king of the Nishadhas? Satyabrata, Santa-bhaya, Sumitra, and the chief Subala; Janujangha, Anaranya, Arka, Priyabhritya, Shuchi-bratai Balabandhu, Niramardda, Ketusringa, and Brihadbala * Dhrishtaketu, Bi-ihatketu, Driptaketu, and Niramaya ; Abikshit, Chapala, Dhurta, Kritstbandhu, and Dridhe-shudi ; Mahai purana-sambhavya, Pratyanga^ Paraha, and Sruti. These, 0' Chief, and other Rajas, we hear ennumerated by hundreds and' by thousands, and still others by millions, princes of great pbWer and wisdom, quitting very abundant enjoyments, metf death as thy sons have done ! Their heavenly deeds, valor, and generosity, their magnanimity, faith, truth, purity, simplicit;^ and mercy, are published to the world in the records of formeU times by sacred bards of great learning. Though endued with every noble virtue, these have yielded up their lives. Thy sonsweremalevolent, inflamed with, passion, avaricious and very evil-dispositioned. Thou art versed in the Shas^as, O Bharata, and art intelligent and wise; they never sink under misfortunes whose" understandings are guided by thfe 'SfMstras. Thou art acquainted, O prince, with the lenitt \:and. severity of fate:, this anxiety therefore for the safety of ihj children ig. unbecoming. Moreover, it behpveth thee not to grieve for that which is to be : for who can avert, by his wisdom, the decrees of fate ? No one can leave the way tnarked out for him by Providence. Existence and non-existenoe, pleasure and pain, all have Time for their root. Time createth ■all things and Time destroyeth all creatures. It is Time that burneth creatures and it is Time that extinguisheth the Jre. All states, the good and the evil, in the three worlds, are caused by Time. Time cutteth short all things and createth them anew. Time alone is awake when all things are asleep : indeed, Time is incapable of being overcome. Time passeth over all things without being retarded. Knowing as thou dost that all things past and future and all that exist nt the present moment, are the offsprings of Time, it behoveth thee not to abandon thy reason.'"</p>
+<p>Sauti said :— " The son of Gavalgani, having in this manner administered comfort to the royal Dhrita-rashtra overwhelmed with grief for his sons, then restored his mind to peace. Taking these facts for his subject, Dwaipayana composed a holy Upanishad that has been published to the world by learned and sacred bards in the Puranas composed by them.</p>
+<p>" The study of the Bharata is an act of piety. He that readeth even one foot, believing, hath his sins entirely purged away. Herein Devas, Devarshis, and immaculate Brahmarshis of good deeds, have been spoken of; and likewise Yakhas and great Uragas (Nagas). Herein also hath been described the eternal Vasudeva possessing the six attributes. He is the true and just, the pure and holy, the eternal Brahma, the supreme soul, the true and constant light, whose divine deeds wise and learned men recount ; from whom hath proceeded ■the non-existent and existent-nonexistent universe with principles of generation and progression, and birth,- death, and re-birth. That also hath been treated of which is called Adhyatma (the superintending spirit of nature) that partaketh the attributes of the five elements. That also hath been described who 18 purushaheing ahoye such epithets as 'undisplayed' and the like ; also that which the first of yotis exempt from ±he common destiny and endued, with the power of meditation and Tapa behold dewelling in their hearts as a reflected image in the mirror.</p>
+<p>•' The man of faith, devoted to piety, and constant in the exercise of virtue, on reading this section is freed from sin. The believer that constantly heareth recited this section of the Bharata, called the Introduction, from the beginning, falleth not into difficulties. The man repeating any part of the introduction in the two twilights is during such act freed from the sins amassed daring the day or the night. This section, the body of the Bharata, is truth and nectar. As butter is among curds, Brahmana among bipeds, the Aranyaka among the Vedas, and nectar among medicines ; as the sea is eminent among receptacles of water, and the cow among quadrupeds; as are these (among the things mentioned) so is the Bharata said to be among histories;</p>
+<p>" He that causeth it, even a single foot thereof, to be recited to Brahmana during a Sradha, his offerings of food and drink to the manes of his ancestors become inexhaustible.</p>
+<p>" By the aid of history and the Puranas, the Veda may be expounded ; but the Veda is afraid of one of little information lest he should injure it. The learned man who recites to others ikia Veda of Vyasa reapeth advantage. It may without doubt destroy even the sin of killing the embryo and the like. He that readeth this holy chapter at every change of the moon, readeth the whole of the Bharata, I ween. The man who with reverence daily listeneth to this sacred work acquireth long life and renown and ascendeth to heaven.</p>
+<p>" In former days, having placed the five Vedas on one side and the Bharata on the other, these were weighed in the balance by the celestials assembled for that purpose. And as the latter weighed heavier than the four Vedas with their mysteries, from that period it hath been called in the world Mahabharata (the great Bharata) ; for it being esteemed supenor both in substance and gravity of import is denominated Mahabharata Croin such substance and gravity of import. He<sup id="fnref:p54-1"><a class="footnote-ref" href="#fn:p54-1">1</a></sup><sup id="fnref:p54-2"><a class="footnote-ref" href="#fn:p54-2">2</a></sup> tion of wealth by exertion is harmless ; but when these are abused in their practice it is then that they become sources of evil.</p>
+<p>Section II.</p>
+<p>The Rishis said : — " O son of Suta, we wish to hear a full and circumstantial account of the place mentioned by you as Samanta-panchaka."</p>
+<p>Sauti said : — " Listen, O ye Brahmans, to the sacred descriptions I utter. O Ye best of men, ye deserve to hear of the place known as Samanta-panchaka. In the interval between the Treta and the Dwapara yugas, Rama (the son of Jamadagni) great among all who have borne arms, urged by impatience of wrongs, repeatedly smote the noble race of Kshetrias. And when that fiery meteor, by his own valor, annihilated the entire tribe of the Kshetrias, he formed at Samanta-panch^ aka five lakes of blood. We are told that his reason being overpowered by anger he offered oblations of blood to the manes of his ancestors, standing in the midst of the sanguine waters of those lakes. It was then that his forefathers of whom Richika was the first having arrived there addressed him thus : — ' 0 Rama, O blessed Rama, 0 offspring of Bhrigui we have been gratified with the reverence thou hast shown for thy ancestors and with thy valor, O mighty one ! Blessings be upon thee, O thou illustrious one, ask the boon that thou mayst desire. '</p>
+<p>" Rama said : — ' If, fathers, ye are favorably disposed towards me, the bcion X ask is that I may be absolved from the sins begotten of my having annihilated the Kshetrias in anger, and that the lakes I have formed may become famous in the world as holy shrines.' The Pitris then said, ' So shall it be; But be thou pacified.' And Rama was pacified accordingly; The region that lieth near unto those lakes of gory water, from that time hath been celebrated as Samanta-panchaka the holy. The wise have declared that every country should be distinguished by a name significant, of some circumstance ^ich may ha&gt;ve rendered it famous. lu the interval between the Dwapara and the Kali yugas there happened at Samanta- Janchaka the encounter between the armies of the Kauravas and the Pandavas. In that holy region, without ruggedness of any kind, were assembled Eighteen Akshaubinis of soldiers eager for battle. And, O Brahmanas, having come thereto, they were all slain on the spot Thus the name of that region, P Brahmans, hath been explained, and the country described to you as a sacred and delightful one. I have mentioned the whole of what relateth to it as the region ia celebrated throughout the three worlds."</p>
+<p>The Rishis said: — "We have a desire to. know, O son of Suta, what is implied by the term Akshauhini that hath been used by thee. Tell us in full what is the number of hOTse and foot, chariots and elephants, which compose an Akshauhini, for thou art fully informed."</p>
+<p>Sauti said : — " One chariot, one elephant, five foot soldiery and three horse, form one Patti ; three pattis make one Sena-mukha ; three sena-mukhas are called a Oulma ; three gulmas, a Oana ; three ganas, a Vahini ; three vahinis together are called a Pritana ; three pritanas form a Ghamu; three chamus, one Anikini ; and an Anikini taken ten times forms, as it is styled by those who know, an Akshauhini. G Ye best of Brahmans, arithmeticians have calculated that the number of chariots in an Akshauhini is twenty one thousand eight hundred and seventy. The measure of elephants must be fixed, at the same number. O Ye pure, you must know that the number of foot soldiers is one hundred and nine thousand three hundred and fifty. The number of horse is sixty-five thousand six hundred and ten. These, 0 Brahmans, as fully explained by me, are the numbers of an Akshauhini as said by those acquainted with the principles of numbers. O best of Brahmans, according to this calculation were composed the eighteen Akshauhinis of the Kaurava and the Pandava army. Time, whose acts are wonderful, assembled them on that spot and having made the Kauravas the cause, destroyed them all. Bhisma acquainted with choice weapons' fought for ten days. Drona protected the Kaurava Vahinis for five days. Kama the desolator of hostile armies fought for t^o days ; and Salya for half a day. After that lasted for half a day the encounter with clubs between Duryodhanaii and Bhima. At the close of that day, Aswatthama, Kritavarma and Kripa destroyed the army of Yudhishthira in the aight while sleeping without suspicion of danger.</p>
+<p>"O Saunaka, this .best of narrations called Bharata whick has begun to be repeated at thy sacrifice, was formerly repeated at the sacrifice of Janamejaya by an intelligent disciple of VyasaT It is divided into several sections : in the beginning ar© Paushya, Pauloma, and Astikaparvas, describing in full the valor and renown of kings. It is a work whose descriptions,/ diction, and sense are varied and wonderful. It contains an account of various manners and rites. It is accepted by the wijife as the state called Vairagya is by men desirous of final release. As Self among things to be known, as life among things that are dear, so is this history that fumisheth the means ©f arriving at the knowledge of Brahma the first among all the shastras. There is not a story current in this world but doth depend upon this history even as the body upon the food that it taketh. As masters of good lineage are ever attended upon by servants desirous of preferment, so is the Bharata cherished by all poets. As the words constituting the several branches- of knowledge appertaining to the world and the Veda display only vowels and consonants, so this excellent history displayeth only the highest wisdom.</p>
+<p>" Listen, O ye ascetics, tothe outlines of the several divi-" sions ( parvas ) of this history called Bharata, endued with great wisdom, of sections and feet that are wonderful and v^rife ous, of subtile meanings and logical connection, and embellish^- ed with the substance of the Vedas.</p>
+<p>" The first parva is called Anulcramanika ; the second, ^ngraha ; then Pansya ; tJien Pauloma ; then Astih&amp; ; theA AcUvansavatarana. Then comes the Samvava of wonderful and drilling incidents. Then comes Yatugriha-daha (setting-fire to- the house of lac) and then- Hidvmba-badha (death of flidimba) parvas; then comes Baka-badha { de&amp;th. of Baka) and then Ghaitra-ratha. The next is called Swyamvark {election af husband by Panchali), in which Arjuna by the' exercise of Esheiria virtues won Draupadi for wife. Then comes Vdivahika (marriage). Then come Vidwagamana^ ( advent of Vidura ), Bajya-lava ( acquirement of kingdom ), Arjunn-banabaaha (exile of Arjuna; and Subhadra-harana (the ravishment of Subhadra). After these, come Harana-harika, Khandava-daha ( the burning of the Khandava forest), and Maya-darshana ( the meeting with Maya the Asura architect). Then come Sabhd, Mantra, Jarasandka, Digbijaya (general compaign). After Digbijaya come Raja-syuika, Arghavihararut ( robbing of the Arghya ) and Shisupala-badha ( death of Shishupala ). After these, Dyuta ( gambling ), Anvdyvia (subsequent to gambling). Aranyaka, and Kirmira-badhd (destruction of Kirmira). Then, Arjunaviga/ma/nd ( the travels of Arjuna), and Kdirdti. In the last hath been described the battle between Arjuna and Mahadeva in the guise of a hunter. After this Indra-lokdvigamana ( the journey to the regions of Indra ) ; then that mine of religion and virtue and highly pathetic Nalopahhy ana (the story of Nala). After this last, Tirtha-yattra or the pilgrimage of the wise prince of the Kurus, the death of Jatasura, and the battle of the TakshaSt Then the battle with the Nibata-kahachas, Ajagara, and MarkaTidyea-Saynasya (the meeting with Markundeya). Then the meeting of Draupadi and Satyavama, Ghoshayathra, Mriga-swapna (dream of the deer). Then the story of BriJiadaranayka and then Aindra-drwmna. Then Drav/padi-hxtrana (the abduction of Draupadi), and Jayadratha-biTnoksana (the release of Jayadratha.) Then the story of Savitri illustrating the great merit of connubial chastity. After this last, the story of Jtama. The parva that comes next is called Kundala-harana (the theft of the ear-rings.) That which comes next is Aranya and then Vairata. Then the entry of the Fandavas and the fulfilment of their promise (of living unknown for one year.) Then the destruction of the Kichakaa, then the attempt to take the kine (of Virata by the Blauravas). The next is called the marriage of Avimanyu with the daughter of Virata. The next you must know is the most wonderful parva called Udyoga. The next must be known by the name of Sanjayoc yana (the arrival of Sanjaya). Then comes Projagara (the sTwplessnesR of Dlirita-rashtm owing to his anxiety.) Then Sanat-sujata in which are the mysteries of spiritiial philosophj% Then Yana-sandhi, and then the arrival of Krishna. Then the story of Matali, and then of Galava. Then the stories of Savitri, Vama-deua, and Vaiaya. Then the story of Yamadagnya and Shodasha-rajika. Then the arrival of Krishna at the court, and then Bkliilapuf.m-shaahana. Then the muster of troops and the story-of Sheta. Then must you know comas the quarrel of the high-souled Kama. Then the march to the field of the troops of both sides. The next hath been called numbering the Eathis and Atirathns. , Then comes the arrival of the messenger ' Ululm which kindled the wrath (of the Pandavas). The next that comes you must know is the story of Amha. Then comes the thrilling story of the installation of Bhisma as Commander-in-chief. The next is called the creation of the insular region Jamhu ; then Bhumi; then the account about the formation of islands. Then comes ' Bh^gdhat-glta ; and then the death of Bhisma. Then the in'stallation of Drona ; then the destruction of the San^a/ptakas. Then the death of Abhimanyu ; and then the vow of Arjuna (to slay Jayadratha.) Then the death of Jayadratha, and then of" Ghatot-kachsi. Then must you know comes the story of the death of Drona of surprising interest. The next that comes is called the discharge of the weapon called Narayana. Then must, you know is Kama, and then Salya. Then comes the immersion into the lake, and then the encounter (between Bhima and Duryodhana) with clubs. Then comes Swaraswata, and then descriptions of holy shrines; and then genealogies. Then comes Sauptika describing incidents disgraceful (to the honor of the Kurus.) Then comes the Aiskika of harrowing incidents. Then comes Jalapmdana (oblations of water to the manes of the deceased), and then the wailings of the women. The next must be known as Shraddha describing the funeral rites performed for. the slain Kauravas. Then comes the destruction of the Rakshasha Chdrvdka who had assumed the disguise of a Brahmana (for deceiving Yudhish-thira.) Then the coronation of the wise Yudhish-thira. The next is called the Grihaprabibhaga. Then comes Santi, then Rajadharma-anuakaSana, then Apaddkarrn^.thenMokshd'dkarma, Those that follow are callei' respeetively SvJed-prashna-avigaTnana, Bi-hama-prashna-aniti' ihmana.Xhe origin of Dwrwsa, the disputations with Maya. The mfext is to be khown as Anushasanika, Then the ascension of iBhisma to hea.ven. Then the herse-sacrifide, which when feai purgeth all sifts away. The next must be knows as the Anu- ■gita ih which are words of spiritual philosophy. Those that .follow are called Asratnvasa, Piittra-darsh^na (meeting with ithe Spirits «f the deceased sons), and the arrival bf Narada The :next Is called ilfawsa^a which abounds with terrible and cruel indidents. Then come Mahaprasikaniha and ascensioa to heaven. Thfen comes the Purana which is called Khila^ Harivansa. In this last are contained Visnu-paHcu, Vishnu's ■ ■frolics and feats as a cTiild, the destruction of Kansa, and lastly, the Very wonderful BhavisJvya-parva (in which are prophesies regarding the future.)"</p>
+<p>The high-souled VyaSahad composed these hundred parvas bf which the above is only an abridgment : having distributed them into eighteen, the son of Suta recited them consecutively in the forest of Ndimisha as follows :^-</p>
+<p>"In the Adi parva are contained Pttusya,, Pavloma, AstiM, Adi'DemSaMidta, SathbhalDit, the burning of the house of lac, the slaying 6f fitidimva, the destruction of the Asura V&amp;ka, Chitrg^ fat%a, thS SwdbydTHvara 6f Dtaupadi, her marriage after the over^ throw of rivals in War, the arrival 6f Vidura, the reatoration, Arjuna's exile, the abduction of Subhadra, the gift and receipt of the marriage dower, the burning of the Khandava forest, and the meeting with (the Asnra-arehltect) Maya. The Pausya parva treats of the greatness of Utanka, and the Pauioma, bf the sons of Biirigti. The Astika describes the birth of Garuda and of the race of the Nagas (Snakes), the churning of the ocean, the incidents relating to the birth of the fcelestial steed tJchchaisrava, and finally, the djmasty of Bharata, as described in the Snake-sacrifice of king Janamejaya. The Sambh4va parva narrates^the births of various kings and heroes, and that of the sage, Krishna-Dwaipayana ; the pattihl incarnations of deities, the generation of Daityas and BaxAtas and YakshftS of great prowess, and of serpents, Gandharv^S, birds, and of all other creatures i and lastly, of the life and adveutuies of king Bharata — tTie progenitor of the line that goes by his name— the sqn bom of Sia,kuntaJa by Dushshantat la the asyliimi of the- ascetic Kanwa. This parva also describes the greatness of BhwgirwtM, and the births of the Vasus iai the- house of Santanu' and their ascension to^ hea^ ven. In&gt; this parva is also&lt; narrated the birth of Bhisma uniting in' himself portions of the energies of tEe other Tasus, his renunciation of royalty and' adoptioor of" the BraKr macharya mode of life, his adherence tO' his vows, his protect tion of Chitjrangad'a, and after the dieath of" Chitrangada, bis^ protection of his younger brother, "Vichitravirya, and his plac* ing the latter on the throne ; the birth ©f Dharma amortg men in conseq.uence- of the curse of Ani'mandyavya ; the births of Dhrita-rashtra and P^ndir through the potency of Vyasa's blessing; and also- the birth of the Rvndavas ; the- plottings of Duryodhana to sen&lt;I the sons of Pkndu; tp' Varanavata; and the other dark counsels of the sons of Dhrita-rastra ia regard tO' the P&amp;jidavas ; then the advice administered ta&gt;- Yudhish-thira on bis way by that well-wisher of the Pkn-^ ditvas— ViJura— 4n the ndeohehd language— the digging oT the hole-, the burning of Purochana and th""e sleeping, woman? of the- fowler caste, with her five sons, in the house- of lac f the roeeting of the Pandavas in the dreadful forest with H'idiHii«- fea, and the slaying of her brother Hidimba by Bhima of great} prowess. The birth of Ghatot-kacha ; the nteeting of the Fandavas with Vyasa, and in accordiance with b-is. advice their stay in disguise in the city of Ekachebatra, in the house of a ;^ahmana ; the destrtictio» of the Asura "Vaka, and the amazemerit of the. populace at the sight ; the Qj^tyaordinary births of Krishna and D'hrista-dyumna; the departure of the Pandavaa to Panchala in obedience to the injunction of "Vyasa, ^nd moved equally by the desire of winning the hand &amp;t Draupadi on learning the tidings of the Swayam vara from the lips of 9 Brahmana ; the victtay of Arjuna over a Gandharva, called Angara-parna, on the banks of the Bhagirathi, his contraction of friendship' with his adversary, and his hearing froui the Gandharva the history of Tapati, Vasistha and Aurva,. This parva treats of the journey of the Pandavas -towards Pancbals, the acquisition of Draupadi in the midst of all the Rajahs, by Arjuna, after having successfully pierced the mark ; and in the ensuing fight, the defeat of Salya, Kama, and all the other crowned heads, at the hands of Bhima and Arjuna of great prowess ; the ascertainment by Balarama and Krishna at sight of these matchless exploits, that the heroes were the Pandavas, and the arrival of the two brothers at the house of the potter where the Pandavas were staying ; the dejection of Drupada on learning that Draupadi was to be wedded to five husbands ; the wonderful story of the live Indras related in consequence ; the extraordinary and divinely-ordained ■wedding of Draupadi ; the sending of Vidura by the sons of Dhrita-rashtra as envoy to the Pandavas ; the arrival of Vidura and his sight of Krishna ; the abode of the Pandavas in Khandava-prastha, and then their rule over one half of the kingdom ; the fixing of turns by the sons of Pandu, in obedience to the injunctions of Narada, for connubial companionship with Krishna. In like manner hath the history of Sunda and Upasunda been recited in this. This parva then treats of the departure of Arjuna for the forest according to the vow, he having seen Draupadi and Yudhish-thira sitting together as he entered the chamber to take out arms for delivering the kine of a certain Brahmana. This parva then describes Arjuna's meeting on the way with Ulupi, the daughter of a Naga (serpent) ; it then relates his visits to several sacred spots ; the birth of Vabruvahana ; the deliverance by Arjuna of "the five celestial damsels who had been turned into alligators by the imprecation of a Brahmana ; the meeting of Madhava and Arjuna on the holy spot called Pravhasa ; the ravishment of Subhadra by Arjuna, incited thereto by her brother Krishna, in the wonderful car moving on land, water, and in mid air, according to the wish of the rider ; the departure to Indra-prastha, with the dower ; the birth in the womb of Subhadra of that prodigy of prowess Abhimanyu ; Yajnaseni's giving birth to children ; then follows the pleasure-trip of Krisna and Arjuna to the banks of the Jumua and the acquisition by them of the discus and the celebrated bow Gandiva ; the burning of the forest of Khaodava ; the rescue of Maya by Arjuna, and the escape of the serpent, — and the begetting of a son by that best of Rishis, Mandapala, in the womb of the bird Sarngi. This parva is divided by Vyasa into two hundred and twenty seven chapters. These two hundred and twenty seven chapters contain eight thousand eight hundred and eighty four slokas.</p>
+<p>"The second is the extensive parva called Sabha or the assembly, full of matter. The subjects of this parva are the establishment of the grand hall by the Pandava:S ; their review of their retainers ; the description of the courts of the lokapalaa by Narada well acquainted with the celestial regions ; the. preparations for the Rajasuya sacrifice ; the destruction of Jarasandha ; the deliverance by Vasudeva of the princes confined in the mountain pass ; the compaign of universal conquest by the Pandavas, ; the arrival of the princes at the Rajasuyai sacrifice with tribute ; the destruction of Shishupala on the occasion of the sacrifice, in connection with the offering oiarghya; Bhima-sena's ridicule of Duryodhana in the, assembly ; Duryodhana's sorrow and envy at the sight of the magnificent scale on which the arrangements had been made ; the indignation of Duryodhana in consequence, and the preparations for the game of dice ; the defeat of Yudliish-thira at play by the wily Sakuni ; the deliverance by Dhrita-rashtra of his afflicted daughter-in-law Draupadi sunk in the ocean of distress caused by the gambling, as of a boat tossed about by the tempestuous waves. The endeavors of Duryodhana to engage Yudhishthira again in the game ; and the exile of the defeated Yudhish-thira with his brothers. These constitute what has been called by the great Vyasa the Sabhd parva. This parva is divided into seventy eight sections, and consists, 0 best of iSrahmanas, of two thousand five hundred and eleven slokas.</p>
+<p>"Then must you know is the third parva called Aranyahd (relating to the forest). This parva treats of the wending of the Pandavas to the forest and the citizens' following the wise Yudhish-thira ; Yudhish-thira's adoration of the god of day, according to the injunctions of Dhaumya, to be gifted with the power of maintaining the dependant Brahmanas with food and drink ; the creation of food through the grace of the Sun } the expulsion by Dhrita-raaftntra of Vidura who always spok^ for his master's good ; Vidura'a cc«ning to the PStndavas and. his return to Dhrita-rasbtra at the s(dicitation of the latter ;; the wicked Druyodbana's plottings to- destroy the- forest-ranging Pandavas, being incited thereto- by Kama ; the £q)pearanc6 of Vyasa and his diseuasioa of Duryodhaaia ben* upon goingjo' the forest ; the Mstory of Surabhi ; the arrival of Maitreya ;; his laying down to Dhrita-rashtra the course of action ; and hi3= curse on Duryodhana ; Bhiioa's slaying of Kinnira in battla'^ the coming of the Panchalas and th« princes^ of the Vriahui race to Yudhish-thira on hearing of his- defeat at unfair gambling by Sakuni ; Dhananjay's aUa3ring: the wrath of Krishna ; Draupadi's lamentations befcae Madhava ; Krishna's cheering her ; the fall of Sauva als&amp; has been here describenl by the Risbi ; also Krishna's bringing Subhadra with her soft to Dwaraka ; and Dhrista-dyumma's- bringing the sons of Dlraui padi to Panchala ; the entrance of the scais of Pand« into the romantic Dwaita wood; conversation of Bhima, Yudhishr thira, and Draupadi ; the oonring of Vyasa to'the Fandavas and' hia endowing Yudhish-thira with the power of Pratwrnriti f then, after the departure of Vyasa, the removal of the Pandavas to the forest of Kamyaka ; the wanderings of Aquna of immeasurable prowess in search of weapons ; his battle with Mahadeva in the guise of a huntet ; his meeting with the lok *- palas and receipt of weapons from them ; his journey to the regions of Indra for arms and the consequent anxiety of Dhritarashtra ; the wailings and lamentations of Yudhsisb-th&amp;a on the occasion of his meeting with the worshipful great sage Brihaduswa. Here occurs the holy and highly-pathetic story of Nala illustrating the patience of Damayanti and the character of Nala. Then the acquirement by Yudhish-thira of the mysteries of dice from the same great sage ; then the arrival of the Rishr Lomaaha from the heavens to where the Pandavas were, and the receipt by these high-souled dwellers in the woods of the intelligence brought by the Rishi of their brother Arjuna staying in the heavens ; then the pilgrimage of the Pandavas to various «acred spots in accordance with the message of Arjuaa, and their attainment of great merit and virtue consequent on silch pil* grimage : then the pilgrimage of the great sage Narada to the shrine Pultista ^, also the pilgrimage of the high-souled Pan-! davaSi Here is the deprivation of Kama of his ear-rings by Indra. Here als6 is recited the sacrificial magnificence of Gaya} then the story of Agastya in which the Rishi ate up the Asura Vatapi» and his connubial connection with Lopa-mudra from the desire of offspring. Then the story of Rishya-sringa who adopted the Brahmacharya mode of life from his very boyhood; then the history 6f Rama of great prowess the son of YanlaT dagni in which has been narrated the death of Karta-virya and the Haihayas ; then the meeting between the Pandavas and the Vishnis in the sacred spot called Pravkasa ; then the story •of 8v,-kanya in which Chyavana, the son of Bhrigu, made the twins, Aswiaa^, drink, at the isacrifice of king Saryati, thfr 'Stitna juice (from which they had "been excluded by the othefr gads ), and in which, besides, is shown how Ghyavana himsblf Acquired perpetual youth (as a boon -from the grateful Aswinas)i Then hath been described the lustory of king Mandhata -, theft the story of prince Jantu ; and how king Somaka by offering up kis 6nly son (Jantu) in sacrifice obtained a hundred others ; tiien th« exeelleftt history of the hawk and the pigeon ^ then the examination of king Shivi by Indra, Agai, and Dharma ; then the story of Ashtavaikra, in which is the disputation, at the sacrifice of Janaka, between that Rishi and the first of logiciangj Vandi, the son of Varuna ; the defeat of Vandi by the great Ashtavakra, and thfe release by the Rishi of his faliier from the depths of the ocean. Then the story of Yava-krita, and then that of the great Raivya ; then the departure (of the Pandavas) for Gandha-madana and their abode in the asylilm called Naa-ayana ; then Bhima-sena's journey to Gandha'madaiia at the request of Draupadi (in search of the sweet-scented flower). Bhima's meeting on his way, in a grove of bannanas, with Hanumana, the son of Pavana, of great prowess ; Bhima's Isatfa in the tank and the d«struction of the flowers therein for obtaining the s^veet-scented flower (he was in search of ); his consequent battle with the mighty Rakshasas a,nd the Yak- . shas of gr^at prowess including Maniman, tie destruction of the Asura Jata by Bhima ; the meeting (of the Pandatas) with the royal sage Vrisha-parva ; their departure for the ' asylum of Arshti-shena and abode therein; the incitement of Bhima (to acts of vengeance) by ITraupadi. Then is narrated the ascent of the hills of Kylasa by Bhima-sena, his terrific battle with the mighty Yakshas headed by Maniman; then the meeting of the Pandavas with Vaisravana (Kuvera), and the meeting with Arjuna after he had obtained for the purposes of Yudhish-tliira many celestial weapons ; then Arjuna's terrible encounter with the Nivata-Kavachas dwelling in Hiranya-parva, and also with the Paulomas, and the Kalakeyas; their destruction at the hands of Arjuna ; the commencement of the display of the celestial weapons by Arjuna before Yudhishthira ; the prevention of the same by Narada ; the descent of the Pandavas from Gandha-madana ; the seizure of Bhima in the forest by a mighty SerpSnt huge as the mountain; his release from the coils of the snake, upon Yudhish-thira's answering certain questions ; the return of the Pandavas to the Kamyaka woods. Here is described the reappearance of Vafiudeva to see the mighty sons of Pandu ; the arrival of Markandeya, and various recitals ; the history of Prithu the son of Vena recited by the great Rishi ; the stories of Swaraswati and the Rishi Tarkhya. After these, is the story of Matsya; other old stories recited by Markandeya ; the stories of Indradyumna and Dhundhu-mara ; then the history of the chaste wife ; the history of Angira, the meeting and conversation of Draupadi and Satyabhama ; the return of the Pandavas to the forest of Dwaita ; then the procession to see the calves and the captivity of Duryodhana ; and when the wretch was being carried off, his rescue by Arjuna ; here is Yudhish-thira's dream of the deer ; then the re-entry of the Pandavas into the Kamyaka forest ; here also is the long story of Vril)i-draunika. Here also is recited the story of Durvasa ; then the abduction by Jayadratlia of Draupadi from the asylum ; the pursuit of the ravisher by Bhima swift as the air and the ill shaving of Jayadratha's crown at Bhima's hands. Here is the long history of Rama in which is shown how Rama by his prowess slew Ravana in battle. Here also is narrated the story of Savitri • then Kama's deprivation by Indra of hia ear-rings ; then the presentation to Kama by the gratified Indra of a Sakti (missile weapon) which had the virtue of killing one only person against whom it might be hurled ; then the story called Aranya in which Dharma (the god of justice) gave advice to his son (Yudhish-thira) ; in which, besides, is recited how the Pandavas after having obtained a boon went towards the west. These are all included in the third Parva called Aranyaka, consisting of two hundred and sixty-nine sections. The number of slokas is eleven thousand six hundred and sixty four.</p>
+<p>" The extensive Parva that comes next is called Vairata. The Pandavas arriving at the dominions of Virata saw in a cemetery on the outskirts of the city a large skami tree whereon they kept their weapons. Here hath been recited their entry into the city and abode there in disguise. Then the slaying by Bhima of the wicked Kichaka who senseless with luat, had sought Draupadi for his embraces ; the appointmerit by prince Duryodhana of clever spies, and their despatch to all sides for tracing the Pandavas : the failure of these to discover the mighty sons of Pandu ; the first seizure of Virata's kine by the Trignrtas and the terrific battle that ensued ; the capture of Virata by the enemy and his re.scue by Bhima-sena; the release also of the kine by the Pandava fBhima) ; the seizure of Virata's kine again by the Kurus ; the defeat in battle of all the Kurus by the single-handed Arjuna ; the release of the king's kine ; the bestowal by Virata of hia daughter Uttara for Arjuna's acceptance in behalf of his son by Subhadra — Abhimanyu the destroyer of foes. These are the contents of the extensive fourth Parva— the Vairata. The great Rishi Vyasa has composed in this sixty seven sections. The number of slokas is two thousand fifty.</p>
+<p>" Listen then to (the contents of) the fifth Parva which must be known as Udyoga. While the Pandavas, desirous of victory, were residing in the place called Upaplavya, Duryodhana and Arjuna both went at the same time to Vasudeva, and said ' you should render us assistance in this war.' The high-s6uled Krishna, upon these words being uttered, replied 'O ye first of men, a counsellor in myself who will not fight and one Akaharaliifli of troops, which of these stall I give t6 tvhich of yon ?• Blind to his own interests, the foolish Duryodhana asked for the troops ; while Arjuna solicited Krishna as an xinfighting counsellor. (Thenis described how) when the king of Madra was coming for the assistance of the Pandavas, Duryodhana, having decieved him on the way by presents and hospitality, induced him to grant a boon and then solicited hia asaistance in battle ; how Salya, having passed his word to Duryodhana, went to the Pandavas and consoled them by reciting the history of Indra's victory (over Vitro). Thea comes the despatch by the Pandavas of their Purohita (priest) to the "Kaiiravas. Tlren is described how king Dhritarashtra 6f great prowess, 'having heard the words of the purohita of the Pandavas and the story of Indra's victory, decided upon sending his purohita and ultimately despatched Sanjaya as envoy to the Pandavas from desire Of peace. Here hath been described the sleeplessness of Dhrita-rashtra from anxiety upon hearing all about the Pandavas and their friends, Vasudeva and others. It was on this occasion that Vidura addressed to the wise king Dhrita-rashtra various counsels that were full of wisdom. It was here also that Sanat-sujata recited to the anxious and sorrowing monarch the excellent truths of spiritual philosojihy. ©n the next morning Sanjaya fipoke, in the court of the King, of the identity of the lord Vasudeva and Arjuna. It was then that the illustrious Krishna, moved by kindness and desirous of peace, went himself to the Kaurava capital, Hastinapore* for bringing about peace. Then comes the i-ejection by prince Duryodhana of the embassy of Krishna who had come to solicit peace for the benefit of both parties. Here hath been recited the story of Damvodva/oa ,• then the story of the high-souled Matuli's search for a husband for his daughter ; then the history of the great sawe Galava ; then the story of the training and dispipline of th« son of Bidula. Then the exhibition by Krishna, before the assembled Rajas, of his Yoga, powers upon learning the evil counsels of Duryodhana and Kama ; then Krishna's takim^ Kama on his chariot and tender to him of advice, and Kama's rejection of the same from pride. Then the return of Krishna the cfeastiser of enemiea from Hastinapore to Upaplavya, and his narration to the Pandavas of all that had happened. It was then that those oppressors of foes, the Pandavas, halving, heard all and consulted properly with, each other, made every preparation for war. Then comes the march from Hastinapore,- for battle, of foot soldiers, horsei charioteers, and elephants. Then the tale of troops by both parties. Then the despatch by prince Duryodhaoa of UluJca- as envoy to the Pandavas, on the day previous to the battle. Then the tale of charioteers of different classes.. Then the story of Amba. These all have been described in the fifth Parva called Udyogvt, of the. Bharata, abounding with incidents appertaining to war and peace. O ye ascetics, the great Vyasa^ hath composed one hundred and eighty six sections in this Parva. The number of slokaa also composed in this by the great Rishi is six thou-' sand six hundred and ninety eight.</p>
+<p>" Then is recited the Bhisma Parva abounding with^ wonderful incidents. In this hath been narrated by Sanjayathe formation ef the region known as Jambu. Here hath» been described the great depression of Yudhish-thira!s arrays and also the fierce figKt for ten successive days.. la thi* the high-souled Vasudeva by reasons based on the philosophy of final release drove away Arjuna's compunction springing from the latter's regard for his kindred (whom he was on the eve of slaying.^ In this the magnanimo-us Krishna, attentive to the welfare of Yudhish-thira, seeing the loss inflicted (on. the Pandava army,) descending swiftly from his chariot, himself ran, with dauntless breast, his driving whip in hand, to effect the death of Bhisma. In. this, Krishna also smote with. piercing words Arjuna the bearer of the Gandiva and the foremost in battle among all wielders of weapons. In this, the foremost of bowmen, Arjuna, placing Shikandi before him. and piercing Bhisma with his sharpest arrows felled him from his chariot. In this, Bhisma lay stretched on his bed of arrows. This extensive Parva is known as the sixth in the Bharata. In this have been composed one hundred and seventeen sections. The number of slokas is five thousand eight hundred and eighty four as told by Vyasa cognisant of the Vedas.</p>
+<p>" Then Is recited the wonderful Parva called Drona, full of incidents. First comes the installation in the command of the army of the great instructor in arms, Drona : then the vow made by that great master of weapons of seizing the wise Yudhish-thira in battle to please Duryodhana } then the retreat of Arjuna from the field before the Sansaptakas ; then the overthrow of Bhagadatta like to a second Indra in the field, with his elephant Supritika, by Arjuna ; then the death of the hero Abhimanyu in his teens, alone and unsupported, at the hands of many Maharathas including Jayadratha ; then after* the death of Abhimanyu, the destruction by Arjuna in battle of seven Akshauhinis of troops and then of Jayadratha; then the entry, by Bhima of mighty arms and by that foremost of charioteers Satyaki, into the Kaurava ranks impenetrable to even the gods, in search after Arjuna in obedience to the orders of Yudhish-thiira, and the destruction of the remnant of the Sansaptakas. In the Drona Parva, is the death of Alam- Tusha, of Srutayus, of Jalasandha, of Shoma-datti, of Virata^ of the great charioteer Drupada, of Ghatotkacha, and others j in this Parva, Aswatthama, excited beyond measure at the fall of his father in battle, discharged the terrible weapon* Narayana. Then the glory of Rudra in connection with the burning (of the three cities). Then the arrival of Vyasa and recital by him of the glory of Krishna and Arjuna. This is the great seventh Parva of the Bharata in which all the heroic chiefs and princes mentioned were sent to their last account. The number of sections in this is one hundred and seventy. The number of slokae as composed in the Drona Parva by Risbi Vyasa the son of Parasara and the possessor of true knowledge, after much meditation, is eight thousand nine hundred and nine.</p>
+<p>" Then coiiies the most wonderful Parva called Kama. In this is narrated the appointment of the wise king of Madra as (Kama's) charioteer. Then the history of the fall of the Asura Tripura. Then the application to each other by Kamq, and Salya of harsh words on their setting out for the field. Then the story of the swan and the crow recited in insulting allusion ; then the death of Pandya at the hands of the high-souled Aswatthama ; then the death of Danda-sena ; then tRat of Danda ; then Yudhish-thira's imminent risk in single combat with Kama in the presence of all the warriors ; then the wrath of Yudbish-thira and Arjuna to each other ; then Krishna's pacification of Arjuna. In this Parva, Bhima in fulfilment of his vow, having ripped open Dushshasana's breast in battle drank his heart's blood. Then Arjuna slew the great Kama in single combat. Readers of the Bharata call this the eighth Parva. The number of sections in this is sixty nine and the number of slokas is four thousand nine hundred and sixty four.</p>
+<p>" Then hath, been recited the wonderful Parva Called Sglya. After all the great warriors had been slain, the king of Madrjt became the leader of the (Kaurava) army. The encounters, one after another, of charioteers have been here described. Then comes the fall of the great Salya at the hands of Yudhish.-thira the jiist. Here also is the death of Sakuni in battle at the hands of Sahadeva. Upon only a small remnant of the troops remaining alive after the immense slaughter, Duryodhana went to the lake and creating for himself room within its waters lay stretched there for some time. Then is narrated the receipt of this intelligence by Bhima from the fowlers ; then is narrated how, moved by the insulting speeches of Yudhish-thira, Duryodhana ever unable to bear affronts came out of the waters. Then comes the encounter with clubs between Duryodhana and Bhima ; then the arrival, at the tim^ of such encounter; of Balarama ; then is described the sacredness of the Swaraswati ; then the progress of the encounter with clubs ; then the fi:acture of Duryodhana's thighs in battle by Bhima with a terrific hurl of his mace. These all have been described in the wonderful ninth Parva. In this the number of sections is fifty nine and the number of slokas composed by the great Vysa — the spreader of the fame of the Kauravas — is three thousand two hundred and twenty.</p>
+<p>"Then shall I describe the Parva called Bawptikob of frightful incidents. On the Pandavas having gone away, the mighty charioteers, Kritavarma, Kripa, and the son of Drona, came to the field of battle in the evening and there saw king Duryodhana lying on the ground, his thighs broken, and himseff covered with blood. Then the great charioteer, the son of prona, of terrible wrath, vowed, " without killing all the Panchalas including Dhriahta-djrumna, and the Pandavas also with all their allies, I will not take ofF my armour.' Having spoken these words, the three warriors leaving Duryodhana's side entered the great forest just as the sun was setting... While sitting under a large banian tree in the night, they saw an owlkilling numerous crows one after another. At sight of this, Aswatthama, his heart full of rage at the thought- of his father's fate, resolved to slay the slumbering Panchalas. And wending to the gate of the camp, he there saw a Rakshasa of frightful visage and head reaching to, the very heavens, guarding the entrance. And seeing that Rakshasa obstructing all his weapons, the son of Drona speedily pacified by worship the three-eyed Rudra. And then accompanied by Kritavarma and Kripa slew all the sons (rf Draupadi, all the Panchalas with Dhrisbta-dyumna and others, together with their relatives, slumbering unsuspectingly in the night. All perished on that fatal night except the five Pandavas and the great warrior Satyaki. These escaped owing to Krishna's counsels. Then the charioteer of Dhrishta-dyumna brought to the Pandavas intelligence of the slaughter of the slumbering Panchalas by the son of Drona. Then Draupadi distressed at the death of her sons and brothers and father sat before her lords resolved to kill herself by fasting. Then Bhima of terrible prowess, moved by the words of Draupadi, resolved to please her ; and speedily taking up his mace followed in wrath the son of his preceptor in arms. The son of Drona from fear of Bhima-sena and impelled by the fates and moved also by anger discharged a celestial weapon saying ' this is for the destruction of all the Pandavas ' ; then Krishna saying ' this shall not be' neutralised Aswat-thama's speech. Then Arjuna neutralised that weapon by one of his own. Seeing the wicked Aswat-thama's destructive intentions, Dwaipayana (and Krishna) denounced curses on him which the latter returned. The Pandavas then deprived the mighty charioteer Aswat-thama of the jewel on his head and beca,me exceedingly glad, and boastful of their success made a present of it to the sorrowing Draupadi, This the tenth Parva, called Sauptilca, is recited. The great Vyasa hath composed in this eighteen sections. The • number of slokas also composed in this by the great reciter of sacredi truths is eight hundred and seventy. In this Parva have been; put together by the great Rishi the two Parvas called SavptiJcoi. and Aishiha. •</p>
+<p>"After this hath been recited the highly pathetic Parva; called Stri. Dhrita-rashtra of prophetic eye, afflicted at the death of his children, and moved by enmity towards Bhima/ broke into pieces a statue of hard iron deftly placed before tim by Krislina (as a substitute for Bhima). Then Vidura, removing the distressed Dhrita-rashtra's aifection for worldly things by reasons pointing to final release, consoled that wise monarch. Then hath been described the wending of the dis-; tressed Dhrita-rashtra accompanied by the ladies of his house to the field of battle of the Kauravas. flere follow the pathetic wailings of the wives of the slain heroes. Then the wrath of Gandhan and Dhrita-rashtra and their loss of consciousness. Then the Kshetria ladies saw those heroes, — their unreturning sons, brothers, and fathers, — lying dead on the field. Then the pacification by Krishna of the wrath of Gandhari distressed at the death of her sons and grandsons. Then the cremation of the bodies of the" deceased Rajahs with due rites by that monarch (Yudhish-thira) of great wisdom and the foremost also of all virtuous men. Then upon the presentation of water to the manes of the deceased princes having commenced, the story of Kunti's acknowledgment of Kama as her son bom in secret. These have all been described by the great Rishi Vyasa in tBe highly pathetic eleventh Parva. Its perusal moveth every feeling heart with sorrow and even draweth tears from the eye. The number of sections composed is twenty seven. The number of slokas is seven hundred and seventy five.</p>
+<p>"Twelfth in number cometh the Santi Parva, which increaseth the understanding and in which is related the despondency of Yudhish-thira on his having slain his fathers, brothers, sons, •maternal uncles and matrimonial relations. In this Parva is described how from his bed of arrows Bbisma exposed various systems of duties worth the study of kings desirous of knowledge ; this Parva exposeth the duties relative to emergencies, with full indications of time and reasons. By understanding these, a person attaineth to consummate knowledge. The mysteries also of final emancipation have, been expatiated upon. This is the twelfth Parva the favorite of the wise. It consists of three hundred and thirty-nine sections, and contains fourteen thousand seven hundred and thirty two slokas.</p>
+<p>"Next in order is the excellent Anushashana, Parva. In it is described how Yudhish-thira the king of the Kurus was re-conciled to himself on hearing the exposition of duties by Bhisma, the son of Bhagirathi. This Parva treats of rules in detail and of Dharma and Artha ; then the rules of charity and its merits ; then the qualifications of donees, and the supreme rule regarding gifts. This Parva also describes the ceremonials of individual duty, the rules of conduct, and the matchless merit of truth. . This Parva showeth the great merit of Brahmanas and kine, an^ unraveleth the mysteries of duties in relation to time and place. These are embodied in the excellent Parva called Anushashana of varied incidents. In this hath been described the ascension of Bhisma to Heaven. This is the thirteenth Parva which hath laid down accurately the various duties of men. The number of sections in this is one hundered and forty-six. The number of slokas is eight thousand.</p>
+<p>"Then comes the fourteenth Parva called Aswamedhiha. In this is the excellent story of Samvarta and Marutta. Then is described the discovery (by the Pandavas) of golden treasuries ; and then the birth of Parikshita who was revived by Krishna after having been burnt by the (celestial) weapon (of Aswat-thama). The battles of Arjuna the son of Pandu, While following the sacrificial horse let loose, with various princes who in wrath seized it. Then is shewn the great risk of Arjuna in his encounter with Vavru-vahana the son of Cliitrangada (by Arjuna) the appointed daughter (of the chief of Manipura). Then the story of the mungoose during the performance of the horse sacrifice. This is the most wonderful Parva called Aswamedhika. The number of sections is one hundred and three. The number of slokas composed in this by Vyasa of true knowledge is three thousand three hundred and twenty.</p>
+<p>" Then comes the fifteenth Parva called Asramavasiha. In this Dhrita-rashtra, abdicating the kingdom, and accompanied by Gandhari and Vidura, went to the woods. Seeing this, the virtuous Pritha also, ever engaged in cherishing her superiors, leaving the court of her sons, followed the dd couple. In this is described the wonderful meeting througih the kindness of Vyasa of the King (Dhrita-rashtra) with the spirits of his slain children, grand-children, and other princes, returned from the other world. Then the monarch abandoning his sorrows acquired with his wife the highest fruit of his meritorious actions. In this Parva, Vidura after having leaned on virtue all his life attaineth to the most meritorious state.</p>
+<p>"The learned son of Gavalgana, Sanjaya also, of passions under full control, and the foremost of ministers, attained, in this Parva, to the blepsed state* In this, Yudhish-thira the justmet Narada and heard from him about the extinction of ^ the race of the VrishniSi This is the very wonderful Parvs| called Asramavasika. The number of sections in this is forty two, and the- number of slpkas composed by Vyasa cognisant of truth is one thousand five hundred and six.</p>
+<p>" After this, you know, comes the Mauskala of painful incidents. In this, those lion-hearted heroes (of the race of Vrishni) with the scars of many a field on their bodies, oppressed with the curse of a Brahmana, while deprived of reason with drink,-impelled by the fates, slew each other on the shores of the salt sea with the EraJea grass which (in their hands) became (invested with the fatal attributes of the) thunder. In this, both Balarama and Keshava (Krishna) after causing the extermination of their race, their hour having come, •themselves did not rise superior to the sway of all-destroying Time. In this, Arjuna the foremost among men, going to .Dwarayati (Dwaraka) and seeing the city destitute of th0 Vrishnis was much affected and became exceedingly . sorry. Then after the funeral of his maternal uncle Vasudeva. the foremost among the Yadus (Vrishnis), he saw the heroes of the Yadu race lying stretched in death on the spot where they had been drinking. He then caused the cremation of the bodies of thfe illustrious Krishna and Balarama and of -the principal members of the Vrishni race. Then as he was journeying from Dwaraka with the women and the children, the old and the decrepit, — remnants of the Yadu race — he was met on- the way by a heavy calamity. He witnessed also the disgrace of his bow Gandiva and the unpropitiousness of his celestial weapons. Seeing all tfiis, Arjuna became despondent and pursuant to Vyasa's advice went to Yudhish-thira arid solicited permission to adopt the Somyasa mode of life. This is the sixteenth Parva called Maushala. The number of sections is eight and the number of slokas composed by Vyasa cognisant of truth is three hundred and twenty.</p>
+<p>" The next, is Mdhaprasthanika the seventeenth Parva.</p>
+<p>"In this those foremost aruong men the Pandavas abdicating their kingdom went with Drajupadi on their great journey called Mahaprasthan. In this they met with Agni having arrived at the sea of red waters. In this, asked by Agpi himself, Arjuna having worshipped him duly, returned to him the excellent celestial bow called Gandiva. In this, leaving his brothers wbo dropped one after another and Draupadi also, Yudhish-thira went on his journey without once looking back on them. This the seventeenth Parva is called Mahaprasthanika. The number of sections in this is three. The number of slokas also composed by Vyasa cognisant of truth is three hundred and twenty.</p>
+<p>" The Parva that comes after this you must know is the extraordinary one called Sarga of celestial incidents. Then seeing the celestial car come to take him, Yudhish-thira moved by kindness towards the dog that accompanied him, refused to ascend it without his companion. Observing the illustrious Yudhish-thira's steady adherence to virtue, Dharma (the god of justice) abandoning his canine form showed himself to the king. Then Yudhish-thira ascending to heaven felt much pain. The celestial messenger showed him heir by an act of deception. Then Yudhish-thira the soul of justice heard the heart-rending lamentations of his brothers abiding in that region under the discipline of Yama. Then Dharma and Indra showed Yudhish-thira (the region appointed for sinners). Then Yudhish-thira after leaviag his human body by a plunge ia the celestial Ganges attained to that region which his acts merited, and began to live in joy respected by Indra and all the gods. This is the eighteenth Parva as narrated by the illustrious Vyasa. The number of sections is five, and the number of slokas composed, O ascetics, by the great Rishi in this is two hundred and nine.</p>
+<p>"The above are the contents of the Eighteen Parvas. In the appendix (Khila) are the Harivansa and the Vamshya. The number of slokas contained in the Harivansa is twelve thousand. "</p>
+<p>These are the contents of the section csAled Parva-sangraha. Sauti continued : — Eighteen Akshauhinis of troops came to^ gether for battle. The encounter that ensued was terrible and lasted for eighteen days. He who knows the four Vedas with all the Aifigds and Upanishadas, but does not know this history (Bharata), cannot be regarded as wise. Vyasa of immeasurable intelligence has spoken of the Mahabharata as a treatise on Artha, on DharmM, and on Kama. Those who have listened to this history can never bear to listen to others, as, indeed, they who have listened to the sweet voice of the male Kokila can never hear the dissonance of the crow's cawing. As the formation of the three worlds proceedeth from the five elements, so do the inspirations of all poets proceed from this excellent composition. O ye Brahmanas, as the four kinds of creatures (viviparous, oviparous, born of filth, and vegetables) are dependent on space for their existence, so the Puranas depend upon this history. As all the senses depend for their exercise upon the various modifications of the mind, so do all acts (ceremonials) and moral qualities depend upon this treatise. There is not a story current in the world but doth depend on this history, even as the body upon the food it taketh. All poets cherish the Bharata even as servants desirous of preferment always attend upon masters of good lineage. Even as the blessed domestic Asrama can never be surpassed by the three Other Asramas (modes of life) so no poets can surpass this poem.</p>
+<p>" Ye ascetics, shake ye ofif all inaction. Let your hearts be fixed on virtue, for virtue is the one only friend of him that ;haB gone to the other world. Even the most intelligent by cherishing wealth and wives can never make these their own; nor are these possessions that are lasting. The Bharata uttered by the lips of Dwaipayana is without a parallel ; it . is virtue itself and sacred. It destroyeth sin and produceth good. He that listeneth to it while it is being recited hath no need of a bath in the sacred waters of Pushkara. A Brahmana, whatever-sins he may commit during the day through his senses, is freed from them all by reading the Bharata in the evening. Whatever sins he may commit also in the night by deeds, words, or mind, he is freed from them all by reading the Bharata in the first twilight (morning). He that giveth a hundred kine with horns plaited with gold to a Brahman cognisant of the Vedas and all branches of learning, and he that daily listeneth to the sacred narrations of the Bharata, acquireth equal merit. As the wide ocean is easily passable by men having ships, so is this extensive history of great excelleHCe and deep import with the help of this chapter called Parva-sangraRa. "</p>
+<p>Thus ■ endeth the section called Parva-sangraha of the Adi Parva of the blessed Mahabharata.</p>
+<p>Section III.</p>
+<p>(Pdusya Parva).</p>
+<p>Sauti said, " Janamejaya the son of Parikshita was with his brothers attending his long sacrifice on the plains of Kuru^ kshetra. His brothers were three, Sruta-sena, Ugra-sena, and Bhima-sena. And as they were sitting at the sacrifice, there arrived at the spot an offspring of Sarama (the celestial bitch.) And belaboured by the brothers of Janamejaya, he ran away to his mother, crying in pain. And his mother seeing him crying exceedingly asked him, "Why criest thou so ? Who hath beaten thee ?" And being thus questioned, he said unto his mother, ' I have been belaboured by the brothers of Janamejaya, ' And his mother replied, 'apparently then, thou hast committed some fault for which hast thou been beaten !' He answered, ' I have not committed any fault. I have not touched the sacrificial butter with my tongue, nor have I even cast a look upon it.' His mother Sarama hearing this and much distressed at the affliction of her son went to the place where Janamejaya with his brothers was at . his long-extending sacrifice. And she addressed Janamejaya in anger, saying, * this my son hath committed no fault: he hath not looked upon your sacrificial butter, nor hath he touched it with his tongue. Wherefore hath he been beat ?' They gave not her a word in reply ; whereupon she said, ' as ye have beat my son who hath committed no fault, therefore shall evil come upon ye when ye least expect it.'</p>
+<p>" Janamejaya, thus addressed by the celestial bitch Sarama, became exceedingly alarmed and dejected. And after the sacrifice was concluded, he returned to Hastinapura, and began to take great pains in searching for a Purohita who could by procuring absolution for his sin, neutealise the effect of the curse.</p>
+<p>"One day Janamejaya the son of Parikshita while ahunting, observed in a particular part of his dominions a hermitage where dwelt a certain Rishi of name Sruta-srava. He had a son named Soma-srava deeply engaged in ascetic devotions. Being desirous of appointing that son of the Rishi as his Purohita, Janamejaya the son of Parikshita saluted the Rishi and addressed him saying, ' O possessor of the six attributes, let this thy son be my purohita.' The Rishi thus addressed, answered Janamejaya, ' O Janamejaya, this my son, deep in ascetic devotions, accomplished in the study of the Vedas, and endued with the full force of my asceticism, is born of the womb of a she-snake that had drunk my vital fluid. He is able to absolve thee from all offences save those committed against Mahadeva. But he hath one particular habit, viz., he would grant to any Brahmana whatever might be demanded of him. ' If thou canst put np with it, then take thou him.' Janamejaya thus addressed replied to the Rishi ' it shall be even so.' And accepting him for his Purohita, he returned to his capital ; and he then addressed his brothers saying, ' this is the person I have chosen for my spiritual master : whatsoever, he may say must be complied with by you without examination.' And his brothers did as they were directed. And giving thesedirections to his brothers, the king marched towards Takshyashila and brought that country under his authority.</p>
+<p>" About this time there was a Rishi of name Ayodha-Dhaumya. And Ayoda-Dhaumya had three disciples, Upamanyu, Aruni, and Yeda. And the Rishi bade one of these disciples, Aruni of Panchala go and stop up a breach in the water-couis^ of a certain field. And Aruni of Panchala, thus ordered- by his preceptor, repaired to the spot. And having gone there he saw that he could not stop up the breach in the water-course by ordinary means. And he was distressed because he could not do his preceptor's bidding. But at length he saw a way and said ' well, I will do it in this way.' He then went dowa into the breach and lay down himself there. And the water was thus confined.</p>
+<p>"And sometime after, the preceptor Ayoda-Dhaumya asked his other disciples where Aruni of Panchala was. And they answered, Sir, he hath been sent by yourself saying— Go, stop tip the breach in the water-course of the field : — ' Thus resminded, Dhaumya, addressing his pupils, said, ' then let us all go to the place where he is.'</p>
+<p>' And having arrived there, he shouted, ' Ho Aruni of Panchala, where art thou ? Come hither, nay child.' And Aruni hearing the voice of his preceptor speedily came out of the Water-course and stood before his preceptor. And addressing the latter, Aruni said, ' here I am in the breach of the water* course. Not having been able to devise any other means I entered it myself for the purpose of preventing the water ^running out. It is only upon hearing thy voice that having left it and allowed the waters to escape I have stood before thee. I salute tlieef Master ; tell me what I have to do.'</p>
+<p>"The preceptor,^ thus addressed replied ' because in getting up from the ditch thou hast opened the water-course, therefore hence-forth shalt thou be called Uddalaka as a mark of thy preceptor's favor. And because my words have been obeyed by thee, thou shalt obtain good fortune. And all the Vedas shall shine in thee and all the Dhd/rma-shastras also.' And Aruni, thus addressed by his preceptor, went to the country after his heart.</p>
+<p>"The name of another of Ayoda-Dhaumya's disciples was Upamanyu. And Dhaumya appointed him saying, " go, my child, Upamanyu, loot after the kine. " And according to his preceptor's orders, he went to tend the kine. And haying watched them all day, he returned in the evening to his preceptor's house and standing before him he-saluted him respectftilly. And his preceptor seeing him, in good condition of body asked him, 'Upamanyu, my child, upon what dost thou support thyself? Thou art exceeding plump.' And he answered his preceptor, 'Sir, I support myself by begging.' And his preceptor said 'what is obtained in alms should not be used by thee without offering it to me. ' And Upamanyu, thus told, went away. And having obtained alms, he offered the same to his preceptor. And his preceptor took from him even the whole. And Aruni, thus treated, went away to attend the cattle. And having watched them all day, he returned in the evening to his preceptor's abode. And he stood before his preceptor and saluted him with respect. And his preceptor perceiving that he still continued to be of good condition of body said unto him, ' Upamanyu, my child, I take from thee even the whole of what thou obtainest in alms, without keeping anything for thee. How then dost thou, at present, contrive to support thyself ?' And Upamanyu said unto his preceptor, 'Sir, having made over to you all that I obtain in alms, I go abegging a second time for supporting myself. ' And his' preceptor then replied, 'This is not the way in which thou shouldst obey thy preceptor. By this thou art diminishing the support of others that live by •begging. Truly, having supported thyself so, thou hast proved thyself covetous. ' And Upamanyu, having signified his assent to all that his preceptor said, went away to attend the cattle. And having watched them all day, he returned to his preceptor's house. And he stood before his preceptor and saluted him respectfully. And his prfeceptor observing that he was still fat, said again unto him, ' Upamanyu, my child, I take from thee all thou obtainest in alms and thou dost not go abegging a second time, and yet art thou in healthy 'condition. How dost thou support thyself ?' And Upamanyu, thus questioned, answered, 'Sir, I now live upon the milk of these cows. ' And his preceptor thereupon told him, ' it is not lawful for thee to appropriate the milk without having first obtained my consent.' And Upamanyu having assented to the justice of these observations, went away to tend the kine. And when he returned to his preceptor's abode, he stood before him and saluted him as usual. And his preceptor seeing that he was Still fat, said, 'Upamanyu, my child, thou eatest no longer of alms, nor dost thou go abegging a second time, nor even (Jrinkest of the milk ; yet art thou fat. By what means dost, thou contrive to live now ? ' And Upamanyu replied, ' Sir, I now sip the froth that these calves throw out while sucking their mothers' teats. ' And the preceptor said, ' these generous calves, I suppose, out of compassion for thee throw out large quantities of froth. Wouldst thou stand in the way of their full meals by acting as thou hast done ? Know then that it is unlawful for thee to drink the froth. ' And Upamanyu, having signified his assent to this, went as before to tend the cows. And restrained by his preceptor, he feedeth not on alms, nor hath he anything else to eat ; he drinketh not of the milk, nor tasteth he of the froth !•</p>
+<p>" And Upamanyu, one day, oppressed by hunger, when in a forest ate of the leaves of the ^.rte ( Asclepias giganteaX' And his eyes being afifected by the pungent, acrimonious, crude, and sa;line qualities of the leaves which he had eaten, he became blind. And as he was crawling about, he fell into a pit. And upon his not returning that day when the sun was sinking down behind the summit of the western mountain, the preceptor observed to his' disciples that Upamanyu was not yet come. And they told hiiji that he had gone out with the cattle.</p>
+<p>" The preceptor then said, ' Upamanyu being restrained by me from the use of everything, is, of course, displeased, and, therefore, doth not come home until it be late. Let us then go in search of him.' And having said this, he went with his disciples into the forest and began to shout saying, 'Ho, Upamanyu, where art thou ?' And Upamanyu hearing his preceptor's voice answe&gt;:ed in a loud tone, ' here I am at the bottom of a well.' And his preceptor asked him how he happened to be there. And Upamanyu replied, ' having eaten of the leaves of the Arka plant I became blind, and so have I fallen into this well.' And his preceptor thereupon told him, ■ glorify the twin Aswinas, the joint physicians of the gods, and they will restore thee thy sight.' And Upamanyu thus directed by his preceptor began to glorify the twin Aswinas, in the following words of the Rig "Veda : —</p>
+<p>'Ye have existed before the creation ! Ye first-born beings, ye are displayed ia this wondrous universe of five elements ! I desire to obtain ye by help of the knowledge derived from heariiig and of meditation, for ye are _ Infinite ! Ye are the course itself of Nature and the intelligent Soul that pervades that course ! Ye are birds of beauteous feathers perching on the body that is like to a tree ! Ye are without the three common attributes of every soul ! Ye axe incomparable ! Ye, through its spirit in every created thing, overspread the universe !</p>
+<p>'Ye are golden Eagles ! Ye are the essence in which all things disappear ! Ye are free from error and know .no deterioration ! Ye are of beauteous beaks that wound not unjustly and are victorious in every encounter ! Ye certainly prevail over Time ! Having created the Sun, ye weave the wondrous cloth of the year by means of the white thread of the day and the black thread of the night ! And with the cloth so woven ye have established two courses of action appertaining respectively to the Devas and the Pitris. The bird of Life seized by Time which represents the strength of the Infinite soul, ye set free for delivering her unto great happiness ! They that are in deep ignorance, as long as they are under the delusion of their senses, suppose ye who are independent of the attributes of matter to be gifted with form ! Three hundred and sixty cows represented by three hundred and sixty days produce one calf between them which is the year. That calf is the creator and destroyer of all. Seebera of truth following different routes, draw the milk of true knowledge with its help. Ye Aswinas, ye are the creatora of that calf !</p>
+<p>' The year is but the nave of a wheel to which is attached seven hundred and twenty spokes representing as many days, ^nd nights. The circumference of this wheel represented by twelve months is without end. This wheel is full of delusion and knows no deterioration. It affects all creatures whether. of this or of the other world. Ye Aswinas, this wheel of time is. set in motion by ye !</p>
+<p>' The wheel of Time as represented by the year has a nave represented by the six seasons. The immher of spokes attached to that nave is twelve as represented by the twelve signs of th0 Zodiac. This wheel of Time manifests the JTruits of the acta of all beings. The presiding deities of Time abide in that wheeli Subject as I am to its distressful influence, ye Aswinas, liberate me from that wheel of Time, Ye Aswinas, ye are this universe of five elements ! Ye are the objects that are enjoyed in this and in the other world ! Make me independent of the influence af the five elements ! And though ye are the Supreme Brahma, yet ye move over the Earth in forms enjoying the deligtts that the senses can afford.</p>
+<p>' In the beginning, ye- created the ten points of the universe I Then have ye placed the Sun and the Sky above J The Rishis, according to the course of the same Sun, perform their sacrifices, and the gods and men, according to what hath been appointed for them, perform their sacrifices also enjoying the fruits of those acts !</p>
+<p>' Mixing the three colors ye have produced all the objects of sight ! It is from these objects that the universe hath sprung,' whereon the gods and men are engaged in their respective occupations, and, indeed, all creatures endued with life !</p>
+<p>' Ye Aswinas, I adore ye ! I also adore the Sky which is your handiwork ! Ye are the ordainers of the fruits of all acts from which even the gods are not free ! Ye are yourselves free from the fruits of your acts !</p>
+<p>' Ye are the parents of all ! As males and females it is ye that swallow the food which subsequently develops into the life-creating fluid and blood ! The new-born infant sucks the teat of its mother. Indeed, it is ye that take the shape of the infant ! Ye Aswinas, grant me my sight to protect my life !'</p>
+<p>. " The twin Aswinas, thus invoked, appeared and said, • We are satisfied. Here is a cake for thee. Take and eat It.' And Upamanyu, thus addressed, replied, 'your words,' O Aswinas^ have never proved untrue. But without first offering this cake to my preceptor I dare not take it.' And the Aswinas thereupon told him, ♦formerly, thy preceptor had invoked us. We thereupon gave him a cake like this j and he took it Without offering it to his master. Do thou that which thy ^rgceptor did.' Thus addressed, Upamanyu again said unto them, ' Q AswinaSj I crave your pardon. Without offering it io my preceptor I dare not apply this ca/ke.' The Aswinas then said, ' O we are pleased with this devotion of thine to ithy preceptor. Thy master's teeth are of black iron. Thine shall be of gold. - Thou shalt be restored to- sight and shalt iave good fortune.'</p>
+<p>" Thus spoken to by th« Aswina&amp; h« recovered his ^ight, and having gone to his preceptor's presence he saluted hir* and told ;him dll. And his preceptor wa,s w.eU pleased with him and aaid unto him, ' Thou shalt obtain prosperity even as the Aswinas have said. All th* Vedas shall shine in thee and all the Dharma-shastras.' And this was the trial of Upamanyu.</p>
+<p>" Then the other disciple of Ayoda-Dhaumya was called Veda. His preceptor once addressed him, saying, 'Veda, my child, tarry sometime in n»y house and serve thy preceptor. It shall -be to thy profit.' And Veda having signified his assent tarried long in the family of his preceptor mindful of serving him. Like an ox under the burthens of his master, be bore -heat and cold, hunger and thirst, at all times uncomplainingly. And it was long before his preceptor was satisfied. And as a consequence of that satisfaction, Veda obtained good fortune and universal knowledge. And this was the trial of Veda.</p>
+<p>" And Veda, having received permission, from his preceptor, and leaving the latter's residence after the completion of his studies, entered the domestic mode of life. And while living in his own house, he got three pupils. And he never told them to perform any work or to (Jibey implicitly his own behests; for having experienced himself much woe while abiding in the family of his preceptor, he liked not to treat them with severity.</p>
+<p>" After a certain time, Janamejaya and Paushya, both of the order of Kshetrias, arriving at his residence appointed the -Brahmana, Veda, as their spiritual guide ( Upadhyaya ). And one day while about to depart upon some business relative to a sacrifice, he employed one of his disciples, Utaiika, to take charge of his household. ' Utanka,' said he, 'whatsoever . should have to be doQ6 in my .house, let it be done by thee ■without neglect. ' And having given these orders to Utank^ he went on his journey.</p>
+<p>" So Utanka always mindful of the injunction of his preceptor took up his abode in the latter'a house. And while Utanka was residing there, the females of his preceptor's house having assembled addressed him "and said, ' O Utanka, thy mistress is in that season when connubial connection might be fruitful. Thy preceptor is absent ; then stand thou in his place and do the needful. ' And Utanka, thus addressed, said unto those women, ' It is not proper forme to do this at the bidding of women. I have not been enjoined by my preceptor to do aught that is improper. '</p>
+<p>" After a while, his preceptor returned from bis journey. And his preceptor having learnt all that had happened, became well pleased and, addressing Utanka, said, ' Utanka, my child, what favor shall I bestow on thee ? I have been served by thee duly ; therefore hath our friendship for each other incareased. I therefore grant thee leave to depart. Go thou, and let all thy wishes be accomplished.'</p>
+<p>" Utanka, thus addressed, replied, saying, ' Let me do something that you wish, for it hath been said, — He who bestoweth instruction contrary to usage, and he who receiveth it contrary ta usage, one of the two dieth, and enmity springeth up betweai the two, — I, therefore, who have received thy leave to depart, am desirous of bringing thee some gratuity due to a preceptor.' His niaster upon hearing this replied, ' Utanka, my child, wait a while.' Sometime after, Utanka again addressed his preceptor, saying, ' Command me to bring that for gratuity which yon desire. ' And his preceptor then said, ' my dear Utanka, ■ thou hast often told me of your desire to bring something by way of acknowledgment for the instruction thou hast received. Go then in and ask thy mistress what thou art to bring for gratuity. And bring thou that which she directs. ' And thus directed by his preceptor, Utanka addressed his preceptress, saying, ' Madam, I have obtained my master's leave to go home, and I am desirous of bringing something agreeable to thee as gratuity for the instruction I have received, in order that I may not depart bis debtor, Therefore, please to command me what I am to bring as gratuity. ' Thus addressed, Hs preceptress replied, ' Go unto King Paushya and beg of him the pair of ear-rings worn by his Queen, and bring them hither. Four days hence is a sacred day when I wish to appear before the Brahmanas ( who may dine at my house ) decked with these ear-rings. Then accomplish this, 0 Utanka ! If thou shouldst succeed, good fortune shall attend thee ; if not, what good canst thou expect ? '</p>
+<p>" Utanka, thus commanded, took his departure. And as he was passing along the road he saw a bull of extraordinary size and a man of uncommon stature mounted thereon. And that man addressed Utanka and said, ' Eat thou of the dung of this bull. ' Utanka, however, was unwilling to comply. The man said again, '0 Utanka, eat of it without scrutiny*. Thy master ate of it before.' And Utanka signified his assent and ate of the dung and drank of the urine of that bull, and rose respectfully, and washing his hands and mouth went to where King Paushya was.</p>
+<p>•' Arrived at the place, Utanka saw Paushya seated ( on his throne ). And approaching him.Utanka saluted the monarch by pronouncing blessings and said, • I am come a petitioner to thee.' And King Paushya, having returned Utanka's salutations, said, 'Sir, what shall I do for thee ?' And Utanka said, ' I am come to beg of thee a pair of ear-rings as gratuity for my preceptor. It behoveth thee to give me the ear-ring&amp; worn by thy Rani. '</p>
+<p>" King Paushya replied, • Go Utanka into the female apartments where the Rani is and demand them of her. ' And Utanka went into the women's apartments. But as he could not discover the Rani, he again addressed the Raja, sajdng, 'it is not proper that I should be treated by thee with deceit. Thy Rani is not in the private apartments, for I could not find her.' The Raja, thus addressed, considered for a while and replied, 'Recollect, Sir, with attention whether thou beest not in a state of defilement in consequence of contact with the impurities of a repast. My Rani is a chaste wife and cannot be seen by any one who is impure owing to contact with the leavings of a repast. Nor doth she herself appear in sight of any one who is defiled.'-</p>
+<p>" Utanka, tlras informed, reflected for a while and theft ■jsaid, 'Yes, it must be so. Having been, in a hurry I performed my ablutions ( after meal ) in a standing posture. ' Raja Pau- ^hya then said, ' Here is a transgression. Purification is not .properly effected by one in a standing posture, nor by one ■ while he is going along. ' Ajid. Utanka having agreed to this,, sat down with his face towards the East, and washed his iface, hands, and feet thoroughly. And he then, withouJS ^oise, sipped thrice of water free from scum and froth, and not .warm, and just sufficient to reach his stomach and wiped his face twice. And he then touched with water the apertures of his organs ( eyes, ears, &amp;c. &amp;c. ) And having done all tbisj he once more ^tered the apartments of the women. And this time he saw the Rani. And as the Rani perceived him, she saluted him. ^respectfuUyand said, 'Welcome, Sir, command me what I am to 4o.' And Utanka said unto her, ' it behoveth thee to give me •those ear-rings of thine. I beg them as a present for my preceptOT.' And the Rani having been highly pleased with Utanka's coorfJuct and, considering that Utanka as an object of chairity could Jiot be passed over, took off her ear-rings and gave them to him, -And she said, ' these eai-rings are very much sought after by jTakshaka, King of the Serpents. Therefore shouldst thou carry ithem with the greatest care.'</p>
+<p>And Utanka being told this, said unto the Rani, ' Lac(y, be under no apprehension. Takshaka, Chief of the Serpents, is not able to overcome me.' And having said this, and taking leave of the Rani, he went back into the presence of Paushya, and s.aid, ' Paushya, I am gratified.' Then Pausbya said to iUfcanka, 'A fit object of charity can only be had at long intervals. Thou art a qualified guest, therefore do I desire to -perfo.rm a sr&lt;id&lt;iha. Tarry thou a littlp. And Utanka replied, ' Yea, I will tarry, and beg that the clean provisions that are ready may be soon brought in.' And the Raja having signified ,bis a,saent, he entertained Utanka duly. And Utanka seeing jthat the food placed before him had hair in it, and also that it .was cold, thought it unclean. And he said unto Paushya, • Thou givest me food that is unclean, therefore shalt thou Ipse thy sight,' And Paushya in answer said 'And because 9ost thou impute uncleanness to food that is clean, therefore shalt thou be without issue.' And Utanka thereupon rejoined; ' It behoveth thee not, after having offered me unclean foodj to curse me in return. Satisfy thyself by occular proof.'</p>
+<p>" And, Paushya seeing the food alleged to be unclean satisfied himself of its uncleanliness. And Paushya having ascertained that the food was truly unclean, being cold and mixect with hair, prepared as it was by a woman with unbraided hair, began to pacify the Eishi Utanka, saying ' Sir, the food placed before thee is cold, and doth contain hair, having been prepared without sufficient care. Therefore I pray thee pardon me. Let me not become blind. ' And Utanka answered, 'what I say must come to pass. Having become blind, thou mayst, however, recover thy sight before long. Grant that thy curse also doth not take effect on me. ' And Paushya said unto him, ' I am unable to revoke my curse. For my wrath even now hath not been appeased. But thou knowest not this. For a Brahmana's heai't is soft as new-churned butter, even though his words bear a sharp-edged razor. It is otherwise in respec?t of these with the Kshetriya; His words are soft as new-churned Ibutter, but his heart is as a sharp-edged tool. Such being the case, I am unable, because of the hardness of my heart, to neutralise my curse. Then go thou thy ways. ' To this Utanka made answer, 'I showed thee the uncleanness of the food offered to me, and I was even now pacified by thee^ Besides, saidst thou at first that because I imputed uncleanness to food that was clean I should be without issue. But the food being truly unclean, thy curse cannot affect me. Of this I am sure. ' And tJtanka having said this departed with the ear-rings.</p>
+<p>" On ' the road Utanka perceived coming towairds him a naked idle beggar sometimes coming in view and sometime^ disappearing. And Utanka, having occasion, put the ear* tings on the ground and went for water. In the meantime the beggar came quickly to the spot and taking up the ear-rings ran away. And Utanka having completed his ablutions in water and purified himself and having also reverently bttwed down to the gods and his spiritual masters pursued the thief with the utmost speed, And having with great difficulty oveiv taken him, lie seized him with force. But at that instant the person seized, quitting the form of a beggar and assuming his real form, viz, that of Takshaka, Speedily entered a^ large hole open in the ground. And having got in, Takshaka proceeded lo his own abode, the region of the serpents.</p>
+<p>" Now, Utanka, recollecting the words of the Eani, pursued the Serpent, and began to dig open the hole with a stick but was unable to make much progress. And Indra beholding his distress sent his thunder-bolt (Vajra) to his assistance. Then the thunder-bolt entering that stick enlarged that hole. And Utanka began to enter the hole after the thunder-bolt. And having entered it he beheld the region of the Serpents infinite in extent, fiUea with hundreds of palaces and elegant mansions with turrets and domes and gateways, abounding with wonderful places for various games and entertainments. And Utanka then glorified the serpents by the following slokas : —</p>
+<p>Ye Serpents, subjects of King Airavata, splendid in battle and showering weapons on the field like lightning-charge ed clouds driven by the winds ! Handsome and of various forms and decked with many-colored ear-rings, ye children of Airavata, ye shine like the Sun in the firmament ! On the northern banks of the Ganges are many habitations of serpents. There I constantly adore the great serpents. Who except Airavata-would desire to move in the burning rays of the Sun ? When Dhrita-rashtra ( Airavata's brother ) goes out, twenty-eight thousand and eight serpents follow him as his attendants. Ye who move near him and ye who stay at a distance from him, I adore all ye that have Airavata for your elder brother.</p>
+<p>' I adore thee also, to obtain the ear-rings, 0 Takshaka, who formerly dwelt in Kurukshetra and the forest of Khandava ! Takshaka and Aswasena, ye are constant companions who dwell in Kurukshetra on the banks of the Ikshumati ! I also adore the illustrious Srutasena, the younger brother of Takshaka, who resided at the holy place called Mahadyuman with a view to obtain the Chiefship of the Serpents.'</p>
+<p>" The Brahmana Rishi Utanka having saluted the chief serpents in this manner, obtained not, however, the ear-ring8«. And he thereupon became very thoughtful. And when he saw that he obtained not the ear-rings even though he had adored the serpents, he then looked about him and beheld two womeli over a loom weaving a piece of doth with a fine shuttle : and in the loom were black and white threads. And he likewise sa:^ a ^he6l, with twelve spokes, turned by sik Ijoys. And he also saw a man with a handsome hoSrse. Aiid he began to address them the following mantras : —</p>
+<p>' This wheel whose circuniference is marked by twenty fouir idivisions rbpresenting as many lunar changes is furnished with th^e hundred spokes ! It is set in continual motion by six boys ( the seasons ) ! These damsels representing universal tiature are weaving without interlnission a cloth with threads black iahd white, and theirteby ushering into existence thfe manifold worlds and the feeings that inhabit them ! Thoii wielder of the thunder, the protector of the universe, the slayet of Yritra and NatnUchi, th6u illustrious one who wearest the black cloth and displayeth truth and untruth in the univers^ thou who ownest for thy carrier, the horse received from thfe depths of the ocean, and which is but another form of Agni ( the god of fire ), I bow to thee, thou supreme Lord, thoti LoM of the three worlds, D Purandara !'</p>
+<p>" Then the man with the horse said unto tJtanka, ' I am gratified by this fey adoration. What gbod shall I do to thee ?' And Ufcanka replied, ' even let the serpents be brought lindei" my control.' Then the man rejoined, 'Blow into this horse.' And Utanka blew ihtcJ that horse. And from the horse thus blowh into, thfei^e issued, from every aperture of his body, flames of fire with smoke, by which the region of the Nagas was about to b6 consumed. Aiid Takshiaka, isurprised beyond measure and terrified by the hfeafc of the fire, hastily came out of his abod4 taiing the ear-rings with him,' and said unto Utanka, ' Pray, ^if, take back the ear-rings.' And Utanka took them back.</p>
+<p>"But Utahk^ Hkvifag recovfered his ear-rings thought, '0 this is that sacred day of my |)i?eceptress. I am at a distance, JHow can I, therefore, show mjf regard for her ?' And when Utanki was ftnxioufe kbout this, the man kddressed him and said, ' Ride this horse, Utanka, and he will in a moment carry thee to thy Blaster's abode, ' Aiid Utahka having signii fied his assent, mounted the horse and presently reached hig preceptor's house.</p>
+<p>" And his preceptress that morning, after having bathed was dressing her hair sitting, thinking of uttering a curse on Utanka if he should not return within time. But in the meantime Utanka entere,d his preceptor's abode and paid his respects to his preceptress and presented her the ear-rings. ' Utanka,' said she, 'thou hast arrived at the proper time at the proper place. Welcome, my child ! Thou art innocent and therefore I do not curse thpe ! Good fortune is even before thee. Let thy wishes be crowned with success !' '</p>
+<p>" Then Utanka waited on his preceptor. And his preceptor said, ' Thou art welcome ! What hath occasioned thy loiig absence ? ' And Utanka replied to his preceptor, ' Sir, in the execution of this my business obstruction was offered by Takshaka the King of serpents. Therefore had I to go to the region of the Nagas. There I saw two damsels sitting over a loom, weaving a fabric with black, and white threads. Pray, what is that ? There likewise I beheld a wheel with twelve spokea ceaselessly turned by six boys. What too doth that import ? Who also is the man that I saw ? And what the horse of extraordinary size likewise beheld by me? And when I was on the road I also saw a bull with a man mounted thereon, by whom I was endearingly accosted thus — -Utanka, eat of the dung of this bull, which was also eaten by thy master. — §o I ate of the dung of that bull according to his words. Who also is he ? Therefore, enlightened by thee, I desire to hear all about them., '</p>
+<p>"And his preceptor thus addressed said unto him, 'The two damsels thou hast seen are Dhata and Vidhata ; the black and white threads denote night and day ; the wheel of twelve spokes turned by the six boys signifieth the year comprising six seasons. The man is Parjanya, the deity of rain ; and the horse is Agni, the god of fire. The bull that thou hast seen on the road is Airavata, the king of elephants ; the man mounted thereon is Indra ; and the dung of the ,bull which was eaten by thee was Amrita. It was certainly for this (last) that thou hast mot met with death in the region of the Nagas,; and Indra who Is my friend Having been mercifully inclined showed thee favor. It is for this that thtxu returnset safe, taking the ear-rings with thee. Then, 0' thou amiable one, I give- thee- leave to depaa-t. Thou shalt obtain good fortune.'</p>
+<p>" And Utanka, having obtained his- master's Ifeave,- moved by anger and resolved to revenge himself on Tkkshaka, proceeded towards Hastinapura. That ' excellent Brahmana soon reached Hastinapura. And Utanka then waited upon King Janamejaya whohad sometime before returned victorious from Takshashiht. And Utanka saw the victorious monarch surrounded' on all' sides by his ministers. And he pronounced benedictions on him in proper form; And Utankaf addressed the monarch at the proper moment in speech of correct accent and melodious sounds, saying, ' O thou best of monarchs !' How is it that thou spendest thy time Irke-adifld when there is another matter that urgently demandeth thy attention T ' "</p>
+<p>Sauti said : — " The monarch Janamejaya, thus addressed, saluting that excellent Brahmana. replied unto him, 'In cherishing these my subjects I do discharge the duties of my noble tribe. Say, what is- that business to be done by me and whiclk Eath brought thee hither.'</p>
+<p>" That foremost of Brahmanas and distanguishett beyond all for good deeds, thus addressed by the excellent monarch of large heart, replied unto him, ' 0 King ! the business is thy own that dem-andeth thy attention ; therefore do- it please; O thou King of kings ! thy Mher was deprived of life by Takshaka : therefore 6x3 thou- avenge- thy father's dfeatb on that vile serpent. The time hath come, I ween, for- the act of vengeance ordained by the fatesi Gfo then and avenge the death of thy magnanimous father who, unoflfending being bitten by that vile serpent, was reduced to the five elements even like a tree stricken by thunder. The wicked Takshaka, vikst of the serpent race, intoxicated with power committed an unnecessary act when he bit the King, thy god-like Mber, the protector of the' race of royal saints. Wicked in his deeds, he even caused Kasyapa '( the prince of physicians ) to turn back when he was coming for the relief of thy father. It behoveth. thee to burn the wicked wretch in the blazing fire sacriAce. It is thus tMt thou oa^st avenge the death of thy - father. M.d a very great favour shall have a,l80 been showa to me. For by that malignaafc wretch, 0 virtuous Princ^^j my business also was on one occasion obstructed whil_e proceeding on ?iGcount of my preceptcH-.'"</p>
+<p>Sauti continued : — "The monarch having heard, these words, yas enraged with Takshaka. The speech qF Utanka. infla,med the prince, even as the sacrificial fire with clarified butter. M;oved; by grief also, in tha presence of Ut^nka himself the prince Mked his ministers the particulars of his father's journey to the- regions of the blessed, A^d when he heard all the. circumstances of his father's death from the lips oi. Utanka, be was overcome with pain and sorrow. "</p>
+<p>And thus ends the section called Paiushya of the Adi Parva. of the blessed Mahabbarata.</p>
+<p>Section IV.</p>
+<p>(Pauloma Pa/rva).</p>
+<p>Ugrasrava Santi, the son of Lomahajghana, versed in the Puranas, being in the forest of Nsimisha, at the twelve gears' sacrifice of Saunaka sumamed Kalapati, stood befOTe the' i^ishis in atteiidance. Having studied the Puranas with great pains and thei'efore acquainted with them thoroughly, with jpified- hands he addressed them thus, " I have graphically describe to ye the history of Utanka which is one of the causes o_£ I^ing Jananfejaya'a Snake-sacrifice. What, reverend Sirs, 4p ye wish to hear ? What shall I relate to ye % " The holy men replied, "0 son of Lomaliarshana, we shall ask thee and thou wilt reply unto us anxious to hear, recounting some excellent sjiories. Saunaka our Beverend master is at present ajtteijding in the apartment of the holy fire. He is acquainted with those divine stories which relate, to the gods and Asuraa. He adequat,ely knowi^th the histories of men, serpents, and Gandharvas. Further, O Sauti^ in this sacrifice that learned Brahmana is, the chief. He is able, faithful to his vows, wise&lt; a master of the shastras and the Aranyaka, a speaker, of tnitli, a lover of pgaQe, a inoptifier of the iesh, aaitJ an observer ■ QiS th© pe^Kiiioes aecosdittg to, thei ordinance. He is. respected bgr^ OS, aJiL It behoyea us fcherefoore ta.wait for bim. And when he, is seated oa bis highly respected seafct, thou wilt aiiswer what &gt; tjbat, best, of Dvyigiaa sbali ask of theei; "</p>
+<p>Sauti sai4 " Be it so. And when the high-souled master ■ hath, been seated, by him qMe^icmed I willi narrate sacred sfeoiciea on a variety of subjects." After a while, that excelleQfc Brahmana (Saunaka) having duly performed aM' has duties, saad haviiig propitiated the gods with prayers and the. manes of hisi Withers with oblationsv of water, came back to the place; oj sacrifice, where wiith Sauti seated belbre were the assembly o£ saints of rigid vows sitting; at their ease. And when; Saunaka was. seated, in the midst of the Ritwikas-. and Sadasyas; ■ who- were also returned to their places, he spake as followeth.</p>
+<p>Section V.</p>
+<p>( PoAdomoif Parva continued,. )</p>
+<p>Saunaka saidj " Child, thy father formerly read- the wholeof the Puranas, 0 son of Lomaharshana, and the BhaM,tawith Erishna-Dwaipayana. Hast thou also made them thy study ?•: In those ancifenfr records are interesting storiesi and. the history of the first generations of the wise men, all which we heard' rehearsed by thy sire. In the first place, I am desirous oP hearing the history of the race of Bhrigu. Recount thou that history ; we are attentive to listen to thee. "</p>
+<p>Sauti answered: :-^-" By me hath been acquired all that was formerly studied by the high-souled Brahmanas including Yai-^ sampayana and repeated' by them ; by me hath been acquired all.that^ad. been studied by -my father. O descendant of the Bhrigu race, attend then to so much' as relatefch tO: the exalted race of Bhrigu, revered by Indra. and all the gods, by the tribes of Rishis and Marutas (Winds); Q great Mnni, I will first then properly recount the story of this, family, belonging to the' Puranas.</p>
+<p>"The- great and blessed saint Bhrigu, we are informed, was fe^otftbj the self-existing Brahma. from the fire at the sacrifice of Varuna. And Bhrigu had a son whom he dearly loved namecT Ghyowana. And to. Ohyavana wa» born a virtuous son called Pramati. And Pramati bad a son named Ruru by Gfiritachi (the celestial ddnceuse). And ta Ruru also' by his wife Pramadt vara, was born a son, whose name was Sunatka. He wasi O Saunaka, thy great ancestor exceedingly virtuous in his ways. He was devoted to asceticism, of great reputation, learned ia the law, and eminent among those having a knowledge of the Vedas, He was virtuous, truthful, and of well regulated- fare. "■</p>
+<p>Saunaka said.^ — ^'O son of'Sutaj I ask thee why the illustrious son of Bhrigu was named Ghyavawx. Do tell me all. "</p>
+<p>Sauti replied : — " Bhrigu had a wife whom he dearly love(^ named Paloma. She became quick with child by Bhrigu. And one day while the virtuous and continent Puloma- was in that condition, Bhrigu, great among those that are tru« to their religion, leaving her at home went out to perform his ablutions. It was then that a Rakshasa called Puloma came to Bhrigu's abode. And entering the Rishi's abode, the Rakshasa saw the wife of Bhrigu, irreproachable in everything. And seeing her he became filled with lust and lost his reason. The beautiful Puloma ent(3rtained the Rakshasa thus arrived, with roots an^ fruits of the forest. And the Rakshasa burning with desire upon having seen her, became very much delighted and resolved, O good sage, to bear her awsiy who was so blameless in fevery respect.</p>
+<p>" 'My design is accomplished' said the Raksbasai, and sO' seizing that beautiful matron he carried her awaj'. And, ind^d,' she of agreeable smiles had been betrothed by her father to the Rakshasa himself, although the fOTmer subsequently bestowed her according to due rites on Bhrigu. O thou of the Bhrigu race, this wound rankled deep in the Rakshasa's mind and he thought the present a very good opportunity for carrying the lady away.</p>
+<p>" And the Rakshasa saw in the apartment in which the sacrificial fire was kept that element burning brightly. And the Rakshasa then asked the flaming element, ' Tell me, O Agni, whose wife this woman rightfully is. Thou art the mouth of the gods, therefore art' thou bound to answer my question. This lady of superior complexion had been first accepted by me as wife ; but her father subsequently bestowed her on the. false Bhrigu. Tell me truly if this fair one can be regarded as the wife of Bhrigu, for having found her alone I am resolved to bear her away by force from the hermitage. My heart burneth with rage when I reflect that Bhrigu hath got possession of this woman of slender waist first betrothed to myself.'"</p>
+<p>Sauti continued : — " In this manner the Rakshasa asked the flaming god of fire again and again whether the lady was Bhrigu's wife. And the god was in fear to return an answer. ' Thou, O god of fire,' said he, ' residest continually within every creature, as witness of their merits and demerits. 0 thou respected one, then answer my question truly. Has not Bhrigu appropriated her who was chosen by me as my wife ? Thou shouldst declare truly whether, therefore, she is my wife by first choice. After thy answer as to whether she is the wife of Bhrigu, I will bear her away from this hermitage even in thy sight. Therefore answer thou truly.' "</p>
+<p>Sauti continued : — " The Seven-flamed god having heard these words of the Rakshasa became exceedingly distressed, being afraid of telUng a falsehood and equally afraid of Bhrigu's curse. And the god at length made answer in -words that came out slowly. ' This Puloma was, indeed, first chosen by thee, O Rakshasa, but she was not taken by thee with holy rites and invocations. But this far-famed lady was bestowed, by her father on Bhrigu in gift from desire of a blessing. She was not bestowed on thee ! 0 Rakshasa, this lady was duly made by the Rishi Bhrigu his wife with Yedic rites in my presence. This is she — I know her. I dare not speak a falsehood. 0 thou best of Rakshasas, falsehood is never respected in this world.' "</p>
+<p>Section VI.</p>
+<p>( Pauloma Parvd continued. )</p>
+<p>Sauti said : — " 0 Brahmana, having heard these words of the god of fire, the Rakshasa assumed the form of a boar, and seizing the lady carried her away with the speed of the wind, even of thought, Then the child of Bhrigu residing in her body enraged at such violence, dropped from his mothet's womb, for Which he 6bfcained the name of Chyavatia. And the Kakahm pferceiviiig the infant Atbp from the mothet's womb, ^hibiirg like the sun, quitted his grasp of the Woman and fell do'wtt and was instantly converted into ashes. And the beatitlfttl Puloma distracted with grifef, O Brahmana of the Bhrigu race, took up her offspring Ghyavana the son of Bhrigu and Walked awaj-. And Brahma, the Grand-father of all, himself saAvher, the faultless wife of his son, weeping with eye's full of teats. And the Gl-and-father of all comforted her vrho was wedded to his Son. And of the drops of tears which fell from her eyes Was fotrtied a great river. And that river began to follow the footsteps of the wife of the gteat aScetic Bhrigu. And the Grandiat'hBr of the worlds seeing that river follovf the pkth of his Son** Wifb gave it a name himS'elf, and he called it Vadhvsafd. And it paSseth by the hermitfeige of Ohyavana. And in this inannet was born Ohyavana of great ascetic powet, the son of Bhrigu.</p>
+<p>"And Bhrigu saw his child Ohyavana and its bealttiful mother. And the Rishi in a tage afeked heV, ' By whom wast thou made known to that Rakshasa resolved to cafry thee away ? 0 thou of agteeable smiles, the Rakshasa coiild not know thee for ray wife. Therefore tell me who it was that told the Raksliasa so, inorder that I raay curse him from anger.* And Palom§, replied, ' 0 possessor of the six attributeSj I was discovered to the Rakshasii by Agni (the god of fire). And he bore me away crying like the Kuraii ( female Osprey. ) And it was only by the ardent splendout of this thy son that I was rescued ; for the Rakshasa (seeing this infant) let me go and himself falling to the ground was tutned into ashes.' "</p>
+<p>Sauti continued : — " Bhrigtt upon hearing this account from Puloma becanie exceedingly enraged. And in excess of passion the Rishi cursed Agni, saying, 'Thou shalt eat of all things.' "</p>
+<p>So ends the sixth Section called " the curse on Agni " in the Adi Parva.</p>
+<p><em>Scan pages 35–98 of the <a href="https://archive.org/details/cu31924071123099">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p54-1">
+<p>that knoweth its meaning is saved from all his sins.&#160;<a class="footnote-backref" href="#fnref:p54-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-2">
+<p>Tapa is innocent,, study is harmless, the ordinances of the Vedas prescribed for all the tribes are harmless, the acquisii.&#160;<a class="footnote-backref" href="#fnref:p54-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="translators-preface.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: TRANSLATORS PREFACE.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+TRANSLATORS PREFACE.
+</div>
+</div>
+</a>
+<a href="section-vii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. Section VII.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. Section VII.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,975 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-cu31924071123099-text/psm-vin.html">
+<link rel="prev" href="rabt-vii.html">
+<link rel="next" href="../lib-dli-csl-6409-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=f411fd7ce7"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>psm vin. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#psm-vin_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+psm vin.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Mahabharata (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mahabharata.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE MAHABHARATA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-short-history-of-the-datavta-bharat-karyixt-its-origin.html" class="md-nav__link">
+<span class="md-ellipsis">
+A SHORT HISTORY OF THE DATAVTA BHARAT KARYiXT^, / ITS ORIGIN AND OPERATIONS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="translators-preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLATORS PREFACE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="adi-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ADI PARVA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Section VII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Section XVIII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Section XXII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xxvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Section XXVII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xxxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Section XXXII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xxxiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Section XXXIII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xxxiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Section XXXIV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-lxix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. SECTION LXIX:
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xliv.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Section XLIV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-liii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Section LIII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-lv.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Section LV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-lvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Section LVII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-lix.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Section LIX.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-lx.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Section LX.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-lxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Section LXII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-lxiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Section LXIV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-lxy.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Section- LXY.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-lxxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Section LXXII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-lxxx.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Section. LXXX.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-lxxxvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Section LXXXVI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-lxlit.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. Section LXLIT.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-lxlix.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. Section LXLIX.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-cltl.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. Section CltL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-cxiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. Section CXIII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-cxvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. Section CXVII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-cxviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. Section CXVIII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-oxix.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. Section OXIX.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-cxxv.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. Section CXXV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-cxxxv.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. Section CXXXV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-cxlii.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. Section CXLII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-cxxxv-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. Section CXXXV. (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-cxlii-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. Section CXLII. (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-clviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. Section CLVIII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-clxxv.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. Section CLXXV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-clxxviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. Section CLXXVIII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-clxix.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. Section CLXIX.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-clxxxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. Section CLXXXII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-clxlv.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. Section CLXLV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-ccii.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. Section CCII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="skction-covin.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. skction covin,
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-ocix.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. Section OCIX.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-ccxl.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. Section CCXL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-ccxiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. Section CCXIII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-cxxit.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. Section CXXIT.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-ccxxxvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. Section CCXXXVI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="parts-iiiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+Parts II–III.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-hi.html" class="md-nav__link">
+<span class="md-ellipsis">
+Part HI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+Part IV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ft-rt-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+ft[RT V,
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="punr-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+pUnr VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rabt-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+rABT , VII.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+psm vin.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="psm-vin.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+psm vin.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#psm-vin_1" class="md-nav__link">
+<span class="md-ellipsis">
+psm vin.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#psm-vin_1" class="md-nav__link">
+<span class="md-ellipsis">
+psm vin.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="psm-vin">psm     vin.<a class="headerlink" href="#psm-vin" title="Permanent link">&para;</a></h1>
+<h2 id="psm-vin_1">psm     vin.<a class="headerlink" href="#psm-vin_1" title="Permanent link">&para;</a></h2>
+<p>THE MAH ABHAEATA</p>
+<p>KBISaESA.&gt;IKnrAXPATANA VTASA</p>
+<p>TRANSLATED</p>
+<p>INTO</p>
+<p>ENGLISH PROSE. Published and Distributed gratis PROTAP CHANDRA ROY</p>
+<p>(Sections 00— COXXX.)</p>
+<p>CALCUTTA</p>
+<p>BHARATA PRESS. No. 367, Upper Chitpore Road,</p>
+<p>1884.</p>
+<p>(The right of translation is reserved.)</p>
+<p>Through the mercies of an All-ruling Providence the Dixta'i^i Bharata Karyalaya has completed the eighth year .of its existence. During the last eight years, it has not been an altogether inconsider!|l;lp in^strument in assisting at, the ,cjilt)ire and de- Telopmeot of the Indian mind. From small beginnings the institution has gradually wide^i^d and swelled into respectable proportions. The labors of the Bharata Karyalaya comprise two editions of the Mahabharata in Bengali translation, one edition of the Harivansa jm Bengali translation, a continuing edition of the Mahabharata (both text and Bengali translation), and a continuing edition of the Bamayana (both text and Bengali translation) nearly complete. In addition to all these the Bharata Karydtaya has of late been engaged in aa English translation of the Mahabharata, with the viewof supplying a want felt by both savants and general readers. An English version of such a colossal work as the Mahabharata, it should be confessed, is an unique undertaking in the history of Indian publications, considering the gigantic proportions of the work itself, as well as the many and various difficulties that lie in the way of its exeoution. It can be fairly said that the task that was undertaken by Mr Griffith of giving to the, world a poetical version of the Bamayana sinks into insignificance when compared with the task the Bharata Karyalaya has imposed upon itself.</p>
+<p>The services that the Bharata Karyalaya has done the country and the world at large have contributed to raise ib iu the esteem of persons of the highest position and attainments, in Incjia, Europe, and (we take pleasure in mentioning it) America. I have already acquainted the public with the warm sympathy manifested on bel^alf of this institution by Professor Max Muller and His Grace the Marquis of Hartington. My acknowledgnnents are no less due to Professor Jacobi and Mr. Emmette Coleman of America, — indeed, I cannot sufficiently express the innate worth and nobility of heart of the latter gentleman. The Datavya Karyalaya has been fortunate enough in enlisting the sincere sympathy of that august personage the Maharaja (if Cashmere. The Maharaja of Travancore who yeilds to none among Indian princes in intelli-, gence, attainments, and liberality, has smiled upon the institution. I bsiiYe also been fg^tuiuate irx securing the sympi^tbj of &lt;i;he Maharaja Gwickwar of Barpda.' While at the metropolia las^ jear His Bighnesa graciously granted me an interview, and as I feasted my aight ,with his royal appearance I unfolded to His ^ighneas the aims and ojyeotfl of the Datavya Bhamta Ka/rya* iaya. Ever ^ynapathising with all that ia great or good, His Highpe^s fplt himself deeply and intensely interested in the movepient and favored me with his princely encominiiiia, Hia Highness Maharaja Holkar, a .potentate of surpassing worth whether we ]ook at the intelligence that illumines hia f?,ce or the qualities that adorn his heart, also regards this iuati^ tutiqn with an eye of fayor. &gt;</p>
+<p>That I haye met with such success is entirely owing to th« liberality of my eulighteneol countrymen. The illustrious Maharajas aiid Rajas, and many of the Zemindars of Bengal promptly came forward to support the cause of Hindu religion SiUvi f&lt;itQratu,re, Neither were thf people less interested in the movement, — nay, even Bengali femalea-r-to their eternal tionprj-flieiit i^ contributions in aid of the Skarata Karyalaya's labors. To all the frienda and supporters pf this charitable insti* tution I owe a debt of gratitude whioli I can never repay but whiph I shall remember and cherish all the days of my life.</p>
+<p>Having gained such success, 1 am naturally anxious to place the Datavya Bharata Karyalaya on a .permanent basis.) The iinpo^tance of, a pe^rmanent institution having lot its. object the dissemination pf the thoughts and sentiments o£ the sages of ancient India can hardly be overrated. Tha Hindus in order to make a real advance must proceed oa the lines iaiJ. down by their sage?, instead of adopting modes' of thought and action alien to their nature and instincts, anci' estranging themselves from modes of thought and practice which, as the outcome of their own ancient social order, must suit? them far more than others and which have, in fact, been foani to suit them still softer thp trial of centuries. It would not do t*' graft a foreign civilization upon the national stock. Every' separate SQ9ia,l order has its own mode of advance which differs" geperioally from that of aoy other society. It is thus apparent' that a dissemination of the thoughts' and sentiments of the^' Hindu sages has a vital bearing upon the developement of the people. The political importance also of the disseminatioa .lDf such knowledge cannot be exaggerated. As stated in thd .preface to the first fascicule of the English Mahabharata, any {effort that is made towards unlocking Manu and Yajnyavalka, .Vyasa and Yalmiki, to Englishmen at home or in India, is ;reaUy a contribution to the cause of good government of India, Aa acquaintance on the part of its rulers with the thoughts .and sentiments, the wishes and aspiratibns of the people of the land, as reflected in their literature cannot but affect the government of the country for good. If all our expectations, iiowever, on this head cannot be realised, one thing at least is certain. The average Euglishman will cease to regard as as onter barbarians deserving only of his pity. To secure perma* neucy, therefore, for the institution, has become my sole aim. Bengal alone, howevermnch it may feel interested in the work-^and to its credit be it said that it is deeply interested—' cannot serve my purpose. I muse have recourse to the other provinces as well — in fact, to the world at large, for aid. Indeed, it is to evoke the interest of all nations that I first undertook the task of publishing the Sanskrit texts of the Mahabharata and Ramayana. I now lay my case before the crowned heads of the world in general and of India in especial, — before the high and mighty of the laud, be&lt; fore people having a care for their intellectual and spiritual development, and finally before those ornaments of the softer sex who by their warm sympathy with and tender regard for all that is good or humanizing earn undying fame on earth. I more particularly appeal to the females of Bengal, those in&lt; carnations of purity and propriety, to come forward to aid the cause of the religion and morality of their forefathers. I earnestly and fervently pray that all these may furnish me with the means to enable me to realize the dear object of my exist" euce, viz; to place the Karyalaya on a permanent footing, Finally, I beg to inform the public that none need feel any delicacy in forwarding his contribution to the Karyalaya, if his means permit him only to contribute a mite. This institution will receive with thankfulness the contribution of a single pice or of half a pice even. The Sanskrit sage says, " Thio fibres multiplied can bind a mad elephant. "</p>
+<p>OPINIONS OP THE RRESS.</p>
+<p>We have to acknowledge the receipt of Part I of an English translation of the famous Mahabharata, which is being published and distributed chiefly gratis, by Babu Pratab Chunder Roy, the Secretary of the Dataiiiya Bharat Karyalya.</p>
+<p>The translation, in which,, we understand, Professor Max Muller h,as, largely assisted, seems to be an excellent one. It will, we are told, cost the Society about a lakh of rupees.</p>
+<p>During the rpast seven years the society has also printed and distributed gratuitously sonie 9,000 copies- of the Mahabharata in Bengali and the Harivansa, and 4? engaged on an edition of the Eamayana. When the size of these woi'ks is considered, its; exertions appear really wonderful. Disinterested efforts of this kind in the cause of the Uteratura of the country are in the highest degree creditable to the Society and its supporters, and we wish the Karyalaya every success in its patriotic undertaking,-^<sup id="fnref:p755-1"><a class="footnote-ref" href="#fn:p755-1">1</a></sup> version ending abruptly in the middle of a sentence, there is nothing in it to find fault with. — Civil Sr Military Gazette. An English edition of the "Mahabharata" is in course of pubUcation, by Mr. Protap Chundra Roy, of Calcutta, under the auspices of the "Datayya Bharata Karyalya," a literary society devoted to the gratuitous distribution of Hindu classical literature. The society was formed seven years ago, and during its existence it has distributed thousands of copies of a BengaK translation of the "Mahabharata," and vast numbers of copies of the "Harivansa." Altogether about 18,000 copies of the sacred books of India have been distributed, the number representing, Mr. Roy thinks, "a degree of interest taken by the people in the history of their past that is certainly not discouraging to patriotic hearts.'' We had always thought that sensational hovel reading was peculiarly a Western vice, but it seems from Mr. Roy's preface to the first part of the English edition of the Mahabharata which lies before us, that the fair daughters of the East are not averse to a little blood and thunder literature now and then. Mr. Roy says that he would feel himself amply repaid for his labour in connection with the Datavya Bharata Karyalya if his exertions "have contributed in the least towards withdrawing any portion of my countrymen and countrywomen from a perusal of the sensational literature of the present day in which, under the pretence of improvement, the plots and situations of fifth-rate French novels are introduced, vitiating the manly Aryan taste aind leaving no substantial instruction behind. " The work is to be published in monthly parts of ten forms each, and it is estimated that it will cost Rs. 1,00,000 — a large sum for a private society to expend on a work of this description. Whether the advantages secured will be propertionate to the labour and expense bestowed upon the translation it is not for us to say ; but it is. quite certain that the book will commend itself to all English-speaking people, who desire to get an insight into the great Hindoo epic. So far as we are able to judge, the translation is a good one, Mr. Roy having striven to embody in his version the beauties of the original. — Bombay Gazette.</p>
+<p>The first instalment' of Mr. Pratap Chundra Roy's English ( prose ) trahsla'tion of the Mahabharata has been published. The rendering appears to be faithful and spirited. As we said a few weeks ago, the value of such a work cannot be over-estimated. The enlightened Bharat Karyalaya, of which Mr. Roy is the life and sciul, will lay their countrymen as well as the representatives of Western scholarship under lasting obligation if they carry this undertaking to a successful issue. And of this we have no doubt, seeing what an indefatigable worker Mr. Roy has proved himself to be. The work as well as the worker has a claim upon the support of every intelligent native ; and we trust that on suitable occasions, such as marriage an^ otherwise, Hindus of all sections will swell the list of subscriptions in aid of this important national movement.— /«rfM?j Spectator,</p>
+<p>We are glad to notice that Babu Protap Chundra Roy, Secretary to the Uatavya Bharata Karyalya, is about to undertake the translation, into English, of one of our great national epics — the Mahabharata. The work, we are told, will be commenced under the auspices of His Highness the Maharajah of Cashmere, Maharnnee Sarnomayi, His Highness the Gaekwar of Baroda, the Hon'ble Maharajah Joteendra Mohun Tagore, and several other distinguished notables of the land. We need hardly say wo<sup id="fnref:p757-1"><a class="footnote-ref" href="#fn:p757-1">2</a></sup> mogony and pMlosopliy for Hindu education. It is, however, a distinctly sacred book, the reading of Which cleanses from Sins, and is esteemed of value beyond " wealth and wives.'' The magnitude of the translator's task may be judged from these facts, but not less from the range of the subject, and the difficulties of the highly inflexional language of classic India. The part now published contains the introduction of the Adiparvan, including the dithyrambic speech or chorus of Dhrita-rashtra, Epic poems, tlte Ramayana and the Mahabharata. But to compare these with the Iliad and the Oddessy would be to compare the Indus and the Ganges rising from the loftiest range of mountains in the world, swollen with numerous tributaries, flowing through a country of luxuriant regitation, with the streams of Attica or the mountain-torrents' of Thessaly— "</p>
+<p>Another point on which we congratulate the Karyalaya is its determination to give " as literal a rendering as possible of the great work of Vyasa.'' in the list of the patrons and donors of the Institution, and we have nodoubt that hia noble example will not be lost upon iis brother Rajahs and Zamindars of Behar. The Theosophical Society too, if it is really anxious, for the cultivation of the ancient Aryan religion and literature, should sympathise with and , encourage the present movemeat. We plead for patronage of the wealthy and powerful to support a literary enterprise like that in question as we are afraid that " the age of general curiosity Chandra Boy, Secretary to the Bharat Karyalya, who has. devoted his life and fortune to the task of bringing the great religions works of India within the reach of his countrymen. The Pundit has already published, al a nominal price, and entirely at his own cost, a Bengali edition of the epic of Vyasa, of 3000 copies. Under his guidance, during the past seven years, the Bharat Karyalya, has issued 9000 copies of the Mahabharata and Harivansa, taken together ; and that number will be increased to 18,000 when the fourth edition of the Mahabharata and the first of the Ramayana (both in Bengali and Sanskrit), now being published, shall be complete. " The arithmetical result of the operations of the Bharat Karyalya has been that 1,37,83,500 separate printed forms have already been gratuitously distributed, or are in course of distribution." The idea of the present enterprise is to place the " splendid inheritance " of India before the eyes of foreign nations who are capable of appreciating it. There are many Natives and Europeans of culture vfho will view the scheme in the highly favourable light in which it presents itself to men so unlike as the Marquis of Hartington and Professor Max Muller, both of whom have given it their warm support. The translation will cost the Bharat Karyalya some Rs. 100,000, and this is a large sum for even so influential and wealthy a body to expend on such an object. But so brilliant an instance of intellectual charity is certain to attract outside support, and, at the same time, it ought to have the effect of swelling the member-roll of the Society. The Pundit Protap Chandra Roy, by his enlightened energy and his devotion to the cause of cheap literature, has earned for himself the title of the Chambers of India. The S. Q-nzatte.</p>
+<p>We beg to acknowledge with thanks the receipt of the first part of the English Transalation of the Mohabharata, published and distributed gratis by Babu Protap Chandra Roy of Calcutta. The noble and the almost Herculian task to which Baboo Protap Chnndra Roy has devoted his life and means deserves the hearty sympathy and co-operation not only of all the Indians, but of all persons interested in ancient literature. Protab babu has rendered a signal service to this country by distributing gratis more than six thousand copies of his Bengalee translation of the Mahabharatj and it is expected that the English translation of the same, a task undertaken at the recommendation of some of the greatest men in England, will meet with warm reception at the hands of all the oriental scholars of Europe. The translation &lt;of the Rig Veda and few other Sanskrit texts have served to dispel much of the errors that prevailed in Europe regarding the past history of India ; but a more intimate knowledge of the Sanskrit knowledge is necessary before they can be expected to realise extent of the intellectual advancement of the ancient Hindoos, and the immense progress they make towads civilization. We cannot therefore praise Protap Babu too highly for presenting to the world an English vengion of the greatest, national epic of tl^e Hindoos, which is justly regarded by tkem not only as ^ sublime specimen of poetry but a store of practical human wisdom, and of encyclopedical characters that cannot fail to stike the. foreigner with astonishment and ponder. The version is beautiful, thpugh not as literal' as it might be, and great care has been taken to adapt the style more tqi popular taste than to schplgstic precision. "We confidently hope that those ujiacquainted with the<sup id="fnref:p762-1"><a class="footnote-ref" href="#fn:p762-1">3</a></sup> tke luxury of libemlity, but: their generosity will have to be yet largely exercised before the present work, which is the grandest and apparently the most useful of all the works undertaken by the Datavya Karyalya, namely, the English translation of the, Mahabharat, can be successfully completed. ,It is estimated that not less than alao of rupees will be necessary to give the great epic poem of India an English, garb, but the projector seems so sanguine of raising this sum that we will be sony to damp his spirits by giving expression to any, ill-advised fear, and we sincerely hope that a work of great present and prospective utihty will not be allowed to be dropped owing to a want of funds. It is proposed to puislish this translation in monthly parts of which the first part is now before us, and the total number of copies issued will be 1250 to be variously distributed in India, Europe, and America, free of all charges. A small numbeB of copies will, however, be charged for at Es. 50 and Es. 65 , per copy according as the address of the purchaser is Indian or foreign. The present departure from the institution's principle and uniform practice has been made on account of a " few gentlemen evincing some reluctance in accepting in gift the publications of the Bharat Karyalya," and it is to be hoped that the new arrangement will satisfy their delicacy of feelings. As to the general merits of the first part now published, w^ find that it -jis neatly printed on good paper, , and is free from any disfiguring errors of typography, and considering the difficulty of properly and thoroughly u:pderstaiiding, the original itself when one passage is interpreted in half a dozen different, ways by half a dozen difijsrent commentators, we must allow the traalslationthe credit of being correct to a,!! intepts and purposes. The task' of giving any adequate idea of the attic wit of Vyasa apd representing! the sweet i harmony and the ineffabje beauty of his verse and sentiments jn the prose of.a language characteristically more rugged than Sanskrit, is certainly a task , of enormous fliffidlty and labor, and requires a complete mastery.of both the languages and literature in a,ll, their subtlety; but the translation of Babu Pratab Cha,nder-Koy, notwithstanding this, is very creijitable, and we jselieve will , be accepted by the public with satisfafttion as being.quite capable for the useful work it is intended to perform. ,, — The Indian Chronicle.</p>
+<p>We are indebted tq Babu Protap Chundi;a,Roy, the Secretary of the Bengal .Datavya Bharat Karyalaya, for Part I of. The Mahdbharata of Krishna-Dwaipayana Vyasa, translated into English prose. Taking foe his text the truism that the ancient literature of India is its most glorious inheritance, the translator has given to the Engli^h-reg-ding public an excellept rendering of one of the most, remarkable epics in Indian story, datiig from a period when the world itself was young and the fabled ^Romulus and, Remus even were undreamt of. . Prof. Max MuUer, in an ' appreciative letter to;the compiler, remarks : — " I expect the time will come when every educated native will , be as proud of his Mahabharat^ and Bjuuayana as Germans are of their Nibelunge, and Greeks, even modem Greeks, of their Homer;" and the translator has done much to render these Sanskrit classics also accessible to English scholars. These excellent publications in English prose are issued, principally gratis, by the Datavya Bharat Karyalaya, and such broad philanthropy on the part of this Bengali Association deserves the warmest recognition ' at the hands of every section of the community. With reference to the Mah/lbharata in particular, on<sup id="fnref:p764-1"><a class="footnote-ref" href="#fn:p764-1">4</a></sup> publish an English translation of the Mahabharata in monthly parts of 10 forms each, octavo, demy, the first part of which is issued herewith. Mr. Roy's "translations " are, however, sure to attain so wide a popularity that he will ultimately, we think, find it necessary to meet a greater demand than he seems to be perpared for now.</p>
+<p>As to the character of the translation, we have to congratulate Mr. Roy on the clearness of expression and simplicity of style employed in rendering the Maha Bharata into English. Literal translation is sure to be out of place in an undertaking of this kind, the object of which is to create a taste for the work and diffuse among Europeans as well as natives a wider knowledge of it than is now possessed. A free rendering, on the other hand, may spoil the effect of the original. The translator has, we think, begun as he ought to. We cannot too highly recommend our readsrs to patronise the work — The Indu Prokas.</p>
+<p>Baboo Protap Chunder Roy, to whom we owe the publication of a Bengali version of the Mahabharat, has now undertaken the more difficult task of translating the great Sanslo-it epic in English. With his learning, talents and perseverance, Protap Babu'is quite fitted for the new work he has taken on hand. To render Sanskrit into English, is a gigantic task, but Protap Babu is quite equal to it. The only difficulty he has to contend with, is want of funds. He has already spent a larg§ amount for the Bengali translations. We therefore hope that the public will come forward and willingly patronise Protap Babu, so as to enable him to complete his translation — an undertaking never before attempted and which ought to enlist the sympathy and support of all who admire the ancient literature of the Hindoos. — The Amritabazar Patrika.</p>
+<p>Lb Mahabharata. — Nous avons recude Babou Protab Chundra Roy, directeur du Bharata Karyalaija de Calcutta la traduction du Sanscrit en anglais de la premiere partie du Mahabharata, — De I'avis de juges competents, cette traduction, a laquelle a aide, croit-on le Professeur Max- Muller, est fort bien faite, rendant avec une fldelite aussi rigoureuse que possible le teste original. Une chose cependant nous a frappe en lisant ces pages, c'est que la langUe anglaise est peu propre a rendre les langues orientales, et que I'etudiant, qui ne connaitrait les chefs d'oeuvres litteraires de I'Inde, que par leur traduction. Anglaise en aurait une bien triste opinion. — Neanmoius I'oeuvre du Bharata. Karyalaya sous la direction de Babou Protab Chundra Roy merite lencouragement que lui ont genereusement donne les noiabilites indiennes, — en cela que, cette traduction memo restant impuissante a rendre la beaute du texte primitif servira beaucoup a fsciliter aux etudiants I'etude du Sanscrit et en cela le Bharata KaryaUyn aura rendu un immense service. Cette traduction doit couter un lack de roupies (240,000 fcs) ,Cet etablissement a deja public et distribue gratuitemont plus de neuf mille copies du Mahabharata, et du Harivansa, traduits en bengali ; una traduction bengalie du Bam ay ana est egalement en mains. Pour qui connait la matiere volumineuse de ces livres sacres des hiudous, il sera facile de oomprendre le travail immense qui a ete fait deja, representant 13,783 500 formats in 8to, demy. — Nous souhaitons tout succes au Bharata Karyaldya, et nous ne doutons paa que noa orientalistes francais ne Irouvent un grand ayantage a se mettre en rapport avec son directeur, s'ils ne le sent deja. Le Petit Bengali.</p>
+<p>000</p>
+<p>Hyderabad</p>
+<p>19&lt;A June 1883.</p>
+<p>Protap Chundra BiOY. Esqre.</p>
+<p>Sir,</p>
+<p>I write in reply to your letter of the 11th Inst to inform you that I ha;ve, agreeably to your request, laid before his Highness the Nizam a copy of Part I of your English Translation of the Mahabharata. His Highness desires me to express to you his thanks and his cordial appreciation of the good work the society of which you are the Secretary is eiigaged in. * * * ^</p>
+<p>I am. Sir,</p>
+<p>Yours faithfully,</p>
+<p>(S.d) L. Clerk.</p>
+<p>Simla</p>
+<p>Marj 28&lt;A 1883.</p>
+<p>Dear Sir,</p>
+<p>Accept my sincere thanks for sending me a copy of your translation of the first Payt of the Mahabharata. You cannot do a greater service either to India or to England than by helping to make , Englishmen familiar with, and enabling them to appreciate, the master-pieces of Indian Literature.</p>
+<p>The true way to heal an estrangement springing from ignorance and prejudice is to teach each nation how much it has to learn from, and how much it may find to admire in, the character, the history, the institutions and the literature of the other ; and that is what is being done by many of your learned countrymen out here, 'and by such men as the friends of the new Indian Institute at Oxford. . ...</p>
+<p>Meanwhile with heartiest thanks for your expressions of sympathy and good will,</p>
+<p>Believe me,</p>
+<p>Yoxws sincerely.</p>
+<p>Baboo Protap Chundra Roy. (S.d) C. P. Ilbert.</p>
+<p>Uth May. 1883.</p>
+<p>SiH,</p>
+<p>I have postponed my acknowledgment of yoiir note and tfie accompanying copy of the 1st part, of yo«r: translation of the Mahabharata till I could find time to look into the latter. I have now read it with great pleasure and beg to. express my thanks for your courtesy in sending it to me.</p>
+<p>I trust you wiU be able to bring the worlc to a successful conclusion and that your benevolent aspiration connected here-with will be fulfilled.</p>
+<p>Yours very truly,</p>
+<p>Baboo Protap Chunder Roy. (S.d) S. C. Bayley.</p>
+<p>(Government Mouse.</p>
+<p>Simla.</p>
+<p>14th May 1883.</p>
+<p>Sir,</p>
+<p>I beg to acknowledge the receipt of your letter of the 8th instant, and to state that their Excellencies the Viceroy and Lady Eipon desire me to thank you for the two copies of your English translation of the Mahabharat, which you have been so good as to send for their acceptance.</p>
+<p>I am also to thank you for the Slokas which accompanied your letter.</p>
+<p>I am, Sir,</p>
+<p>Yours Obediently</p>
+<p>(S.d) H. W. Primeose.</p>
+<p>Frivate Seey. to the Viceroy.</p>
+<p>Baboo Protab Chundee Roy.</p>
+<p>SiiitA</p>
+<p>ISth May 1883.</p>
+<p>Sir,</p>
+<p>In reply to your letter of the 3ed of May I am desired by His Honour the Lieutenant-Governor to thank you for the first Part of the Enghsh translation of the Mahabharat.</p>
+<p>His Honour is very glad to see the great epic being put into English. I would also thank you for the copy you kindly sent me.</p>
+<p>Yours faithfully</p>
+<p>(S.d) A. H. MASON.</p>
+<p>Private Secy, to L. O,</p>
+<p>Panjab</p>
+<p>Baboo Pboiap Chundba Roy.</p>
+<p>Ootacmund.</p>
+<p>14th May 1883.</p>
+<p>Pbotap Chundba Roy Esqr.</p>
+<p>Sir,</p>
+<p>I have the honour to acknowledge the receipt of your letter of the 3rd Inst which I have laid before His ExoeUenoy the Governor with its accompaniment.</p>
+<p>I am desired by His Excellency to inform you that Hia Excellency is much obliged fqr the, copy of the translation of Part I of the"Mahabharata" which has arrived safely.</p>
+<p>Allow me also to tender you my own thanks for the copy which you have sent me for my own use.</p>
+<p>I have the|honour to be, Sir,</p>
+<p>Your obedient Servant,</p>
+<p>(S.d) A. Andry, Captain, B.K</p>
+<p>Fviiate Secretary.</p>
+<p>The Shrubbery, Darjeeling.</p>
+<p>8th May 1883.</p>
+<p>SiB,</p>
+<p>I am desired by Mr. Rivers Thompson to thank you for the copies of the 1st part of your English translation of the Mahabharat^ which you have been good enough to send him and which he has much pleasure in accepting. An English version -of this ancient and famous Epic, to the excellence of which such high testimony is borne by the most competent authorities, will be received with gratification by all students of Sanskrit literature, and the value of such a work to those who have not studied Sanskrit, in its exposition of the religious history, customs and feelings of ancient India, can scarcely be exaggerated.</p>
+<p>The Lieutenant-Governor appreciates highly the courtesy which has included him among the recipients of your favor and commends the disinterested efforts of the "Datavya Bharata Karyalaya" in publishing and distributing gratuitously so many copies of this great poem</p>
+<p>Yours faithfully,</p>
+<p>(S.d) F. C. Barnes.</p>
+<p>Private Secy.</p>
+<p>Baboo Pkoiap CAtJBDEE Roy.</p>
+<p>Naini Tal.</p>
+<p>7th May 1883.</p>
+<p>Dear Sib,</p>
+<p>His Honor desires me to thank you for the copy of Part I of your English Translation of the Mahabharata and to say that H. H will be glad to subscribe for a full copy of the work.</p>
+<p>I also beg to return you my thanks for the copy which you sent for me.</p>
+<p>Yours truly,</p>
+<p>(S.d) W. HOLMES.</p>
+<p>To Phctap Chundbr Rot.</p>
+<p>Palace Trevandruta.</p>
+<p>25IH May 1883.</p>
+<p>To Baboo Pkotap Chundea Rot.</p>
+<p>Sib,</p>
+<p>I am commanded to acknowledge your letter to His Highaess the Maharaja dated the 16th Inst., and to convey His Highness' best thanks to you for the part cbntaining Sections I — XI of Adi Parva of the English translation of the Mahabharata kindly sent by you.</p>
+<p>His Highness feela no doubt that the publication, continued to the end, will prove of much public benefit</p>
+<p>I am, yours faithfully,</p>
+<p>(S.d) M. C. Neelacanda Pillai.</p>
+<p>Private Secy.</p>
+<p>1st June 1883.</p>
+<p>Mt Deae Sib,,</p>
+<p>Allow me to thank you for the copy of the first fasciculus of your translation of the Mahabharata which you have been so good as to send me. It is a glorious and most meritorious undertaking which will be appreciated wherever Sanskrit is studied. Let me only hope that nothing may intervene to interrupt or cu^^hort the progress of the work.</p>
+<p>I shaU watch with much interest the success of your various publications trusting that tjiey may.amplj fulfil the benqvolent expectations with which you have set them on foot,I remain.</p>
+<p>Yours very truly,</p>
+<p>(S.d) R. RosT.</p>
+<p>Secy. Bharata Earyalaya. Librarian India Office.</p>
+<p>.■V •! /,,!.. r r ■: May 8th 1883.</p>
+<p>Dear Sib,</p>
+<p>I am jnuch obliged for your note of the 5th and for the translation of the first part of the Miihabharata which accompanied it. I shall redd the tranalati6n with' much Interest and I wish you well in your useful labours.</p>
+<p>Dear Sir;'</p>
+<p>I am sincerely yours,</p>
+<p>Baboo Protap Chunder Roy. (S.d) W. W. Hutiter.</p>
+<p>Simla.</p>
+<p>May 27iH 1883.</p>
+<p>Sib,</p>
+<p>I'beg to thank you for your letter, and the copy of Part I of the Mahabharata which you have been so kind as to send me. Although no Sanskrit scholar myself, I have long taken an interest in Sanskrit Literature, and when lecturing at Coopers Hill during the past 10 years on Indian history and its social condition, used to make free use of Mr. Wheeler's translations of the Mahabharata and Ramayana. I hope to find time soon to read your translation.</p>
+<p>, . ' • BeUeve me,</p>
+<p>, , ... ■ Your fatihful Servant,</p>
+<p>Babo Protap Cl^under Roy- (S.d), G. Qhesney.</p>
+<p>SlMLAi j, 24th May 1883.</p>
+<p>Dear Sib,</p>
+<p>Allow me to offer you my cordial thanks for your courtesy in sending me a copy of Part 1st of your English" translation of the Mahabharata.</p>
+<p>You have undertfiken a work of no less interest and importance than difficulty, and I heartily wish you success in its execution.</p>
+<p>.,,... . I am yours very truly.</p>
+<p>Baboo Protap Chunder Roy. (S.d) A. Croft.</p>
+<p>HocJgly.</p>
+<p>. . 23rd may 1883.</p>
+<p>DEAft SlE,</p>
+<p>Allow nle to thank you sincerely-for the copy of your translation .of the Mahafearata,' which y6u have been kind enough to send me. I shall read</p>
+<p>Believe me. 'it with inier^t. ' .' ' . &gt; i , ,,</p>
+<p>Dear sir.</p>
+<p>Yours very truly,</p>
+<p>Babu Pi:ot4p Chnndei! Eoy. (S.d) J. P. Grant.</p>
+<p>Mahabharata— We are the honoured recipients of a pleasing and friendly communioation from a Native gentleman, who is yet destined, we hope, to occupy a niche in the glorious temple of ancient Indian lore; a temple adorned with many garlands of richness and beauty, eclipsing the farfamedmines of Golconda,the dazzling wealth of Peru, the gemmed brightness of Oriental splendour with its glittering accompaniments of barbaric pearl and gold. Even now, he has placed his feet firmly on- the lower rung of that ladder of literary eminence, of which few live to reach the highest ascents. We prognosticate for Babu Protab Chundra Roy— health being vouchsafed him — a life of usefulness, of which he can never hope to reap the adequate reward in this world. Contemporary society in his own day will respect and commend him ; newspaper criticism will lavish its ephemeral praise upon him ; posterity will love him with grateful memory and a gratified sense of the value of his labours. Very few of our readers will need to enquire who Baboo Protab Chundra Roy is, since his literary reputation has already spread far and wide; far enough, and wide enough, indeed, to have identified him with the authorship of a great undertaking — an English translation of the Mahdhharata — a keystone of ancient Hindoo wisdom, a picture of Hindoo life and sentiment, uncontaminated by- admixture, undistorted by exaggerated conceptions of foreign inspiration — the great epic of Vyasa, a store-house of religious thought built upon the lives and examples, not of speculative heroes, but of living princes, warriors, sages, and pious hermits. A Bengalee translation comprising about 3,000 copies cost its indefatigable author seven years of toil and was gratuitously distributed. How long a period of mental abstraction his English translation will demand, we cannot conjecture, though its cost, roughly estimated, will amount to Rs. 100,000. How true it is that one-half of our world, our straining, grasping, selfish, material world does not know how its other half lives. How little do we conjecture the hoards of intellectual wealth accumulating for us in the unostentatious labours of modeSt merit. Baboo Protab Chunder Roy, in a monastic cell on the snow-capped Dewalgiri, or far from sight and sound in the bleak Alleghany peaks, or, perchance, frozen of limb, perched on "the backbone of the Western world," might be a suggestive sight for the gods, as he gave his mind unbounded liberty to revel in the wealth of ancient literature. But seated oalrdly in his retirement at Jorasanko, devoted in heart and ptirpose to mental efforts for which he asks no higher rfeward — none indeed would be possible — than the appreciation of cultivated minds, he becomes a benevolent, fact, which, viewed in its philanthropic surroundings is as suggestive to the philsopher as it must be satisfying to the ambition of a man who dedicates his energies — probably will wear out his life — in catering for the intellectual elevation of his fellowfii Need we say how gladly we shall look forward for ■ the appearance of his projected work; coming as it does, from such a source "i— Bengal Times.</p>
+<p>We have received the First Part of the Translation into English prose of the Mahabharata, which is published and distributed gratis by Protap Chundra Roy, the heart ^.nd soul of the Datavya Bharat Karyalya. We hope to take an opportunity of referring to the translation at greater length in an early issue of this Journal. The work that has been undertaken with so much thoroughnes and with a royal liberality by this great NationarSooiety, the Datavya Bharat^aryalya, is unquestionably one to excite the absolute and unqualified admiration of the whole civilized world. The promoters of Literature, Art, and Science in all lands will find here an example of pure and disinterested devotion to a great object on a scale which has perhaps scarcely been surpassed, except in the regions of religious or philanthropic zeal, in any part of the world. A little of the influence of these high-minded Indian gentlemen brought to bear on the rank and file of Indian Society— this wovdd efiect a regeneration that would go, far to cheer and encourage the most ardent reformers in the land. Journal of the Atijvman-i-Punjah and Punjab University Intelligencer.</p>
+<p>The Bengalees are the foremost people in India in many respects. Their patriotism, their public spirit, pluck and enterprise, and their versatility of talent are well known. But they also seem to be very generous, and several of the leading men among them study the ancient literature of India with a pious veneration and an ardent research calculated alike to bring them credit and the country not a little advantage. Babu Peatap Chandba Roy is apparently one of the most distinguished of the workers in the field of<sup id="fnref:p772-1"><a class="footnote-ref" href="#fn:p772-1">5</a></sup> of his educated countrymen to all spiritual concerns by means of kis publications, looks somewhat Quixotic on the face of it. But there is no doubt he means to benefit his countrymen, and his idea is the outcome of an excellent generosity and a very laudable activity of spirit. And it rejoices us also to find that the scheme has practically been placed on a successful footing through the generous appreciation and help of Mr. Pratap Chandra's sympathetic friends and patrons.<sup id="fnref:p773-1"><a class="footnote-ref" href="#fn:p773-1">6</a></sup> success of kis scheme and recommending the Madras ■ public to patronize it largely. .... ....</p>
+<p>The Feoph's Friend.</p>
+<p>Although the indefatigable labours of various Western scholars have dragged into light, notwithstanding so many difl&amp;oulties, the more important of the works bearing on the Vedic period, our Epic literature has remained comparatively veiled in darkness. There have been editions repository of the theology, philosophy, literature and mythology of the Hindus. As the author emphatically says in one of his couplets " as a Brahmana among bipeds, as nectar among ihedicines, as the cow among quadrupeds, so is the Mahabharata among.histories.'"</p>
+<p>When the importance of the work is so great and when the necessity of a thorough investigation of its contents is such a paramount one, who will not welcome with every mark of genuine delight and gratitude any distribution. We noticed some time ago the prospectus of this undertaking in which were explained its object, importance and difficulties. We ourselves alluded to these at that time and therefore it is now unnecessary' to recount them again. The Mahabharata is one of the noblest works in the whole range of Sanskrit literature, and has been placed higher than other similar works in the ancient classic languages. As Mr^ Roy observes, it has been drawn on by Aryan writers as ot a national bank of unlimiled resources. We need not recommend for the patronage of our thoughtful countrymen the translation of such a work. It will do immense good to the thousands of the young rising generation to whdm the beauties of Sanskrit literature are a sealed book. There are also a few among them who believe that in the past history of their country there is nothing of which they can feel proud. Such a feeling is detrimental to the development of intelligent patriotism in the national mind. Those who see nothing in the history of their country to deserve their admiration cannot feel much love for it. The high intellectual culture for which our Aryan forefathers were renowned throughout the world and which foimed, as it were, a, central fountain from which knowledge flowed into foreign countries, both European and Asiatic, is the just object of pride of modern Hindus. But this feeling at present rests on no intelligent appreciation of our ancient literature. The Hindu mind is in a state of transition. The old class of Pundits are fast disappearing from the land, and the new generation has neglected Sanscrit literature. Yet the latter i» not incapable of a feeling of attachment to the literary renown of their forefathers. They only require to be introduced by some means to the invaluable and abundant intellectual treasure that lies hidden in the pages of Sanskrit works. The English language may therefore be very benefloially employed aa the language of medium to effect this important end. In this view, apart from the other merits of Mr. Roy's patriotic attempt, we welcome with pleasure, the first number of his tra&amp;slation. — The Hindu.</p>
+<p>As EEOBNTLT MENTIONED IN OUR coiiUMN OF 'Acknowledgments,' we have been favoured with a copy of the First part (Sections I to XI of Ad Parva ) of a translation into English prose of the Maha Sharata ttf Krishna Dwaipafcaia Vyata, by Babu Protap Ghndka Rot of Calcutta. This gentleman is the founder of an insttitution, going under the name of Datavya Sharatrt KMyalaya, having for its object the printing and gratuitous distribution of translations into English and Bangali of the Sanskrit classics and, as such, is worthy of the highest praise for his patriotism and public spirit in endeavouring to "supply a want long felt by the ever increasing band of students of Indian history and archeology." Babu Pbotap Chandra Rot commenced life as a Bookseller and General Agent ; and having retired from busitiesBv after securing a competence and providing for his family, formed the noble resokition of spending his fortune in publishing and gratutitoualy distributing copies of translation of the great Sanskrit authors. Under his disinterested and indefatigable management "the Datavya Bharat Karyalaya has distributed, up to date, nearly 9,000 copies of the; Maha JSharata and the SarivansQitsken together and that number would swell to 18,000, when the fourth edition of the Maha. Siarata, and the first edition of the Ramnyana (both diglpt) will be complete."<sup id="fnref:p777-1"><a class="footnote-ref" href="#fn:p777-1">7</a></sup> combine Kali Prosunno Singh's faithfulness to the original with Kasi Dass's simplicity of language— no easy task for any translator to accomplish. The first two, like Protap Babu's, were intended for an extensive gratuitous circulation, while the other two were private pecuniary speculations. They are sold in large numbers in the bazaars. Kasi Dass's is : in great demand. It is chanted by the shop-keepers of Calcutta and the mofussil; and indeed all Bengalis, who can read their mother tongue, read it day</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0779.jpg" alt="Page 779 of the scan: a picture, a plate or a page with little text." loading="lazy" width="497" height="868">
+<figcaption><strong>Scan page 779.</strong> Page 779 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0780.jpg" alt="Page 780 of the scan: a picture, a plate or a page with little text." loading="lazy" width="498" height="868">
+<figcaption><strong>Scan page 780.</strong> Page 780 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0781.jpg" alt="Page 781 of the scan: a picture, a plate or a page with little text." loading="lazy" width="497" height="868">
+<figcaption><strong>Scan page 781.</strong> Page 781 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0782.jpg" alt="Page 782 of the scan: a picture, a plate or a page with little text." loading="lazy" width="498" height="868">
+<figcaption><strong>Scan page 782.</strong> Page 782 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0783.jpg" alt="Page 783 of the scan: a picture, a plate or a page with little text." loading="lazy" width="497" height="868">
+<figcaption><strong>Scan page 783.</strong> Page 783 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0784.jpg" alt="Page 784 of the scan: a picture, a plate or a page with little text." loading="lazy" width="497" height="868">
+<figcaption><strong>Scan page 784.</strong> Page 784 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 751–784 of the <a href="https://archive.org/details/cu31924071123099">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p755-1">
+<p>Englishman.</p>
+<p>We cannot sufficiently command the enterprise of Babu Protap Chunder Roy, who has been publishing and disja:ibutiag gratis the: Bengali transla-</p>
+<p>tions,of the Mahabii.arata^ and Ramayana. He has npw undertaken the rather bold task of publishing an English, translation of [Skt.] MahabharaAa. In a previous issue we noticed his scheme, q,nd it affords us great pleasure to be able to welcome so soon the first breach of his, labprs. . We have received the first number of the , English series . of the teanslation. We believe the first translation comes from the. renowned pen of Prof. Max Mulier, Babu .Prptap Chunder Roy, we are told, has received assu-</p>
+<p>rance of help from, distinguished Anglo -^anskritists in this country, and as we have faith in his perseverance, we make no doubt that he will both deserve and command success. — Sindoo Patriot.</p>
+<p>The " Mahabhaeata." — We have received Part I of this poena trans,- lated into- English prose. The work is published and distributed gratis by Protap Chnndra Roy, the Sectretary of the Datavya Bharata Karyalaya. For upwa;rds of eight years the publisher has been engaged in the task of publishing the great Sanskrit works of antiquity, and the manner in .which he has performed his ta^c entitles him. to gi^eat' praise. The translation before us appeajs to be an admirable one, and it will undoubtedly have the. desired effect of placing one of the greatest literary inheritances of the Hfndus. before the eyes of, foreign nations..— Pj'oneer. ,,</p>
+<p>Baboo Peosab Ch.onpeb Roy has ■^published the first portion of the Mahghhttrata, done into English prose. It is his intention, for the future, to issue one part every [Skt.] months. Th,e first part has, evidently, received the utmost attention froua, the trapelator ; and, with ,the excejptip^ of bis&#160;<a class="footnote-backref" href="#fnref:p755-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p757-1">
+<p>have strong sympathy with the movement and we wish it every success. "The ancient literature of India is a glorious inheritance, and the time is not far oflf when every educated native of this country will be as proud of his Mahabharata and Ramayana as the Germans are of their Nibelunge, and Greeks, even modern Greeks, of their Homer." The great epic of Vyasa is, indeed, "an inexhaustible store-house of moral lessons taught not by dry precepts but illustrated by the history of living men, princes and warriors, sages and hermits, indeed of every specimen of humanity that can interest mankind in general." The study of such an epic cannot but exercise a profound influence upon the reformation of oui- national character as well as upon our patriotip aspirations. But 'unfortunately at present the Mahabharata is a sealed book to most of us. We verily believe that Babu Protap Chandra's translation, when completed, will remove a great want. Viewed in this light, Babu Protab Chundra's project has the appearance of a great national enterprise, and we wish it every success.</p>
+<p>SengaUe.</p>
+<p>A [Skt.] OF THE FIRST paut OF PuNDiT Protab Chundra Roy's English translation of the " Mahabharat" has been sent to us for review. The work as we recently stated, is being issued free by the Bharat Karyalya of Calcutta, and it is really an achievement of which India has reason to be proud. The printing and get-up of the work are excellent, and no pains have been spared to perfect the translation. Great trouble haa been taken to seciu'e good readings of disputed passages, and this haa necessitated reference to scholars in distant countries, and to pundits in remote parts of India. The delay thus caused may interfere with the regtilar appearance of the instalments of the work at stated intervals, but there is little reason to doubt that the editor will, as he expects, bring his labours to a close within a year. Turning to the translation, it may be said that criticism is disarmed by an enterprise like this, which can provoke only approval ai;id gratitude. Still it is only just that the trans^- lator's work should be appraised. As even Macaulay's sohoolhoy now knows the Mahabharata comprises 100,000 verses, and i* an epic on the war between the two rival families of the Kauravas and Pandavas, result-</p>
+<p>ing in the supremacy of the latter in Hindustan. In this there is un- ^doubtedly a basis of historical fact, which it is now impossible to dis-</p>
+<p>criminate. With the main story are mingled innumerable episodes, tak-</p>
+<p>ing up three-qua ters of the whole, and forming a ground-work of cosgiving'a bird's-eye view of the ground covered by the epic. This speech, and indeed the whole of the present instalment, is translated with great fidelity" and spirit. The translator declares his intention of adhering to the original, even at the sa'erifice of the English idiom ; but this does not seem to us the danger to which he is most exposed. Here and there one comes on phrases which are so peculiarly English as to suggest rather a comic and jarring effect. An example of this is afforded in the incident where TJtanka is called upon to " do the needful." As a rule, the more simple the English the better, alwayas, of course, avoiding vulgar or slovenly forms of expression. It is enough, however, to say that the version seems a close and reliable one, and that the style on the whole is fairly, in harmony with the tenour of the great narrative poem. The first English version of the Mahabharata promises to take a high and permanent place in the literature [of Oriental scholarship. All educated Englishmen have now a superficial knowledge of the Sanskrit epics, if only through Max MuUer's luminous lectures, but by means of this grand project of the Bharata Kaiyalaya, one of the secret chambers of Oriental study is unlocked, and the Mahabharata is made the common property of all readers. — Sind Q-azatte. We have to acknowledge with thanks the receipt of the first part of an English Translation of the Mahabharata published by the founder and energetic secretary of the Datavya Bharata Karyalaya. We of Behar hail the appearance of this publication with feelings of very great pleasure —arid of peculiar satisfaction. Hitherto the efforts of the Karyalaya were confined to the publication of translations in Bengali of the great religions epics of the Hindus, but though very useful to the people of the publisher's own part of the country, the rest of India was shut out frbm participating in the fruits of its labours. — English has now become the Lingua Franca of India and the productions of its master minds in an English dress cannot fail to be duly valued' by the whole of that vast continent. ."That the Mahabharat has been selected as the first work on which to devote its' labour of love is a matter on which we can sincerely congratulate the Karyalayii. Apart from its sanctity and importance in the eyes of all pious Hindus, from a religious point of view, its liierary worth as one of the greatest and best Epic poeras that the world has ever produced never can be sufficiently over-estimated. Speaking of it and the Eamayana, Professor Monier Williams says, " The Hindus like the Greeks have two The translator justifies this practice by the high authorities of Mr. Pickford and Mr. C. H. Tawhey. In his preface to his translation of Bhartrihari's Niti Satakam and Vairagya Satakam, the last mentioned gentleman says, " I am sensible that in the present attempt, I hare retained much locarcolourihg. For instance, the Idea of worshipping the feet of a god or great man, though it frequently appears in Indian literature, will undoubtedly move the laughter of Englishmen unacquainted with Sanscrit, especially if they belong-to that class of readers who rivet their attention on the accidental and remain blind to the essential. But a certain measure of fidelity to the original, even at the risk of making oneself ridiculous is better than the studied dishonesty which charao1;erisea so many translations of oriental poets." As far as we rememberj Mr. Tawney has adhered to the same piractica in his translation of the Uttara-Charitta. We for one like to have the productions of the master minds of the world as nearly as possible in the form in which they appeared. We cannot bring ourselves to have a liking for Shakespeare in Gibber's coat. Apart from all other considerations, their attempts to adhere as closely as possible to the original have a historical value in them which cannot be expected in a free translation. In this connection we would suggest to the enterprising Secretary of the Datavya Karyalaya however the desirability of publishing the original text along with the English translation. If it is already too late now to have the text and the translation in the same parts, they may be issued in separate but companion volumes to enable the public to judge of the fidelity of the translation as also to encourage in them a study of the great epic in the original with the help of the English translation. The University has been familiarizing the rising generations of the country with the classical language of India and the Mahabharat is written in such easy Sanscrit that it is not too much to hope for such a result if our suggestion be listened to. As the Datavya KaryalayS, has already issued two editions of the Mahabharat in Bengali and the third is in course of publication, the present one is £is the publisher tells us, especially intended for rest of India outside Beno'al. The task he has undertaken is a Stupendous one and funds to the extent of a lac of' Riipees is necessary for its completion. We trust our countrymen and especially the wealthier portion of the Behar and the other presidencies and provinces of India will come forward to support the undertaking. We already find the name of the Maharaja of Purbhunga and intelligence," to use the words of Macaulay,has not aa yet fully arrived^ To the energetic Secretary of the Datavya Bharat Karyalaya words are "a Nil Des perandum.'' He has up to the present met with sufficient success in his labours to bid him be of good cheer for the future. We cannot sufficiently admire the energy, perseverance,and public spirit with which he has been hitherto carrying on his self-imposed task of gigantic proportions and colossal magnitude ; and we only hope that in the present venture too he will command that success which he eminently deserves. Behar Strain. The already famous Bengalee Mahabhairata publisher, Baboo Fratap Chandra Koy, should be congratulated upon his possessing such inexhaustible energy in working for the good of his countrymen. But hitherto it was only for the people of his own mother tongue that he has been so energetic, and it was only the Bengalees who were reaping the fruits of his labours. Now, however, he has taken upon himself a task which, if he succeeds in completing, and we have no doubt of that, he should lay the entire English-knowing public under his obligations. The first part of the Mahahharata in English, to which we are referring, has come to our hand. It is, indeed, very nicely got up : the printing excellent, the paper, good, thick, glazed. The translation betrays the marks of a very able hand, the EngUsh being well rendered and composition, simple, easy and flowing. In short, an institution like the Datavya Bharut Karjalay, which turns out such works, : and of which Babu Partap Chandra is Secretary and the mainspring, fully deserves public encouragement. The insititution is a charitable one for its publications are not sold but given away free of cost. We are assured that most of the copies of this English edition of the Miliahharata are intended for distribution amongst the English and European mvants here and in Eul-ope. This is just what the object of such a translation should be, and by so doing Baboo Pratap will have, before long, placed all Hindu India under a debt " immense of endless gratitude." For John Bull, if he reads the book, cannot help feeling a real regard for those to whom the Mahahharata has been bequeathed as a legacy by their ancestors, the mighty sages of the past.— T/ie Tribune. A [Skt.] EXPEBiMET IN CHEAP LITERATURE IS about to be undertaken in Calcutta, under the auspices of ijae " Datavaya Bharat Karyalya. " This is nothing less than the free distribution of an edition of 1250 copies of the " Mahabharata " in Fnglish, The idea , isi that of Puudit Pratap&#160;<a class="footnote-backref" href="#fnref:p757-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p762-1">
+<p>Sanscrit language will be able to obtain a fair idea ot the social position of the Hindus at this great epic period by the study of this English version. The got up is, also fine, and the printing correctly executed, though, for obvious reasons, we wished that the paper were a little more glazed and thick. The magnitude of the task undertaken by Protap Baboo repuires, we need hardly say, the sympathy and co-operation of all who are in a position to accord them, and we earnestly hope that our countrymen will come forward and help the patriotic endeavours of this zealous pub-</p>
+<p>lisher. jThe Hast.: . :,</p>
+<p>The MAHABBARiT. — "We are in receipt of the first part of the Mahabharat translated into English prose, and published and distributed gratis by Baboo Pratap Chandra Roy of Calcutta. This gentleman is the founder of the " Datavya Karyalya, " »n institiition of national importance the chief object of, which is to popularise in India and' elsewhere the great religious tales of the Hindoos by translation into English and into the many Indian vernpiculars. It is not at .all a; commercial speculation, the produce of the Datavya Karyalya , is distributed gratis, thus making that institution the fountain of a laudable' intellectual charity as well as of practical partiotism. To open the hidden stores of Indian mythology and mythological history anji place before the literatures of Europe and America the delicate and different beauties of Sanskrit literature are objects which may command our admiration, and as such the objects of Baboo Pratap Chandra Rpy hav^ obtained the appreciative approval of such great men as Lord Hartington, Professorss Metier 'Williams and Max MuUer, and other great men of India and England. The arithme-</p>
+<p>tical results of the Patavya Karyalya for the last seven years tlmt it has been in exitence have no reason [Skt.] disappoint us, for we find that not less than 9,000 copies of two of the religious books of India have been already distributed gratis, ar^d the number will be doubled as soon as one or two other books are out of the printer's hand. This amounts to the fact that national amusement and intellaotual instcuction have been given free, of 9,ost^to as many thousands of people as, the number of copies issued if not [Skt.] ^° three times that number, and that a genuine interest and not only an excusable but a necessary pride in the glories of Sanskrit literaturiB have been cresated in their minda. From the magnitude of the work already done, we may presume that proper support has been as yet accorded to B;abvj Pratap Chanijer Eoy by thope who habitually indulge in&#160;<a class="footnote-backref" href="#fnref:p762-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p764-1">
+<p>which, as remarked by Oriental Scholars, Aryan poets and prose writers of sucoeedirig ages have drawn as on a national bank of unlimited resources, the usefiilness of such a translation cannot be doubted ; and when we are assured that the English translation will cost, at arou^ estimate Rs. 100,000, the comprehensive liberality of the " Bharat Karyalya " can be better imagined than enlarged upon. It is propcs3d,to publish an English translation of the Ma?iabKarata in monthly parts of 10 forms each, octavo, demy, the first part of which is before us.</p>
+<p>QuoMNa the preface j those interested in this publishing" enterprise will gather all the information they may require from the following excerpt : —</p>
+<p>Since the foundation of the " Datavya Bharat Karyalya," not a single copy of any of its publications has beeo ' parted with fo* pice.'-</p>
+<p>It has been found, however, that many men of wealth and position demur at receiving as a free gift a work which has entailed such costly expenditure, and it is to meet the expressed wishes of this class that a certain number of copies are assessed at a price which will enable them to accept a work in itself almost ' priceless. We consider this series of publications most creditable to the generosity and pubUo spirit of its promoters, and have no doubt that the country at large will fully appreciate such unusual disinterested liberality on the part of the Batavya Bharat Karyalaya and its indefatigable and accomplished Secretary, Babu Protap. Chundra Roy. — The Express.</p>
+<p>We have before us lying for some time Part No. I. of Mr. Protap Chunder lloy's English translation of the Maha Bharata. The prospectus of this very useful undertaking has long been before the public, and such is the popularity which it lias ensured for itself that many of the public men of Calcutta, and not a few of the savants of Europe have lent it their support.. And the first instalment of Mr. Rby's translation may well stand the test which is sure to be applied to this ambitious but highly useful task. From the preface attached by Mr. Roy to the first part of his "trans-</p>
+<p>lations ," we find that the idea was recommended to hini by " several persons of note and personages even in high rank, " and among these we see the name of Lord Hartington, the late Secretary of State for India. Mr. Roy thus describes the scope of his work ;— " The English transla-</p>
+<p>tion will cost, at a rough estimate, Rs. 100,000. — I purpose therefore to&#160;<a class="footnote-backref" href="#fnref:p764-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p772-1">
+<p>Sanscrit literature at the present day in Bengal. We have not, it is true, the honor and pleasure of an acquaintance with that gentleman, nor had we heard about him till lately. But within the past few weeks we have been in receipt of the 1st part of an English, Translation of the Mahabharata of Vyasa by Mr. Pratap Cha,ndra, and he has also been good enough to send us a copy of the Prospectus of his English Translation of the great Indian Epic, as well as two or three autograph letters asking us for a brief notice of the great work he is engaged in. The perusal of the above has amply satisfied us that Mr. Pratap Chandra is iio ordinary man. He has the stuff of a great and honest worker in him. And it gives us very great pleasure to see that there are such men living and working even in these iron days in different parts of India.</p>
+<p>Mr. Pratap Chandra seems to have founded an Institution some years ago entitled the " Datavya Bharat Karyalaya," the object of which would appear to be the publication and gratuitous distribution of the great Sans-</p>
+<p>crit works of antiquity, with the . hope thereby of " counteracting to a certain extent the growing sceptieiam and irreligion of the age " among his countrymen. We will not take it upon ourselves to say that Mr. Pratap Chandra's scheme of trying to stem the general irreligion and indifference Mr. Pratap Chandra is himself no very rich man. He has done the greater part of his splendid intellectual charities through the help of the liberal Zemindars, Rajahs, noblemen and patriotic and public-spirited men of Bengal and Upper India generally. The occupation to which Mr. Pratap Chandra betook himself when he began life was that of a Book-seller and General Agent. . . . . . . ., And the following extract will show, better than any words of&#160;<a class="footnote-backref" href="#fnref:p772-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p773-1">
+<p>ours, how well he has carried out what he has proposed to do for his countrymen in pursuance of the disinterested and noble resolution above set forth ; —</p>
+<p>But our friend does not take any credit to himself for all the above. He says : "For the success achieved small credit is due to me. The credit belongs wholly to my countrymen." In short, he has been largely assisted with donations and otherwise by appreciative and liberal-hearted people all over Bengal and U^per India generally, the list of his donors and patrons including such men as the Maharajahs of Cashmere, Burdwan, and Durbhunga,. the Guickwar of Baroda, the Editors of the leading English and native papers in Bengal, such as the Englishman, the Statesman, the Sindu Fairiot, the Indian Mirror, Seis and Rayyet, and the Amrita Sazar Fafrilea, as well as distinguished Englishmen and foreigners like Lord Hartington, Professor Max MuUer, Professor Jacobi, and others eqiially eminent.</p>
+<p>But let us speak a word about the English Translation of the great epic of which the first part is before us. It is written in excellent Eng-</p>
+<p>fish, and composed in a nervous, picturesque, simple, and yet graphic and eloquent style. The. endeavour of the translator, as we gather from his preface, is to give as literal a rendering of the great work of Vyasa as possible. And we are glad to see, he has stuck to his resolution honestly throughout. As Prof. Max MuUer and other eminent scholars and well-known literary men have promised to help Mr. Pratap Chandra in his laudable work of translating the great national epic of India, the English translation of the Mahabharata undertaken by our friend may safely be bought by every Indian student and lover of worthy books. But as Mr. Pratap Chandra Eoy'a plan of publishing the proposed work may not be known to people in South India generally, we subjoin the following extract from bis prospectus, and conclude with praying heartily for thei of both the Ramayana and the Mahabharata ; but no particular study in keeping with the immense importance of these works and especially the latter, has yet been made. True, Professor Lassen in his standard work on Hindu antiquities has dona more than any individual scholar could under the circumstances hope to do ; but even the labours of Lassen can be said only to have opened the way for future and thorough researches. The translation of portions of the work by the French scholar M. Fanche has certainly been useful, but it is often neither literal ■ nor correct. Moreover a translation by a writer who was a stranger to India, however excellent in other respects, cannot be so accurate and reliable as one proceeding from a scholar who has spent his days in India, in studying the habits of the people and their ways of thought. In this respect the volumes of Mr. Talboys Wheeler have done an eminent service. But his ignorance of Sanskrit, and the second-hand information on which his books are necessarily based, have taken away much from their value. However his work has more than succeeded in exciting a deep interest in the study of the Mahabharata. Of all the works in Sanskrit literature, excepting the four Vedas and their respective Brahmanas and the older Upanishads, the Bharata is the most important and has had the greatest influence on the fortunes of the nation. The Vedas, to the masses of the population at least, are a dead letter. Most of the practices enjoined in the Brahmanas and Sutras are either not known now or are not cared for. But from the Brahman to the Sudra, from the old man of 79 to the child who has just become a Brahmacharin, the Bharata is a work that is either studied, thought upon, or at least heard recited. The book is a national property and guides almost every phase of Hindu beliefs aind manners of the present age. Without its proper understanding, a critical study of the Hindu mind i impossible. One might know everything about the Vedas and yet fail to know anything about the modern Hindu who is more a Hindu of the Mahabharata than of tlfe Rig Veda or of the Atharva Veda. True it is that to the Vedas the author of the Bharata often appeals as revered authorities; audit is precisely because of such appeals that the work is held in such esteem. As has often been the case in the history of Sanskrit literaiture, the later Mahabharata has thoroughly obscured the earlier Vedas ift spite of the greater respect of the author for these latter works. It is generally known as the fifth Veda and as the standard attempt made in this direction 1 We are very happy therefore in finding that our learned countryman, Babu.Protap Chandra Koy, has begun a translation in English of this work of which the first part ( first 12 sections ) has been sent for our persual. On going through the translation we have found it very accurate and just up to the mark. His translation has an advantage over those of his Western brethren in this that he is a native of India and is a very able Sanskrit scholar. However great the merits of European scholars may be, we can safely say without any prejudice to their eminent abilities, that Sanskrit literature, philosophy, and antiqniities cannot be thoroughly investigated except when native scholars are roused from their gigantic lethargy to better themselves and to try to know who they are and whose descendants they have been. Babu; Pratap Chandra has therefore laid his countrymen, nay all those who feel any interest in the progress of Sanskrit studies under the deepest gratitude by his publication of such a translation. The work will surely be a slow one but it will be a master-work worthy to be ranked with the eminent translations of the Homeric poems by German scholars of which so much is heard in, literary circles. An almost incredible phase of this undertaking of our Calcutta friend is that the circulation of the copies is free of charge. When it is borne in mind that the, work is hkely to cost more than one lac of Eupees., not to speak of the tremendous labours of procuring, sifting and digesting the whole mass of Sanskrit literature, who will not admire the high-minded, literary, patience, and lofty aim of the worthy Baboo. His work will be a monument of success and will be the visible proof that such, priceless qualities and such a flowing patriotism are not dead in India. We are only afraid the limited number of copies will not satisfy the general demand for the copies that we expect. We earnestly request our learned friend that he will soften a little his high notions of liberality and think of acceptirjg some suitable price for the work in order that copies may be multiplied and may thus satisfy the desires of many who cannot buy the book because of the scantiness of the supply. Wishing that the Babo will, kindly take our suggestion into his consideration and wishing him every success in his admirable work we beg to take his jgg^yg_ — Native Opinion. Wb have had for some weeks lying on our table the first instalment of the Mahabharata published by Mr. Pratap Chandra Roy for gratuitous&#160;<a class="footnote-backref" href="#fnref:p773-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p777-1">
+<p>It is truly gratifying to find, that, at a time when the vast bulk of our educated and independent fellow countrymen seem perfectly indifferent to the charges of apathy and want of public spirit wherewith they are so ■ frequently and not undeservedly taunted, one of them at least, in the metropolis of the Empire, has been working quietly and unostentatiously but none the less usefully to raise the intellectual (if not moral) status of such of his compatriots as are desirous of studying that literature which has truly been termed the most glorious inheritance left us by our ancient Aryan ancestors.</p>
+<p>Coming to the translation itself, which ^we have had the greatest pleasure in perusing, we can truly testify to its being a very faithful and ably-written one, possessing no small amount of the beauty and vigor of the great original. Instead of "dishing up Hindu ideas so as to make them agreeable to English taste," Babu Peatap Chandka tells us that his, "endeavour has been to give as literal a rendering as possible of the great work of Vtasa" ; and we have no hesitation in saying that he has succeeded remarkably well. The Babu's English translation of our great Sanskrit epic may well lay claim to a high, honorable and most practically useful place in the literature of Anglo- India, as he has certainly earned the admiration and gratitude of all interested in the revival of Sanskrit leaxmng.— Madras Native Opmion.^</p>
+<p>Hindu Literature. The two great Hindu epics are libraries in themselves and constitute the quarries from which, the various vernacular literatures of India are annually prodHce,d. They are more than this. To the non-reading millions they are in the mouths of; professional rea-</p>
+<p>ders reciters and play-actors, the lectures, sermons, and plays or dramas of the nation. They are published^in^yarious forms. Those best known translations in Bengali are Kali Prosunna Singh's, which is the most erudite ■ the Rajah of Burdwan's the most literal and consequently the most obscure ; Kasi Dass's in Bengali verse, the most free, hesitating not to add or to subtract from the original as he finds it most conve-</p>
+<p>nient used by- Government for the examination of its. officers ; the Serampore edition, for the illiterate, ia, comparatively worthless; and Pratap Babu's, the one before us, in more colloquial and in simpler Bengali than the first two, while, more faithful to the original than the other two, tries to after day from one ead of the year to the other. The fourth edition of Protap Babu's is going through the press ; and now he contemplates an English translation, under the auspices and with the h&amp;p of his Highness the Maharajah of Kashmir, Maharani Surnomayi, his Highness the Gaekwar of Baroda, the Hon'ble Sir Jotendra Mohun Tagore, &amp;c., ■ &amp;c. The manner in which Protap Babu was led to enter on his extensive scheme of publication is suggestive. In 1866 he commenced it as a speculation promising the completed edition for Es 42. Before the first edition was sold the editor lost his wife. This calamity, he assures us, determined him to make a gratuitous distribution of the copies still remaining unsold. The means at his command not being sufficient for the purpose, he appealed to the wealthy, liberal and patriotic among his countrymen for help. The appeal was cordially responded to by many, and he has beea able to bring out edition after edition and to present poor pundits, and lovers of Indian literature and of the people of India with cOmpIeto editions of these very voluminous works, both in the original Sanskrit and in good and faithful translations, carefully edited. There are associated with him a number of others of like mind, and the parties to be presented are selected by this committee of the Society. So that the books are not, as indeed they could not be, for general gratuitous circulation. A few copies are sold at full price, and a few at the cost of the postage. Such a course of procedure was necessarily and naturally forced upon the projectors. The zeal, enthusiasm and liberality displayed in connection with the publication and circulation of these sacred books of the Hindus are remarkable in the way of contrast with Hindu doctrine and practice in the matter of Vedic literature. But we observe that a change is coming over the people also in regard to the latter. The Rig Veda is being published in Bombay with a translation into the language of the people and extensive notes and comments, to enable them to understand the most ancient and most sacred literature of their ancestors ; and in the Panjab and all over Northern and Central India we find Arya Somajes established with this as one of its first objects, under the leadership of piindit Dyananda Saraswati. The movement has an ably-conducted monthly organ of its own, called " The Arya devoted to Aryan Philosophy, Art, Science, Literature and Religion embracing the views and opinions of the Modern Aryans on Social, Religious cud Scientific subjects." In the uvimbor for this mouth ( April&#160;<a class="footnote-backref" href="#fnref:p777-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="rabt-vii.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: rABT , VII.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+rABT , VII.
+</div>
+</div>
+</a>
+<a href="../lib-dli-csl-6409-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
