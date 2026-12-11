@@ -1,0 +1,707 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-dli-ernet-506022-text/vana-parva.html">
+<link rel="prev" href="sabha-parva.html">
+<link rel="next" href="virata-parva.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a1322a3bfc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. VANA-PARVA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61-vana-parva" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. VANA-PARVA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Mahabharata (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mahabharata-analysis-and-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE MAHABHARATA / Analysis and Index
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="foreword.html" class="md-nav__link">
+<span class="md-ellipsis">
+FOREWORD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="i-the-universe-of-being.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. I / THE UNIVERSE OF BEING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-the-three-narrators.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. II / THE THREE NARRATORS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iii-detailed-analysis.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. III / DETAILED ANALYSIS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="adi-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. ADI-PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sabha-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. SABHA-PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. VANA-PARVA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="vana-parva.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. VANA-PARVA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-vana-parva" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 VANA-PARVA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="virata-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. VIRATA-PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="udyoga-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. UDYOGA-PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bhishma-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. BHISHMA-PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="drona-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. DRONA-PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karna-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. KARNA-PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="salya-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. SALYA-PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="stri-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. STRI-PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="santi-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. SANTI-PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="anusasana-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. ANUSASANA-PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xiv-asvamedhika-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. XIV. ASVAMEDHIKA-PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="asramavasika-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. ASRAMAVASIKA-PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="svargarohana-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. SVARGAROHANA-PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-names.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF NAMES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-subjects.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF SUBJECTS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-vana-parva" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 VANA-PARVA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6-vana-parva">Chapter 6: VANA-PARVA<a class="headerlink" href="#chapter-6-vana-parva" title="Permanent link">&para;</a></h1>
+<h2 id="61-vana-parva">6.1 VANA-PARVA<a class="headerlink" href="#61-vana-parva" title="Permanent link">&para;</a></h2>
+<p>Duryodhana and Sakuni, envious of the</p>
+<p>CHAPEER</p>
+<p>VERSE Pandavas’ prosperity, plot to cheat Yudhishthira of his wealth in a game with dice.</p>
+<p>47, 48</p>
+<p>1662 In spite of Vidura’s opposition, Dhritarashtra consents to it as ordained by Fate.</p>
+<p>1725 Dhritarashtra’s vacillation and final con-</p>
+<p>50-57 sent told at greater length.</p>
+<p>1786 Yudhishthira accepts the challenge, and stakes in succession his wealth, his kingdom, his brothers, himself, and finally Draupadi, and loses them all.</p>
+<p>58-65</p>
+<p>1992 Draupadi questions the legality of the claim upon her, and is supported by Vidura and Vikarna, but gets no redress. She is dishonourably treated by Duhgasana and Duryodhana. Bhima vows vengeance. Dhritarashtra in alarm restores the Pandavas their liberty.</p>
+<p>66-73</p>
+<p>2186 29. Anudyiita-parva (the second gambling match). Yudhishthira recalled to a second match, loses again, and submits himself and his brothers to thirteen years’ exile.</p>
+<p>2452 Duhésisana’s exultation; the Pandavas’ vows of revenge. Dhritarashtra’s forebodings of coming doom. Drona assumes the management of the Kaurava State.</p>
+<p>77-81</p>
+<p>2514</p>
+<p>ITI. VANA-PARVA 30. Aranya-parva (the departure to the forest). Amid the regrets of the citizens, the Pandavas set out for the forest. A Brahman, named Saunaka, comforts them by discoursing on the nobility of a life of detachment</p>
+<p>CHAPTER</p>
+<p>VERSE from the world.</p>
+<p>Stirya, appealed to, gives the Pandavas an inexhaustible bowl, whence they will be able to provide food for themselves and the Brah-</p>
+<p>131 mans.</p>
+<p>Divided counsels at Hastinapura. Vidura advises the recall of the Pandavas; but Duryodhana and his associates plot to slay them, and are only prevented by Vyasa.</p>
+<p>4-10</p>
+<p>219 31. Kirmira-vadha- parva (the slaying of</p>
+<p>Kirmira).</p>
+<p>How Bhima slew the Rakshasa Kirmira in the Kamyaka forest and the Pandavas enter Dwaitavana.</p>
+<p>385 32. Arjundbhigamana - parva (the departure of Arjuna).</p>
+<p>Krishna visits the Pandavas and explains that the reason why he was absent from the Gambling Match was that he was engaged in war with Salva.</p>
+<p>12-23</p>
+<p>461 The Pandavas settle in the Dwaitavana forest, and are visited by the rishis Markandeya and Baka Dalbhya.</p>
+<p>24-26</p>
+<p>919 Draupadi upbraids Yudhishthira for his weakness in always forgiving. He upholds forgiveness as a virtue. She also impugns the justice of Providence, arguing that all happens by chance; and she urges him to fight to regain his kingdom. Bhima supports her.</p>
+<p>939</p>
+<p>27-36a Vyasa imparts to Yudhishthira and Yudhishthira to Arjuna, the knowledge of pratismriti, to enable the latter to obtain celestial weapons from the gods.</p>
+<p>36b</p>
+<p>1433 Arjuna sets out and crosses the Himiilayas, where he meets Indra, disguised as an ascetic,</p>
+<p>CHAPTER</p>
+<p>VERSE who bids him see Siva.</p>
+<p>1456 33. Kirdta-parva (of Arjuna’s meeting with</p>
+<p>Siva in guise of a hunter).</p>
+<p>Siva, disguised as a hunter (kirata), fights with Arjuna. He afterwards reveals his identity, and gives Arjuna the Pasupata</p>
+<p>38-40</p>
+<p>1516 weapon, and bids him go up to Svarga.</p>
+<p>The four Lokapalas give Arjuna other</p>
+<p>1664 weapons. 34. Indralokabhigamana-parva (Arjuna’s visit to Indraloka).</p>
+<p>Arjuna spends five years with Indra in Svarga. There he is tempted by Urvaii, but refuses her advances as being his ancestress.</p>
+<p>42-46</p>
+<p>1714</p>
+<p>The rishi Lomaga visits Indra, and is sent by him to give Yudhishthira news of Arjuna, and to advise him to visit the tirthas.</p>
+<p>1879</p>
+<p>Dhritarashtra, hearing of Arjuna’s visit to Indra and of Krishna’s promised help to the Pandavas, utters gloomy forebodings of the future. The life of the Pandavas in the forest.</p>
+<p>48-57</p>
+<p>1914 35. Nalopadkhydna-parva (the story of Nala and Damayanti).</p>
+<p>To show Yudhishthira that he is not the most unfortunate of mortals, the rishi Brihadagva tells him the story of the misfortunes and recovery of Nala and Damayanti (52-79).</p>
+<p>(1) Nala, the Nishada king, and Damayanti, the daughter of Bhima, king of Vidarbha, fall in love with one another through reports brought by a golden swan. At her svayamvara, she chooses Nala in preference even to four devas; and they are happily wedded (53-57).</p>
+<p>2013</p>
+<p>(2) Kali, the spirit of evil, being envious, finds means, after twelve years, to enter into Nala to cause him misfortune. Cuarrer = YiTiAL Nala loses his kingdom and all possessions except Damayanti, in a game of dice with his brother. Nala and Damayanti then wander forth, all but naked, till ultimately Nala thinks it best to desert Damayanti and Jet her find her way home to her relatives. But each continues to pine for the other (58-62). 2239</p>
+<p>(3) After a long series of dangers and misfortunes, Damayanti reaches the capital of the Chedi kings, and is taken into the service of the queen (63-65). 2362</p>
+<p>(4) Meanwhile Nala, bitten by a snake, has his appearance entirely altered, and obtains a post as charioteer to King Rituparna of Ayodhya, under the name of Bahuka (66, 67). 2608</p>
+<p>(5) Damayanti is discovered by one of her father’s emissaries and restored to him. She learns through scouts that Bahuka is much affected by the story of her misfortunes (68-70). 2654</p>
+<p>(6) Damayanti gives out that she is going to have another svayamvara. Rituparna comes to it, driven by Bahuka. Nala is restored to his natural appearance, and reunited to his wife (71-76). 2771</p>
+<p>(7) Nala, having become an expert at dice, now challenges his brother, and, winning, recovers his kingdom and wealth (77-79). 3009 36. Tirthaydtrd-parva (the tour of the sacred bathing places). Narada visits the Pandavas, and enumerates some 300 tirthas, and the merit of visiting them. 80-85| 3090</p>
+<p>Dhaumya makes another enumeration of Cxarrs</p>
+<p>VERSE the tirthas, distinguishing those in the east,</p>
+<p>86-90! west, south and north.</p>
+<p>8276 Rishi Lomaga brings news of Arjuna, and promises to accompany the Pandavas to the tirthas. He also explains that the prosperity of the wicked is only temporary.</p>
+<p>91-94</p>
+<p>8407 The Pandavas with Lomaga make a visitation of the tirthas (95-156).</p>
+<p>95-156</p>
+<p>Arriving at the hermitage of Agastya, they hear the story of how that rishi married Lopamudra, and how he killed the Daitya Vatapi.</p>
+<p>95-99a</p>
+<p>8510</p>
+<p>At Bhrigu-tirtha Lomasa relates how Jamadagnya Rama lost for a time his might by opposing Rama the son of Dasaratha,</p>
+<p>99b; and how he regained it at that tirtha.</p>
+<p>8649</p>
+<p>And how Agastya drank the waters of the ocean to expose the wicked Kalakeyas who were hiding in it; and how by craft he stopped the growing of the Vindhya mountains.</p>
+<p>100-105</p>
+<p>8689</p>
+<p>Of Sagara and his sons, and how Ganga descending from heaven refilled the ocean, and by her sacred waters redeemed Sagara’s sons.</p>
+<p>106-109</p>
+<p>8825</p>
+<p>Of the wonderful Hemakiita mountain.</p>
+<p>110a</p>
+<p>9968</p>
+<p>Of the Kausiki river, andthe story of how Rishyasringa, the hermit who had never seen a woman, was brought away to Anga. 110b-</p>
+<p>9988</p>
+<p>113</p>
+<p>Visit to Mount Mahendra, and the story of Rama Jamadagnya—his mingled Brahman and Kshatriya birth; and how the wickedness of Arjuna Kartavirya led to the extermination of the Kshatriyas.</p>
+<p>114-117!</p>
+<p>10095</p>
+<p>After visiting the tirthas of the south, the Pandavas reach Prabhiasa, where they</p>
+<p>1118-120| 10214 converse with Krishna and Balarama.</p>
+<p>They reach the Payoshni (Tapti) and Cuarren "YER Narmada rivers, and hear the story of; how Chyavana wedded Sukanya, who had blinded him, and how he recovered his sight by the aid of the Asgwins and gave, them the Soma to drink, paralysing the arm of Indra when he would have prevented it. 121-125; 10291</p>
+<p>At the Yamuna they hear the stories of Mandhatri and Somaka. (126-128: 10423</p>
+<p>The tirthas in and about Kurukshetra, and the story of Usinara, who gave his own flesh in place of a pigeon to feed a hawk (cf. 197; XIII, 32). 130, 131: 10536</p>
+<p>At the hermitage of Uddilaka they hear the story of how Ashtavakra was born crooked, how he defeated Bandin in a disputation, and was restored to straightness at that tirtha. 132-134, 10597</p>
+<p>At the hermitage of Raibhya they hear; the story of Yavakri. 1135-138! 10692</p>
+<p>The ascent of the Himalayas (Gandha-, madana-pravesa). (139-145 10820</p>
+<p>Bhima, searching for lotuses, meets his brother, Hanumat, who talks of the: history of Rama, of the four yugas, and the duties of the four castes, and shows him the form in which he leapt across ' ' the ocean. :146-151} 11069 Bhima fights the Rakshasas who guard the Lotus Lake, where his brothers join him. 152-155 11337 Summary of their travels, and their return to Badari. 156 11430 37. Jatdsura-vadha-parva (the slaying of Jatasura). Jatasura carries off Yudhishthira, Draupadi and the twins; but Bhima slays the giant,</p>
+<p>CHAPTER VERSE</p>
+<p>157; 11451 and rescues them. 38. Yaksha-yuddha-parva (the fight with the Yakshas).</p>
+<p>The Pandavas go some way up Gandhami-, dana mountains to await Arjuna.</p>
+<p>158,159 11524</p>
+<p>Bhima, ascending to the summit, disperses the Yaksha guards, who appeal to Kubera. Kubera, however, shows favour to the</p>
+<p>160-162! 11661 Pandavas.</p>
+<p>Dhaumya explains how the sun, moon and stars move round Mount Meru, and how</p>
+<p>163: 11841 the seasons are caused.</p>
+<p>For a month till Arjuna’s arrival, they enjoy the mountain scenery and the sunrises</p>
+<p>164. 11853 and sunsets. 39. Nivdtakavacha-parva) (how Arjuna destroyed the Nivatakavachas). Arjuna arrives in Indra’s car; and on the morrow Indra himself pays the Pandavas a</p>
+<p>165, 166. 11903 visit.</p>
+<p>Arjuna tells his experiences:</p>
+<p>(1) How he had fought with Siva, and met the Lokapdlas, and lived in Amara-</p>
+<p>165-168 vati, and received weapons from Indra.</p>
+<p>(2) How, as repayment to Indra, he had destroyed the Nivatakavachas living</p>
+<p>169-172! 12079 in the ocean.</p>
+<p>(3) How, on his way back, he had destroyed the Danava aerial city Hiranyapura</p>
+<p>173, 174; 12197 and its inhabitants.</p>
+<p>He is prevented from exhibiting the magical powers of his weapons, through warnings of the terrible results that would follow.</p>
+<p>175! 12291 40. Ajagara-parva (of the great boa or python).</p>
+<p>The Pandavas spend four years in the Cxarren ITAL gardens of Kubera, and one year in Visakhayiipa forest; and in the twelfth year of their forest-life return to Dwaitavana on the Sarasvati. 176, 177! 12316</p>
+<p>In the Visakhayiipa forest Bhima is seized by a great boa. Yudhishthira releases him by answering the boa’s questions. 1178-181 12363 41. Markandeya-samasyaé-parva (Markandeya’s discourses).</p>
+<p>After the rainy season, the Pandavas move to the Kamyaka forest. There, first Krishna, and then ever-youthful Markandeya, visit them. The latter discourses to them on</p>
+<p>183a: 12539 many subjects:</p>
+<p>(1) That the prosperity of the wicked, and the suffering of the righteous are compensated beyond the grave.</p>
+<p>183b' 12610</p>
+<p>(2) (In illustration of the great power of the Brahmans)—How the muni Arishtanemi Tarkshya restored his dead son to life by his psychic power. 184) 12652</p>
+<p>(3) How Atri argued that the king is to be regarded as the equal of Indra. 185; 12677</p>
+<p>(4) How Sarasvati told ‘Tarkshya that the best deed a man can do is to give cows to Brahmans. 186| 12715</p>
+<p>(5) How Manu was saved by a fish at the Deluge. 187! 12746</p>
+<p>(6) How Markandeya had witnessed the act of creation in progress. [188-189 12805</p>
+<p>(7) Of the four yugas—especially of the general degeneracy in the Kali Age, and the coming of Kalkin at its close, who will give the earth to the Brahmans. {190-191 13009</p>
+<p>(8) Of Vamadeva marrying a frog princess, and how his sons, refusing to return the horses of a certain Brahman, were slain or</p>
+<p>CHaprer</p>
+<p>VERSE</p>
+<p>192 paralysed by the Brahman.</p>
+<p>13141</p>
+<p>(9) How the long-lived rishi Baka thought that the chief sorrow of a long life was having to witness the injustices of Providence, and its chief joy the being left in peaceful and undisturbed contentment.</p>
+<p>13211</p>
+<p>(10) How Narada made King Suhotra</p>
+<p>13249 give precedence to King Sibi.</p>
+<p>(11) How Yayati gave a Brahman a</p>
+<p>\: 13256 thousand cows.</p>
+<p>(12) How King Vrishadarbha, having struck a Brahman, gave him a day’s revenue</p>
+<p>13261</p>
+<p>196 of the State as compensation. (13) How Sibi, being put to the test by the gods, gave his body to protect a pigeon from a hawk (cf. 130 f.).</p>
+<p>197</p>
+<p>13274</p>
+<p>(14) How Sibi surpassed his brothers and Narada in virtue, and would enjoy the bliss of Svarga longer than they, for he had cooked, and been ready even to eat, his own</p>
+<p>198</p>
+<p>13301 son at a Brahman’s request.</p>
+<p>(15) How Indradyumna (father of Janaka) was older even than Markandeya himself; and that a man continues in heaven just as</p>
+<p>199°</p>
+<p>13331 long as his fame endures.</p>
+<p>(16) Of a virtuous life and the way to reach heaven—that it consists largely in benevolence to Brahmans; but that outward</p>
+<p>200: religiosity without a pious heart is vain.</p>
+<p>13349</p>
+<p>(17) How King Kuvalagva, with the aid of rishi Uttanka, slew the Danava Dhundhu,</p>
+<p>'201-204</p>
+<p>13482 who lived hidden in the sand of the desert. (18) How a woman taught the Brahman Kausika that a wife’s chief duty is to her</p>
+<p>1205, 206</p>
+<p>13628 husband, even before Brahmans. (19) How Kausika, being directed by her to go to a virtuous hunter (Dharmavyadha) in Mithila, learned much wisdom from Cuarrer [itil him:</p>
+<p>(a) That it is possible to live a virtuous life even though one’s profession is to sell meat.</p>
+<p>(6) That sincere repentance cleanses from sin.</p>
+<p>(c) The marks of virtuous conduct.</p>
+<p>07, 13701</p>
+<p>(d) That there is justification for the killing of animals and eating their flesh. 208: 13802</p>
+<p>(e) Concerning the law of Karma, the eternity of the soul, re-incarnation and emancipation. 209; 13842</p>
+<p>(f) Of Brahma-vidyia—the elements, gunas, pranas, etc., and that the relation of the soul to the senses is like that of a charioteer to his horses. (210-213. 13898</p>
+<p>(g) Of the great merit of dutifulness to; parents, and that character is more important than caste. '214-216' 14000 (20) Of Angiras and the different forms of fire—all sprung from the body of Angiras—and the various offices of each. 217-222 14100 (21) Of Skanda:</p>
+<p>(a) His birth from Agni and Svaha, his rapid development pari passu with the waxing moon, and his adoption by the Mothers of the World. |223-226 14241</p>
+<p>(6) How he became Indra’s generalissimo. (227, 229 14368</p>
+<p>(c) How there sprang from him the Kumaras, and the New Mothers of the World (both good and evil), and the spirits that afflict mankind (especially women and children) with diseases and madness; so 298 230, that he needs to be propitiated for children. 231, 14387 (d) How he was honoured by Rudra, and slew Mahishasura. 231b; 14520</p>
+<p>(e) His names, and a hymn in his</p>
+<p>Cuapren INITIAL</p>
+<p>ERSE praise.</p>
+<p>232 14628 42. Draupadi-Satyabhamaé-samvdda-parva</p>
+<p>(the conversation between Draupadi and Satyabhama).</p>
+<p>Draupadi and Satyabhama (Krishna’s wife)</p>
+<p>233-235} 14649 talk on the duties of a loyal wife. 43. Ghosha-yatra-parva (Duryodhana’s disastrous expedition).</p>
+<p>Duryodhana and his associates go to Dvaitavana, to display their magnificence and put the Pandavas to shame, but are taken prisoners by Gandharvas, and only rescued by</p>
+<p>236-246: 14741 the Pandavas. Duryodhana, through shame, vows to starve himself to death; but is dissuaded by</p>
+<p>247-251 15037 the Daityas and Danavas.</p>
+<p>Karna makes a conquest of all surround-</p>
+<p>252: 15155 ing countries (digvijaya) for Duryodhana.</p>
+<p>Duryodhana, in lieu of the Rajasiiya,</p>
+<p>255-257, 15273 performs the Vaishnava sacrifice. 44. Mriga-svapnodbhava - parva (Yudhishthira’s dream of the deer).</p>
+<p>Yudhishthira is led by a dream to leave</p>
+<p>258) 15353 Dvaitavana and return to Kamyaka. 45. Vrihi-draunika-parva (of a cupful of rice).</p>
+<p>Vyasa visits the Pandavas and tells the story of Mudgala, who, for his charitable use of a mere cupful of gleanings, was offered felicity in Svarga, but rejected it as imper-</p>
+<p>259-261 15370 manent. 46. Draupadi-harana-parva (the attempted rape of Draupadi). Duryodhana sends the rishi Durvagas with 10,000 disciples to expose the poverty of the Pandavas, but in answer to Draupadi’s prayer Cuaprer = ITIAL Krishna appears and multiplies her solitary grain of rice to feed all. |262-263 15492</p>
+<p>Jayadratha tries to carry off Draupadi, but is defeated and captured. ‘264-271 15571 47. fayadratha-vimokshana-parva (Jayadratha’s release).</p>
+<p>Jayadratha, after humiliation, is released, and to avenge himself seeks the help of Siva. 272; 15777 48. Ramopakhyana (the Ramayana story). Markandeya, to console Yudhishthira, relates the story of Rama and Sita:</p>
+<p>(1) The birth and development of the principal actors. 273-276; 15859</p>
+<p>(2) Rama exiled, and Sita carried off by Ravana. 277-278; 15945</p>
+<p>(3) The search for Sita, and her discovery by Hanumat. 279-282 16045</p>
+<p>(4) The march on Lanka, and the slaying of Ravana. 283: 16269</p>
+<p>(5) Rama reunited to Sita and restored to his kingdom. 290-292: 16498 49. Pativrataé -mahatmya- parva (a_ wife’s splendid devotion). Markandeya tells the story of Savitri, the devoted wife of Satyavat, who, by her love and wisdom, recovered her husband’s life; from Yama after it had been taken. 293-299: 16616 50. Kundald-harana-parva (how Karna lost his invulnerability).</p>
+<p>Indra deprives Karna of the invulnerable armour and ear-rings with which he had been born, and thus removes Yudhishthira’s chief cause of fear. Indra gives Karna a deadly dart, which would be fatal against a single enemy only. |300-310 16919 . Araneya-parva (the search for the Cuaprez</p>
+<p><em>Scan pages 30–41 of the <a href="https://archive.org/details/dli.ernet.506022">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="sabha-parva.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. SABHA-PARVA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. SABHA-PARVA
+</div>
+</div>
+</a>
+<a href="virata-parva.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. VIRATA-PARVA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. VIRATA-PARVA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,783 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-dli-ernet-506022-text/santi-parva.html">
+<link rel="prev" href="stri-parva.html">
+<link rel="next" href="anusasana-parva.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a1322a3bfc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>14. SANTI-PARVA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#141-santi-parva" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+14. SANTI-PARVA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Mahabharata (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mahabharata-analysis-and-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE MAHABHARATA / Analysis and Index
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="foreword.html" class="md-nav__link">
+<span class="md-ellipsis">
+FOREWORD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="i-the-universe-of-being.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. I / THE UNIVERSE OF BEING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-the-three-narrators.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. II / THE THREE NARRATORS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iii-detailed-analysis.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. III / DETAILED ANALYSIS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="adi-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. ADI-PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sabha-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. SABHA-PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vana-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. VANA-PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="virata-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. VIRATA-PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="udyoga-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. UDYOGA-PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bhishma-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. BHISHMA-PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="drona-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. DRONA-PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karna-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. KARNA-PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="salya-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. SALYA-PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="stri-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. STRI-PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+14. SANTI-PARVA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="santi-parva.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+14. SANTI-PARVA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#141-santi-parva" class="md-nav__link">
+<span class="md-ellipsis">
+14.1 SANTI-PARVA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="anusasana-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. ANUSASANA-PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xiv-asvamedhika-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. XIV. ASVAMEDHIKA-PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="asramavasika-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. ASRAMAVASIKA-PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="svargarohana-parva.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. SVARGAROHANA-PARVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-names.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF NAMES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-subjects.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF SUBJECTS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#141-santi-parva" class="md-nav__link">
+<span class="md-ellipsis">
+14.1 SANTI-PARVA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-14-santi-parva">Chapter 14: SANTI-PARVA<a class="headerlink" href="#chapter-14-santi-parva" title="Permanent link">&para;</a></h1>
+<h2 id="141-santi-parva">14.1 SANTI-PARVA<a class="headerlink" href="#141-santi-parva" title="Permanent link">&para;</a></h2>
+<p>At nightfall the whole party return to the</p>
+<p>50-52 city.</p>
+<p>1806 The next morning Krishna performs his daily japa, after which the royal party return without followers to Bhishma, to hear his great discourse.</p>
+<p>53-55</p>
+<p>1896</p>
+<p>ButsHma’s GREAT DISCOURSE</p>
+<p>(First Part)</p>
+<p>Consisting of three sections:</p>
+<p>(1) Rajadharma (56-130).</p>
+<p>(2) Apad-dharma (131-173),</p>
+<p>(3) Moksha-dharma (174-366).</p>
+<p>The normal form of the discourse is by question and answer—a very frequent form throughout the entire epic—but as the questions do not always give a clear idea of the information conveyed in the answers,a general heading is here given to each topic spoken of.</p>
+<p>(1) RAJADHARMA (OF KING-CRAFT)</p>
+<p>(A) The dignity, status and duties of a king, together with the duties and privileges of Brahmans, and the duties of the other twice-born castesand of non-Aryan subjects(56-85).</p>
+<p>(a) General statement of the duties of a</p>
+<p>56-58 king.</p>
+<p>1987</p>
+<p>(6) The origin of kingship, reference being made to a great treatise by Brahma.</p>
+<p>2122</p>
+<p>(c) The common and the special duties of the four classes of the Aryan people.</p>
+<p>2268</p>
+<p>(d) The four stages (asramas) in the life of a Brahman, and the kinds of action forbidden to him.</p>
+<p>61-63</p>
+<p>2324</p>
+<p>(e) The duties of Kshatriyas, as expounded to Mandhatri by Narayana in the guise of Indra—viz. to maintain order and uphold</p>
+<p>CHAPTER</p>
+<p>VERSE Aryan customs. Also the duties of the non- Aryan peoples (sixteen of whom are named); and a prophecy of a mixture of castes, and of the rise of unorthodox sects.</p>
+<p>64, 65</p>
+<p>2386</p>
+<p>(f) That the king shares the merits of his subjects.</p>
+<p>2452</p>
+<p>(g) A king is essential to prosperity, and he must be honoured as Indra himself.</p>
+<p>67, 68</p>
+<p>2495</p>
+<p>(k) The qualifications proper to a king. According to the nature of his administration, he creates the Krita, Treta, Dvapara or Kali Age in his realm.</p>
+<p>69, 70</p>
+<p>2596</p>
+<p>(i) The Kshatriya king must act according to the advice of, and in harmony with, the Brahmans, who are by origin his superiors and the rightful lords of the whole earth.</p>
+<p>71-74</p>
+<p>2715 (j) Heavenly felicity is to be obtained by a Kshatriya only on condition of his fulfilling his responsibilities, not by withdrawing from them.</p>
+<p>2831 (k) A Brahman, if unworthy, may be banished, but his goods must not be confiscated. The wealth of all other castes is at the disposal of the king.</p>
+<p>76, 77</p>
+<p>2869 (1) In time of stress a Brahman may follow the rules of life of a Vaisya, or may take arms in self-defence. He must always be protected by the king against the other castes.</p>
+<p>2917 (m) The qualifications proper to, and the reward (dakshina) due to, a Purohita (family priest).</p>
+<p>2962 (n) The qualities to be sought in Ministers of State.</p>
+<p>80-84</p>
+<p>2983 (0) A representative consultative council recommended.</p>
+<p>3194 (B) Factors in the prosperity of the realm i CHAPTER</p>
+<p>VERSE (86-94). The capital city.</p>
+<p>3228 Graded officials.</p>
+<p>3261 Taxation, treatment of undesirables, secret informers, and care of Brahmans.</p>
+<p>88, 89</p>
+<p>3302 Counsels on good government given by</p>
+<p>90, 91 rishi Utathya to King Mandhitri.</p>
+<p>3362 Counsels on good government given by Vamadeva to Vasumanas.</p>
+<p>92-94</p>
+<p>3463 (C) On the conduct of war (95-106). Subdue neighbouring peoples peaceably, if possible. When Kshatriyas fight with Kshatriyas the rules of fair fighting must be, observed, but such rules do not apply to the common soldiery.</p>
+<p>3535 Slaughter in war is no obstacle to the winning of Svarga, but a means to it. For the Kshatriya, battle itself is the equivalent of a sacrifice. This was stated by Janaka to</p>
+<p>97-99; his soldiery.</p>
+<p>3581 Directions for the conduct of war, includ-</p>
+<p>'100-103 ing weapons, etc., and treatment of foes.</p>
+<p>3682 What to do in case of defeat. The king of Koégala, when defeated by Janaka, nobly repudiated advice given him to resort to treachery.</p>
+<p>‘104-106</p>
+<p>3847 (D) General counsels on morality and good government (107-30). The importance of retaining the loyalty of the court and nobles.</p>
+<p>107</p>
+<p>3957 The greatest of all virtues is respect for father, mother and guru.</p>
+<p>108</p>
+<p>3989 Under what conditions falsehood is permissible.</p>
+<p>109</p>
+<p>4023 Success in life follows virtuous living and piety toward Krishna Narayana.</p>
+<p>110</p>
+<p>4053</p>
+<p>No minister is to be condemned on mere</p>
+<p>CHAPTER</p>
+<p>VERSE suspicion.</p>
+<p>Story of a virtuous jackal, who loyally served a tiger until he was distrusted.</p>
+<p>111</p>
+<p>4083</p>
+<p>Indolence is fatal to success in life. Story of a lazy camel.</p>
+<p>112</p>
+<p>4173</p>
+<p>It is better to yield to a stronger foe than to resist him.</p>
+<p>113</p>
+<p>4196</p>
+<p>Both anger and argument are wasted on an ignorant person.</p>
+<p>114</p>
+<p>4210</p>
+<p>It is disastrous to place an unfit person in a position of authority.</p>
+<p>Story of a dog who was spoiled by being temporarily changed into a Sarabha.</p>
+<p>115-119</p>
+<p>4231</p>
+<p>Summary enumeration of the duties of kings.</p>
+<p>120)</p>
+<p>4351 Importance of keeping alive a fear of punishment (danda); a mythological account of which was given to Mandhitri.</p>
+<p>121, 122</p>
+<p>4408 Dharma (conformity to the orthodox customs) is nobler than the pursuit of wealth or pleasure. How it can be attained.</p>
+<p>123)</p>
+<p>4524 Sovereignty depends on the possession of the merit of virtue (sila). How Indra by guile possessed himself of Prahlada’s Sila.</p>
+<p>124</p>
+<p>4549 Hope (or desire) deceives. The thing longed for moves ever further away, like a deer wounded in the chase. Therefore one should not long for the unattainable, but be calm and contented.</p>
+<p>125-128</p>
+<p>4622 A son’s obligation to his parents is fulfilled by truth, purity and austerities. Heaven (svarga) is attained by horse sacrifice and by liberal gifts to Brahmans. So Yama taught Gautama.</p>
+<p>129</p>
+<p>4716 If a king has lost his royal position he must not succumb to his fate, nor relinquish his right; he must use every available méans</p>
+<p>CHAPTER</p>
+<p>VERSE to regain his position. Under such conditions he is not bound by the ordinary rules of caste, and may draw to any extent upon the possessions of his subjects.</p>
+<p>130</p>
+<p>4727 89. Apad-dharma-parva. (2) CONDUCT IN TIME OF CALAMITY When defeated, submit temporarily if it can be done with safety. Otherwise sell your life dearly.</p>
+<p>131</p>
+<p>4779 Brahmans must on no account be allowed to suffer, even though others do, for the whole world exists only for their benefit. But the path of duty is often difficult to find.</p>
+<p>132</p>
+<p>4793 As nothing can be accomplished without money, a king must by any means obtain possession of wealth.</p>
+<p>133, 134</p>
+<p>4815 Even robbers (dasyus) often abstain from injuring women, children and Brahmans. Story of Kavyavya, who was such a dasyu.</p>
+<p>135</p>
+<p>4851 The property of gods and Brahmans must never be taken by the king; but that of others may be freely appropriated for the maintenance of the army and of sacrifices.</p>
+<p>136</p>
+<p>4878 A resourceful man will find a way of escape where an indolent man will go under. Story of three fishes, of which one was caught and two escaped.</p>
+<p>137</p>
+<p>4889 Trust only those whose interests are bound up with your own. Story of a mouse, who thus escaped a fourfold danger from cat, mungoose, owl and hunter.</p>
+<p>138</p>
+<p>4913 Mistrust those to whom you have once done an injury. Story of the pet parrot Pijani of Kampalya, which, having injured the king’s son, would not consent any longer</p>
+<p>CHAPTER ‘Verse</p>
+<p>139} to trust the king, but wisely went far away.</p>
+<p>5133 Bharadvaja’s counsel to King Satrunjaya was that, for the purpose of gaining or extending his power, a king must employ any kind of cunning, dissemblance or treachery until he gets an opportunity to crush his foe; then let him do it ruthlessly and finally.</p>
+<p>140:</p>
+<p>5247</p>
+<p>In times of lawlessness or famine a Brahman may break caste to save his life. Visvamitra, in a famine after a twelve-years’ drought, ate Chandala food and justified the</p>
+<p>5319 act. ‘ One must be guided by circumstances as; to whether it would be right to follow: Visvamitra’s example. The only rule that under no circumstances may be broken, is. the duty of honouring the Brahmans and treating them as gods.</p>
+<p>5421 He who succours the distressed and needy will not miss the reward of heaven. A pair of pigeons immolated themselves for the ' fowler who had sheltered them. This led to the fowler’s conversion to better ways; and all three went to heaven.</p>
+<p>143-149</p>
+<p>5459 The instruction which Indrota Saunaka, gave to Janamejaya of old (!)—who had incurred the guilt of Brahmanicide—as to the various ways in which sins of indiscretion could be expiated.</p>
+<p>150-152</p>
+<p>5594 Was there ever a case of resuscitation after death? Bhishma knew of only one instance. In that case Siva had restored to life the corpse of a Brahman infant, to save it from the vultures by day and the jackals by night, on account of its parents’ deep affection.</p>
+<p>153</p>
+<p>5675 A weak king should never excite the hostility of one stronger than himself. Story Cxarrzr</p>
+<p>VERSE of a salmali tree, which defied the god of wind and was immediately stripped by the wind of its foliage. 154-157</p>
+<p>5801</p>
+<p>All sin is traceable to inordinate desire (lobha), to which even the learned are subject. It can only be conquered by men of detached mind, who have neither fear of nor desire for anything. Ignorance (ajfiana) is the same thing as covetousness. 1158-159</p>
+<p>5877</p>
+<p>Of all virtues, the greatest is self-control; (dama). The beautiful characteristics of the; self-controlled person (danta) are enumerat-; ed. He lays up no merit calling for rebirth,; but goes straight to the eternal region of; Brahma. Yudhishthira in delight says, that to hear such teaching is like sipping nectar. Bhishma, continuing, says self-control is attained by tapa (self-mortification), on which Brahma and all the world depend. 160-161</p>
+<p>5926 All the thirteen virtues are forms of satya (truth), which is worth more than a thousand; horse sacrifices. The opposite thirteen vices all spring from inordinate desire (lobha). !162-163</p>
+<p>5977 The characteristics of a bad man (nri- |! &#36;amsa). A Brahman in need must be supplied 164</p>
+<p>6026 with all he wants, at whatever cost to others. No sacrifice avails without fees to Brahmans. The expiations proper to various classes 165a</p>
+<p>6039 of sins against caste and morality. The sword (asi) was first called into being 165b</p>
+<p>6065 out of the sacrificial fire by Brahma for the destruction of the Danavas, and has since been handed down to successive generations. The use of the bow began with Prithu.</p>
+<p>166</p>
+<p>6120 An interlude, in which the Pandava bro-</p>
+<p>CHAPTER</p>
+<p>VERES thers and friends discuss the comparative importance of the four objects of human pursuit (dharma, artha, kama, moksha)— Vidura favouring the first, Arjuna the second, Bhima the third, and Yudhishthira the</p>
+<p>167</p>
+<p>6210 fourth. (Bhishma resumes his discourse.) The kinds of persons whose friendship</p>
+<p>168a</p>
+<p>6264 should be sought or avoided. The contemptible character of the ungrateful, illustrated by the story of Gautama, a Brahman who lived as a robber (dasyu) and killed his benefactor, and whose flesh,</p>
+<p>'168bwhen himself killed, not even Rakshasas and</p>
+<p>173</p>
+<p>6291 Dasyus would bemean themselves to eat. 90. Moksha-dharma-parva (of moksha).</p>
+<p>(3) EMANCIPATION FROM LIABILITY</p>
+<p>TO REBIRTH In view of the uncertainty of life, and the certainty of death, the highest object of pursuit for all classes is moksha. It is attainable by renunciation (tyagah) of all worldly possessions and of desire for them. With nothing to lose one has nothing to fear, and gains a tranquillity surpassing all the joys of svarga. Some striking teaching and testimonies to this effect are cited from Senajit’s preceptor and the converted courtesan Pingala (174), from Medhavi (175), Sampaka (176), Manki and Suka (177), King Janaka and rishi Bodhya (178), and a serenely placid wandering Brahman who attracted the notice of Prahlada (179).</p>
+<p>174-179</p>
+<p>6457 All desires must be dead. Even to desire death itself is a form of cupidity, and will necessitate rebirth (180). There is no escap-</p>
+<p>CHAPTER</p>
+<p>VERSE ing rebirth except by that knowledge (of identity with the one eternal Atman) which leaves no trace of karma behind.</p>
+<p>180, 181</p>
+<p>6690 Rishi Bhrigu, in a great conversation with rishi Bharadvaja, answered the questions of the latter as follows (182-192):</p>
+<p>(a) The elements. Brahma created the five elements from his mind, in the order—ether, water, fire, wind, earthand these five elements are traceable in all material things.</p>
+<p>182-184]</p>
+<p>6765</p>
+<p>(b) Life and death. Dissolution of the elements at death does not mean dissolution of the indwelling jiva (life or personality), which never dies, although invisible. It is the eternal Atman, which when united with the elements is called Kshetrajiia, and unattached is Parabrahma.</p>
+<p>185-187;</p>
+<p>6866</p>
+<p>(c) Caste distinctions. All men were originally Brahman. It was men’s actions, as they were swayed by the three gunas, ' that brought about the rise of inferior castes. As Brahmans retain in largest measure the primeval purity, it is easier for them than for others to attain the chief glory of man—viz. that self-mastery which consists of the entire suppression of desire and aversion.</p>
+<p>188-189</p>
+<p>6930</p>
+<p>(d) Good and evil. Satyam (truth or genuineness) is identical with all that is, good, and is the way to happiness. Asatya is the way to misery. The various forms of satya (goodness) lead to appropriate /190forms of happiness.</p>
+<p>119a</p>
+<p>6968</p>
+<p>(e) The manner of the four stages</p>
+<p>191b (a&#36;ramas) of a Brahman’s life.</p>
+<p>6989</p>
+<p>(f) The other world (Paraloka) is the</p>
+<p>CHAPTER</p>
+<p>VERSE holy land north of Himavat, whose inhabitants are all righteous and where there is no sin or strife (or rebirth). Our present world, on the other hand, is a scene of action (karma-bhimi) and calls for rebirth.</p>
+<p>192</p>
+<p>7002</p>
+<p>Rules for daily life—as to meals, sleep, ablutions and social intercourse.</p>
+<p>193</p>
+<p>7032</p>
+<p>Of the five elements and the senses. The buddhi is related to the witnessing (but not acting) Atman as a fish is to the water—not</p>
+<p>194! one with it, but yet not separated from it.</p>
+<p>7066 Of yogabhydsa (the practice of yoga) and the incomparable peace it gives.</p>
+<p>195</p>
+<p>7129 Of japa (the silent repetition of Vedic texts), and the conditions to be fulfilled if this i is to lead to union with the Atman.</p>
+<p>196-198</p>
+<p>7151 How a certain Brahman, absorbed deeply in japa, declined boons offered him by the gods and by Ikshvaku. A proposal that the king and the Brahmans should exchange merits ends in each retaining his own and</p>
+<p>1199, 200 both being absorbed in Brahma.</p>
+<p>7198 Various metaphors and analogies, to illustrate the relation of the unseen everlasting Atman to the material universe and to living beings. That no one can see the Atman is no disproof of its existence; who has seen the other side of the Moon or of Himavat, or Rahu? (203). ‘Truth (reality) is not perceived by a mind agitated by conflicting interests, desire and aversion, joy and sorrow, any more than a clear reflection in disturbed water (204). Analogies of the touchstone revealing gold, the single thread in a bead necklace, and the one soil nourishing a varied vegetation (205-6).</p>
+<p>201-206</p>
+<p>7365 The greatness of Vishnu, Narayana, the foremost of Beings, from whom sprang! Cuarrer Vinst Brahmi the Creator, and through Brahmi the Seven Prajapatis. The legendary genealogy of their descendants is given. Non-Aryan races (11 enumerated) arose in the Treta age. List of 38 rishis in the four quarters. :207, 208 7578 How Vishnu assumed the form of a! roaring boar to destroy the Danavas. 209, 7604 Of Yoga. The relation of the Unmani- ' fested Primal Cause, Vasudeva, to the Mani- .; fested Universe is as that of the wind to the dust which it lifts (that is, pervading and acting upon it, but not identified with it). The knowledge of this distinction (between the Manifest and Unmanifest) is the .; highest knowledge (tattva). To attain it one must practice yoga, which destroys ignorance. This demands celibacy, fasting, japa, austere living, self-restraint, and leads to emancipation. 210-217, 7641 The instruction which Panchasikha gave Janadeva of Mithila concerning emancipa- - tion, the continuance of life after death, the — identity of the personality in successive ‘ births, and renunciation. 218, 219: 7881 The way to a harmonized and contented - life is by habitual self-control (220-21) and detachment from outward circumstances, however unfavourable. This is illustrated by ‘ the testimony of Prahlada (223), Bali, the son of Virochana (224, 5, 7) and Namuchi (226). ' Prosperity waxes or wanes with virtue (228). _ Narada is set forth as the model man, universally admired (230). :220-230; 7984 The instruction which Vyasa gave to his son Suka, on:</p>
+<p>(a) The divisions of time (231).,</p>
+<p>(b) The evolution and dissolution of the Cupra</p>
+<p>VERSE universe (232-3).</p>
+<p>(c) The duties of a Brahman (234-5Sa).</p>
+<p>(d) The Sankhya teaching of the knowledge of the Atman (236-9).</p>
+<p>(e) The yoga pratique of self-discipline (240).</p>
+<p>(f) The two paths—ritual acts and, renunciation of acts (241).</p>
+<p>(g) The four 4sramas, or steps to renunciation (242-5).</p>
+<p>(h) A restatement of the Sankhya psychology and yoga self-discipline, and the power the latter imparts (246-9).</p>
+<p>(i) The paramount importance of con- ' centration on this highest of all objects,; the knowledge of the all-pervading Atman. j (250-5). 231-255</p>
+<p>8478 The origin of death (= VII, 52-4, q.v.) 256-258;</p>
+<p>9144 (Ahimsa (non-injury to any creature) is the general subject of chapters 239-72 and 277, which seem to reflect the influence of Buddhist and Jaina teaching.) (a) Ahimsa commended as the highest, line of conduct. This is enforced by the discourse of the shopkeeper Tuladhara to the - rishi Jajali (261-4), by Vichakhnu’s protest against animal sacrifices (265), by Chirakari’s - reluctance to carry out his father’s order to slay his mother Ahalya (266), and by Satyavat’s plea to his father against capital punishment (267). 259-267</p>
+<p>9229 (b) There being two modes of life approved by the Veda, viz. that of the householder, which includes sacrificing, and that of the sanyasin, which involves no injury to any creature, Syiimaraémi defends the former against Kapila, who extols the latter as alone ' leading to the highest bliss. !268-270</p>
+<p>9596</p>
+<p>(c) Virtue (dharma) alone brings eternal CuapTer</p>
+<p>VERSE reward; the quest for wealth {artha) or pleasure (kama) leads to regrets in the } beyond. i 271</p>
+<p>9755 (d) That ahimsa is the greatest virtue is illustrated by Narada’s story of Satya, who, in ! spite of strong inducements, refused to offer any but mental (that is, bloodless) sacrifices. ; 272</p>
+<p>9811 For the attainment of emancipation, all desire and aversion must be got rid of; and ! { this is effected by the practice of yoga. How the obstacles to yoga are overcome. 273- 274</p>
+<p>9831 Asita Devala’s account of how the Universe was evolved, beginning with the five elements / and going on to the complexity of individual ' personality; and of how these are dissolved again in the reverse order. 275,</p>
+<p>9874 King Janaka an example of the tranquil- :; lity enjoyed by one who has conquered desire and is entirely indifferent to possessions. 276</p>
+<p>9914 Medhavi’s discourse to his father on the universal dread of death, and how it is overcome by following the path of ahimsa and ! offering only mental sacrifices (= 175). 277</p>
+<p>9928 Hirita’s description of the manner of life ! of one who has renounced the world—the sanyasin. ; 278</p>
+<p>9967 How Vritra, when he lost svarga, did not lose courage, and was instructed by Sanatkumf@ra on the pre-eminence of Vishnu, in whom the universe subsists; and how he finally attained the Brahma state, which after many births would be attained also by the Pandavas. 279, 280</p>
+<p>9990 How Indra slew Vritra with the aid of Vishnu; and also of Mahadeva, who afflicted Vritra with fever; and how Indra was freed from the guilt of Brahmanicide. 281, 282</p>
+<p>10098</p>
+<p>How fever originated from a drop of sweat</p>
+<p>CHAPTER</p>
+<p>VERSE from Siva’s browat the destruction of Daksha’s sacrifice; and how it was spread among men and animals and lands.</p>
+<p>283</p>
+<p>10208 (A break in the discourse.)</p>
+<p>A question interposed by King Janamejaya, in reply to which Vaisampayana gives a variant account of the destruction of Daksha’s sacrifice by the agency of Virabhadra and Mahakali; and of how Daksha afterwards praised Siva in a hymn of adoration, and ' received his blessing, and was told of the Pagupata religion.</p>
+<p>284</p>
+<p>10272 (Bhishma’s discourse resumed.) Adhyatma-vidya (spiritual knowledge) consists in knowing the constitution of the universe, and the relation of the soul thereto. ' It is this knowledge that liberates.</p>
+<p>285</p>
+<p>\: 10485 It was by detachment that Samanga got rid of sorrow and fear, and became as happy and free from care as a child (286). The best course for the average unlearned man is to follow the directions of his guru, and to live soberly (287). After a family has been reared let him cast off all relationships, and seek by detachment emancipation for himself, for he is not responsible for wife, or children, or anyone else (288). This was Arishtanemi’s advice. 286-288</p>
+<p>10532 How Uséanas Kavi acquired the name of Sukra (the planet Venus).</p>
+<p>289</p>
+<p>10659 The instruction which Paraéara gave to King Janaka on worthy living and worthy dying; on the origin and duties of the four castes, and the moral duties incumbent on all men. Also the value to all of such self- Cuaprer }VTIAL mastery (tapas) as will rid them of cupidity (lobha). 290-298 10697</p>
+<p>How Prajapati, in the form of a golden swan, instructed the Sadhyas that the way to attain emancipation is by truth, self-control, detachment, and a pure heart. 299: 10992 On Sankhya and Yoga, their differences and greatness. 300, 301! 11037 The instruction which Vasishtha gave to King Karalajanaka on the distinction between Kshara, the destructible, embracing twenty-four sargas, and the twenty-fifth entity, Akshara, which is indestructible; on the different but not inconsistent teachings of the Yogaand Sankhya on emancipation; and onthe contrast between knowledge and non-knowledge (vidya and avidya), and the awakened and unawakened (buddha and abuddha) :302~308; 11214 The excellent precepts for the culture of; virtue given by a Bhargava rishi to King Vasumat.</p>
+<p>309; 11518 Yajiiavalkya’s discourse to King Daivarati on the Sankhya teaching of the evolution and devolution of the universe (311, 312); the three factors in perception (adhyatma, adhibhiita, adhidaivata), and the three gunas (313); of Purusha (soul or spirit) and Avyakta the Unmanifest, i.e. matter (314, 315); also on Yoga, its relations to Sankhya, and its nature and method (316); of the regions attained after death, and the signs of approaching death (317); also of the source of his own knowledge of the Veda, and how it was tested by Visvavasu, the king of the Gandharvas (318). 310-318 11543 Decrepitude and death inescapable, except to those who escape all rebirth.</p>
+<p>319| 11837</p>
+<p>Cuaron it Is it possible to attain emancipation without abandoning the life of a householder? How King Dharmadhvaja claimed to be an emancipate while still carrying on his royal functions, until a female mendicant, Sulabha, made it clear that his claim was</p>
+<p>320; 11852 vain. The earnest words by which Vyasa won over his son Suka from a life of indifference to seek for emancipation. (Suka’s conver-</p>
+<p>321: 12044 sion to a serious life.)</p>
+<p>322; 12138 The good and the evil both reap hereafter as they have sown.</p>
+<p>323-333! 12158 The whole story of Suka’s life. His birth (323, 324); visit to Janaka of Mithila (325), from whom he receives instruction (326); he rejoins his father (327) and with him recites the Veda (328); Narada gives him admirable ethical instruction, which decides him to seek for moksha (329-31); by prolonged yogabhyasa he discovers the path, and soars aloft beyond the phenomenal world, and becomes one with Brahma (332-3).</p>
+<p>Tue NArAyantya (334-351) (a) How in the golden age Sri Bhagavat Krishna explained to Narada the great mystery of the Supreme Spirit who transcends all the gods (334). Narada, wishing to see this Infinite Lord, ascends Mount Meru, and sees the White Island and its inhabitants,</p>
+<p>335; 12650 (b) How King Uparichara (alias Vasu), a follower of the Satvata religion, studied the book of the seven rishis, and at a horse sacrifice had a vision of the Supreme God Narayana, which was denied to his guru</p>
+<p>CHAPTER</p>
+<p>VERSE Brihaspati. Ekata, Dvita and Trita testify that they had seen the White Island and its inhabitants, who were followers of the Pancharatra ritual, but that none could see the Supreme Hari himself.</p>
+<p>336</p>
+<p>12752 (c) How King Vasu, having approved the substitution of vegetable for animal offerings, was brought down from heaven by the curses of the Brahmans, but was afterwards reinstated.</p>
+<p>337)</p>
+<p>12818 (d) How Narada visited the White Island, and, after a hymn of praise, was vouchsafed a vision of Narayana, who told him of his three-fold form (Sankarshana, Pradyumna, Aniruddha) and of his future incarnations; also that Narayana is eternal, whereas Brahma disappears and reappears from kalpa to kalpa.</p>
+<p>338-339</p>
+<p>12861 (340-349. A break in Bhishma’s discourse. Sauti repeats to Saunaka Vaisampdyana’s answers to certain questions asked by Janamejaya.) (a2) How Narayana assigned to the gods and rishis their several duties; and how Brahma was granted a vision of Narayana.</p>
+<p>340</p>
+<p>13007 (b) Krishna explains to Arjuna that Brahmans are the equals of Agni, and have often by their curses brought punishment on the gods themselves. He explains the meanings of his many names, and relates how even Rudra was obliged to humble himself before him.</p>
+<p>341-342</p>
+<p>13129 (c) How Narada made a lengthy stay with Nara and Narayana at Badari, and received an explanation of why even they performed sacrificial rites.</p>
+<p>343-346</p>
+<p>13304 (d) Of the horse-headed form of Vishnu.</p>
+<p>347</p>
+<p>13449 (e) Of the origin of the Satvata religion taught in the Gita, and why all Brahmans do Cxapm eae</p>
+<p>13847 not follow it.</p>
+<p>348</p>
+<p>(f) of Vyasa’s relations to Narayana (349), and how Brahma worshipped Purushottama (350, 351).</p>
+<p>349-351</p>
+<p>13637 (Bhishma’s discourse resumed.)</p>
+<p>That there are many roads to emancipation. How a Brahman was seen by a Naga to enter into union with the sun (Siirya) through having observed the Uncha vow.</p>
+<p>352-365</p>
+<p>13764</p>
+<p>XIII. ANUSASANA-PARVA (Bhishma’s discourse continued, till his death.) 91. Anusdsanika-parva. Yudhisthira’s conscience need not be troubled about blood-guiltiness, for guilt cannot be attributed to the Atman, which is a passive spectator; nor to the slayer, who is only the agent. Men’s fate is due solely to their karma. This is illustrated by the story of a snake and death, who both repudiated responsibility for the death of a boy from a snake-bite. Death has no power over a man who, even at the price of his wife’s honour, keeps his promise to a Brahman. Story of King Sudargana, Queen Oghavati, and a Brahman guest. The mighty deeds of Visvamitra, which led to his attaining Brahmanhood.</p>
+<p>181 How it came about that Visvamitra, who was of mixed Brahman and Kshatriya parentage, was born in the Kshatriya caste with Brahman qualities, and his nephew,</p>
+<p><em>Scan pages 62–79 of the <a href="https://archive.org/details/dli.ernet.506022">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="stri-parva.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 13. STRI-PARVA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+13. STRI-PARVA
+</div>
+</div>
+</a>
+<a href="anusasana-parva.html" class="md-footer__link md-footer__link--next" aria-label="Next: 15. ANUSASANA-PARVA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+15. ANUSASANA-PARVA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
