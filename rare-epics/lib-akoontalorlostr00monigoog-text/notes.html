@@ -1,0 +1,772 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-akoontalorlostr00monigoog-text/notes.html">
+<link rel="prev" href="act-vii.html">
+<link rel="next" href="../lib-aninvestigation00harrgoog-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a1322a3bfc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>NOTES - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#notes_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+NOTES
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Śakoontalá (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sakoontala-or-the-lost-ring.html" class="md-nav__link">
+<span class="md-ellipsis">
+SAKOONTALA: OR, THE LOST RING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="persons-represented.html" class="md-nav__link">
+<span class="md-ellipsis">
+PERSONS REPRESENTED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-for-the-pronunciation-of-the-proper-names.html" class="md-nav__link">
+<span class="md-ellipsis">
+RULES FOR THE PRONUNCIATION OF THE PROPER NAMES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sakoontala-or-the-lost-ring-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. SAKOONTALA; OR, THE LOST RING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prologue.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. PROLOGUE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="act-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ACT I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="act-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. ACT II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prelude-to-act-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. PRELUDE TO ACT III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="act-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ACT III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prelude-to-act-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. PRELUDE TO ACT IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="act-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ACT IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="act-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. ACT V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prelude-to-act-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. PRELUDE TO ACT VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="act-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ACT VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="act-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. ACT VII
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+NOTES
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="notes.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+NOTES
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes_1" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes_1" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="notes">NOTES<a class="headerlink" href="#notes" title="Permanent link">&para;</a></h1>
+<h2 id="notes_1">NOTES<a class="headerlink" href="#notes_1" title="Permanent link">&para;</a></h2>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0298.jpg" alt="Page 298 of the scan: a picture, a plate or a page with little text." loading="lazy" width="651" height="928">
+<figcaption><strong>Scan page 298.</strong> Page 298 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 268–298 of the <a href="https://archive.org/details/akoontalorlostr00monigoog">original scan</a>.</em></p>
+<p><sup id="fnref:p268-1"><a class="footnote-ref" href="#fn:p268-1">1</a></sup><sup id="fnref:p268-2"><a class="footnote-ref" href="#fn:p268-2">2</a></sup><sup id="fnref:p268-3"><a class="footnote-ref" href="#fn:p268-3">3</a></sup><sup id="fnref:p269-1"><a class="footnote-ref" href="#fn:p269-1">4</a></sup><sup id="fnref:p269-2"><a class="footnote-ref" href="#fn:p269-2">5</a></sup><sup id="fnref:p269-3"><a class="footnote-ref" href="#fn:p269-3">6</a></sup><sup id="fnref:p269-4"><a class="footnote-ref" href="#fn:p269-4">7</a></sup><sup id="fnref:p269-5"><a class="footnote-ref" href="#fn:p269-5">8</a></sup><sup id="fnref:p270-1"><a class="footnote-ref" href="#fn:p270-1">9</a></sup><sup id="fnref:p270-2"><a class="footnote-ref" href="#fn:p270-2">10</a></sup><sup id="fnref:p270-3"><a class="footnote-ref" href="#fn:p270-3">11</a></sup><sup id="fnref:p271-1"><a class="footnote-ref" href="#fn:p271-1">12</a></sup><sup id="fnref:p271-2"><a class="footnote-ref" href="#fn:p271-2">13</a></sup></p>
+<p>Ws This throbbing arm, A quivering sensation in the right arm was supposed by the Hinds to<sup id="fnref:p272-1"><a class="footnote-ref" href="#fn:p272-1">14</a></sup><sup id="fnref:p272-2"><a class="footnote-ref" href="#fn:p272-2">15</a></sup><sup id="fnref:p272-3"><a class="footnote-ref" href="#fn:p272-3">16</a></sup><sup id="fnref:p272-4"><a class="footnote-ref" href="#fn:p272-4">17</a></sup><sup id="fnref:p272-5"><a class="footnote-ref" href="#fn:p272-5">18</a></sup><sup id="fnref:p273-1"><a class="footnote-ref" href="#fn:p273-1">19</a></sup><sup id="fnref:p273-2"><a class="footnote-ref" href="#fn:p273-2">20</a></sup><sup id="fnref:p273-3"><a class="footnote-ref" href="#fn:p273-3">21</a></sup> symnbolical of the struggles between the military and Brfhmanical classes), which ended in the defeat of Visw&amp;mitra, whose vexation was such, that he devoted himself to austerities in the hope of attaining the condition of a Brahman. The R&amp;amfyana recounts how, by gradually increasing the rigour of his penance through thousands of years, he successively earned<sup id="fnref:p274-1"><a class="footnote-ref" href="#fn:p274-1">22</a></sup><sup id="fnref:p274-2"><a class="footnote-ref" href="#fn:p274-2">23</a></sup><sup id="fnref:p275-1"><a class="footnote-ref" href="#fn:p275-1">24</a></sup><sup id="fnref:p275-2"><a class="footnote-ref" href="#fn:p275-2">25</a></sup><sup id="fnref:p275-3"><a class="footnote-ref" href="#fn:p275-3">26</a></sup><sup id="fnref:p275-4"><a class="footnote-ref" href="#fn:p275-4">27</a></sup><sup id="fnref:p275-5"><a class="footnote-ref" href="#fn:p275-5">28</a></sup><sup id="fnref:p275-6"><a class="footnote-ref" href="#fn:p275-6">29</a></sup><sup id="fnref:p276-1"><a class="footnote-ref" href="#fn:p276-1">30</a></sup><sup id="fnref:p276-2"><a class="footnote-ref" href="#fn:p276-2">31</a></sup><sup id="fnref:p277-1"><a class="footnote-ref" href="#fn:p277-1">32</a></sup><sup id="fnref:p277-2"><a class="footnote-ref" href="#fn:p277-2">33</a></sup><sup id="fnref:p277-3"><a class="footnote-ref" href="#fn:p277-3">34</a></sup><sup id="fnref:p277-4"><a class="footnote-ref" href="#fn:p277-4">35</a></sup><sup id="fnref:p277-5"><a class="footnote-ref" href="#fn:p277-5">36</a></sup><sup id="fnref:p278-1"><a class="footnote-ref" href="#fn:p278-1">37</a></sup><sup id="fnref:p278-2"><a class="footnote-ref" href="#fn:p278-2">38</a></sup><sup id="fnref:p278-3"><a class="footnote-ref" href="#fn:p278-3">39</a></sup><sup id="fnref:p278-4"><a class="footnote-ref" href="#fn:p278-4">40</a></sup><sup id="fnref:p279-1"><a class="footnote-ref" href="#fn:p279-1">41</a></sup><sup id="fnref:p279-2"><a class="footnote-ref" href="#fn:p279-2">42</a></sup><sup id="fnref:p279-3"><a class="footnote-ref" href="#fn:p279-3">43</a></sup><sup id="fnref:p280-1"><a class="footnote-ref" href="#fn:p280-1">44</a></sup><sup id="fnref:p280-2"><a class="footnote-ref" href="#fn:p280-2">45</a></sup><sup id="fnref:p280-3"><a class="footnote-ref" href="#fn:p280-3">46</a></sup><sup id="fnref:p280-4"><a class="footnote-ref" href="#fn:p280-4">47</a></sup><sup id="fnref:p281-1"><a class="footnote-ref" href="#fn:p281-1">48</a></sup><sup id="fnref:p281-2"><a class="footnote-ref" href="#fn:p281-2">49</a></sup><sup id="fnref:p281-3"><a class="footnote-ref" href="#fn:p281-3">50</a></sup><sup id="fnref:p282-1"><a class="footnote-ref" href="#fn:p282-1">51</a></sup><sup id="fnref:p282-2"><a class="footnote-ref" href="#fn:p282-2">52</a></sup><sup id="fnref:p282-3"><a class="footnote-ref" href="#fn:p282-3">53</a></sup><sup id="fnref:p283-1"><a class="footnote-ref" href="#fn:p283-1">54</a></sup><sup id="fnref:p283-2"><a class="footnote-ref" href="#fn:p283-2">55</a></sup><sup id="fnref:p283-3"><a class="footnote-ref" href="#fn:p283-3">56</a></sup><sup id="fnref:p283-4"><a class="footnote-ref" href="#fn:p283-4">57</a></sup><sup id="fnref:p283-5"><a class="footnote-ref" href="#fn:p283-5">58</a></sup><sup id="fnref:p284-1"><a class="footnote-ref" href="#fn:p284-1">59</a></sup><sup id="fnref:p284-2"><a class="footnote-ref" href="#fn:p284-2">60</a></sup><sup id="fnref:p284-3"><a class="footnote-ref" href="#fn:p284-3">61</a></sup><sup id="fnref:p284-4"><a class="footnote-ref" href="#fn:p284-4">62</a></sup><sup id="fnref:p284-5"><a class="footnote-ref" href="#fn:p284-5">63</a></sup><sup id="fnref:p285-1"><a class="footnote-ref" href="#fn:p285-1">64</a></sup><sup id="fnref:p285-2"><a class="footnote-ref" href="#fn:p285-2">65</a></sup><sup id="fnref:p285-3"><a class="footnote-ref" href="#fn:p285-3">66</a></sup><sup id="fnref:p285-4"><a class="footnote-ref" href="#fn:p285-4">67</a></sup><sup id="fnref:p286-1"><a class="footnote-ref" href="#fn:p286-1">68</a></sup><sup id="fnref:p286-2"><a class="footnote-ref" href="#fn:p286-2">69</a></sup><sup id="fnref:p287-1"><a class="footnote-ref" href="#fn:p287-1">70</a></sup><sup id="fnref:p287-2"><a class="footnote-ref" href="#fn:p287-2">71</a></sup><sup id="fnref:p287-3"><a class="footnote-ref" href="#fn:p287-3">72</a></sup><sup id="fnref:p287-4"><a class="footnote-ref" href="#fn:p287-4">73</a></sup><sup id="fnref:p287-5"><a class="footnote-ref" href="#fn:p287-5">74</a></sup><sup id="fnref:p288-1"><a class="footnote-ref" href="#fn:p288-1">75</a></sup><sup id="fnref:p288-2"><a class="footnote-ref" href="#fn:p288-2">76</a></sup><sup id="fnref:p288-3"><a class="footnote-ref" href="#fn:p288-3">77</a></sup><sup id="fnref:p288-4"><a class="footnote-ref" href="#fn:p288-4">78</a></sup><sup id="fnref:p289-1"><a class="footnote-ref" href="#fn:p289-1">79</a></sup><sup id="fnref:p290-1"><a class="footnote-ref" href="#fn:p290-1">80</a></sup><sup id="fnref:p292-1"><a class="footnote-ref" href="#fn:p292-1">81</a></sup></p>
+<p>NOTES, Pay<sup id="fnref:p294-1"><a class="footnote-ref" href="#fn:p294-1">82</a></sup><sup id="fnref:p294-2"><a class="footnote-ref" href="#fn:p294-2">83</a></sup><sup id="fnref:p295-1"><a class="footnote-ref" href="#fn:p295-1">84</a></sup><sup id="fnref:p296-1"><a class="footnote-ref" href="#fn:p296-1">85</a></sup><sup id="fnref:p296-2"><a class="footnote-ref" href="#fn:p296-2">86</a></sup></p>
+<p>123 The earth's seven seu-girt isles, According to the mythical geography of the Hind&amp;s, the earth consisted of seven islands, or rather insular continents, surrounded by seven seas, That inhabited by men was called Jambudwipa, and was in the centre, having in the middle of it the sacred mountain Meru or Sumeru, a kind of Mount Olympus, inhabited by the gods. About Jambu flowed the sea of salt-water which extends to the second Dwipa, called Plaksha, which is in its turn surrounded by a sea of sugar-cane juice. And so with the five other Dwipas, viz., Si:lmali, Kusa, Krauncha, Saka and Pushkara, which are severally surrounded by the seas of wine, clarified butter, curds, milk and fresh-water.</p>
+<p>129 Bharata. The name Bharata is derived from the root bhri (fero) ‘to support.’ Many Indian princes were so named, but the most celebrated was this son of Dushyanta and Sakoontala, who so extended his empire that from him the whole of India was called Bharata-varsha or Bhérata-varsha; and whose descendants, the sons of Dhritarfshtra and Pandu, by their quarrels, formed the subject of the great epic poem called Mah&amp;bhérata, The Hinds at the present day continue to call India by the name Bharata-varsha.</p>
+<p>130 The Sage Bharata., The Bharata here intended must not be confounded with the young prince. He was a holy sage, the director or manager of the gods’ dramas, and inventor of theatrical representations in general. He wrote a work containing precepts and rules relating to every branch of dramatic writing, which appears to have been lost, but is constantly quoted by the commentators.</p>
+<p>131 Saraswati. The wife of the god Brahm&amp;. She is the goddess of speech and eloquence, patroness of the arts and sciences, and inventress of the Sanskrit language. There is a festival still held in her honour for two days, about February in every year, when no Hind4 will touch a pen or write a letter. The courts are all closed accordingly.</p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p268-1">
+<p>Isa preserve you. That is to say, ‘the Supreme Lord,’ a name given to the god Siva, the Destroyer ; who is associated with Brahm4, the Creator, and Vishnu, the Preserver: constituting with them the Hinda Triad. K&amp;lid&amp;sa indulges the religious predilections of his fellow-townsmen by beginning and. ending the play with a prayer to Siva, who had a large temple in Ujjayini, the modern Oujein, the city of Vikram&amp;ditya, situated north-eastward from Gujarft.&#160;<a class="footnote-backref" href="#fnref:p268-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p268-2">
+<p>In these eight forms. The worshippers of Siva, who were Pantheists in the sense of believing that Siva was himself all that exists, as well as the cause of all that is, held that there were eight different manifestations of their god, called Rudras; and that these had their types in the eight visible forms enumerated here. The HindGs reckon five elements. The most subtle is ether (dkdea), supposed to convey sound, which is its peculiar attribute or property (guna). The next element—Air, has for its properties, sound and feeling. The third—Fire, has sound, feeling and colour. The fourth—Water, has sound, feeling, colour, and taste. The fifth—Karth, has all the other properties, with the addition of smell.&#160;<a class="footnote-backref" href="#fnref:p268-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p268-3">
+<p>An audience of educated and discerning men. Lit. ‘ An audience, who are chiefly men of education and discernment.’ Few could have been present at these dramatic representations excepting learned and educated men. The mass of the composition being in Sanskrit; would not have been intelligible to the vulgar and illiterate.&#160;<a class="footnote-backref" href="#fnref:p268-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p269-1">
+<p>Sakoontald, or the Lost Ring. The literal title is ‘Sakoontal&amp; recognised by the token or ring.’&#160;<a class="footnote-backref" href="#fnref:p269-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p269-2">
+<p>The present Summer season. Hind&amp; poets divide the year into six seasons of two months each, viz. 1. Spring (Vasanta), beginning about the middle of March ; or, according to some, February. 2. Summer (Grishma). 3. Rains (Varsha). 4. Autumn (Sarad). 6. Winter (Hemanta). 6. Dews (Sisira). Practically, however, there are only three seasons in India. 1. The hot season, 2. The rains. 3. The cold weather. In Lower Bengal and Behar, the first of these seasons begins in March, the second in June, and the third in November. The temperature of the cold season is highly exhilarating, and the climate is then superior to that of any portion of the English year. In Calcutta, this season continues for about three months ; in Upper India, for about five; and in the Panj&amp;b for about seven. The rains in Bengal Proper are more violent and protracted than in Hinddst4n and the Panjab. In the latter country they hardly last for more than two months, and even then only fall at intervals. Plays were acted on solemn and festive occasions, on lunar holidays, and especially at the changes of the seasons, N&#160;<a class="footnote-backref" href="#fnref:p269-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p269-3">
+<p>Of fragrant Pdtalas, The P&amp;tala or trumpet-flower ; Bignonta suave-olens.&#160;<a class="footnote-backref" href="#fnref:p269-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p269-4">
+<p>With sweet Sirisha JSlowers. The flowers of the Acacia Sirisha were used by the HindG women as ear-ornaments.</p>
+<p>. 8 King Dushyanta. For the genealogy of King Dushyanta see Introduction, page xxiv.&#160;<a class="footnote-backref" href="#fnref:p269-4" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p269-5">
+<p>That wields the trident. Siva is culled Pinakin, that is, ‘armed with a trident;’ or, according to some, a bow named Pin&amp;ka. Siva, not being invited to Daksha’s sacrifice, was so indignant, that, with his wife, he suddenly presented himself, confounded the sacrifice, dispersed the gods, and chasing Yajna, ‘the lord of sacrifice,’ who fled in the form of a deer, overtook and decapitated him. vo Thetr waving plumes, that late - Fluttered above their brows, are motionless. The Chamarf, or chowrie, formed of the white bushy tail of the Yak, or Bos grunniens, was placed as an ornament between the ears of horses, like the plume of the war-horse of chivalry. The velocity of the chariot caused it to lose its play, and appear fixed in one direction, like a flag borne rapidly against the wind.&#160;<a class="footnote-backref" href="#fnref:p269-5" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p270-1">
+<p>The steeds of Indra and the Sun. That is, the speed of the chariot resembled that of the Wind and the Sun. Indra was the god of the firmament or atmosphere ;—the Jupiter Tonans of Hinda mythology,—and presided over the forty-nine Winds. He has a heaven of his own (Swarga), of which he is the lord; and, although inferior to the three great deities of Hind mythology (Brahm&amp;, Vishnu, and Siva), he is chief of the secondary gods. The Hinds represent the Sun as seated in a chariot, drawn by seven green horses, having before him a lovely youth without legs, who acts as his charioteer, and who is Aruna, or the Dawn personified.&#160;<a class="footnote-backref" href="#fnref:p270-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p270-2">
+<p>Purws race, See Dushyanta’s pedigree detailed at page xxiv of the Introduction.&#160;<a class="footnote-backref" href="#fnref:p270-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p270-3">
+<p>The great sage Kanwa. The sage Kanwa was a descendant of Kasyapa, whom the Hindds consider to have been the father of the inferior gods, demons, man, fish, reptiles, and‘all animals, by his twelve wives. Kanwa was the chief of a number of devotees, or hermits, who had constructed a hermitage on the banks of the river Mflini, and surrounded it with gardens and groves, where penitential rites were performed, and animals were reared for sacrificial purposes, or for the amusement of the inmates. There is nothing new in asceticism, The craving after self-righteousness, and the desire of acquiring merit by self-mortification, is an innate principle of the human heart, and ineradicable even by Christianity. Witness the monastic institutions of the Romish Church, of which Indian penancegroves were the type. The Superior of a modern Convent is but the anti-type of Kanwa; and what is Romanism but humanity developing itself in some of its most inveterate propensities ? He has gone to Soma-tirtha. A place of pilgrimage in the west of India, on the coast of Gujarit, near the temple of Soman&amp;th, or Somn&amp;t, made notorious by its gates, which were brought back from Ghazni by Lord Ellenborough’s orders in 1842, and are now to be seen in the arsenal at Agra. These places of pilgrimage were generally fixed on the bank of some sacred stream, or in the vicinity of some holy spring. The word tértha is derived from a Sanskrit root, trf, ‘to cross,’ implying that the river has to be passed through, either for the washing away of sin, or extrication from some adverse destiny. Thousands of devotees still flock to the most celebrated Tirthas on the Ganges, at Benares, Haridwar, etc. [Skt.] Ingudt. A tree, commonly calJed Ingua, or Jiyaputa, from the fruit of which oil was extracted, which the devotees used for their lamps and for ointment. One synonym for this tree is tdpasa-taru, ‘the anchorite’s tree.’&#160;<a class="footnote-backref" href="#fnref:p270-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p271-1">
+<p>Bark-woven vests, Dresses made of bark, worn by ascetics, were washed in water, and then suspended to dry on the branches of trees.&#160;<a class="footnote-backref" href="#fnref:p271-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p271-2">
+<p>By deep canals. It was customary to dig trenches round the roots of trees, to collect the rain-water. prognosticate union with a beautiful woman. Throbbings of the arm or eyelid, if felt on the right side, were omens of good fortune in men; if on the left, bad omens, The reverse was true of women,&#160;<a class="footnote-backref" href="#fnref:p271-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p272-1">
+<p>The hard acacia’s stem. The Sami tree, a kind of acacia (Acacia Suma), the wood of which is very hard, and supposed by the Hindas to contain fire.&#160;<a class="footnote-backref" href="#fnref:p272-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p272-2">
+<p>The lotus. This beautiful plant, the varieties of which, white, blue, and red, are numerous, bears some resemblance to our water-lily. It is as favourite a subject of allusion and comparison with Hind poets as the rose is with Persian..&#160;<a class="footnote-backref" href="#fnref:p272-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p272-3">
+<p>With the Saivala entwined. The Saivala (Vallisneria), is an aquatic plant, which spreads itself over ponds, and interweaves itself with the lotus, The interlacing of its stalks is compared in poetry to braided hair.&#160;<a class="footnote-backref" href="#fnref:p272-3" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p272-4">
+<p>Yon Kesara tree. The Kesara tree (Mimusops elengt), is the same as the Bakula, frequent mention of which is made in some of the Puranas. It bears a strongsmelling flower, which, according to Sir W. Jones, is ranked among the flowers of the HindG paradise. The tree is very ornamental in pleasure-grounds,&#160;<a class="footnote-backref" href="#fnref:p272-4" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p272-5">
+<p>Would that my union with her were permissible. A Brahman might marry a woman of the military or kingly class next below him, and the female offspring of such a marriage would belong to a mixed caste, and might be lawfully solicited in marriage by a man of the military class, But, if Sakoontalé, were a pure Brahmani woman, both on the mother’s and father’s side, she would be ineligible as the wife of a Kshatriya king. Dushyanta discovers afterwards that she was, in fact, the daughter of the great Viswamitra (see note 27), who was of the same caste as himself, though her mother was the nymph Menak&amp;.&#160;<a class="footnote-backref" href="#fnref:p272-5" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p273-1">
+<p>[Skt.] trust all ts well with your devotional rites. This was the regular formula of salutation addressed to persons engaged in religious exercises.&#160;<a class="footnote-backref" href="#fnref:p273-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p273-2">
+<p>This water that we have brought with us will serve to bathe our guest's feet. Water for the feet Is one of the first things invariably provided for a guest in all Eastern countries. Compare Genesis, xxiv. 32; Luke, vii. 44. If the guest were 2 Brahman or a man of rank, a respectful offering (argha) of rice, fruit, and flowers was next presented. In fact, the rites of hospitality in India were enforced by very stringent regulations. The observance of them ranked as one of the five great sacraments, and no punishment was thought too severe for one who violated them. Ifa guest departed unhonoured from a house, his sins were to be transferred to the householder, and all the merits of the householder were to be transferred to him.</p>
+<p>[Skt.] Sapta-parna tree. A tree having seven leaves on a stalk (Echites scholaris).&#160;<a class="footnote-backref" href="#fnref:p273-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p273-3">
+<p>Viswdmitra, whose family name is Kausika. In the Ramfyana, the great sage Visw&amp;mitra (both king and saint), who raised himself by his austerities from the regal to the Brihmanical caste, is said to be the son of G&amp;dhi, King of Kanuj, grandson of Kusanftha, and ‘great grandson of Kusika or Kusa. On his accession to the throne, in the room of his father GAdhi, in the course of a tour through his dominions, he visited the hermitage of the sage Vasishtha, where the Cow of Plenty, a cow granting all desires, excited his cupidity. He offered the sage untold treasures for the cow; but being refused, prepared to take it by force, A long war ensued between the king and the sage, the title of Royal Saint, Saint, Great Saint, and Brahman Saint. It was not till he had gained this last title that Vasishtha consented to acknowledge his equality with himself, and ratify his admission into the Brahmanical state. It was at the time of ViswAmitra’s advancement to the rank of a Sage, and whilst he was still a Kshatriya, that Indra, jealous of his increasing power, sent the nymph Menak&amp; to seduce him from his life of mortification and continence. The R&amp;m4yana records his surrender to this temptation, and relates that the nymph was his companion in the hermitage for ten years, but does not allude to the birth of Sakoontal&amp; during that period.&#160;<a class="footnote-backref" href="#fnref:p273-3" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p274-1">
+<p>The inferior gods, I am atare, are jealous, According to the Hindé system, Indra and the other inferior deities were not the possessors of Swarga, or heaven, by indefeasible right. They accordingly viewed with jealousy, and even alarm, any extraordinary persistency by a human being in acts of penance, as it raised him to a level with themselves; and, if carried beyond a certain point, enabled him to dispossess them of Paradise. Indra was therefore the enemy of excessive self-mortification, and had in his service numerous nymphs who were called his ‘weapons,’ and whose business it was to impede by their seductions the devotion of holy men.&#160;<a class="footnote-backref" href="#fnref:p274-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p274-2">
+<p>Gautami. The name of the matron or superior of the female part of the society of hermits. Every association of religious devotees seems to have included a certain number of women, presided over by an elderly and venerable matron, whose authority resembled that of an abbess in a convent of nuns,&#160;<a class="footnote-backref" href="#fnref:p274-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-1">
+<p>Kusa-grass. This grass was held sacred by the HindGs, and was abundantly used in all their religious ceremonies. Its leaves are very long, and taper to a sharp reedle-like point, of which the extreme acuteness was proverbial; whence the epithet applied to a clever man, ‘Sharp as the point of Kusa-grass,’ Its botanical name is Poa cynosuroides,&#160;<a class="footnote-backref" href="#fnref:p275-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-2">
+<p>Kuruvaka. A species of Jhinti, or Barlcria, with purple flowers, and covered with sharp prickles.&#160;<a class="footnote-backref" href="#fnref:p275-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-3">
+<p>The jester. See an account of this character in the Introduction, page 21.&#160;<a class="footnote-backref" href="#fnref:p275-3" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-4">
+<p>We have nothing to eat but roast game. The Indian game is often very dry and flavourless.&#160;<a class="footnote-backref" href="#fnref:p275-4" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-5">
+<p>Attended by the Yavana women. Who these women were has not been accurately ascertained. Yavana is properly Arabia, but is also a name applied to Greece. The Yavana women were therefore either natives of Arabia or Greece, and their business was to attend upon the king, and take charge of his weapons, especially his bow and arrows. Professor H. H. Wilson, in his translation of the Vikramorvasi, where the same word occurs (Act V., p. 261), remarks that Tartarian or Bactrian women may be intended.&#160;<a class="footnote-backref" href="#fnref:p275-5" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-6">
+<p>In the dise of crystal. That is, the sun-gem (Surya-kdnta, ‘beloved by the sun,’) a shining stone resembling crystal. Professor Wilson calls it a fabulous stone with fabulous properties, and mentions another stone, the moon-gem (chandrakdnta). It may be gathered from this passage that the sun-stone was a kind of glass lens, and that the Hindds were not ignorant of the properties of this instrument at the time when ‘Sakoontala’ was written.&#160;<a class="footnote-backref" href="#fnref:p275-6" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p276-1">
+<p>Some falling blossom of the jasmine. The jasmine here intended was a kind of double jasmine with a very delicious perfume, sometimes called ‘ Arabian jasmine’ (Jasminum zambac). It was a delicate plant, and, as a creeper, would depend on some other tree for support. The. Arka, or sun-tree (Gigantic Asclepias: Calotropis gigantea), on the other hand, was a large and vigorous shrub. Hence the former is compared to SakoontalA, the latter to the sage Kanwa.</p>
+<p>a7 The mellowed fruit</p>
+<p>Of virtuous actions in some former birth. The doctrine of the transmigration of the soul from one body to another is an essential dogma of the Hinda religion, and connected with is is the belief in the power which every human being possesses of layiug up for himself a store of merit by good deeds performed in the present or former births. Indecd the condition of every person is supposed to derive its character of happiness or misery, elevation or degradation, from the virtues or vices of previous states of being. The consequences of actions in a former birth are called vipdka ; they may be either good or bad, but are rarely unmixed with evil taint. Inthe present comparison, however, they are described as pure and unalloyed. With reference to the first four lines of this stanza, compare Catullus, Carmen Nuptiale, Verse 39.</p>
+<p>‘Ut flos in septis secretus nascitur hortis,</p>
+<p>Ignotus pecori, nullo contusus aratro,</p>
+<p>Quem mulcent aurae, firmat sol, educat imber</p>
+<p>Multi illum pueri, multae optavere puellae</p>
+<p>Idem quum tenui carptus defloruit ungui,</p>
+<p>Nulli illum pueri, nullae optavere puellae</p>
+<p>Sic virgo, dum intacta manet,’ etc.&#160;<a class="footnote-backref" href="#fnref:p276-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p276-2">
+<p>The sixth part of their grain. According to Manu, a king might take a sixth part of liquids, flowers, roots, fruit, grass, cte.; but, even though dying with want, he was not to receive any tax from a Brahman learned in the Vedas,&#160;<a class="footnote-backref" href="#fnref:p276-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p277-1">
+<p>d title only one degree removed from that of a Saint. Dushyanta was a R&jarshi; that is, a man of the military class who had attained the rank of Royal Sage or Saint by the practice of religious austerities. The title of Royal or Imperial Saint was only one degree inferior to that of Saiut. Compare note 27.&#160;<a class="footnote-backref" href="#fnref:p277-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p277-2">
+<p>Chanted by inspired bards. Or celestial minstrels, called Gandharbas, These beings were the musicians of Indra’s heaven, and their business was to amuse the inhabit-- ants of Swarga by singirig the praises of gods, saints, or heroes, Compare note 11.&#160;<a class="footnote-backref" href="#fnref:p277-2" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p277-3">
+<p>In their fierce warfare with the powers of hell. Indra and the other inferior gods (compare note 11) were for ever engaged in hostilities with their half-brothers, the demons called Daityas, who were the giants or Titans of HindG mythology. On such occasions the gods seem to have depended very much upon the assistance they received from mortal heroes..&#160;<a class="footnote-backref" href="#fnref:p277-3" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p277-4">
+<p>Evil demons are disturbing our sacrificial rites. The religious rites and sacrifices of holy men were often disturbed by certain evil spirits or goblins called R&amp;kshasas, who were the determined enemies of piety and devotion. No great sacrifice or religious ceremony was ever carried on without an attempt on the part of these demons to impede its celebration; and the most renowned saints found it necessary on such occasions to acknowledge their dependance on the strong arm of the military class, by seeking the aid of warriors and heroes, The inability of holy men, who had attained the utmost limit of spiritual power, to cope with the spirits of evil, and the superiority of physical force in this respect, is very remarkable,&#160;<a class="footnote-backref" href="#fnref:p277-4" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p277-5">
+<p>Vishnu. Vishnu, the Preserver, was one of the three principal gods. He became incarnate in various forms for the good of mortals, and is the great enemy of the demons, “Like king Trisanku. The story of this monarch is told in the Ramf&amp;yana. He is there described as a just and pious prince of the svlar race, who aspired to celebrate a great sacrifice, hoping thereby to ascend to heaven in his mortal body. After various failures, he had recourse to Visw4mitra, who undertook to conduct the sacrifice, and invited all the gods to be present. They, however, refused to attend; upon which the enraged Viswhmitra, by his own power, transported Trisanku to the skies, whither he had no sooner arrived than he was hurled down again by Indra and the gods; but being arrested in his downward course by the sage, he remained suspended between heaven and earth, forming a constellation in the southern hemisphere.&#160;<a class="footnote-backref" href="#fnref:p277-5" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p278-1">
+<p>Ointment of Usira-root. The root of a fragrant grass (Andropogon muricatum), from which a cooling ointment was made.&#160;<a class="footnote-backref" href="#fnref:p278-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p278-2">
+<p>The very breath of his nostrils, Compare Lam. IV., 20. ‘The breath of our nostrils, the anointed of the Lord, was taken.’&#160;<a class="footnote-backref" href="#fnref:p278-2" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p278-3">
+<p>God of. the flowery shafts. The Hind Cupid, or god of love (Kama), is armed with a bow made of sugar-cane, the string of which consists of bees. He has five arrows, each tipped with the blossom of a flower, which pierce the heart through the five senses; and his favourite arrow is pointed with the chidta, or mango-flower.&#160;<a class="footnote-backref" href="#fnref:p278-3" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p278-4">
+<p>E’en now in thy unbodied essence lurke</p>
+<p>The fire of Siva’s anger. The story is thus told in the Ramfyana. Cupid (K&amp;ma) once approached Siva that he might influence him with love for his wife, Parvati. Siva happened then to be practising austerities, and intent on a vow of chastity. He therefore cursed the god of love in a terrible voice, and at the same time a flash from his eye caused the god’s body to shrivel into ashes. Thus Cupid was made incorporeal, and from that time was called ‘the bodiless one.’&#160;<a class="footnote-backref" href="#fnref:p278-4" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p279-1">
+<p>Like the flame,</p>
+<p>That ever hidden in the secret depths</p>
+<p>Of ocean, lders there This submarine fire was called Aurva, from the following fable. The Rishi Urva, who had gained great power by his austerities, was pressed he created from his thigh a devouring fire, which as soon as it was proby the gods and others to perpetuate his race. He consented, but warned them that his offspring would consume the world. Accordingly, duced, demanded nourishment, and would have destroyed the whole earth, had not Brahma appeared and assigned the ocean as its habitation, and the waves as its food. The spot where it entered the sea was called ‘the mare's mouth.’ Doubtless the story was invented to suit the phenomenon of some marine volcano, which may have exhaled through the water bituminous inflammable gas, and which, perhaps in the form of a horse’s mouth, was at times visible above the sea.&#160;<a class="footnote-backref" href="#fnref:p279-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p279-2">
+<p>Who on his ’scutcheon bears the monster-fish. The Hind Cupid is said to have subdued a marine monster, which was, therefore, painted on his banner.&#160;<a class="footnote-backref" href="#fnref:p279-2" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p279-3">
+<p>The graceful undulation of her gait. Hansa-gdmini, ‘walking like a swan,’ was an epithet for a graceful woman. The Indian law-giver, Manu, recommends that a Brahman should choose for his wife a young maiden, whose gait was like that of a pheenicopter, or flamingo, or even like that of a young elephant. The idea in the original is, that the weight of her hips had caused the peculiar appearance observable in the print of her feet. . Largeness of the hips was considered a great beauty in Hindd women, and would give an undulatory motion to their walk.&#160;<a class="footnote-backref" href="#fnref:p279-3" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p280-1">
+<p>The Madhavi, A large and beautiful creeper (Gertnera racemosa), bearing white, fragrant flowers, to which constant allusion is made in Sanskrit plays.&#160;<a class="footnote-backref" href="#fnref:p280-1" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p280-2">
+<p>Pines to be united with the moon. A complete revolution of the moon, with respect to the stars, being made in twenty-seven days, odd hours, the Hind(s divide the heavens into twenty-seven constellations (asterisms) or lunar stations, one of which receives the moon for one day in each of his monthly journies. As the Moon, Chandra, is considered to be @ masculine deity, the Hinds fable these twenty-seven constellations as his wives, and personify them as the daughters of Daksha. Of these twenty-seven wives, twelve of whom give names to the twelve months, Chandra is supposed to show the greatest affection for the fourth, Rohini, but each of the others, and amongst them Visakh&amp;, is represented as jealous of this partiality, and eager to secure the Moon’s favour for herself. Dushyanta probably means to compare himself to the Moon (he being of the lunar race) and Sakoontala to Visakha.&#160;<a class="footnote-backref" href="#fnref:p280-2" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p280-3">
+<p>Checks its fall, Owing to emaciation and disuse of the bow, the callosities on the fore-arm, usually caused by the bow-string, were not sufficiently prominent to prevent the bracelet from slipping down from the wrist to the elbow, when the arm was raised to support the head. This is a favourite idea with K4lid4sa to express the attenuation caused by love.&#160;<a class="footnote-backref" href="#fnref:p280-3" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p280-4">
+<p>No nuptial rites prevatl. A marriage without the usual ceremonies is called Gandharva. It was supposed to be the form of marriage prevalent among the nymphs of Indra’s heaven. In the 3rd Book of Manu (v. 22), it is included among the various marriage rites, and is said to be an union proceeding entirely from love, or mutual inclination, and concluded without any religious services, and without consulting relatives. It was recognised as a legal marriage by Manu and other law-givers, though it is difficult to say in what respect it differed from unlawful cohabitation. [Skt.] The loving birds doomed by fate to nightly separation. That is, the male and female of the Chakra-v4ka, commonly called Chakwa and Chakwi, or Bréhmani duck (Anas casarca). These birds associate together during the day, and are, like turtle-doves, patterns of connubial affection: but the legend is, that they are doomed to pass the night apart, in consequence of a curse pronounced upon them by a saint whom they had offended. As soon as night commences, they take up their station on the opposite banks of a river, and call to each other in piteous cries. The Benglis consider their flesh to be a good medicine for fever. , 51 The great sage Durvasas. A saint or Muni, represented by the HindG poets as excessively choleric and inexorably severe. The Puranas and other poems contain frequent accounts of the terrible effects of his imprecations on various occasions, the slightest offence being in his eyes deserving of the most fearful punishment. On one occasion he cursed Indra, merely because his elephant let fall a garland he had given to this god; and in consequence of this imprecation all plants withered, men ceased to sacrifice, and the gods were overcome in their wars with the demons.&#160;<a class="footnote-backref" href="#fnref:p280-4" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p281-1">
+<p>Propitiatory offering. Compare Note 26.&#160;<a class="footnote-backref" href="#fnref:p281-1" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p281-2">
+<p>His blushing chartoteer. Compare Note 11.&#160;<a class="footnote-backref" href="#fnref:p281-2" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p281-3">
+<p>Night-loving lotus. Some species of the lotus, especially the white esculent kind, open their petals during the night, and close them during the day, whence the moon is often called the ‘lover, or lord of the lotuses.’&#160;<a class="footnote-backref" href="#fnref:p281-3" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p282-1">
+<p>The very centre of the sacred fire. Fire was an important object of veneration with the Hind&amp;s, as with the ancient Persians. Perhaps the chief worship recommended in the Vedas is that of Fire and the Sun, The holy fire was deposited in a hallowed part of the house, or in a sacred building, and kept perpetually burning. Every morning and evening, oblations were offered to it by dropping clarified butter into the flame, accompanied with prayers and invocations.</p>
+<p>&amp;2 As in the sacred tree the mystic fire. Literally, ‘as the Sami-tree is pregnant with fire.’ The legend is, that the goddess Parvati being one day under the influence of love, reposed on a trunk of this tree, whereby a sympathetic warmth was generated in the pith or interior of the wood, which ever after broke into a sacred flame on the slightest attrition.&#160;<a class="footnote-backref" href="#fnref:p282-1" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p282-2">
+<p>Hastindpur, The ancient Delhi, situated on the Ganges, and the capital of Dushyanta, Its site is about fifty miles from the modern Delhi, which is on the Jumna,</p>
+<p>[Skt.] Een as Yaydti Sarmishthd adored, Sarmishthé was the daughter of Vrisha-parvan, king of the demons, and wife of Yayati, son of Nahusha, one of the princes of the lunar dynasty, and ancestor of Dushyanta. Puru was the son of Yay&amp;ti, by Sarmishth4,&#160;<a class="footnote-backref" href="#fnref:p282-2" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p282-3">
+<p>And for whose encircling bed,</p>
+<p>Sacred Kusa-grass is spread, At a sacrifice, sacred fires were lighted at the four cardinal points, and Kusa-grass was scattered around each fire.</p>
+<p>[Skt.] Koil. The Koil, or Kokil, is the Indian cuckoo. It is sometimes called Parabhrita (‘nourished by another’), because the female is known to leave her eggs in the nest of the crow to be hatched, The bird is as great a favourite with Indian poets as the nightingale with European. One of its names is ‘ Messenger of Spring.’ Its note is a constant subject of allusion, and is described as beautifully sweet, and, if heard on a journey, indicative of good fortune. Everything, however, is beautifal by comparison. The song of the Koil is not only very dissimilar, but very inferior to that of the nightingale.&#160;<a class="footnote-backref" href="#fnref:p282-3" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p283-1">
+<p>The peacock on the lawn</p>
+<p>Ceases its dance. The Indian peacock is very restless, especially at the approach of rain, in which it is thought to take delight. Its circular movements are a frequent subject of allusion with Hinda poets, and are often by them compared to dancing.&#160;<a class="footnote-backref" href="#fnref:p283-1" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p283-2">
+<p>The moonlight of the grove. The name of Sakoontalé’s favourite jasmine, spoken of in the Ist Act. See page 17 of this volume.&#160;<a class="footnote-backref" href="#fnref:p283-2" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p283-3">
+<p>Fig-tree. Not the Banyan-tree (Ficus Indica), nor the Pippala (Ficus religtosa) but the Glomerous Fig-tree (Ficus glomerata), which yields a resinous milky juice from its bark, and is large enough to afford abundant shade.&#160;<a class="footnote-backref" href="#fnref:p283-3" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p283-4">
+<p>The poor female Chakrardka. Compare note 56.&#160;<a class="footnote-backref" href="#fnref:p283-4" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p283-5">
+<p>Like @ young tendril of the sandal-tree torn from tts home in the western mountains,</p>
+<p>The sandal is a large kind of myrtle with pointed leaves (Sirium myrtifolium). The wood affords many highly esteemed perfumes, unguents, etc., and is celebrated for its delicious scent. It is chiefly found on the slopes of the Malaya mountain or Western Ghauts on the Malabar coast, The roots of the tree are said to be infested with snakes. Indeed it seems to pay dearly for the fragrance of its wood : ‘The root is infested by serpents, the blossoms by bees, the branches by monkeys, the summit by bears. In short, there is not a part of the sandal-tree that is not occupied by the vilest impurities.’ —Hitopadesa, verse 162.&#160;<a class="footnote-backref" href="#fnref:p283-5" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p284-1">
+<p>The calm seclusion of thy former home. ‘When the father of a family perceives his own wrinkles and grey hair, committing the care of his wife to his sons, or accompanied by her, let him repair to the woods and become a hermit.’—Manu, VI., 2. It was usual for kings, at a certain time of life, to abdicate the throne in favour of the heir-apparent, and pass the remainder of their days in seclusion.&#160;<a class="footnote-backref" href="#fnref:p284-1" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p284-2">
+<p>A frequent offering to our household gods. This was an offering (Sali) in honour of those spiritual beings called ‘household deities,’ which were supposed to hover round and protect houses. It was made by throwing up into the air in some part of the house, (generally at the door) the remains of the morning and evening meal of rice or grain, uttering at the same time a mantra, or prayer.&#160;<a class="footnote-backref" href="#fnref:p284-2" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p284-3">
+<p>In other states of being, Dim recollections of occurrences in former states of existence are supposed occasionally to cross the mind. Compare note 37.&#160;<a class="footnote-backref" href="#fnref:p284-3" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p284-4">
+<p>The Ohamberlain, The attendant on the women’s apartment. He is generally a Brahman, and usually appears in the plays as a tottering and decrepit old man, leaning on his staff of office.&#160;<a class="footnote-backref" href="#fnref:p284-4" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p284-5">
+<p>The king of serpents on his thousand heads. A mythological serpent, the personification of eternity, and king of the Nagas, or snakes, who inhabit the lowermost of the seven infernal regions, Tis body formed the couch of Vishnu, reposing on the waters of Chaos, whilst his thousand heads were the god’s canopy. He is also said to uphold the world on one of his heads.&#160;<a class="footnote-backref" href="#fnref:p284-5" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p285-1">
+<p>The chamber of the consecrated fire, Compare note 61.&#160;<a class="footnote-backref" href="#fnref:p285-1" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p285-2">
+<p>Two heralds. These heralds were introduced into Hinda plays something in the same manner as a Chorus; and, although their especial duty was to announce, in measured verse, the periods of the day, and particularly the fixed divisions into which the king’s day was divided; yet the strain which they poured forth frequently contained allusions to incidental circumstances. The royal office was no sinecure. From the Dasa-kumira it appears that the day and night were each divided into eight portions of one hour and a half, reckoned from sun-rise; and were thus distributed :—Day—1. The king, being dressed, is to audit accounts; 2. He is to pronounce judgment in appeals; 3. He is to breakfast; 4. He is to receive and make presents; 5. He is to discuss political questions with his ministers; 6.’ He is to amuse himself; 7. He is to review his troops; 8. He is to hold a military council.—Night—1. He is to receive the reports of his spies and envoys; 2. He is to sup or dine; 3. He is to retire to rest after the perusal of some sacred work ; 4 and 5. He is to sleep; 6. He is to rise and purify himself; 7. He is to hold a private consultation with his ministers, and instruct his officers; 8. He is to attend upon the Purohtta or family-priest, for the performance of religious ceremonies, See Wilson’s Hind Theatre, vol. 1, p. 209.&#160;<a class="footnote-backref" href="#fnref:p285-2" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p285-3">
+<p>Feeling a quivering sensation in her right eyelid. Compare note 18.&#160;<a class="footnote-backref" href="#fnref:p285-3" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p285-4">
+<p>The protector of the four classes of the people, the guardian of the four orders of the priesthood. The most remarkable feature in the Hind social system, as depicted in the plays, was the division of the people into four classes or castes :— 1st. The sacredotal, consisting of the Brahmans.—2nd. The military, consisting of fighting men, and including the king himself and the royal family. This class enjoyed great privileges, and must have been practically the most powerful.—ard. The commercial, including merchants and husbandmen.—4th. The servile, consisting of servants and slaves.—Of these four divisions the first alone has been preserved in its purity to the present day, although the R&amp;jputs claim to be the representatives of the second class. The others have been lost in a multitude of mixed castes formed by intermarriage, and bound together by similarity of trade or occupation, With regard to the sacerdotal class, the Brahmans, who formed it, were held to be the chief of all human beings ; they were superior to the king, and their lives and property were protected by the most stringent laws. They were to divide their lives into four quarters, during which they passed through the four orders of the priesthood, viz., as religious students, as householders, as anchorites, and as religious mendicants.&#160;<a class="footnote-backref" href="#fnref:p285-4" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p286-1">
+<p>That he is pleased with tll-assorted unions, The god Brahm&amp; seems to have enjoyed a very unfortunate notoriety as taking pleasure in ill-assorted marriages, and encouraging them by his own example in the case of his own daughter,</p>
+<p>[Skt.] SachPe sacred pool near Sakrdvatdra, Sakra is a name of the god Indra, and Sakrévatéra i is a sacred place of pilgrimage where he descended upon earth. Sachi is his wife, to whom a tirtha, or holy bathing-place, was probably consecrated at the place where Sakoontala had performed her ablutions. Compare Note 14.</p>
+<p>&amp; The wily Koil, Compare Note 66.&#160;<a class="footnote-backref" href="#fnref:p286-1" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p286-2">
+<p>With the discus, or mark of empire tn the lines of his hand. When the lines of the right hand formed themselves into a circle, it was thought to be the mark of a future hero or emperor,&#160;<a class="footnote-backref" href="#fnref:p286-2" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p287-1">
+<p>A most refined occupation, certainly ! Spoken ironically. The occupation of a fisherman, and, indeed, any occupation which involved the sin of slaughtering animals, was considered despicable. Fishermen, butchers, and Icather-sellers, were equally objects of scorn. In Lower Bengal the castes of Jéliyis and Bagdis, who live by fishing, etc., are amongst the lowest, and eke out a precarious livelihood by{thieving and dacoity.&#160;<a class="footnote-backref" href="#fnref:p287-1" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p287-2">
+<p>And he should not forsake tt. The great Hind&amp; law-giver is very peremptory in restricting special occupations (such as fishing, slaughtering animals, basket-making), to the mixed and lowest castes. ‘A man of the lowest caste, who, through covetousness, lives by the acts of the highest, let the king strip of all his wealth and banish. His own business, though badly performed, is pre-ferable to that of another, though well performed.’ (Manu, x. 96.) The sacrifice of animals was enjoined on the priests of the god Siva only.&#160;<a class="footnote-backref" href="#fnref:p287-2" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p287-3">
+<p>Carp. That is, the Rohita, or Rohi (red) fish (Cyprinus rohita), a kind of carp found in lakes and ponds in the neighbourhood of the Ganges. It grows to the length of three feet, is very voracious, and its flesh, though it often has a muddy taste, is edible. Its back is olive-coloured, its belly of a golden hue, its fins and eyes red. This fish is often caught in tanks in Lower Bengal of the weight of twenty-five ur thirty pounds.&#160;<a class="footnote-backref" href="#fnref:p287-3" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p287-4">
+<p>I long to begin binding the flowers round his head. It is evident from the M4lati-M&amp;dhava, and other plays, that a victim, about to be offered as a sacrifice, had a wreath of flowers bound round the head.&#160;<a class="footnote-backref" href="#fnref:p287-4" title="Jump back to footnote 73 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p287-5">
+<p>The great vernal festival. In celebration of the return of Spring, and said to be in honour of Krishna, and of his son K&amp;madeva, the god of Love. It is identified with the Holi or Dol&amp;-yatra, the Saturnalia, or rather, Carnival of the HindGs, when people of all conditions take liberties with each other, especially by scattering red powder and coloured water on the clothes of persons passing in the street, as described in the play called Ratnavali, where the crowd are represented as using syringes and waterpipes. Flowers, and especially the opening blossoms of the mango, would naturally be much employed for decoration at this festival, as an offering to the god of Love. It was formerly held on the full moon of the month Chaitra, or about the beginning of April, but is now celebrated on the full moon of Ph&amp;lguna, or about the beginning of March. The other great Hinda festival, held in the autumn, about October, is called Durg4-pGj&amp;, being in honour of the goddess Durg&amp;. The Holi festival is now so disfigured by unseemly practices and coarse jests that it is reprobated by the respectable natives, and will, probably, in the course of time, either die out or be prohibited by legal enactment.&#160;<a class="footnote-backref" href="#fnref:p287-5" title="Jump back to footnote 74 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-1">
+<p>Am not I named after the Koil ? Compare note 66.&#160;<a class="footnote-backref" href="#fnref:p288-1" title="Jump back to footnote 75 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-2">
+<p>Thy five unerring shafts. Compare note 47.&#160;<a class="footnote-backref" href="#fnref:p288-2" title="Jump back to footnote 76 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-3">
+<p>The amaranth. That is, the Kuruvaka, either the crimson amaranth, or a purple species of Barleria.&#160;<a class="footnote-backref" href="#fnref:p288-3" title="Jump back to footnote 77 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-4">
+<p>My finger burning with the glow of love. However offensive to our notions of good taste, it is certain that, in Hind&amp; erotic poetry, a hot hand is considered to be one of the signs of passionate love. Compare Othello, Act TIT., Scene 4. ‘Give me your hand: this hand is moist, my lady—hot, hot, and moist.’</p>
+<p>[Skt.] The airy vapours of the desert. Akind of mirage floating over waste places, and appearing at a distance like water. Travellers and some animals, especially deer, are supposed to be attracted and deceived by it, [Skt.] Himdlaya. The name of this celebrated range of mountains is derived from two Sanskrit words, hima, ‘ice,’ or ‘snow’ (Lat. hiems), and dlaya, ‘abode.’ The pronunciation Himalaya is incorrect. [Skt.] As Siva did the poison at the Deluge. At the churning of the ocean, after the Deluge, by the gods and demons, for the recovery or production of fourteen sacred things, a deadly poison called K&amp;la-kGta, or Hal&amp;-hala, was generated, so virulent that it would have destroyed the world, had not the god Siva swallowed it. Its only effect was to leave a dark blue mark on his throat, whence his name Nilakantha. This name is also given to a beautiful bird, not wholly unlike our jay, common in Bengal. [Skt.] Palace of clouds. The palace of king Dushyanta, so called because it was lofty as the clouds. [Skt.] The foreman of a guild belonging to Ayodhya. The chief of a guild or corporation of artisans practising the same trade. Ayodhy&amp;, or the Invincible City, was the ancient capital of Ramachandra, founded by Ikshw&amp;ku, the first of the solar dynasty. It was situated on the river Sarayu in the north of India, and is now called Oude.&#160;<a class="footnote-backref" href="#fnref:p288-4" title="Jump back to footnote 78 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-1">
+<p>My ancestors</p>
+<p>Must drink these glistening tears, the last Ubation. Oblations to the manes of the deceased were offered by the nearest surviving relatives soon after death ; and were repeated once or, according to some, twice in every year. They were supposed to be necessary to secure the residence of the souls of the dead in the world appropriated to the manes. The ceremony itself was called Sraddha, and generally consisted in offering a cake made of rice and milk, or in pouring out water, or water and sesamum-seed mixed. These ceremonies still take place in India, and their celebration is marked by magnificent feasts, to which relations and a host of Brahmans are invited. A native who had grown rich unlawfully in the time of Warren Hastings, is known to have spent nine lakhs of rupees on his mother’s Sraddha ; and large sums, though not, perhaps, equal to the above, are still spent on similar occasions by wealthy Hinds. 100 The mother of the great Indra. _ That is Aditi, the wife of Kasyapa, with whom, in their sacred retreat, Sakoontal&amp; was enjoying an asylum. 0l Distinguishes the milk from worthless water. The Hinds imagine that the flamingo (a kind of swan) is the vehicle on which the god Brahm is borne through the air; and that this bird, being fond of the pulpy fibres of the water-lily, has been gifted by him with the power of separating the milky from the watery portion of the juice containcd in the stalk of that plant. 102 Matalt. The charioteer of Indra, In the pictures which represent this god mounted on his usual vehicle, an elephant (called Airfvata), M&amp;tali is seen seated before him on the withers of the animal, acting as its driver. In the plays, however, Indra is generally represented borne in a chariot drawn by two horses, guided by Mftali. 103 Kdlanemi. A Daitya or demon, with a hundred arms and as many heads.&#160;<a class="footnote-backref" href="#fnref:p289-1" title="Jump back to footnote 79 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p290-1">
+<p>Narada, A celebrated divine sage, usually reckoned among the ten patriarchs first created by Brahm&amp;. He acted as a messenger of the gods, 105 Tinged with celestial sandal from the breast. + The breast of Indra was dyed yellow with a fragrant kind of sandalwood (hari-chandana) ; and the garland, by rubbing against it, became tinged with the same colour. Wreaths and garlands of flowers were much used by the HindGs as marks of honorary distinction, as well as for ornament on festive occasions. They were suspended round the neck. 106 The ever-blooming tree of Nand That is, Mand4ra, one of the five ever-blooming trees of Nandana, or Swarga, Indra’s heaven. The two most celebrated of these trees were the Parijata and the Kalpa-druma, or tree granting all desires. Each of the superior Hind gods has a heaven, paradise, or Elysium of his own. That of Brahmé is called Brahma-loka, situate on the summit of Mount Meru; that of Vishnu is Vaikuntha, on the Himflayas ; that of ‘Siva and Kuvera is Kailisa, also on the Himflayas; that of Indra is Swarga or Nandana. The latter, though properly on one of the points of Mount Meru, below Brahm4’s paradise, is sometimes identified with the sphere of the sky or heaven in general. 107 Jayanta, The son of Indra by his favourite wife Paulomi or Sachi. 108 The lion-man's terrific claws, Vishnu, in the monstrous shape of a creature half man, half lion (which was his fourth Avatar or incarnation) delivered the three worlds, that is to say, earth, heaven and the lower regions, from the tyranny of an insolent demon called Hiranya-kasipu. 109 We journey in the path of Parivaha. The Hind&amp;s divide the heavens into seven M&amp;rgas, paths or orbits, assigning a particular wind to each. The sixth of these paths is that of the Great Bear, and its peculiar wind is called Parivaha. This wind is supposed to bear along the seven stars of Ursa Major, and to propel the heavenly Ganges.&#160;<a class="footnote-backref" href="#fnref:p290-1" title="Jump back to footnote 80 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p292-1">
+<p>The triple Ganges. The Ganges was supposed to take its rise in the toe of Vishnu (whence one of its names, Vishnu-padi) ; thence it flowed through the heavenly sphere, being borne along by the wind Parivaha and identified with the Mandakin{, or Milky Way. Its second course is through the earth; but the weight of its descent was borne by Siva’s head, whence, after wandering amaqng the tresses of bis hair, it descended through a chasm in the Himalayas. Its third course is through P&amp;t&amp;la, or the lower regions, the residence of the Daityas and N&amp;gas, and not to be confounded with Naraka, ‘hell,’ ‘ the place of punishment.’</p>
+<p>In He sp a the h in his d stride. The story of Vishnu’s sgcond stride was this :—An Asura, or Daitya, named Bali, had, by his devotions, gained the dominion of Heaven, Earth and Patéla. Vishnu undertook to trick him out of his power, and assuming the form of a V&amp;amana, or dwarf (his fifth Avatar), he appeared before the giant and begged as a boon as much land as he could pace in three steps. This was granted: and the god immediately expanded himself till he filled the world; deprived Bali, at the first step, of Earth ; at the second, of Heaven; but, in consideration of some merit, left Patéla still under his rule.</p>
+<p>112 T see the moisture-loving Chdtakas, The Chfataka is a kind of Cuckoo (Cuculus Melanoleucus). The Hindas suppose that it drinks only the water of the clouds, and their poets usually introduce allusions to this bird in connexion with cloudy or rainy weather.</p>
+<p>113. Golden-peak. A sacred range of mountains lying among the Himflaya chain, and apparently identical with, or immediately adjacent to Kailasa, the paradise of Kuvera, the god of wealth. It is here described as the mountain of the Kimpurushas, or servants of Kuvera. They are a dwarfish kind of monster, with the body of a man and the head of a horse, and are otherwise called Kinnara, “us Kasyapa. Kasyapa was the son of Brahmf&amp;’s son, Marichi; and was one of those Patriarchs (created by Brahm&amp; to supply the universe with inhabitants), who after fulfilling their mission, retired from the world to practice penance. He was a progenitor on a magnificent scale, as he is considered to have been the father of the gods, demons, man, fish, reptiles and all animals, by the thirteen daughters of Daksha. The eldest of the thirteen, his favourite wife, was Aditi, from whom were born Indra and all the inferior gods, and particularly the twelve Adityas, or forms of the sun, which represent him in the several months of the year. From Diti, Danu, and others of the remaining twelve, cgne the Daityas, Danavas, and other demons. 118 No sacred cord is twined. The serpent’s skin was used by the ascetic in place of the regular Brahmanical cord. This thread or cord, sometimes called the sacrificial cord, might be made of various substances, such as cotton, hempen or woollen thread, according to the class of the wearer; and was worn over the left shoulder and under the right. The rite of investiture with this thread, which conferred the title of ‘twice-born,’ and corresponded in some respects with the Christian rite of baptism, was performed on youths of the first three classes (compare note 80), at ages varying from eight to sixteen, from eleven to twenty-two, and from twelve to twenty-four, respectively. At present the Brahmans alone, and a few who claim to be Kshatriyas, have a right to wear this thread. Not long since, a Kéyath (or man of the writer caste) in Bengal, who attempted to claim it, was excommunicated.&#160;<a class="footnote-backref" href="#fnref:p292-1" title="Jump back to footnote 81 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-1">
+<p>And birds construct their nests within tts folds. Such was the immoveable impassiveness of this ascetic, that the ants had thrown up their mound as high as his waist without being disturbed, and birds had built their nests in his hair.</p>
+<p>117 And need no other nourishment, The Hindas imagine that living upon air is a proof of the highest degree of spirituality to which a man can attain.</p>
+<p>U8 Asoka-tree. The Asoka (Jonesia Asoka) is one of the most beautiful of Indian trees. Sir W. Jones observes that ‘ the vegetable world scarce exhibits a richer sight than an Asoka-tree in full bloom. It is about as high as an ordinary cherry tree. The flowers are very large, and beautifully diversificd with tints of orange-scarlet, of pale yellow, and of bright orange, which form a variety of sh@des according to the age of the blossom.’</p>
+<p>119 And with his artless smiles</p>
+<p>Gladdens their hearts. Chézy is enraptured with this verse: ‘ . . strophe incomparable, que tout pére, ou plutét toute mére, ne pourra lire sans sentir battre son ceur, tant le poéte a su y rendre, avec les nuances les plus délicates, Vexpression vivante de l’amour maternel.’ Compare Statius, Theb., Book v., line 613..&#160;<a class="footnote-backref" href="#fnref:p294-1" title="Jump back to footnote 82 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-2">
+<p>Heu ubi siderei vultus? ubi verba ligatis</p>
+<p>Imperfecta sonis? risusque et murmura soli</p>
+<p>Intellecta mihi?’ 120 It ts against propriety to make too minute inquiries about the wife of another man. ‘The Hindas were very careful to screen their wives from the curiosity of strangers; and their great lawgiver, Manu, enjoined that married women should be cautiously guarded by their husbands in the inner apartments (antahpura) appropriated to women (called by the Muhammadans Haram, and in common parlance in India andar-mahall.) The chief duty of a married woman’s life seems to have been to keep as quiet as possible, to know as little as possible, to hear, see and inquire about nothing ; and above all, to avoid being herself the subject of conversation or inquiry; in short, the sole end and object of her existence was to act as a good head-servant, yielding to her husband a servile obedience, regulating the affairs of his family, preparing his daily food, and superintending his household (Manu IX., 11,16). But, notwithstanding the social restrictions to which women were subjected, even in the earlier periods of Indian history, it seems probable that they were not rigidly excluded from general society until after the introduction of Muhammadan customs into India, It appears from the plays that they were allowed to go into public on certain occasions; they took part in bridal processions, and were permitted to enter the temples of the gods, Sakoontal&amp; appears in the court of King Dushyanta, and pleads her own cause: and Vfsavadatté, in the ‘ Ratnavali,’ holds a conversation with her father’s envoy. Even in later times the presence of men, other than husbands or sons, in the inner apartments, was far from being prohibited. See Wilson’s ‘ Hindt Theatre,’ xliii. 121 Her long hair Twined in a single braid, The HindG women collect their hair into a single long braid as a sign of mourning, when their husbands are dead or absent for a long period.&#160;<a class="footnote-backref" href="#fnref:p294-2" title="Jump back to footnote 83 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p295-1">
+<p>Shines forth from dim eclipse. The following is the HindG notion of an eclipse:—A certain demon, which had the tail of a dragon, was decapitated by Vishnu at the churning of the ocean; but, as he had previously tasted of the Amrit or nectar reproduced at that time, he was thereby rendered immortal, and his head and tail, retaining their separate existence, were transferred to the stellar sphere. The head was called R&amp;hu, and became the cause of eclipses, by endeavouring at various times to swallow the sun and moon. So in the&#160;<a class="footnote-backref" href="#fnref:p295-1" title="Jump back to footnote 84 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p296-1">
+<p>Hitopadesa,’ line 192, the moon is said to be eaten by R&amp;hu. With regard to the love of the Moon for Rohini, the fourth lunar constellation, see note 53.</p>
+<p>123 All unadorned, That is, from the absence of colouring or paint.</p>
+<p>124 The power of derkness. According to the HindG philosophy there were three qualities or properties incident to the state of humanity, viz.: 1. Sattwa, ‘excellence’ or ‘goodness’ (quiescence), whence proceed truth, knowledge, purity, etc. 2. Rajas, ‘passion’ or ‘ foulness’ (activity), which produces lust, pride, falsehood, etc., and is the cause of pain. 3. Zamas, ‘darkness’ (inertia), whence proceed ignorance, infatuation, delusion, mental blindness, etc.</p>
+<p>125 Children of Brahma’ s sons. Kasyapa and Aditi were the children of Marichi and Daksha respectively, and these last were the sons of Brahma.</p>
+<p>126 The ruler of the triple world, That is, Indra, lord of heaven, earth, and the lower regions, Compare notes 110, 113,,&#160;<a class="footnote-backref" href="#fnref:p296-1" title="Jump back to footnote 85 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p296-2">
+<p>Whom Vishnu, greater than the Self-existent, Vishnu, as N&amp;rfyana, or the Supreme Spirit, moved over the waters before the creation of the world, and from his navel came the lotus from — which Brahm, or the Self-existent, sprang. As Vishnu, the Preserver, he became incarnate in various forms; and chose Kasyapa and Aditi, from whom all human beings were descended, as his medium of incarnation, especially in the Avatar in which he was called Upendra, ‘ Indra’s younger brother.’ Hence it appears that the worshippers of Vishnu exalt him above the Creator.&#160;<a class="footnote-backref" href="#fnref:p296-2" title="Jump back to footnote 86 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="act-vii.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 12. ACT VII">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+12. ACT VII
+</div>
+</div>
+</a>
+<a href="../lib-aninvestigation00harrgoog-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

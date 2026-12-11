@@ -1,0 +1,491 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-akoontalorlostr00klgoog-text/introduction.html">
+<link rel="prev" href="sakoontala-or-the-lost-ring.html">
+<link rel="next" href="xx-persons-represented.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a1322a3bfc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Śakoontalá (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sakoontala-or-the-lost-ring.html" class="md-nav__link">
+<span class="md-ellipsis">
+SAKOONTALA : OR, THE LOST RING.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="xx-persons-represented.html" class="md-nav__link">
+<span class="md-ellipsis">
+XX Persons Represented.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-for-the-pronunciation-of-the-proper-names.html" class="md-nav__link">
+<span class="md-ellipsis">
+RULES FOR THE PRONUNCIATION OF THE PROPER NAMES.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prologue.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PROLOGUE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="act-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. ACT I.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prelude-to-act-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. PRELUDE TO ACT III.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="act-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. ACT III.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prelude-to-act-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. PRELUDE TO ACT IV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="act-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ACT IV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="act-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ACT V.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prelude-to-act-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. PRELUDE TO ACT VI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="act-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. ACT VI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="act-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. ACT VII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>NLY seventy years. have elapsed since the great</p>
+<p>"| English Orientalist, Sir William Jones, astonished the learned world by the discovery of a Sanskrit</p>
+<p>Dramatic Literature. He has himself given us the history of this discovery. It appears that, on his arrival in Bengal, he was very solicitous to procure access to certain books called Nataks, of which he had read in one of the<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">1</a></sup> iv Introduction. that the English nation had compositions of the same sort, which were publicly represented at Calcutta in the cold season, and bore the name of Plays. The same Brahman, when asked which of these Nataks was most universally esteemed, answered without hesitation, “ Sakoontal4.” It may readily be imagined with what interest the keen Orientalist received this communication; with what rapidity he followed up the clue; and, when at length his zeal was rewarded by actual possession of a MS. copy of one of these dramas, with what avidity he proceeded to explore the treasures which for eighteen hundred years had remained as unknown to the European world as the gold-fields of Australia. Indeed, it has now been ascertained that the antiquity of some of the Sanskrit dramas thus brought to light, extends back to a still more remote period than the commencement of the Christian era. The earliest with which we are acquainted, “The Toy-Cart,” translated by Professor H. H. Wilson, is attributed to a regal author, king Stdraka, whose reign is generally fixed in the second century B.c., and it is not improbable that others, the names of which only have been preserved, may belong to a previous century. Considering that the nations of Europe can scarcely be said to have possessed a dramatic literature before the fourteenth or fifteenth century of the present era, the great age of the Hind plays would of itself be a most interesting and attractive circumstance, even if their poetical merit were not of a very high order. But when to the antiquity of these productions is added their extreme beauty and excellence as literary compositions, and when we also take into account their value as representations of the early condition of Hindd society —which, notwithstanding the lapse of two thousand years, has in many particulars obeyed the law of unchangeableness ever stamped on the manners and customs of the East—we are led to wonder that the study of the Indian drama has</p>
+<p>Introduction. Vv not commended itself in a greater degree to the attention of Europeans. Of all Indian dramatists, and indeed of all Indian poets, the most celebrated is K4lid4sa, the writer of the present play. He comes next in date to the author of the “Toy-Cart;” and although little is known of the circumstances of his life, yet there is satisfactory evidence to prove that he lived in the time of King Vikram4ditya I., whose capital was Ujjayini, now Oujein (a sacred and very ancient city situated to the north-east of Gujarat), and who flourished in the middle of the century preceding the commencement of our era. From the absence of historical literature in India, our knowledge of the state of Hindust4n between the incursion of Alexander and the Muhammadan conquest is very slight. But it is ascertained with tolerable accuracy that, after the invasion of the kingdoms of Bactria and Afghdnistén, the Tartars or Scythians (called by the Hindis “ Sakas”) overran the northwestern provinces of India, and retained possession of them till the reign of Vikramaditya. This great monarch succeeded in driving back the barbaric hordes beyond the Indus, and so consolidated his empire that his dominion extended over the whole of Northern Hindustan. His name is even now cherished among the Hindis with pride and affection, and the date of his victory over the Scythians, B. c. 56, is the starting-point of the Samvat era, from which they still continue to count. There is good authority for affirming that the reign of VikramAditya I. was equal in brilliancy to that of any monarch in any age or country. He was a liberal patron of science and literature, and gave the most splendid encouragement to poets, philologists, astronomers, and mathematicians. Nine illustrious men of genius adorned his court, and were supported by his bounty. They were called the “ Nine Gems;” and K4liddsa is by general consent allowed to have been the brightest of the nine. To him (as to another celebrated Indian Dramatist, Bhavabhiti, vi Lnutroduction. who flourished in the eighth century) only three plays are attributed; and of these the “Sakoontal4” (here translated) has acquired the greatest celebrity.* Indeed, the popularity of this play with the natives of India exceeds that of any other dramatic, and probably of any other poetical composition.t But it is not in India alone that the “Sakoontala” is known and admired. Its excellence is now recognized in every literary circle throughout the continent of Europe; and its beauties, if not yet universally known and appreciated, are at least acknowledged by many learned men in *Of the other two, the more celebrated, called Vikramorvasi, has been excellently translated by Professor H. H. Wilson, and will be found in his<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">2</a></sup><sup id="fnref:p19-2"><a class="footnote-ref" href="#fn:p19-2">3</a></sup></p>
+<p>Introduction. vii every country of the civilized world. The four well-known lines of Goethe, so often quoted in relation to the Indian * drama, may here be repeated:</p>
+<p>eWillit bu die Blithe beds frithen, die Frichte ded fpdteren Sabres,</p>
+<p>DWilft bu was reigt und entgidt, willft du was fattigt und ndbrt,</p>
+<p>Willft bu den Himmel, die Erde, mit einem Ramen begreifen:</p>
+<p>Renn’ id) Safontala, Did, und fo ift Allee gefagt.” ‘“‘Wouldst thou the young year’s blossoms and the fruits of its decline, And all by which the soul is charmed, enraptured, feasted, fed ? Would thou the earth and heaven itself in one sole name combine ? I name thee, O Sakoontal4! and all at once is said.” Augustus William von Schlegel, in his first Lecture on Dramatic Literature, says: “ Among the Indians, the people from whom perhaps all the cultivation of the human race has been derived, plays were known long before they could have experienced any foreign influence. It has lately been made known in Europe that they have a rich dramatic literature, which ascends back for more than two thousand years. The only<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">4</a></sup> viii Lnutroduction. delightful ‘Sakoontal4,’ which, notwithstanding the colouring of a foreign clime, bears in its general structure a striking resemblance to our romantic drama.” Alexander von Humboldt, in treating of Indian poetry, observes: “ KAliddsa, the celebrated author of the ‘Sakoontala,’ isa masterly describer of the influence which Nature exercises upon the minds of lovers. This great poet flourished at the splendid court of Vikramaditya, and was, therefore, cotemporary with Virgil and Horace. Tenderness in the expression of feeling, and richness of creative fancy, have assigned to him his lofty place among the poets of all nations.” These considerations induced me, in 1853, to compile and publish a correct edition of the text of the “Sakoontal4” from various original MSS., with English translations of the metrical passages, and explanatory notes, being in fact the only edition ever published in this country. To the notes of that edition I must refer all students of Sanskrit literature who desire a close and literal translation of the present drama. In the Preface I pledged myself at some future time to present the English public with a /ree translation of the whole play. That pledge is here redeemed, and the following pages contain the first English translation, in prose and verse, of the true and pure version of the most celebrated drama of the Shakspere of India. The need felt by the British public for some such translation as I have here offered, can scarcely be questioned. A great people, who, through their empire in India, command the destinies of the Eastern world, ought surely to be conversant with the most popular of Indian dramas, in which the customs of the Hindis, their opinions, prejudices, and fables, their religious rites, daily occupations and amusements, are reflected as in a mirror. Nor is the prose translation of Sir W. Jones (excellent though it be) adapted to meet the requirements of the Englishman who, unacquainted with Sanskrit, desires an accurate representation of the original text, and notes to explain unintelligible</p>
+<p>Lutroduction. ix allusions. That translation was unfortunately made from modern and corrupt manuscripts (the best that could then be procured), in which the bold and nervous phraseology of K4lidd4sa has been weakened, his delicate expressions of refined love clothed in a meretricious dress, and his ideas, grand in their simplicity, diluted by repetition or amplification. It is, moreover, altogether unfurnished with explanatory annotations. The text of my edition, on the contrary, represents the old and pure version of the drama, and from that text the present translation has been made; while abundant notes have been added, sufficient to answer the exigencies of the non-oriental scholar. Moreover, the metrical portions of the play have, for the first time, been rendered into verse. It may be remarked that in every Sanskrit play the women and inferior characters speak a kind of provincial Sanskrit or patois, called Prakrit—bearing the same relation to Sanskrit that Italian bears to Latin, or that the spoken Latin of the age of Cicero bore to the highly polished Latin in which he delivered his Orations. Even the heroine of the drama is made to speak in the vulgar dialect. The hero, on the other hand, and all the higher male characters, speak in Sanskrit; and, as if to invest them with greater dignity, half of what they say is in verse. Indeed the prose part of their speeches is often very commonplace, being only introductory to the lofty sentiment of the poetry that follows. Thus, if the whole composition be compared to a web, the prose will correspond to the warp, or that part which is extended lengthwise in the loom, while the metrical portion will answer to the cross-threads which constitute the woof, The original verses are written in a great variety of Sanskrit metres. For example, the first thirty-four verses of<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">5</a></sup> x Introduction. acter of our own dramatic writings, and rhyming stanzas have only been admitted when the subject-matter seemed to call for such a change. Perhaps the chief consideration that induced me to adopt this mode of metrical translation was, that the free and unfettered character of the verse enabled me to preserve more of the freshness and vigour.of the original. If the poetical ideas of K4lidasa have not been expressed in language as musical as his own, I have at least done my best to avoid diluting them by paraphrastic circumlocutions or additions. If the English verses are prosaic, I have the satisfaction of knowing that by resisting the allurements of rhyme, I have done all in my power to avoid substituting a fictitious and meagre poem of my own for the grand, yet simple and chaste creation of Kélid4sa. The unrestricted liberty of employing hypermetrical lines of eleven syllables, sanctioned by the highest authority in dramatic composition, has, I think, facilitated the attainment of this object. One of our own poets has said in relation to such lines, “ Let it be remembered that they supply us with another cadence ; that they add, as it were, a string to the instrument; and—by enabling the poet to relax at pleasure, to rise and fall with his subject —+contribute what is most wanted, compass and variety. They are nearest to the flow of an unstudied eloquence, and should therefore be used in the drama.”* Shakspere does not scruple to avail himself of this license four or five times in succession, as in the well-known passage beginning—</p>
+<p>“To be or not to be, that is the question ;” and even Milton uses the same freedom once or twice in every page. The poetical merit of K4lid4sa’s “ Sakoontal4” is so universally admitted that any remarks on thishead would besuperfluous.<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">6</a></sup></p>
+<p>Introduction. xi I will merely observe that, in the opinion of learned natives, the Fourth Act, which describes the departure of Sakoontala from the hermitage, contains the most obvious beauties; and that no one can read this act, nor indeed any part of the play, without being struck with the richness and elevation of. its author's genius, the exuberance and glow of his fancy, his ardent love of the beautiful, his deep sympathy with Nature and Nature’s loveliest scenes, his profound knowledge of the human heart, his delicate appreciation of its most refined feelings, his familiarity with its conflicting sentiments and emotions. But in proportion to the acknowledged excellence of K4lid4sa’s composition, and in proportion to my own increasing admiration of its beauties, is the diffidence I feel lest I may have failed to infuse any of the poetry of the original into the present version. Translation of poetry must, at the best, resemble the process of pouring a highly volatile and evanescent spirit from one receptacle into another. ‘The original fluid will’ always suffer a certain amount of waste and evaporation. The English reader, remembering that the author of the “ Sakoontala” lived in the century preceding the Christian era, will at least be inclined to wonder at the analogies which it offers to our own dramatic composition of fifteen or sixteen centuries later. The dexterity with which the plot is arranged and conducted, the ingenuity with which the incidents are connected, the skill with which the characters are delineated and contrasted with each other, the boldness and felicity of the diction, would scarcely be unworthy of the great dramatists of modern times. Nor does the parallel fail in the management of the business of the stage, in minute directions to the actors, and various scenic artifices. The asides and aparts, the exits and the entrances, the manner, attitude, and gait of the speakers, the tone of voice with which they are to deliver themselves, the tears, the smiles, and the laughter, are as regularly indicated as in a modern drama. xii Introduction. In reference to the constitution and structure of the play here translated, a few general remarks on the dramatic system of the Hindts may not be inappropriate.* Dramatic poetry is said to have been invented by the sage Bharata, who lived at a very remote period of Indian history, and was the author of a system of music. The drama of these early times was probably nothing more than a species of rude pantomime, in which music and dancing were accompanied by mute gesticulation. ‘There is little trace of real dramatic dialogue until the second century B.c., and the art of theatrical representation was not brought to perfection till the era of Vikramaditya. In India, as in Greece, scenic entertainments took place at religious festivals, and on solemn public occasions. K4lid4sa’s “ Sakoontal&amp; ” seems to have been acted at the commencement of the summer season—a period peculiarly sacred to K4ma-deva, the Indian god of Love. We' are told that it was enacted before an audience “ consisting chiefly of men of education and discernment.” As the greater part of every play was written in Sanskrit, which, although spoken in some portion of India at a remote period, was certainly not the vernacular language of the country at the time when the Hind dramas were performed, few spectators would be present who were not of the learned and educated classes. ‘This circumstance is in accordance with the constitution of Hindt society, whereby the productions of literature, as well as the offices of state, were reserved for the privileged castes. Every play opens with a prologue, or, to speak more correctly, an introduction, designed to prepare the way for the entrance of the dramatis persone. The prologue commences with a benediction or prayer (pronounced by a Brahman, or, if the stage-<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">7</a></sup></p>
+<p>Lutroduction. xiii manager happened to be of the Brahmanical caste, by the manager himself), in which the poet invokes the favour of the national deity in behalf of the audience. The blessing is generally followed by a dialogue between the manager and one or two of the actors, in which an account is given of the author of the drama, a complimentary tribute is paid to the critical acumen of the spectators, and such a reference is made to past occurrences or present circumstances as may be necessary for the elucidation of the plot. At the conclusion of the prologue, the manager, by some abrupt exclamation, adroitly introduces one of the dramatic personages, and the real performance commences. The play, being thus opened, is carried forward in scenes and acts; each scene being marked by the entrance of one character and the exit of another, as in the French drama. The dramatis persone were divided into three classes—the inferior characters (icha), who were said to speak Prakrit in a monotonous unemphatic tone of voice (anuddttvktyé); the middling (madhyama), and the superior (fradhdna), who were said to speak Sanskrit with accent, emphasis, and expression (uddttoktyd ). In general, the stage is never left vacant till the end of an act, nor does any change of locality take place until then. The commencement of a new act is often marked, like the commencement of the piece, by an introductory monologue ot dialogue spoken by one or more of the dramatis persona, and called Vishkambha or Pravegaka. In this scene allusion is frequently made to events supposed to have occurred in the xiv Introduction. they do not appear to have been remarkable for much fertility of invention. Love, according to Hindu notions, is the subject of most of their dramas. The hero, who is generally a king, and already the husband of a wife or wives (for a wife or two more or less is no encumbrance in Indian plays), is suddenly smitten with the charms of a lovely woman, sometimes a nymph, or, as in the case of “ Sakoontal4,” the daughter of a nymph by a mortal father. The heroine is required to be equally impressible, and the first tender glance from the hero’s eye reaches her heart. With true feminine delicacy, however, she locks the secret of her passion in her own breast, and by her coyness and reserve keeps her lover for a long period in the agonies of suspense. The hero, being reduced to a proper state of desperation, is harassed by other difficulties. Either the celestial nature of the nymph is in the way of their union, or he doubts the legality of the match, or he fears his own unworthiness, or he is hampered by the angry jealousy of a previous wife. In short, doubts, obstacles, and delays make great havoc of both hero and heroine. They give way to melancholy, indulge in amorous rhapsodies, and become very emaciated. So far, it must be confessed, the story is decidedly dull, and its pathos, notwithstanding the occasional grandeur and beauty of the imagery, often verges on the ridiculous. But, by way of relief, an element of life is generally introduced in the character of the Vidtshaka, or Jester, who is the constant companion of the hero; and in the young maidens, who are the confidential friends of the heroine, and soon become possessed of her secret. By a curious regulation, the Jester is always a Brahman, and, therefore, of a caste superior to the king himself; yet his business is to excite mirth by being ridiculous in person, age, and attire. He is represented as grey-haired, hump-backed, lame, and hideously ugly. In fact, he is a species of buffoon, who is allowed full liberty of speech, being himself a universal butt. His attempts at wit, which are rarely very successful, and his allusions</p>
+<p>Introduction. xv to the pleasures of the table, of which he is a confessed votary, are absurdly contrasted with the sententious solemnity of the despairing hero, crossed in the prosecution of. his love-suit. His clumsy interference in the intrigues of his friend, only serves to augment his difficulties, and occasions many an awkward dilemma. On the other hand, the shrewdness of the heroine’s confidantes never seems to fail them under the most trying circumstances; while their sly jokes and innuendoes, their love of fun, their girlish sympathy with the progress of the love-affair, their warm affection for their friend, heighten the interest of the plot, and contribute not a little to vary its monotony. Fortunately, in the “ Sakoontal4,” the story is diversified, and the interest well sustained by a chain of stirring incidents. The . first link of the chain, however, does not commence until the ’ Fourth Act, when the union of the heroine with King Dushyanta, and her acceptance of the marriage-ring as a token of recognition, are supposed to have taken place. Then follows the King’s departure and temporary desertion of his bride; the curse pronounced on Sakoontal&amp; by the choleric Sage; the monarch’s consequent loss of memory ; the bride’s journey to the palace of her husband; the mysterious disappearance of the marriage token; the public repudiation of Sakoontal4; her miraculous assumption to a celestial asylum; the unexpected discovery of the ring by a poor fisherman; the King’s agony on recovering his recollection; his aerial voyage in the car of Indra; his strange meeting with the refractory child in the groves of Kasyapa; the boy’s battle with the young lion; the search for the amulet, by which the king is proved to be his father; the return of Sakoontal4, and the happy re-union of the lovers ;—all these form a connected series of moving and interesting incidents. The feelings of the audience are wrought up to a pitch of great intensity ; and whatever emotions of terror, grief, or pity may have been excited, are properly tranquilized by the happy termination of the story. Indeed, if a calamitous conclusion be xvi Lnutroduction. necessary to constitute a tragedy, the Hindi dramas are never tragedies. They are mixed compositions, in which joy and sorrow, happiness and misery, are woven in a mingled web,— tragicomic representations, in which good and evil, right and wrong, truth and falsehood, are allowed to blend in confusion during the first acts of the drama. But, in the last act, harmony is always restored, order succeeds to disorder, tranquillity to agitation ; and the mind of the spectator, no longer perplexed by the apparent ascendancy of evil, is soothed, and purified, and made to acquiesce in the moral lesson deducible from the plot. The play of “Sakoontal4,” as Sir W. Jones observes, must have been very popular when it was first performed. The Indian empire was then in its palmy days, and the vanity of the natives would be highly flattered by the introduction of those kings and heroes who were supposed to have laid the foundation of its greatness and magnificence, and whose names were connected with all that was sacred and holy in their religion. Dushyanta, the hero of the drama, according to Indian legends, was one of the descendants of the Moon, or, in other words, belonged to the Lunar dynasty of Indian princes; and, if any dependance may be placed on Hindi chronology, he must have lived in the twenty-first or twenty-second generation after the flood. Puru, his most celebrated ancestor, was the sixth in descent from the Moon’s son Budha, who married a daughter of the good king Satya-vrata, preserved by Vishnu in the ark at the time of the Deluge. The son of Dushyanta, by Sakoontalé, was Bharata, from whom India is still called by the natives Bharata-varsha. After him came Samvarana, Kuru, Santanu, Bhishma, and Vy4sa. The latter was the father of Dhritarashtra and Pandu, the quarrels of whose sons form the subject of the great Sanskrit epic poem called Mahabharata, a poem with which the audience would be quite familiar, and in which they would feel the greatest pride. The pedigree of Sakoontald, the heroine of the drama, was no less interesting, and calculated to awaken the religious sympathies</p>
+<p>Lutroduction. xvii of Indian spectators. She was the daughter of the celebrated ViswAmitra, a name associated with many remarkable circumstances in Hindi mythology and history. His genealogy, and the principal events of his life, are narrated in the Ramayana, the first of the two epic poems, which were to the Hindus what the Iliad and the Odyssey were to the Greeks. He was originally of the regal caste; and, having raised himself to the rank of a Brahman by the length and rigour of his penance, he became the preceptor of Ramachandra, who was the hero of the Ramayana, and one of the incarnations of the god Vishnu. With such antecedents, the audience could not fail to bring a sharpened appetite, and a self-satisfied frame of mind, to the performance of the play. Although in the following translation it has been thought expedient to conform to modern usage, by indicating at the head of each Act the scene in which it is laid, yet it is proper to apprize the English reader that in scenery and scenic apparatus the Hindi drama must have been very defective. No directions as to changes of scene are given in the original text of the play. This is the more curious, as there are numerous stage-directions which prove that, in respect of dresses and decorations, the resources of the Indian theatre were sufficiently ample. It is probable that a curtain suspended across the stage, and divided in the centre, answered all the purposes of scenes. Behind the curtain was the space or room called nepathya, where the decorations were kept, where the actors attired themselves, and remained in readiness before entering the stage, and whither they withdrew on leaving it. When an actor was to enter hurriedly, he was directed to do so “ with a toss of the curtain.” The machinery and paraphernalia of the Indian theatre were also very limited, contrasting in this respect unfavourably with the ancient Greek theatre, which appears to have comprehended nearly all that modern ingenuity has devised. Nevertheless, - seats, thrones, weapons, and chariots, were certainly introduced, XX Persons Represented.</p>
+<p><em>Scan pages 16–30 of the <a href="https://archive.org/details/akoontalorlostr00klgoog">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p16-1">
+<p>Lettres Edifiantes et Curieuses,” written by the Jesuit Missionaries of China. But, although he sought information by consulting both Brahmans and Europeans, he was wholly unable for some time to satisfy his curiosity as to the nature of these books. It was reported to him that they were not histories, as he had hoped, but that they abounded with fables, and consisted of conversations in prose and verse held before ancient Rajds, in their public assemblies. Others, again, asserted that they were discourses on dancing, music, and poetry. At length, a sensible Brahman, conversant with European manners, removed all his doubts, and gave him no less delight than surprise by telling him&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-1">
+<p>Hindu Theatre.” t The following extract from the Bombay Times is given Hteratim, andin spite of the orthographical errors and ludicrous mutilation of the story —is interesting as showing that the popularity of the “Sakoontal4” with the Hindtis of the present day. has been deemed sufficient to justify an attempt at reproducing it on the Indian stage: —</p>
+<p>“HINDU DRAMA.</p>
+<p>“SATURDAY, 3RD FEBRUARY, 1855. “An outline of the play to be performed at the Grand Road Theatre this night.&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-2">
+<p>After a short discourse between the Sutradhar (the chief actor), and the Vidushaka (the clown), Surswati (the Goddess of learning), will appear. Sutradhar. will call his wife (Nati), and they will determine on performing the play of Shakuntala. They both will sing songs together, after which Nati will go away. The play will then regularly commence. Dushanta Rajah will appear in the Court, and order his Pradhan (the Minister) to make preparations for a hunting excursion. The Rajah sitting in his carriage will pursue a stag, the stag will disappear, upon which Dushanta will ask his coachman the cause thereof, this being known, the Rajah in his carriage will proceed farther, when they will see the stag again, upon which he will aim an arrow at the stag. The stag will run and reach the retirement of Waikhanas Rushi. The sage will come out of his hut and remonstrate with the Rajah against his killing the harmless animal. The Rajah will obey the injunctions of the sage, who will pronounce benedictions upon him. specimen of their plays (NAtaks) hitherto known to us is the According to the Rushi’s instructions, he will prepare to proceed to the residence of another sage named Kunwa. Bidding each other farewell, the Rushi will go to procure material for his religious ceremonies. After reaching Kunwa’s place, and commanding his coachman to groom the horses, the Rajah will walk forth to the sage’s hut. Observing on his way thither Shakuntala with her fellow mates watering the trees, he will hide himself behind a tree. Shakuntala will praise to her mates the beauty of the Keshar tree. Charmed with overhearing her discourse, Dushanta will try to find out her descent. Shakuntala will be very much teased by a Bhramar (fly) hovering about her face. The Rajah will then come forward and ask the cause of the disturbed state of her mind. After a mutual exchange of polite respect they all take their seats beneath a shady tree, Dushanta will inform her of his country and descent, whereupon they will all go to the Rushi’s hut. . ..&#160;<a class="footnote-backref" href="#fnref:p19-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>Here there is a pause.</p>
+<p>“A pleasing farce will then be performed.”&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>Sakoontalé ” exhibit eleven different varieties of metre. No metrical system in English could give any idea of the almost infinite resources of the Sanskrit in this respect. Blank verse has therefore been employed, as more in unison with the char-&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>Rogers’ “ Italy,” note to line 23.&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>The admirable Essay by Professor H. H. Wilson, prefixed to his “ Hindé Theatre,” is the principal source of information on this subject. t See Wilson’s “ Hindi Theatre,” p. xiii. interval of the acts, and the audience is the better prepared to take up the thread of the story, which is then skilfully carried on to the concluding scene. ‘The piece closes, as it began, with a prayer for national plenty and prosperity, addressed to the favourite deity, and spoken by one of the principal personages of the drama. Although, in the conduct of the plot, and the delineation of character, the Hindi dramatists show considerable skill, yet&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="sakoontala-or-the-lost-ring.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: SAKOONTALA : OR, THE LOST RING.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+SAKOONTALA : OR, THE LOST RING.
+</div>
+</div>
+</a>
+<a href="xx-persons-represented.html" class="md-footer__link md-footer__link--next" aria-label="Next: XX Persons Represented.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+XX Persons Represented.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

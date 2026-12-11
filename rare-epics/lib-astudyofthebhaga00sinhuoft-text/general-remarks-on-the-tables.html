@@ -1,0 +1,696 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-astudyofthebhaga00sinhuoft-text/general-remarks-on-the-tables.html">
+<link rel="prev" href="i1-the-creation-by-bratuma.html">
+<link rel="next" href="skandha-iv-chap-f.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a1322a3bfc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>8. GENERAL REMARKS ON THE TABLES. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#81-general-remarks-on-the-tables" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+8. GENERAL REMARKS ON THE TABLES.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">A study of the Bhagavata Purana (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="quarrel-between-siva-and-daksha.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Quarrel between Siva and Daksha
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="skandha-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SKANDHA VIII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="counsel-with-the-daityas.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Counsel with the Daityas ...
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mathura-lila.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. MATHURA LILA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-study-of-the-bhagavata-purana-or.html" class="md-nav__link">
+<span class="md-ellipsis">
+A STUDY OF THE BHAGAVATA PURANA: OR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="virat-purusha.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. VIRAT PURUSHA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-vasudeva-and-sankarshana.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. II.—VASUDEVA AND SANKARSHANA,
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="i1-the-creation-by-bratuma.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. I1].—THE CREATION BY BRAtUMA.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+8. GENERAL REMARKS ON THE TABLES.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="general-remarks-on-the-tables.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+8. GENERAL REMARKS ON THE TABLES.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-general-remarks-on-the-tables" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 GENERAL REMARKS ON THE TABLES.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="skandha-iv-chap-f.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. SKANDHA IV. CHAP. f.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bhasavate-vasudeviya.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Bhasavate Vasudeviya”
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thoughts-on-the-arove.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THOUGHTS ON THE AROVE..
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-progeny-of-daksha.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE PROGENY OF DAKSHA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-progeny-of-krisasvva.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THE PROGENY OF KRISASvVA."
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-daityas.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE DAITYAS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-maruts.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. THE MARUTS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mysteries-about-the-suras-and-the-asuras.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. THE MYSTERIES ABOUT THE SURAS AND THE ASURAS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-prayer-of-prahlada.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE PRAYER OF PRAHLADA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-second-manvantara.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE SECOND MANVANTARA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-fourth-manvantara.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE FOURTH MANVANTARA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-churning-of-the-ocean.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THE CHURNING OF THE OCEAN,
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-seventh-manvantara.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. THE SEVENTH MANVANTARA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-twelfth-manvantara.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. THE TWELFTH MANVANTARA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rhe-story-of-bali.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. * RHE STORY OF BALI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vaivasvata-manvantara.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. THE VAIVASVATA MANVANTARA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-lunar-dynasty.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. THE LUNAR DYNASTY.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="skandha-xii-chap-1.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. SKANDHA XII.. CHAP. 1.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-tenth-skandha.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. ‘THE TENTH SKANDHA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="trinavarta-or-the-whirlwind.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. TRINAVARTA OR THE WHIRLWIND.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pranks-of-the-boy.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. PRANKS OF THE BOY.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-tying.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. THE TYING:
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="agha-or-the-serpent.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. AGHA OR THE SERPENT.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dhenuka.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. DHENUKA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pralamba.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. PRALAMBA. .
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-stealing-of-clothes.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. THE STEALING OF CLOTHES.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="narada-and-kansa.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. NARADA AND KANSA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nriga.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. NRIGA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-prayer-to-brahman-by-the-srutis.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. THE PRAYER TO BRAHMAN BY THE SRUTIS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thoughts-on-the-mathura-lila.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. THOUGHTS ON THE MATHURA LILA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-eleventh-skandha.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. THE ELEVENTH SKANDHA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="self-instruction.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. SELF-INSTRUCTION.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sadhanas-or-expedients.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. THE SADHANAS OR EXPEDIENTS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jnana-yoga.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. JNANA YOGA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-twelvth-skandha.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. THE TWELVTH SKANDHA,
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-general-remarks-on-the-tables" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 GENERAL REMARKS ON THE TABLES.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-8-general-remarks-on-the-tables">Chapter 8: GENERAL REMARKS ON THE TABLES.<a class="headerlink" href="#chapter-8-general-remarks-on-the-tables" title="Permanent link">&para;</a></h1>
+<h2 id="81-general-remarks-on-the-tables">8.1 GENERAL REMARKS ON THE TABLES.<a class="headerlink" href="#81-general-remarks-on-the-tables" title="Permanent link">&para;</a></h2>
+<p>These Tables must not be mistaken for human genealogies. The reader will have to carry himself in imagination to a time when there was a vast sheet of nebulous mass, when the globes and planets had not been formed, and the phenomena now known as day, night, _ year, month and season were still unknown.</p>
+<p>The process known as Pralaya had absorbed the life energies of Triloki, which remained latent in that intermediate plane between the higher and the lower Lokas known as Mahar Loka. When the creative process set in, and the ground was prepared for the manifestation of life, life energies streamed forth from the Mahar Loka, more as types than as individuals. These types are called Prajapatis or the Lords of life kingdoms. They carry back to Triloki all the life energies of the previous Kalpa. At Pralaya, they draw back unto themselves all the life energies of the dying Triloki, and take a lasting sleep in the archetypal plane ( Mahar Loka ) to which they properly belong. The Prajapatis of the First Manvantara become the Rishis of other Manvantaras. As the first Lords of ‘creation bring back the life energies as well as the lost experiences of the previous Kalpa, so the Rishis bring back the lost knowledge of each Manvantara. This is fully explained in the fourteenth Chapter of the Eighth Skandha. The Kumars are not ‘Prajapatis, as they come from a plane higher than Mahar Loka. In the first Manvantara, Marichi, Atri Angirasa, Pulastya, Pulaha, Kratu, Bhrigu, Vasistha, Daksha, and NArada are mentioned as the chief Prajapatis. Of these, Narada is not strictly speaking a Prajapati, or Lord of creation, as he took no part in the work of creation, though he isycalled so having proceeded from Mahar Loka. Kardama, Ruchi and Visvakarma are some of the other Prajapatis.</p>
+<p>Of the Prajipatis, seven form distinct types by themselves. They preside over the seven stars, which form the constellation of Great Bear. They send forth their energies from the plane of the Seven Sages, and guide the course of life evolution that takes place in Triloki. The sages are relieved every Manvantara by others who take up their place. The seven sages of our Manvantara, are different from the PrajApatis of the first Manvantara. It is by great sacrifices and by great efforts that the highest Rishis of a Manvantara attain the position of the Seven Sages. The Sages may become PrajApatis, and Prajapatis may become Kuméaras. And men may pecome sages, if they follow the true path. The grades that divide men from sages or Rishis proper are many, and human evolution proceeds on the line of those grades.</p>
+<p>Energies of another kind proceeded from Mahar Loka, energies known as Devas and Asuras. They work out, or rather they are intimately connected with, the tendency of life-evolution. There is a tendency in the Spiritual Jiva to acquire experience of the lower planes, through senses which they develop. The Asuras are connected with this tendency. There is the opposite tendency in the Jiva to get rid of the material taint and the material restriction earned in the efforts to acquire manifold experiences and to gain back the original state of purity after the acquisition of fresh sipritual treasures though the experiences of matter. The Devas are connected with this tendency.</p>
+<p>These are the forms. of life which then come into existence and work out their evolution in this Triloki.</p>
+<p>Life evolution proceeds on two different lines—that of globes and that of individuals. They are represented by the two sons of Manu—Priyavrata and Uttanapada.</p>
+<p>In the line of Priyavrata we find how the globes were formed in ‘the solar system, through various cosmic fires originating from Visvakarm4, how this earth was formed, its continents and countries. The different divisions of the Bhar Loka are presided over by different forms of intelligence, who are the sons of Priyavrata.</p>
+<p>In the line of UttAanap4da we find the different life kingdoms passing through different stages of evolution.</p>
+<p>First of all, we find a limit is put to life existence in Triloki by Dhruva. Dhruva, son of Uttanapada, presides over the Polar Star. That Star forms the farthest limit of Triloki. Matter is so attenuated there that it can last for one Kalpa. We are speaking of a period when infant souls merged out to commence the race of life in the present Kalpa. They were spiritual and highly spiritual too. But they were carried away by the general current of creative tendencies. They were to limit themselves by sheath after sheath, so that they might acquire the experiences of Svar Loka, of Bhuvar Loka and of Bhdr Loka in succession. Dhruva, the infant soul, a child only five years old, however, resisted the common temptation. He would not go down, for he had an important service to render to the Universe. Who would advise him in this noble mission but Narada. NArada was out of element when the creative process was in full swing, and it was a necessity of life evoaition. But there were instances of exception, instances of noble souls who would not go in with the general current, but would like to, remain fixed in spiritual life, and Narada was always to be found helping them with his advice.</p>
+<p>Dhruve remained fixed in his early spirituality. That was a sacrifice, for he could not enrich himself with furthur spiritual experiences, through the senses, of the lower planes of life. But he had to keep up an abode which was to be resorted to by evolved souls - in later days, souls that in due course would reach that high spiritual plane.</p>
+<p>From that Kalpic plane and the dweller thereof, we come to lower planes and their dwellers, to the divisions of time that rule the lives of individuals and of lives adapted to these divisions of time. We come from the elementals of the Svarga plane, or the Devas, to the elementals of the Astral or Bhuvar plaw, the Pitris, Bhfitas, Pretas and Pisachas, till we reach the mineral kingdom, represented by Himalya, the Mountain king. At this point a turning point was reached in life evolution, and the goddess of life-evolution became the daughter of the Mountain king. Of this we shall know more hereafter..</p>
+<p>We know of Daksha, first as the son of Brahmé, the creative Prajapati when the life-process rapidly worked itself out in Elemental forms. Then there was no sexual procreation. Creation meant the materialisation of the Jiva. Sati, the daughter of Daksha, was the guiding energy of life-evolution. She became wedded to Siva, the Lord of Bhatas, Pretas and Pisachas who by the infusion of their Tamasic energies could bring down Jivas from their high spiritual plane.</p>
+<p>When the process of materialisation was over, when the Jivas or Monads reached the lowest limits of materiality, the mission of Daksha came to an end.</p>
+<p>Life evolution had now to pass through mineral, vegetable and animal stages, until at last the human stage was reached.</p>
+<p>Sati now appeared as the daughter of the mineral king Him4- Jaya. She gave the upward bent to life evolution and by the energy she imparted minerals were able to shake off the rigidity and stability of gross matter, to develop the sense of touch and to become vegetable at last. In liek manner vegetable became animal, and animals at last became men.</p>
+<p>Siva, the husband of Bhagavati or Durga, as Sati was now called, is the Purusha of Dissolution. Bhagavati is His Energy, Who guides the Monadic or Jiva Evolution of the Kalpa. It is the wear and tear, the process of destruction, that counteracts the cohesive strength of the particles forming mineral matter, which by ts action becomes flexible and so receptive of outside influences.</p>
+<p>Cells by division and death become capable of the Jife process in themselves. Vegetables grow by the rejection of cells, which necessitates a number of physiological processes, Death brings on life, waste, repair. d</p>
+<p>If animals exist in one and the same body, progress will be limited, further evolution will be mppanye It is by death that we evolve.</p>
+<p>Bhagavattf works out the evolution of life in different kingdoms till the stage of humanity is reached.</p>
+<p>At this point Aryaman, one of the Adityas, comes to the help of humanity. Through his influence the sons. of humanity become endowed with the power of reasoning,—the faculty of discrimination.</p>
+<p>The sons of Aryaman are called Charshanis, The word Charshani literally means a cultivator. Its secondary sense given in the Vedic lexicon is one endowed with the discriminative faculty. The word Charshani is used in the Vedas for man. It is the equivalent of Arya or Aryan, the ploughman. But it is not as ploughmen or- cultivators, that the Aryans had their high place in humanity, but as men endowed with the power of discrimination. And this we owe to Aryaman. This is why, though an Aditya, he is called the chief of Pitris by Sri Krishna.</p>
+<p>“TI am Aryaman of the Pitris.”</p>
+<p>Bhagavat Gita.</p>
+<p>We have thus the first stage in life evolution, when the spiritual Jiva had to descend from the elemental to the mineral form. Next we have the second stage, when minerals passed through higher forms of life till the Human Kingdom was reached.</p>
+<p>Then we have the third stage, when men became endowed with the power of discrimination.</p>
+<p>-In the exercise of the discriminative faculty men were helped by their elder brothers, the Rishis and Mahatmas of period, and by Avataras Who apeared from time to time.</p>
+<p>Then the ground was prepared for further evolution. The Sacred Injunctions or the Vedas were revealed to men to give them a sense of right and wrong, of duties and prohibiti6ns. The Vedas also held out to the developed sense of men the charming prospect of life in Svarga Loka with its lasting and alluring enjoyments. This may be called the stage of Karma K4nda. In following the stages of human evolution we have come down to Vaivasvatu Manvantara.</p>
+<p>Side by side with the efforts made to raise humanity in the scale of evolution, sin was accumulating in the great Atlantean continent which spread over the whole of what we now know as the Bay of Bengal. The Atlanteans had acquired a mastery over the five forces of nature, which they used for selfish objects and against the cause and current of evolution.</p>
+<p>Then there was a great revolution in Nature. The great Atlantean Continent went down with its load of sins. The sons of Sagar, the Atlantean king, became buried under the great ocean, which overtook the doomed continent, and to this day the sea is called in India, “Sagar” or relating to Sagar.</p>
+<p>There was a corresponding upheaval in the Himalayas, and the sacred river Ganga streamed forth from their sides, inaugurating the spiritual regeneration of the Universe. Much of what we now know as India must have been raised up at the time, and on its sacred soil appeared the great Avatara Rama, Who put an end to the disorganising, chaos-loving sons of Lanka. The people of Lanka were called Rakshasas as they were working towards the destruction of all order, all progress in the Universe, and rendered everything topsy-turvy in Nature,</p>
+<p>Now it was time for Sri Krishna to appear, the greatest of all Avataras in our Kalpa, Who gave the last bent to the progress of humanity. He wedded Himself with all the principles that enter into the constitution of man, so that man may come upto Him. He taught the basic unity of all beings, and laid down the path of Service and Devotion, He established the reign of spiritual life, and ever since His lotus feet sanctified the soil of India, the Scriptures only re-iterate His teachings, and they all sing His glory for ever and ever. We shall find in its true place the Service done by Lord Sri Krishna, and how by His Avatarship humanity has made one more advance in the scale of human evolution. When the Lord appeared, Bhagavati made her appearance too as the daughter of Nanda. It is with Her energy that Sri Krishna performed the mission of His Avatarship.</p>
+<p>This is a bare outline of what the Tables teach us, We shall consider them each in its own place. We shall find a detailed account as to how the Universe is preserved. We shall hear of great Rishis, of many Avataras, of the part played by Devas and Asurus. We shall</p>
+<p><em>Scan pages 84–88 of the <a href="https://archive.org/details/astudyofthebhaga00sinhuoft">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="i1-the-creation-by-bratuma.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 7. I1].—THE CREATION BY BRAtUMA.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+7. I1].—THE CREATION BY BRAtUMA.
+</div>
+</div>
+</a>
+<a href="skandha-iv-chap-f.html" class="md-footer__link md-footer__link--next" aria-label="Next: 9. SKANDHA IV. CHAP. f.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+9. SKANDHA IV. CHAP. f.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

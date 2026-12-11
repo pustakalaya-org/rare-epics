@@ -1,0 +1,893 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-astudyofthebhaga00sinhuoft-text/self-instruction.html">
+<link rel="prev" href="the-eleventh-skandha.html">
+<link rel="next" href="the-sadhanas-or-expedients.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a1322a3bfc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>40. SELF-INSTRUCTION. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#401-self-instruction" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+40. SELF-INSTRUCTION.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">A study of the Bhagavata Purana (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="quarrel-between-siva-and-daksha.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Quarrel between Siva and Daksha
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="skandha-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SKANDHA VIII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="counsel-with-the-daityas.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Counsel with the Daityas ...
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mathura-lila.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. MATHURA LILA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-study-of-the-bhagavata-purana-or.html" class="md-nav__link">
+<span class="md-ellipsis">
+A STUDY OF THE BHAGAVATA PURANA: OR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="virat-purusha.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. VIRAT PURUSHA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-vasudeva-and-sankarshana.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. II.—VASUDEVA AND SANKARSHANA,
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="i1-the-creation-by-bratuma.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. I1].—THE CREATION BY BRAtUMA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="general-remarks-on-the-tables.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. GENERAL REMARKS ON THE TABLES.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="skandha-iv-chap-f.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. SKANDHA IV. CHAP. f.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bhasavate-vasudeviya.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Bhasavate Vasudeviya”
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thoughts-on-the-arove.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THOUGHTS ON THE AROVE..
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-progeny-of-daksha.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE PROGENY OF DAKSHA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-progeny-of-krisasvva.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THE PROGENY OF KRISASvVA."
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-daityas.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE DAITYAS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-maruts.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. THE MARUTS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mysteries-about-the-suras-and-the-asuras.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. THE MYSTERIES ABOUT THE SURAS AND THE ASURAS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-prayer-of-prahlada.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE PRAYER OF PRAHLADA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-second-manvantara.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE SECOND MANVANTARA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-fourth-manvantara.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE FOURTH MANVANTARA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-churning-of-the-ocean.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THE CHURNING OF THE OCEAN,
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-seventh-manvantara.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. THE SEVENTH MANVANTARA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-twelfth-manvantara.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. THE TWELFTH MANVANTARA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rhe-story-of-bali.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. * RHE STORY OF BALI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vaivasvata-manvantara.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. THE VAIVASVATA MANVANTARA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-lunar-dynasty.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. THE LUNAR DYNASTY.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="skandha-xii-chap-1.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. SKANDHA XII.. CHAP. 1.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-tenth-skandha.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. ‘THE TENTH SKANDHA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="trinavarta-or-the-whirlwind.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. TRINAVARTA OR THE WHIRLWIND.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pranks-of-the-boy.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. PRANKS OF THE BOY.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-tying.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. THE TYING:
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="agha-or-the-serpent.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. AGHA OR THE SERPENT.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dhenuka.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. DHENUKA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pralamba.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. PRALAMBA. .
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-stealing-of-clothes.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. THE STEALING OF CLOTHES.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="narada-and-kansa.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. NARADA AND KANSA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nriga.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. NRIGA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-prayer-to-brahman-by-the-srutis.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. THE PRAYER TO BRAHMAN BY THE SRUTIS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thoughts-on-the-mathura-lila.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. THOUGHTS ON THE MATHURA LILA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-eleventh-skandha.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. THE ELEVENTH SKANDHA.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+40. SELF-INSTRUCTION.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="self-instruction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+40. SELF-INSTRUCTION.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#401-self-instruction" class="md-nav__link">
+<span class="md-ellipsis">
+40.1 SELF-INSTRUCTION.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-sadhanas-or-expedients.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. THE SADHANAS OR EXPEDIENTS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jnana-yoga.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. JNANA YOGA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-twelvth-skandha.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. THE TWELVTH SKANDHA,
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#401-self-instruction" class="md-nav__link">
+<span class="md-ellipsis">
+40.1 SELF-INSTRUCTION.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-40-self-instruction">Chapter 40: SELF-INSTRUCTION.<a class="headerlink" href="#chapter-40-self-instruction" title="Permanent link">&para;</a></h1>
+<h2 id="401-self-instruction">40.1 SELF-INSTRUCTION.<a class="headerlink" href="#401-self-instruction" title="Permanent link">&para;</a></h2>
+<p>SKANDHA XI. CHAP. 7-9.</p>
+<p>Yadu asked an Ava-dhiita how he could get that clear spiritual vision, by which he was able to give up all attachments, and roam like a child in perfect bliss.</p>
+<p>The Ava-dhita replied :—</p>
+<p>I have many Gurus, O king—Earth, Air, AkAsa, Water, Fire, the Moon, the Sun, the pigeon, the huge serpents, the ocean, the insect, the bee, the elephant, the collector of honey, the deer, the fish, Pingala, the osprey, the child, the maid, the maker of arrows, the serpent, the spider and the wasp. These are my twenty four Gurus,</p>
+<p>Though oppressed by the elements, the Earth does not deviate from her path, as she knows that they are only guided by the divine law. This forbearance I have learned from the Earth. I have learned from the mountain (which is a part of the Earth) that all our desires should be for the good of others and that our very existence is for others and not for self. I have learned entire subordination to other’s interests from the trees (also part of the Earth),</p>
+<p>* J have learned from the vital air, that one should be content only with such things as keep up the life and should not care about the objects of the senses. (The sage should keep up his life so that his mind be not put out of order and his mental acquisitions lost; but at the same time he should not be attached to the objects of the senses, so that his speech and mind be not disturbed.)</p>
+<p>Though placed in the midst of the objects with different attributes, the Yogi should not be attached to them. This I have learned from the outside air. The soul enters the body and the bodily attributes seem. its own, but it is not so. The air is charged with smell, but the smell is no attribute of air.</p>
+<p>Atm is all pervading and it is not affected by the body and bodily attributes. This I have learned from Akésa which, though all pervading, seems to be conditioned by clouds and other objects.</p>
+<p>Transparency, agreeability and sweetness, I have learned from water. The sage purifies others like wafer.</p>
+<p>Powerful in knowledge and glowing with asceticism, the sage receiving all things does not take their impurities even as fire.</p>
+<p>Fire eats the sacrificial ghee when offered to it and consumes the sins of the offerer. The sage eats the food offered to him by others but he burns up their past and future impurities.</p>
+<p>Fire is one though it enters fuels of various sorts.</p>
+<p>One AtmA pervades all beings, however different they may appear by the action of Avidya.</p>
+<p>Birth, death, and other affections are states of the body, not of Atm4. The moon looks full, diminished and gone, though it is the same in all these states.</p>
+<p>The sun draws water by its rays and gives it all away in time. The sage takes in order to give, and not in order to add to his own possessions.</p>
+<p>The sun teflected on different surfaces appears to the ignorant as many and various. The Atma in different bodies, even appears as such.</p>
+<p>Too much attachment is bad. This I have learned from a pair of pigeons. They lived ina forest. One day they left their young ones in the nest and went about in search of food for them. When they returned they found the young ones netted by a “hunter. The mother had too much affection for the young ones. She fell into the net of her own accord, The father also followed suit and the hunter was pleased to have them all without any exertion of his own.</p>
+<p>The huge Ajagara serpent remains where he is and is content with whatever food comes to him.</p>
+<p>The sage is calm and deep, not to be fathomed or measured. He is limitless (as the unconditioned self is manifested in him). He is not to be disturbed even like the tranquil ocean. The ocean may receive volumes of water from the rivers at times or may receive no water at other times. But it remains the same, even as the sage at all times.</p>
+<p>He who is tempted by woman is destroyed like an insect falling into fire.</p>
+<p>The bee takes a little from every flower. The SanyAsi should take only a little from each Grihastha, so that the Grihastha may not suffer,</p>
+<p>The bee extracts honey from all flowers big or small. The Sage should extract wisdom from all SAstras big or small. Do not store anything for the evening or for the morrow. Have only so much for your bhikshd@ (alms given to a SanyAsi) as may suffice for one meal. The bee is killed for his storing,</p>
+<p>The Bhikshu shall not touch a woman though made of wood, even with his feet. The elephant is shewn a female and is drawn into a trap. The woman is the death of the sage. He should never approach her. The elephant seeking a female is killed by stronger elephants.</p>
+<p>The miser neither gives nor enjoys his riches. What ever he collects with difficulty is carried away by some one else. The collector of honey carries away the honey collected by others. He does not make it by his own effort. The Sanyast without any effort of his own gets food from the Grihasthas, as it is their duty to feed him.</p>
+<p>Do not hear vulgar songs. The deer is attracted by songs and is entrapped.</p>
+<p>The love of taste is to be conquered above all, for it is most difficult to conquer. When the sense of taste is controlled, all other senses are controlled. The fish is killed when tempted by the bait.</p>
+<p>Pingla, a courtezan of Videha waited the whole day for some lover who might come and make presents to her, with breathless expectation. The night approached and she grew restless She then thought within herself :—‘ For what a trifle, am I so uneasy. Why not seek Isvara, the eternal giver of all pleasures and all desires,” She gave up all hopes and expectations that troubled her ere long and became happy. She had good sleep in the night. It is hope that gives us trouble. Without hope we are happy.</p>
+<p>When the bird kurara (osprey) gets some flesh to eat, the stronger birds kill him. He is happy when he renounces the flesh. Renunciation of dear objects is good for the sage.</p>
+<p>The child has no sense of honor or dis-honor. It has not the thoughts of a man of the world. It is self content and it plays with self. I roam about like the child. The child is however ignorant, but the sage crosses the limits of the Gunas.</p>
+<p>Some people came to select a bride. The maid was alone in the house. She received the men who came. She went to a solilary place to beat off the impurities of the rice for their meal. She had shell-made bracelets on her wrists. These madea great noise. She felt disgust and broke the bracelets, one by one, till only one remained on each hand. When there are two or more at one place, they cause a jarring sound, and they quarrel. I have therefore earned solitariness from the maid.</p>
+<p>1 have learned concentration of mind from the maker of arrows.</p>
+<p>The serpent has no home. It roams in solitude. Sodo I.</p>
+<p>Narayana draws in the whole creation at the end of the Kalpa and becomes one, the resort of all. y</p>
+<p>By Kala Sakti, the thread, Mahat, first comes out and the universe. is again brought into manifestation. The spider brings the thread out of himself, spreads out the web and devours it himself.</p>
+<p>(There is a kind of wasp, which catches a particular insect and carries itinto a hole. It is supposed that the insect assumes the form of the wasp through fear.) When either through affection, hatred, or fear, a man throws his whole heart upon some object and the mind holds it fast, he attains the form of that object. I have learned this from the wasp.</p>
+<p>Thus [ have learned from my Gurus. My own body is also my Guru. I have learned from it dispassion and discrimination. The body is born only to die. Constant misery is its lot. I know the truths, by a discriminative study of the body. Still I regard it as not mine and so I feel no attachment for it (The body belongs to the dogs and jackals who devour it after death. Sridhara.)</p>
+<p>What does not a man do for the enjoyment of the body—but it comes to an end after all, having created the germs of another body.</p>
+<p>The possessor of the body is now drawn away by this sense, now by that sense, now by this action now by that action. The senses suck his very life blood, even as the many wives of one husband.</p>
+<p>The Lord created vegetable and animal bodies. But he was not satisfied with them, For the human body only has the power to perceive Brahman.</p>
+<p>Therefore after many births, when the human body is once attained, one should strive promptly for his supreme bliss.</p>
+<p>Yadu heard these words of wisdom, and he gave up all attachments. ATMA—A REFUTATION OF THE SCHOOL OF JAIMINI.</p>
+<p>SKANDHA XI, CHAP. 10,</p>
+<p>Sri Krishna continued «&lt;—</p>
+<p>(Self-study is the first stage. It leads to the power of discrimination. Without self study no progress is possible. There’o-e Sri Krishna speaks of it as an essential condition. He then goes on to the next stage of preparation.)</p>
+<p>Subject to what I have said as to one’s own dutfes (in Pancha Ratra and other Vaishnava works ; S*idhara) and knowing me to be the final resort, you should dispassionately follow the Varna-Asrama and family duties. (But how is dispassion possible?) With the mind purified by the performance of duties, reflect on this that worldly men take up things, thinking them to be real but the end shews that they are not so.</p>
+<p>Objects of desire are unreal, as their perception as separate entities is caused by the senses and they are altogether sense-made. Even they are as unreal as dreams and fancy, both caused by the mind.</p>
+<p>(Actions are fourfold, (1) those that have the fulfilment of selfish desires for their object or Kamya Karma, (2) those that are prohibited by the Scriptures or Nishiddha Karma, (3) those that are required to be daily performed or Nitya Karma, (4) those that are required to be performed on certain occasions or Naimittika.</p>
+<p>The first two are Pravritta or selfish Karma. The last two are Nivritta or unselfish Karma. The Smritis say that those who want Moksha or liberation must not perform Pravritta Karma. But they should perform Nitya and Naimittika Karma, as their non-performance might give rise to obstacles.) Perform Nivritta Karma and being devoted to Me, give up all Pravritta Karma. But when you fully enter the path of wisdom, then you need not care much even for Nivritta Karma. Constantly practise Yama. Being fixed on Me, you may sometimes practise Niyama (Yama and Niyama are detailed in the 19th chapter.)</p>
+<p>Devotedly follow one Guru, who knows Me and is full of Me, being calm and quiet at heart.</p>
+<p>Be humble and unenvious, active, free from the sense of ° “ Mineness”, strong in friendship (towards the Guru, Svdhara), not over-zealous, eager to know the truths and free from malice. Do not indulge in idle talk. Be indifferent to wife, son, house, land, relations, riches and all other things, for Atma is the same every where and its working is the same in all bodies.</p>
+<p>This Atma is neither the gross body nor the subtle body. It is the self illumined seer. Fire that illuminates and burns is separate from the fuel that is illuminated and burnt, The fuel has begining and end. It is big and small. It is of various kinds. The fire that pervades it is limited by the nature of the fuel. So Atm4 which is separate from the body bears the attributes of the body.</p>
+<p>The birth and re-birth of the Jiva have their drigin in the gross and the subtle body, which are the outcome of the Gunas, subordinated by [svara. The knowledge of Atma (as separate from the body) cuts off the course of rebirths.</p>
+<p>Therefore by seeking after knowledge fully realise that Atma in self is separate and is beyond the body. Then by degrees do away with a sense of reality in respect of the gross and the subtle body.</p>
+<p>The preceptor is the lower piece of wood used for kindling the sacred fire. The pupil is the upper piece of wood. The teachings form the middle portion of the wood where the stroke is made. Vidya is the pleasing fire that comes out. (The pupil by constant questioning should extract the fire of wisdom from the Guru z.e. one should learn Atma Vidya from his Guru.)</p>
+<p>The pure wisdom that is thus acquired from the Guru shakes off the M4y4 that is begotten of the Gunas. It burns up the Gunas themselves, which constitute this universe of re-incarnation and then it ceases of itself. The fire consumes the fuel first and then it is extinguished of itself.</p>
+<p>Or if you think that the doers of actions, their pleasures and pains, the enjoyers and sufferers (Jivatmas or Egos) are many and that the place and time of enjoyment and suffering, and the scriptures relating thereto and to the enjoyer or sufferer are all alike not constant.</p>
+<p>(We have found in the formeryslokas that Atma is one and constant. It is self manifest and it is conciousness itself. When we speak of Atma as the Doer, the Enjoyer and so on these attributes really relate to the body which forms the phenomenal basis of Atma. Every thing else besides Atma is transitory and formed of Maya. It has been therefore said that one should free himself from all attachments and should attain liberation by the knowledge of Atma. This is the conclusion arrived at by a reconciliation of all the Srutis. But there is another school, that of Jaimini, which arrives at a different conclusion. To remove all doubts whatsoever, the author refers to it for the sake of refutation. Tht followers of Jaimini deem Jivatmasthe doers and enjoyers in all beings to be essentially separate and many. According to them, Atma is known by the feeling of “I tess.” Now this feeling is different in different bodies. “I am the doer” “I am the enjoyer” every one feels this separately for himself. There is no one Parmatmaé, which is the essence of all these Jivatmas and which is above all transformations. Therefore freedom from attachments or dispassion is not possible. You may think, that the enjoyments are transitory, and soalso that the time and place of enjoyment, the scriptures that enjcin them, and the enjoying Atma itself are not constant. Hence you may justify dispassion. But all this is not a fact. This is the argument of the followers of Jaimini. Sridhara.)</p>
+<p>And if you consider that all substances are constant by the eternal flow of their existence and that consciousness grows and is Separate according to the difference in every particular form. (According to the followers of Jaimini there is no break in the objects of enjoyment nor are they formed of Maya. All substances perpetually exist by the constancy of their flow. They say that there was no time, when the Universe was not what it is. Therefore there is no maker of the Universe, no Isvara. And the Universe is not a delusion-M4ya. It is what it appears to be. There is no one and constant consciousness of which the essence is Atma. “This pot” “this cloth”—Our consciousness grows by the process of perceiving these differences. Therefore consciousness is not constant and it has separate forms. The hidden purport is this. Atma is not absolute consciousness itself, but it is transformed into consciousness. But you can not say, because it is subject to transformation, therefore it is transient. For it has been said authoritatively that its transformation into consciousness does not interfere with its eternity. Therefore for the purpose of liberation (Mukti), Atma can not transform itself without the help of the senses &amp;c. And if Atma attains liberation, in the state of jada (or unconsciousness) nothing is gained. Therefore the best path to follow is that of Pravritti or Inclination and not that of Nivritti or Disinclination. Sridhara. The above commentaries of Sridhara form one of the best expositions of the philosophy of Jaimini. Only the last passage requires a little elucidation. Atma in itself is not consciousness. Its transformation into consciousness is its highest evolution or Mukti. Now this transformation is caused by the perception of objects, it is made complete by the perception of all objects and it is made constant by a constant desire for all objects.. This object, or that object may vanish, this man or that woman may die, this flower or that flower may perish, but there is no time when the objects as a class do not exist, when there is no enjoyer, no object to be enjoyed. So there is a constancy in the desires. Therefore one must form attachments, have desires, that Atma be made fully conscious. But if Atma be left to itself, it will remain Jada or unconscious. There is nothing to be gained by this. Therefore one should persistently follow the path of desires as laid down in the Karma Kanda of the Vedas, amalysed by Jaimini in his Parva Mimansa. One should not give up Vedic Karma and selfish desires as he is taught to do in the Jnana KAanda of the Vedas, the Upanishads, as analysed by Vy4sa in his Uttara Mimansé, and as expounded by Sri Krishna in the Bhagavat Gita. It must be remembered that this philosophy of Karma, so effectually refuted by Sri Krishna, was suited to the materialistic cycle of evolution, when Rajas had to be sought rather than put down. The minerals and vegetables were unconscious. The animals shewed a slight development in consciousness. But the full development was in Man. And this was due to the pursuit of the Path of Inclination or Pravritti Marga up toa late period in the past history of the Universe. Notwithstanding the attacks of Sri Krishna, the school of Jaimini had its followers till the time of Sri Sankaracharya, when Mandana Misra the most learned Pandit of the time, was its chief exponent. After his memorable defeat by Sri Sankaracharya the MimAnsakas fell into disrepute and Vedic Karma became a thing of the past.)</p>
+<p>Granting all that, O dear Uddhava, all AtmAs have constantly their births and other states, by connection with the body and by reason of the divisions of time (¢. e. though you may say that Atma itself is transformed, still you can not deny that the transformations take place by its connection with the body and that they are brought about by time.)</p>
+<p>It follows then that the doer of actions, the enjoyer of joys and the sufferer of sorrows is dependent on other things. (For Atma is dependent upon the body and upon time for its highest transformation. Sridhara says if Atma is the doer and enjoyer, why should it do wrong acts and suffer sorrows if it were independent. Therefore Atma must be dependent according to the Mimansakas). Now who in seeking his greatest good would worship one that is dependent on others ?</p>
+<p>(Do not say that those who know Vedic karma thoroughly are always happy and only those that do not know that are unhappy. For it is found that—Sridzkara) even wise men sometimes have no happiness and the ignorant have no misery. Therefore it is mere vanity (to speak about Karma). Even if (the followers of the path of Pravritti) know how to gain happiness and destroy misery, they certainly do not know the means by which they can get over death. And when death is near at hand, what objects of desire can give joy? What can please the victim that is carried to the place of sacrifice? (This is so far as this life is concerned. Then as to life after death). What you hear about Svarga life, even that is as bad as the life we lead on this earth. For in Svarga, there is jealousy, there is fault finding, there are Inequalities and consequent uneasiness, and there is a finality in the enjoyments and the desires are full of obstacles, even as agriculture is and so after all even Svarga is of no good. When the Vedic Karma is properly performed without any obstacle whatsoever, hear how the performer of Karma loses the place acquired by his Karma. He makes offerings to Indra and other Devas by the performance of Yajna and he goes after death to Svarga. There he enjoys heavenly objects like the Devas, objects acquired by his own Karma. He moves in white chariots the acquisitions of his own merits, among Deva girls and is adored by the Gandharvas. The chariot moves at his will. It is adorned by small bells. He whiles away his time with the Deva girls in the gardens of Svarga and he does not know his own fall. But he remains in Svarga only so long as his merit is not exhausted. And when the merit is run out, down falls the man by the force of time, even against his will. (The above is the course after death of those who perform Kamya Karma, according ta Vedic rules. This is one way of following Pravritti Marga. There is another way—the following up of one’s own inclinations, in disregard of the Vedic rules. The next Sloka refers to the performers of prohibited Karma). And if again a man indulges in the prohibited acts, through evil company, if his senses are not controlled, and if in consequence, he is passionate indiscriminate, greedy, excessively fond of women, and unkind to other beings, if the man kills animals wantonly and worships Pretas and Bhutas, he goes, driven by the law, to the Narakas and finds there intense Tamas.</p>
+<p>Therefore karma (selfish actions) ends in unhappiness, By performing karma with the body, men seek the body again. What happiness is there in the possession of this transitory body ? The Lokas and Lokapdlas have to fear me, they who live for one full day of Brahma. Even Brahma who lives for 2’ Parardhas has fear of me. (Therefore Pravritti Marga leads to evil. It should be shunned and Nivritti Marga should be adopted. This is the purport. Svridhara),</p>
+<p>(Now Sri Krishna goes on to refute the first two assumptions (1) that Atma is the doer and (2) that Atma is the enjoyer). The Gunas create actions and the Gunas lead the Gunas. (The Gunas are Satva, Rajas and Tamas. These primal attributes of Prakriti give rise to all her manifestations. The Indriyas, the senses, and the mind are Satvic and RAjasic transformations of the Ahankara manifestation of Prakriti. Sothey are the Gunas first referred to. The senses and the mind create actions. Our actions are all prompted by them and not by Atma. So Atma is not the doer. It may be said however that the senses and the mind are guided by Atmd. But it is not so. The primal attributes (Gunas) lead the senses and the mind (Gunas). If Satva prevails in a man his actions are Satvic and so on. It is the nature of the Prakritic transformations of a man that determines his actions. This is only an elaboration of SridharA’s notes.)</p>
+<p>The Jiva enjoys the fruits of Karma, being connected with the Gunas (The enjoyment by Jiva is also due to its phenomenal basis, “Connected with the Gunas” z.e. connected with the senses and other Prakritic elements, Jivatma dwells in the body. When the house falls down, he occupies another house. When the houses are merely halting stations in his long journey, he does not care much for the house itself, he does not identify himself with the house. So when Jivatm4 becomes indifferent to the body, it is not affected by the changes of the body. When a house burns, the dweller in the house feels pain. When the house is comfortable, the dweller in the house feels pleasure. His connection with the house is however temporary.)</p>
+<p>As long as there is difference in the Gunas (¢.e. Guna transformations, Ahankara &amp;c.), solong there is plurality in Atma. As long as there is plurality so long is it dependent on others. (The difference in Jivatmas or individuals, is not due to any difference in Atma, but to differences in the Guna transformations which give rise to the body. Dependence is also an accompaniment of those transformations).</p>
+<p>So long as Jiva is dependent on others it has fear from Isvara, Those that worship the Guna transformations are given up to sorrow and they become deluded.</p>
+<p>BONDAGE AND LIBERATION.</p>
+<p>SKANDHA XE. CHAP. II.</p>
+<p>Uddhava asked :—</p>
+<p>Atma dwells in the transformations of the Gunas forming the body. Why should it not be bound down by the Gunas. Or if Atma is free (like Akasa) why should it be at all in bondage? What are the indications of Atm4 in bondage atid of liberated Atma? Is AtmA ever in bondage (for connection with the Gunas is eternal, Svidhara) or ever in liberation (for if liberation is a state to be acquired, Atma can not be permanent. S7idhara)</p>
+<p>Sri Krishna replied :—</p>
+<p>Bondage and liberation are terms applied to Me not with reference to my real self, but with reference to My Gunas (the Guna limitations, Satva, Rajas and Tamas that are subordinate to me, S7#- dhara). The Gunas have their origin in Maya. Therefore I have neither liberation nor bondage.,</p>
+<p>Sorrow and delusion, joy and grief, even the attainment of body—these are all due to Maya. The dream is only an illusory form of the mind, even so the course of births is not real. Vidya and Avidya both proceed from My Maya, O Uddhava. I am one and the Jiva is only my part (as the ray is of the sun). The bondage of Jiva is caused by Avidya and its liberation by Vidya. This is eternally so. Now I shall tell you the different indications of the imprisoned and the liberated Jiva. (The difference is twofold: that between Jiva and fsvara and that amongst the Jivas themselves, The author first speaks of the former. Sridhara.) Jiva and fsvara though of different attributes dwell in the same body. They are two birds like each other (for both are manifestations of conciousness), companions that have made a nest for themselves (the heart), in the tree of body, of their own free will.</p>
+<p>Of these one (the Jiva) eats the fruits of the tree. The other ({fsvara) though not a partaker of the fruits is the mightier of the two. For He who does not partake of the fruits is the knower of self as of others. But the partaker of fruits is not so. He (Jiva) who is joined with Avidya is always imprisoned. He (Isvara) who is joined with Vidya is always liberated. (Maya of Isvara or Vidya does not throw a veil round and does not delude). The “conscious” are two in every individual. The consciousness of {svara is universal. Jivatma however takes upon himself the limitations of individuality and becomes the conscious centre in every man. “I perceive” “I conceive” “J do,” that “1” is Atma limited by the sense of individuality. The perception and conceptions are of Jivatma and he is the partaker of the fruits. This “Jiva” element in an individual isin bondage. But the [svara element in him is always liberated. And Jiva becomes liberated, when the individual limitation is withdrawn).</p>
+<p>(Now the difference amongst Jivas liberated and imprisoned).</p>
+<p>The liberated (Jiva) though dwelling in the body does not dwell in it as it were, even like one aroused from dream. (The awakened man remembers his dream body, but realises it as unreal, So the liberated Jiva looks upon his body as unreal or a temporary halting station, not a part of his own self). The ignorant identifies himself with the body, like the man in dream,</p>
+<p>The senses perceive the objects of the senses. The Gunas perceive the Gunas. The wise (Jiva) does not identify self with these. He is therefore not distracted.</p>
+<p>The ignorant, however, while dwelling in this body brought about by prior Karma, in which the senses act, thinks that he is the doer and becomes thus bound down.</p>
+<p>The wise one sees with disgust that the actions of others bind him. Sleeping, sitting, walking or bathing, seeing, touching, smelling, eating or hearing, the wise (Jiva) does not bind himself like the ignorant, for in those acts, he realises that the Gunas (senses) perceive (and not his self). He dwells in the body, but is not attached to it, like the Ak4sa, the sun and the air. (Space is in all things, but the things form no part of space. The sun becomes reflected in water, but is not attached to water. The air moves about all around, but does not become attached to any thing). By the force of dispassion, the vision becomes clear. All doubts are removed. And the wise (Jiva) rises as it were from sleep, and withdraws himself from the diversities (of body and other material objects).</p>
+<p>The Jiva whose PrAnas, Indriyas, Manas and Buddhi function without the promptings of self-centred desires is freed from the attributes of the body though dwelling in the body.</p>
+<p>Whether injured by others or adored the liberated Jiva is not affected in the least. He neither praises nor blames others for their good or bad deeds or words. He knows no merits nor demerits. He looks on all with an equal eye. Hedoes not do anything, he does not say anything, he does not think on any thing, good or bad. He is self-entranced and moves like a sense-less being (Jada).</p>
+<p>If a man well-versed in the Vedas is not fixed in the Supreme, his labour becomes fruitless like that of a man who keeps a_ breeding cow that bears no calf. A cow that does not give milk, an unchaste wife, a body that is under the control of others, an undutiful son, wealth that is not given to the deserving and words that do not relate to me: he only keeps these whose lot is misery.</p>
+<p>With discrimination such as this do away with the notion of diversity in self. Then fix your purified mind in Me, who am all pervading, and desist from everything else.</p>
+<p>If you can not fix your mind in Me, then offer up all your actions unconditionally to Me. Hear with faith the words that relate to Me. Sing of Me, meditate on my deeds and Incarnations. Imitate these. Whatever you do, do that for Me. Then will be gained, O Uddhava, fixed devotion to Me. That devotion (Bhakti) is to be acquired in the company of Sadhus:</p>
+<p>SADHU AND BHAKTI.</p>
+<p>SKANDHA XI. CHAP. 11-12.</p>
+<p>Uddhava asked :-—</p>
+<p>Who according to Thee is a SAdhu? What sort of Bhakti (devotion) may be offered to Thee?</p>
+<p>Sri Krishna replied :—</p>
+<p>Compassionate, harmless, forgiving, firm in truth, faultless, impartial, doing good to all, undisturbed by desires, self restrained, mild, pure, not asking for anything, indifferent, temperate in eating with controlled mind, steady in the performance of duties, seeking refuge in me, given to meditation, careful, profound, patient, having control over the six-fold waves (hunger, thirst, sorrow and delusion, infirmity and death), not seeking respect’from others, but respecting others, able, friendly, tender-hearted, wise, such is a Sadhu. He who knowing my injunctions and prohibitions in the performance of one’s own Dharma or duties of life, even gives them all up for my sake is the best of all Sadhus. Those who seek me and nothing else, whether they know or not what I am, are the best of My Bhaktas.</p>
+<p>To see, touch and worship My symbols and my votaries, to serve and adore them, the humble recital of My glory and of My deeds, Faith in hearing words about Me, constant meditation on Me, the offering up of all gains to Me, even the offering up of self in a spirit of service, the observance of the sacred days, rejoicings in the houses set apart for Me (all good Hindus have a house or room set apart for divine worship), initiation according to the Vedic and the Tantric System (one who is initiated is to recite the Mantras a certain number of times, every morning and evening and he can not take his meals without doing so in the morning) to observe fasts, enthusiasm in founding My image for worship, and in founding gardens, buildings and towns (in connection with My worship) humility and silence about one’s own good deeds,—these are the indications of Bhakti.</p>
+<p>Sun, Fire, the Brahmana, the Cow, the Vaishnava, AkAsa, Air, Water, Earth, Atma, and all beings—these are the eleven places of my worship.</p>
+<p>I am to be worshipped in the Sun, by Vedic Mantras, in the fire by sacrificial Ghee, in the Brahmana by hospitality, in the cows by the offer of grass, in the Vaishnava by friendly treatment, in the Akasa of the heart cavity by meditation, in the air by the contemplation of Prana, in the water by offerings of libation and so forth, in the Earth by secret Mantras, in Atma by experiencing (Bhéga) and in all beings by equality.</p>
+<p>In all these places of worship I am to be meditated on as with four hands, bearing conch, disc, club and lotus.</p>
+<p>He who worships Me as above and serves the Sadhus acquires Devotion. Except by devotion that is acquired in the company of Sadhus, there is hardly any other way of liberation. I am not so easily attainable by Yoga, Sankhya, Dharma, the reading of Scriptures, Tapas, gifts, charitable acts, fasts, Yajnas, the Vedas, resort to pilgrimage, Niyamas or Yamas as by the company of Sddhus. Even those that are the lowest by birth, those that have Rajas and Tamas predominant in them, the Daityas, Asuras, and Rakshasas attain me easily by the company of Sadhus. The Gopis in Vraja, the wives of the Vedic Brahmanas did not read the Vedas, they did not observe fasts, they did not perform Tapas, but they attained Me, through the company of Sadhus. Therefore O Uddhava care not for Srutis or Smritis, for biddings and for forbiddings. Have recourse to Me, the Atma of all beings, with all devotion, and thou shalt have no fear from any quarter,</p>
+<p>(The following stages are to be marked :—</p>
+<p>1.—Study of Nature and self instruction.</p>
+<p>2.—Self discrimination, resuting in the separation of the conscious Atma and the unconscioris Non-Atma.</p>
+<p>3.—The understanding of what is bondage and liberation, and the relation between Jiva Atma and Parama Atma (Isvara.)</p>
+<p>4.—The liberating process during which the rules are to be observed, sacrifices to be made, the duties of life to be performed and active good done to all beings. During this process, the whole nature of the man becomes one of universal compassion and friendliness. Differences vanish. Good and bad become all alike.</p>
+<p>The Jiva rests in his own Atma, which is the Atma of all beings, and then all is calm and quiet.</p>
+<p>5. The company of Sadhus.</p>
+<p>6. Devotion acquired in that company.</p>
+<p>7. When Devotion (Bhakti) becomes a part of one’s nature then the giving up of all rules, all! karma, whether pertaining to the Srutis or the Smritis.)</p>
+<p>WHY GIVE UP ALL KARMA</p>
+<p>SKANDHA XI. CHAP. 12.</p>
+<p>This Jiva-Isvara becomes manifest in the cavities (nerveplexuses). He enters the cavity (called Adhara or prostatic plexus) with the Prana (energy) of sound (called Para). He passed through subtle mind-made forms (Pasyanti and Madhyamé) in the plexuses called Manipura or Solar and Visuddhi “or laryngeal and at last comes out as) very gross (Sound forms, called Vaikhari, consisting of) Matra (Measures, such as Jong, short &amp;c), Svara (accents known as Udatta or high, Anudatta or low and Svarita or mixed) and Varna the (letters of the alphabet, a, kha &amp;c.)</p>
+<p>(The ruling idea is that the teachings of the Vedas and the Smritis are conveyed in articulate expressions and are adapted to planes corresponding to articulation. But articulation is the last and grossest expression of Divine Sound energy. In man the highest manifestation of sound energy, the primal voice, the divine voice, the first Logos, is Para. It is the Light which manifests the whole Universe. In that highest plane of manifestation there is no difference between Light and Sound. The seat of this Light is M@la-Adhara Chakra.</p>
+<p>Coming down the line of material manifestation, this Divine Light, this Para Voice, become Pasyanti in the plane of causes, of germ thoughts, of root ideas, the Karana plane. The germs are transmitted in Man from birth to birth and in the Universe from kalpa to kalpa. They are the causes of the subsequent manifestations, whether individual or universal. The Para voice passing through the causal plane, becomes the root-ideas or germ thoughts.</p>
+<p>In the next plane, the Sikshma plane, the voice becomes the thoughts themselves or Madhyama.</p>
+<p>The last expression of the Voice is the articulate expression, Vaikhari.</p>
+<p>The Srutis and Smritis as written or spoken belong to the plane of lowest manifestation. They are governed by the root-ideas and ideas of the present universe, the root-ideas and ideas of the Rishis through whom they are manifested.</p>
+<p>When you seek the uumanifested light of the Logos, the Divine Voice, or only the first manifestation of that Voice, what care you about the lower manifestations, the Srutis or Smritis, what care you about karma that pertains to the lower planes ?)</p>
+<p>In AkAsa, fire is only unmanifested heat (Ushman). It is manifested further down in the fuel. By friction in the fuel, it becomes a spark. Kindled by Ghee, it becomes a flame. Such is my manifestation also in this articulate Voice.</p>
+<p>So also the sensés of action (Karmendriyas) and of perception (Gnanendriyas), the faculties of Desire, Discrimination, and Egoistic perception, the thread-giving Pradhana, the transformations of Satva, Rajas and Tamas are all my manifestations. (¢ eI am manifested through all of them).</p>
+<p>Primally, this Jiva Isvara is unmanifested and one. But being the resort of the three Gunas, being the generator (Yoni) of the lotus (of the Universe), He becomes in time of divided energy, and appears as many, even like seeds that have found the soil.</p>
+<p>This Universe exists in Me, even asa piece of cloth exists in threads,</p>
+<p>The essence of this eternal tree of the Universe is Inclination. It begets flowers (Karma) and fruits (the fruits of Karma). Two are its seeds (Merit and de merit), Hundreds are its roots (the desires), Three are its stems (the Three Gunas). Five are its trunks (the five Bhatas, Akasa &amp;c), The branches produce § sorts of juice (Sound, Touch, Sight, Taste and Smell); the Ten senses and the mind are the branches of the tree. Two birds (Jivatma and Paramatma) make their nest on it. Wind, bile and phlegm are its dermal layers. Joy and sorrow are the two fruits of this tree. It extends up to the solar regions (for beyond the Solar system, the Triloki, there are no rebirths.) The country loving Gridhras (in the first sense, vultures and in the second sense, home loving men of desires) partake of one fruit (sorrow). And the forest frequenting Hansas (in one sense swans and in the other sense discriminating men who give up desires) ‘partake of the other fruit (joy).</p>
+<p>He who, through the favor of his Guru knows the One as becoming Many through Maya, knows the Truth.</p>
+<p>Thus with the axe of wisdom, sharpened by whole-minded devotion acquired by the worship of the Guru, do thou calmly and steadily cut asunder the sheaths of Jiva and on attaining Paramatma, do thou let go of the instrument itself. —</p>
+<p>THE GUNAS.</p>
+<p>SKANDHA XI. CHap., 13.</p>
+<p>Satva, Rajas and Tamas—they are the Gunas of Buddhi (Prakriti), not of Atmd—control Rajas and Tamas by means of Satva and control Satva by Satva itself. When Satva grows in Man, he acquires Dharma, which is Devotion to Me. By worshipping Satvic objects Satva increases and Dharma is the outcome. That Dharma kills Rajas and Tamas and it increases Satva. When Rajas and Tamas are killed, Adharma which is an outcome of Rajas and Tamas is also killed. The scriptures, water, men, land, time, karma, regeneration, meditation, mantra and purification—these ten are accessaries to the Gunas. Of these what the Sages praise are SAtvic, what they blame are Tamasic, what they neither praise nor blame are RAjasic. Have resort to only those of them that are Satvic, for then Satva will increase. Dharma follows that increase and wisdom follows Dharma. But wisdom has its field only so long as memory lasts ‘and the (Gunas) are not exhausted. Fire that is produced by the friction of bamboo pieces, burns up the forest and is then extinguished of itself even so the body caused by disturbance of the Gunas is extinguished of itself, (at that final stage), °</p>
+<p>(Of the scriptures, there are some that speak of inclination, others that speak of disinclination. The latter only are to be followed. Water which has a purifying effect, as that of a sacred place is to be used, not pointed water and wine. Bad men are to be shunned and good men are to be mixed with. Quiet solitary places are to be sought, not highways and gambling places. The time before sun rise is preferable for meditation not night fall or night. Nitya Karma is to be performed, not Kamya Karma. Initiation causes a second birth. Vaishnava or Saiva initiation is Satvic and not SAakta initiation. Meditation upon Vishnu is Satvic and not the meditation upon wo nen or upon those that are hostile to Vishnu. The Pranava Mantra is Satvic and not the lower Kamya Mantras. The cleansing must be purification of self, not the mere cleansing of Deva houses. Svidhara, By these Satvic pursuits, Satva Guna prevails in man. When Satva prevails the whole nature becomes SAatvic. The tendencies are all such as to lead to calmness, which is the essence of Satva. This is Dharma—Adharma is the opposite of this. It is identified with such a nature as leads to distractions. Dharma is followed by wisdom. For when the mind is calm and tranquil, truths are reflected on it in their entirety and they are fully perceived. That wisdom lasts as long as memory lasts ze. as long as Dvaita perception exists. But when the Gunas themselves die out, wisdom vanishes of itself, for when there is direct perception of Brahma as self, the knower, the known and knowledge become one and the same.)</p>
+<p>HOW TO WITHDRAW FROM THE OBJECTS</p>
+<p>OF THE SENSES.</p>
+<p>SKANDHA XI, CHAP. 13.</p>
+<p>Uddhava asked :—</p>
+<p>Generally people know that the objects of the senses lead them to misery. How is it, O Krishna, they still follow them, like dogs, donkeys and goats ?</p>
+<p>Sri Krishna replied :—</p>
+<p>When in the heart of the undiscriminating man, the false perception of “I” arises (with regard to body &amp;c.), the terrible Rajas takes posession of the Manas, which by its origin is SAtvic. Doubts and desires arise in the mind. The mind then dwells upon attributes (oh! how beautiful, what a nice thing!) and acquires a strong liking for it. Guided by the passions, with the senses uncontrolled, deluded by the strong current of Rajas, the helpless man knowingly does things that bear evil fruits. The mind of the wise man is also distracted by Rajas and Tamas. But he sleeplessly controls his mind and he finds fault (with his own actions), He is not attached to them. Gradually and steadfastly offer up your mind to Me, being wide - awake, at all times, controlling your breath and regulating your seat and you will then be able to control your mind.</p>
+<p>This is the Yéga, as taught by My disciples Sanaka and others. -</p>
+<p>Uddhava asked :—</p>
+<p>When and in what form did you teach Sanaka and others?</p>
+<p>Sri Krishna replied :—</p>
+<p>Sanaka and other Manas-born sons of Brahma asked their father as follows:—The mind enters the Gunas (objects z e. the mind naturally becomes attached to objects) and the Gunas (z. e. the objects when experienced) enter the mind (as desires). How can those that want to cross over (the objects) and to become liberated cause a separation between the two?</p>
+<p>Brahmaé could not gauge the question in his own mind. So he meditated on me. I appeared before him asa Hansa. (The Swan can discriminate between milk and water. So the bird symbolises a discriminating sage.) “The Brahmanas and Brahma asked :— “Who art thou.”? I said as follows :—</p>
+<p>“OQ Brdhmanas does your question relate to AtmA4—If so, Atma is not many. So the question does not arise. And who will reply to whom ?</p>
+<p>If your question relates to the body, then also the elements composing the body being the same in all beings, and Atma being the same in all, your question is meaningless.</p>
+<p>Whatever is perceived by the senses and the mind, I am that—There is nothing besides Me. Rightly know this to be so,</p>
+<p>True the mind enters the Gunas and the Gunas enter the mind. The Gunas and mind thus mutually blended are but the body of the Jiva, its reality being My own self. (If mind wedded to objects, be the essence of Jiva, then their separation is not pussible. But the essence of Jiva is Brahma. Mind is only attributed to Jiva. And Jiva’s connection with the objects is through the properties of the mind. Therefore Jiva by realising that itis Brahma will find out that the objects have no existence as far as its own self is concerned. Therefore by devotion to Bhagavat, Jiva completely rests in its own self Sridhara. This is not a separation of Manas and objects, but the withdrawal of self from both.)</p>
+<p>By constant pursuit of the Gunas, the mind enters the Gunas. The Gunas also (being turned into desires) take a firm hold of the mind. Knowing Me to be thy own self give up both (the objects and the mind wedded to them.)</p>
+<p>Wakefulness (J4grat), Dream (Svapna) and Dreamless sleep (Sushupti) are states of mind, caused by the Gunas. Jiva is beyond all these states. For it is the witness of all these states. The bondage caused by mind imparts the actions of the Gunas to Atma. Therefore being fixed in Me, the Fourth (2. e. beyond the three states of consciousness), get over the bondage of mind. That will be the (mutual) giving up of the mind and the Gunas. This bondage of Atma is caused by Ahank4ra (the sense of “I-ness”) Know this to be the cause of all evils. Knowing this, be fixed in the Fourth, and give up all thoughts of Sassdéra (2. e. of mind and of the connections caused by mind.)</p>
+<p>So long as the idea of manifoldness is not destroyed by reasoning, man dreams in ignorance even in the wakeful state, just as in dream, the ignorant man thinks he is wakeful.</p>
+<p>All things, other than Atma are unreal. The differences made amongst them (such as, this is Brahmana, this is Sudra, this is Grihastha, this is Sanyasin), the different destinations (Svarga and other Karmic fruits) and even Karma (action) itself are unreal, so far as Atma is concerned.</p>
+<p>' He who throughout the constantly following stages of life (childhood, youth, age etc.) perceives the objects in the wakeful state, with the help of all the senses, he who perceives the likes of those objects in dream in the heart, and he who brings those perceptions to an end in dreamless sleep are all one and the same. For the same memory runs through all these states.. The Lord of the senses is one and the same. (The outward senses perceive the wakeful state. Mind perceives the dream. Buddhi perceives dreamless sleep. Atma is the Lord of all these senses).</p>
+<p>Ponder well over this that the three states of mind are caused in Me by the Gunas, through My Maya. Knowing this definitely, cut asunder the source of all doubts (Ahankfra) by the sword ‘of wisdom sharpened by reasoning, the teachings of SAdhus, and the Srutis. And worship Me, that dwell in the heart.</p>
+<p>Look upon this Universe as a delusion, a play of the mind. Now seen, now destroyed. So rapid is the succession, that it is like a whirling fire brand that looks circular (on account of the rapid motion, though it is not circular). One consciousness appears as many. The phenomenal existence (Vikalpa) caused by the threefold Guna transformations is but Maya, a dream.</p>
+<p>Turn away your sight from this object world. Give up all desires. Be calm and find bliss in the perception of self. At times you will have experience of the objects in your daily life (for getting yhe necessaries of life). But what you have once thrown aside as unreal shall not be able to cause delusion in you. Till the fall of your body, the objects will haunt you like things of the past, stored as it were in memory alone. This frail body, through which he has known his real self, may rise or sit, may move away from its place or come back, just as chance will have it, but the Siddha sees it not, even as an inebriate person does not see the cloth he puts on.</p>
+<p>The body waits with the Pranas and Indriyas till the Commenced Karma exhausts itself. But being fixed in Samadhi, the knower of the truth does not care for the body and the object world, which are all visionary to him.</p>
+<p>I said all this to the Brahmanas and came back to my own abode,</p>
+<p>BHAKTI YOGA.</p>
+<p>SKANDHA XI, CHAP. 14.</p>
+<p>O Krishna, thou speakest of Bhakti Yoga. Others speak of other expedients. Are they all same or is any one of them superior to others ?</p>
+<p>Sri-Krishna replied :—</p>
+<p>The tendencies of men are different, according to the differences in their nature. So different paths have been spoken of. But the regions (or fruits) acquired by the votaries of the other paths, and as created by their actions have a beginning and an end, a miserable future and an end in Tamas, The pleasures there are small and they are not unmixed with sorrow. Where is that bliss to be found in objects that is to be found in Me.</p>
+<p>Fixed in Me, and finding bliss in Me, all is blissful to My votaries. They do not wish for universal supremacy, they do not ask for supremacy over Svarga, Bhar or Patala, they do not long for Siddhis, they do not even ask for Mukti. Surrendering Self to Me they wish for nothing else but Myself. Brahma, Siva, Sankarshana, Lakshmi and My own form are not so‘dear to Me, O Uddhava, as thou artto Me. I always seek my Bhaktas. It is they only that know what bliss they enjoy. Bhakti consumes all impurities, even as fire consumes the fuel. Yoga, Sankhya, Dharma, study of the scriptures, asceticism, or relinquishment nothing wins me so much as powerful Bhakti does. I am attained only by faithful Devotion. Bhakti purifies the Bhaktas, even though they be Chandalas by birth.</p>
+<p>Dharma, though combined with truth and compassion, wisdom though wedded to asceticism, do not completely purify self, if devotion to Me is wanting. How can mind be purified without Bhakti. For by Bhakti the hairs stand on end, the heart melts away and tears of bliss run down the cheek. Words become choked with devotional feelings. The Bhakta weeps, and smiles, and sings and dances forgetting himself. Such a Bhakta (not only purifies self, but) he purifies the whole world.</p>
+<p>Gold loses its impurities under fire and regains its own form. Atma (Jiva Atma) shakes off its impurities under Bhakti Yoga and regains its own form. As Atma becomes more and more purified, by hearing and meditating on the sacred sayings about Me, it sees more and more of subtle objects, as the eye touched with collyrium does.</p>
+<p>Think of objects and your mind will be attached to objects. Think of Me and your mind will be attached to Me. Therefore fix your mind on Me, giving up all other thoughts. -</p>
+<p>Shun from a distance the company of women and of those that keep the company of women. Be self controlled. Go to a solitary place, free from dangers and then sleeplessly meditate on Me.</p>
+<p>There is not so much misery, so much bondage from other quarters as from the company of women and of those that associate with them.</p>
+<p>MEDITATION.</p>
+<p>SKANDHA X. CHAP. 14. Uddhava asked :—</p>
+<p>O Lotus-eyed ! how to meditate on Thee! Tell me what is the nature of that meditation and what it is ?</p>
+<p>Sri-Krishna replied :—</p>
+<p>Be seated on an A’sana (Seat), that is neither high nor low (say, a blanket), with your body erect and in an easy posture, Place your hands on the lap. Fix your gaze on the tip of the nose {in order to fix the mind). Purify the tracks of Prana by Puraka, Kumbhaka and Rechaka, and then again in the reverse way (ze. first breathe in by the left nostril with the right nostril closed by the tip of the thumb, then close the left nostril by the tips of the ring finger and the little finger and retain the breath in both the nostrils. Then remove the tip of the thumb, and breathe out through the right nostril. Reverse the process by breathing in through the right. nostril then retaining the breath in both the nostrils and then letting out the breath through the left nostril). Practise this Pranayama gradually with your senses controlled.</p>
+<p>“ Aum” with the sound of a bell, extends all over, from Mdaladha4ra upwards. Raise the “ Aum” in the heart, by means of Prana (twelve fingers upwards) as if it were the thread of a lotus-stalk. There let Bindu (the fifteenth vowel sound) be added to it. Thus practise Pranayama accompanied by the Pranava reciting the latter ten times. Continue the practice, three times a day and within a month you shall be able to control the vital air. The lotus of the heart, has its stalk upwards and the flower downwards, facing below (and it is also closed, like the inflorescence with bracts of the banana Svidhara). Meditate on it however as facing upwards and full-blown, with eight petals and with the pericarp. On the pericarp, think of the Sun, the Moon, and Fire one after another. Meditate on My form (as given in the text) within the Fire. First Meditate on all the limbs. Then let the mind withdraw the senses from their objects. Then draw the concentrated mind completely towards Me, by means of Buddhi. Then give up all other limbs and concentrate your mind on one thing only—My smiling face. Do not meditate on anything else. Then with draw the concentrated mind from that and fix it on Ak4sa. Give up that also and being fixed in Me, (as Brahma) think of nothing at all. You shall see Me in Atma, as identical with all AtmAs, even as light is identical with another light. The delusions about object, knowledge and action shall then completely disappear.</p>
+<p>THE SIDDHIS</p>
+<p>SKANDHA XI. CHAP. 15.</p>
+<p>When the senses and the breath are controlled and the mind is fixed on Me, Siddhis or powers overtake the Yogi. There are eighteen Siddhis and eighteen Dharan&amp;s. Of these, eight belong to me (eight of them are normally the powers of [svara and they exist in a some what lesser degree in those that approach the state of Isvara Sridhara). The remaining ten cause the appearance of Guna (1. ¢, they cause an excellence of Satva. Sridhara.)</p>
+<p>1. Animd, the power of becoming as small as an atom.</p>
+<p>2. Mahimd, the power of increasing size.</p>
+<p>3. Laghimd, the power of becoming light.</p>
+<p>These three Siddhis relate to the body.</p>
+<p>4. Prdpti, to be in the relation of presiding Devas to the corresponding senses of all beings.</p>
+<p>5. Prdkdmya, power of enjoying and perceiving all objects seen or unseen.</p>
+<p>6. {sité, controll over the energies of May in Isvara, over the lower energies in other beings.</p>
+<p>7. Vasttd, Non-attachment to objects.</p>
+<p>8. Kdmdvasdyitd, the power of attaining all desires.</p>
+<p>These are My eight Siddhis and they normally exist in Me.</p>
+<p>1. The cessation of hunger and thirst.</p>
+<p>The hearing from a distance.</p>
+<p>90 ON AEN</p>
+<p>Seeing from a distance.</p>
+<p>Motion of the body with the velocity of the mind.</p>
+<p>Assumption of any form at will.</p>
+<p>The entering into another’s body.</p>
+<p>Death at one’s own will.</p>
+<p>Play with Deva girls.</p>
+<p>The attainment of desired for objects.</p>
+<p>irresistible command.</p>
+<p>These are the ten Siddhis that relate to the Gunas.</p>
+<p>There are also five smaller Siddhis.</p>
+<p>Knowledge of the present, past and future.</p>
+<p>ae iw om</p>
+<p>Control over the Pairs, such as heat and cold. &amp;c.</p>
+<p>Knowledge of other’s minds.</p>
+<p>Suspending the actions of fire, sun, water, poison &amp;c.</p>
+<p>Invincibility.</p>
+<p>These are only illustrative of the Siddhis,</p>
+<p>Now about Dh&amp;arana or the modes of concentration of the mind.</p>
+<p>Those that fix. their mind on Me as pervading the TanmAatras acquire the power of becoming an atom,</p>
+<p>Those that cocentrate their mind on Me as pervading Mahat Tatva acquire Mahima.</p>
+<p>The object of Dharana con .». The power acquired</p>
+<p>The Lord pervading the atoms ... Laghima.</p>
+<p>Do. Do. SAtvic Ahankara .... Prapti.</p>
+<p>Do. Do. Siitraor Mahat ... PrakAmya.</p>
+<p>Vishnu‘ the Lord of the three Gunas_ ... [sita.</p>
+<p>Narayana, the Fourth, Bhagavat - eee a asta,</p>
+<p>Nirguna Brahma (Brahma without attribute) 900 ee -.. Kamavasayita.</p>
+<p>Lord of Sveta Dvipa (White Island) ... Cessation of hunger and thurst.</p>
+<p>Akasa 00 006 ... Distant hearing.</p>
+<p>Sun p0c 50c ..- Distant vision.</p>
+<p>THE VIBHUTIS OR POWERS OF THE LORD.</p>
+<p>SKANDHA XI. CHAP. 16.</p>
+<p>The Sixteenth Chapter deals with the Vibhitis of the Lord, much in the same way as the tenth chapter of the Bhagavad Gita.</p>
+<p>VARNA AND. ASRAMA RULES.</p>
+<p>SKANDHA XI. CHAP. 17-18.</p>
+<p>The seventeenth and eighteenth chapters deal with Varna and Asrama rules,</p>
+<p>WHAT ONE IS TO DO FOR MOKSHA.</p>
+<p>SKANDHA XI. CHAP. 1g.</p>
+<p>Jnana (knowledge), Vairagya (dispassion), Vijnana (direct knowledge), Sraddha (faith) Bhakti (Devotion), these are the requisites of Moksha. The nine (Prakriti, Purusha, Mahat. Ahankdara and the five Tanmatras), the eleven (five Jnanendriyas, five Karmendriyas and Manas), the five Bhutas, the‘three (Gunas), that knowledge by which one knows that these constitute all beings and that the One underlies all these is J/uéna.</p>
+<p>(The first training of the mind is to break up the objects into their component elements. Thus we can mentally resolve any object into its chemical elements and this Universe into a mass of homogeneous nebula. The process is to be carried further, till we get the Tatvas or the ultimate principles of the Sankhya philosophy. Then the next step is to realise the one Purusha as underlying all the Prakritic principles.)</p>
+<p>Vijnana is the direct knowledge of the One by itself and not as pervading all Prakritic forms. (Jnana is indirect knowledge and Vijnana is direct knowledge of Brahma).</p>
+<p>All the existing things being formed of the three Gunas have their growth, existence and end. What follows the transformation from one form into another, at all the three stages of beginning, middle and end, and what remains behind after the destruction of all forms—that is the existing (Sat).</p>
+<p>The Vedas, direct perception, the sayings of great men and logical inference are the four Pramanas or evidences. “The world of transformations does not stand the test of any of them (7¢. e. there is only one real existence, the existence of the transformable and transformed world being only relative and unreal. This is the conclusion arrived at from all sources; Therefore the wise man becomes dispassionate to_all things.</p>
+<p>Transformation is the end of all actions. Therefore the wise man sees all the regions that may be attained by actions from that of Brahma downwards, as miserable and transitory even like the worlds that are seen. This is Vairagya or Dispassion,</p>
+<p>I have told you already of Bhakti yoga. Hear again what Isay. Svraddhé or faith in the nectar like sayings about Me, constant recitals about myself, steadiness in worshipping Me, the chanting of devotional hymns, the hearty performance of divine service, adoration by means of the body, worship of my votaries, the realisation of my existence in all beings, {the directing of the daily actions and of the daily talks towards Me, the offering up of the mind to Me, the giving up of all desires, of all objects, of all enjoyments and of all joys for my Sake, the performance of Vedic karma all for Me—by all these, Bhakti grows up towards Me.</p>
+<p><em>Scan pages 396–421 of the <a href="https://archive.org/details/astudyofthebhaga00sinhuoft">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-eleventh-skandha.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 39. THE ELEVENTH SKANDHA.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+39. THE ELEVENTH SKANDHA.
+</div>
+</div>
+</a>
+<a href="the-sadhanas-or-expedients.html" class="md-footer__link md-footer__link--next" aria-label="Next: 41. THE SADHANAS OR EXPEDIENTS.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+41. THE SADHANAS OR EXPEDIENTS.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
