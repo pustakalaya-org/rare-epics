@@ -1,0 +1,683 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-ic-2308602-text/lecture-ix.html">
+<link rel="prev" href="lecture-viii.html">
+<link rel="next" href="lecture-x.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a1322a3bfc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>8. LECTURE IX - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#81-lecture-ix" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+8. LECTURE IX
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Buddhism (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhism-in-its-connexion-with-brahmanism.html" class="md-nav__link">
+<span class="md-ellipsis">
+BUDDHISM, IN ITS CONNEXION WITH BRAHMANISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-for-pronunciation.html" class="md-nav__link">
+<span class="md-ellipsis">
+RULES FOR PRONUNCIATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhism.html" class="md-nav__link">
+<span class="md-ellipsis">
+BUDDHISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LECTURE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LECTURE IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LECTURE V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LECTURE VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LECTURE VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. LECTURE VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+8. LECTURE IX
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-ix.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+8. LECTURE IX
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-lecture-ix" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 LECTURE IX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lecture-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. LECTURE X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. LECTURE XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. LECTURE XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. LECTURE XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. LECTURE XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. LECTURE XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. LECTURE XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. LECTURE XVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. LECTURE XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-lecture-ix" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 LECTURE IX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-8-lecture-ix">Chapter 8: LECTURE IX<a class="headerlink" href="#chapter-8-lecture-ix" title="Permanent link">&para;</a></h1>
+<h2 id="81-lecture-ix">8.1 LECTURE IX<a class="headerlink" href="#81-lecture-ix" title="Permanent link">&para;</a></h2>
+<p>sketch the rise of theistic and polytheistic Buddhism.</p>
+<p>We have now to turn our attention to its development, especially in regard to the worship of mythical Bodhi-sattvas, and of the Hindi gods and other mythological beings.</p>
+<p>Some of the Bodhi-sattvas of the Maba-yana or Great System were merely quasi-deifications of eminent saints and teachers. Others were impersonations of certain qualities or forces; and just as in early Buddhism we have the simple triad of the Buddha, his Law, and his Order, so in Northern Buddhism the worship of mythical Bodhi-sattvas—other than Maitreya—was originally confined to a triad, namely (1) Mafiju-sri, ‘he of beautiful glory ;’ (2) Avalokitesvara, ‘ the looking-down lord,’ often called Padma-pani, ‘the lotushanded ;’ (3) Vajra-pani or Vajra-dhara, ‘the thunderbolt-handed.’</p>
+<p>These three mythical Bodhi-sattvas were not known to early Buddhists, nor to the Buddhists of Ceylon. They are not even found in the oldest books of the Northern School (such as the Lalita-vistara), though they occur conspicuously in. the Saddharma-pundarika.</p>
+<p>All we can say with certainty is, that when Fa-hien visited Mathura on the Jumna 400 years after Christ, their cult certainly existed there at that time.</p>
+<p>We shall not be far wrong if we assert that it was adopted in about the third century of our era.</p>
+<p>As already indicated (see p. 175), the idea of the first Buddhist triad—the Buddha, the Law, and the Monastic Order—accepted ‘by the adherents of both Vehicleswas probably derived from the earliest Brahmanical triad. (See also Brahmanism and Hindiism, pp. 9, 44, 74-)</p>
+<p>In the same way the second Buddhist triad introduced by the advanced teachers of the ‘Great Vehicle,’ viz. Majiju-sri, Avalokitesvara (=Padma-pani), and Vajra-pani, corresponded to the later Hindi triad (tri-mirti) of deities, Brahma, Vishnu, and Siva.</p>
+<p>I have explained in ‘Brahmanism and Hindiism’ (pp- 54, 73) how the gods Vishnu and Siva gradually usurped the position of the god Brahma, whom they dispossessed of his co-equality with themselves, and how the whole mythology of the Hindis, which was originally complicated by a large admixture of pre- Aryan and Vedic elements, ultimately became more simplified by arranging itself under the two heads of Vaishnavism and Saivism, all other mythological personages being regarded as forms of either Vishnu or Siva.</p>
+<p>In contradistinction to this, we find that each member of the two Buddhist triads holds its own, and we are led on to a system which bewilders us by ever increasing complications—a system which preserves the individuality of its own triads and deified saints, and yet recognizes almost all the gods, demigods, demons, and supernatural beings of Hindiism.</p>
+<p>I propose now to offer some account of the development of the Buddhist Pantheon, beginning with the mythical conceptions peculiar to Buddhism, and passing on to those held in common with Hindiism.</p>
+<p>And first as to the second Buddhist triad above-named, it may be noted, as a proof of the very gradual growth of Buddhistic mythology, that in the earlier developments of Buddhism the three Bodhi-sattvas constituting that triad have very restricted functions.</p>
+<p>When I visited the Buddhist caves at Elora, I noticed that in the ancient sculptures there, Padma-pani and Vajra-pani (but not Majfiju-éri) are represented as attendants of the human Buddha.</p>
+<p>Of course it is easy to understand that the duty of guarding the Buddha ultimately expanded into that of watching over and protecting the whole Buddhist world, though it is difficult to determine which of the three mythical Bodhi-sattvas became first celebrated for the effective discharge of this duty, or to which of the three chronological precedence ought to be assigned.</p>
+<p>Without taking the order already given, we may begin with Padma-pani as the most popular, and may note that he has a name, Avalokitesvara, composed of the two Sanskrit words avalokita, ‘ looking down!',’ and Isvara, ‘lord,’ the latter being the Brahmanical name for the Supreme God—a name wholly unrecognized by early Buddhism, but assigned by the Hindis to the three personal gods, Brahma, Vishnu, and Siva,<sup id="fnref:p238-1"><a class="footnote-ref" href="#fn:p238-1">1</a></sup><sup id="fnref:p238-2"><a class="footnote-ref" href="#fn:p238-2">2</a></sup></p>
+<p>In the duty of watching over and protecting the whole Buddhist world, Avalokitesvara (= Padma-pani), that is, ‘the lord who looks down with pity on all men,’ certainly takes the lead, and his name was in keeping with the reputation for answering prayer which he soon achieved.</p>
+<p>In the Lamism of Tibet, he is, as we shall see hereafter, a kind of divine Pope, existing eternally in the heavens as Vicar of one of the Buddhas of the present age, but delegating his functions to a succession of earthly Popes in whom he is perpetually incarnated and re-incarnated, while at the same time preserving his own personality in his own heaven.</p>
+<p>Indeed, the popularity of his worship is one of the chief characteristics of the Maha-yana system, and is not confined to Tibet, though he is believed to be the special patron of that country. It is he who during the continuance of the present age of the world presides over the whole cycle of soul-migration. In a word, the temporal welfare of all living beings, and of all who have to wander through the worlds of the gods, men, demons, ghosts, animals, and livers in hell, is especially assigned to him.</p>
+<p>People, therefore, pray to him more frequently than to any other Bodhi-sattva, and not only for release from the misery of future re-births, but in all cases of present bodily danger and domestic affliction. Hence he has numerous other names or epithets, such as ‘God of mercy,’ ‘Ocean of pity’ (Karunarnava), ‘ Deliverer from fear’ (Abhayam-da), « Lord of the world’ (Lokesvara), ‘ World-protector’ (Loka-pala),:‘ Protector of the Aryas’ (Arya-pala) ; and the Chinese traveller Fa-hien says of himself, that he prayed in his heart for the aid of Avalokitesvara when in great peril during a storm at sea.</p>
+<p>That his worship was very prevalent among Buddhists of the Maha-yana School all over India, as well as in Tibet, from the fourth to the seventh century, is attested also by Hiouen Thsang. Both travellers tell us that they frequently met with his images, which were often placed on the tops of mountains. Possibly this fact may account for the name he acquired of the ‘ Lookingdown lord.’ Or, on the other hand, it is possible that his name may have led to the selection of high situations for his temples and images.</p>
+<p>And it may be observed here that although Avalokitesvara bears a close resemblance in character to Vishnu, yet his images often conform to the Brahma type, and sometimes to that of Siva’. He has generally several faces—sometimes even eleven or twelve—and / usually four or eight arms. These faces are placed one above the other in the form of a pyramid, in three tiers, and probably indicate that he looks down on all three worlds, namely, the worlds of desire, of true form, and of no form (pp. 213, 214); from all points of the horizon.</p>
+<p>Note, however, that two of his bands are generally folded, as if adoring the Buddha, while his two other hands hold such emblems as the lotus and wheel (especially the lotus). This distinguishes the images<sup id="fnref:p240-1"><a class="footnote-ref" href="#fn:p240-1">3</a></sup> of the mere Bodhi-sattva Avalokitesvara from those of the god Vishnu, who, although he has four arms, is never represented in an attitude of adoration. Note, too, that the many-headed images of Avalo- . kiteSvara probably belong to the later phase of the ' Maha-yana, when he was regarded as an emanation or spiritual son of the Dhyani-Buddha Amitabha, whose head forms the eleventh above his own ten. There. are descriptions of earlier idols, which make it probable that Avalokitesvara was originally represented in ordinary human shape.</p>
+<p>When his worship was introduced into China the name he received was Kwan-she-yin or Kwan-yin (in Japan Kwan-non)—a name denoting (according to Professor Legge) ‘one who looks down on the sounds of the world, and listens to the voices of men.’</p>
+<p>We know that each of the chief Hindi gods had his female counterpart or Sakti, who is often more worshipped than the male. Similarly the female counterpart of the male Avalokitesvara is the form of the god chiefly worshipped in China and J apan', In those countries he is only known in the feminine character of * goddess of mercy,’ and in this form is represented with two arms, but oftener with four or more, and even with a thousand eyes.</p>
+<p>The connexion of Avalokitesvara with Siva, as well as with Vishnu, is proved by the fact that in some characteristics Kwan-yin corresponds to the Durga<sup id="fnref:p241-1"><a class="footnote-ref" href="#fn:p241-1">4</a></sup> form of Siva’s wife, and in others to the form called Parvati, who, as dwelling on mountains, may be supposed to look down with compassion on the world.</p>
+<p>As to Vajra-pani (or Vajra-dhara), ‘the thunderbolthanded,’ this Bodhi-sattva corresponds in some respects to Indra. He is the fiercest and most awe-inspiring of all the Bodhi-sattvas, and was, in time, converted into a kind of Buddhistic form of Siva, resembling that god in his character of controller of the demon-host and destroyer of evil spirits. Hiouen Thsang describes how eight Vajra-panis surrounded the Buddha as an escort, when he journeyed to visit his father Suddhodana. Vajra-pini is of course a popular “object of veneration in all Northern Buddhist countries, where a dread of malignant spirits is so prevalent that the waving to and fro of an implement symbolizing a thunderbolt (Vajra, or in Tibetan Dorje) is practised as a method of keeping them at bay and averting their malice.</p>
+<p>Nevertheless, Vajra-pani is not so popular as the - third Bodhi-sattva, Maiiju-ari, ‘he of glorious beauty, also called Mafiju-ghosha, ‘having a beautiful voice, and Vagisvara, ‘lord of speech.’ This Bodhi-sattva, as ‘wisdom personified,’ and as ‘lord of harmony, may be regarded as a counterpart of the Brahmanical Brahma or Vigsva-Karman, the supposed creator of the universe. Brahma, however, in his character of chief god, needed no Buddhistic substitute, having been incorporated by name into Buddhism, Majiju-éri, as ‘lord of speech, seems also to be a counterpart of Brahma’s consort Sarasvati</p>
+<p>According to some, a learned and eloquent Brahman teacher, named Majfiju-sri, introduced Buddhism from India into Nepal about 250 years after the Nirvana of Buddha, and the mythical Mafiju-éri may have been a development of the historical personage. His worship is mentioned by both Fa-hien and Hiouen Thsang’, and seems to have been very popular.</p>
+<p>A personification of Prajiia paramita, ‘transcendent wisdom,’ is also named. And indeed it seems natural that so soon as the Buddhists began to personify qualities and invest them with divine attributes, learning should have been among the first selected for deification, as it was by the Hindi in early times.</p>
+<p>Mark, however, that the popular Mafiju-sri has no place assigned to him in the Dhyani-Buddha theory.</p>
+<p>This mystical theory was a later development. It may be explained thus:—The term Dhyana (Jhana) is a general expression for the four gradations of mystic meditation which have ethereal spaces or worlds corresponding to them (p. 209), and a Dhyani-Buddha is a Buddha who is supposed to exist as a kind of spiritual essence in these higher regions of abstract thought.</p>
+<p>That is to say, every Buddha who appears on earth in a temporary human body—with the object of teaching men how to gain Nirvana—exists also in an ideal counterpart, or ethereal representation of himself, in the formless worlds of meditation (p. 213). These ideal Buddhas are as numerous as the Buddhas, but as there are only five chief human Buddhas in the present age— Kraku-c¢handa, Kanaka-muni, Kasyapa, Gautama, and<sup id="fnref:p243-1"><a class="footnote-ref" href="#fn:p243-1">5</a></sup> the future Buddha Maitreya—so there are only five corresponding Dhyani-Buddhas :—Vairoéana, Akshobhya, Ratna-sambhava, Amitabha, and Amogha-siddha (sometimes represented in images as possessing a third eye). But this is not all. Each of these produces by a process of evolution a kind of emanation from himself called a Dhyani-Bodhi-sattva, to act as the practical head and guardian of the Buddhist community between the interval of the death of each human Buddha and the advent of his successor. Hence there are five Bodhi-sattvas—Samanta-bhadra, Vajra-pani, Ratna-pani, Padma-pani (= Avalokiteévara), and Visva-paini—corresponding to the five Dhyani-Buddhas and to the five earthly Buddhas respectively. In Nepal five corresponding female Saktis or Tard-devis are named (see p. 216).</p>
+<p>It is remarkable that the Chinese pilgrims from the fifth to the seventh centuries, while often mentioning the Bodhi-sattvas, make no allusion to any of the Dhyani-Buddhas—whence we may gather that Amitabha, though adopted into Indian Buddhism, was not actually worshipped in India at least as a personal god.</p>
+<p>In point of fact, it was only the Buddhism of the North which was not satisfied with the original triad of the Buddha, the Law, and the Monkhood. It, therefore, invented in addition five triads, each consisting of a Dhyani-Buddha, a Dhyani-Bodhi-sattva, and an earthly Buddha, though of these triads only one was of importance, namely, that consisting of Amitabha, Avalokitesvara, and the human Buddha, Gautama. But the Lalita-vistara does not mention this theory.</p>
+<p>It should be observed, too, that an important addition to the Maha-yana doctrine was made in certain Northern countries about the tenth century of our era.</p>
+<p>A particular sect of Buddhists in Nepal, calling themselves Aisvarikas, propounded a theory of a Supreme Being (Isvara), to whom they gave the name of a ‘ primordial Buddha’ (Adi-Buddha), and who was declared to be the source and originator of all things, and the original Evolver of the Dhyani-Buddhas, or Buddhas of contemplation, while they again were supposed to evolve their corresponding Dhyani-Bodhi-sattvas.</p>
+<p>It is clear, of course, that this addition was a mere adaptation of Buddhism to Brahmanism, and that the Adi-Buddha was invented to serve as a counterpart of the One Universal Spirit Brahmi—the one eternally existing spiritual Essence, from which all existing things are mere emanations.</p>
+<p>Sometimes, however, this Adi- Buddha i is said to have produced all things through union with Prajiia (mentioned before, p. 202), in wich case he is rather to be identified with the personal Creator Brahma.</p>
+<p>Observe, moreover, that even in early times one of the Dhyani-Buddhas—the one called Amitabha, ‘ diffusing infinite light,’—lost his purely abstract character, and was worshipped by Northern Buddhists as a personal God. He is in the present day held by them to be an eternal Being, the ideal of all that is beautiful and good, who receives his worshippers into a heaven called Sukhavati, ‘ paradise of pleasures’ (see p. 183):</p>
+<p>But it must also be noted that neither Adi-Buddha nor Amitabha, when regarded as personal gods, were held to be Creators of the World in the Christian sense. They were merely Supreme rulers outside and above it; for Northern Buddhists agree with Southern in thinking that the world exists of itself, and that its only Creator is the force of its own acts.</p>
+<p>We pass on now to. consider how far and with what modifications the mythology of Brahmanism and Hindiism was incorporated into Buddhism.</p>
+<p>T have already pointed out that although the Buddha changed the character of much of the existing mythology, he never prohibited his lay-followers from continuing their old forms of worship, or bowing down before the deities honoured by their fathers and grandfathers.</p>
+<p>Apart indeed from the shrewd policy of not assuming an attitude of hostility to popular creeds and usages, the tolerant tendency and universality of the Buddha's teaching obliged him, in common consistency, to recognize, and as far as possible appropriate, the various religious elements existing around him, and to subordinate them to his own purposes.</p>
+<p>In fact, according to the theory of true Buddhism, as has been well pointed out by other writers, there was only one system of doctrine and only one Law—that Law (Dharma) which Gautama Buddha came to renovate for the benefit of the world in the present age.</p>
+<p>Hence all the apparently conflicting creeds, dogmas, forms, ceremonies, and usages of all nations, tribes, and races, were in reality mere outcomes, or dim recollections, or corruptions, of that one and the same universal Dharma which countless Buddhas had preached to mankind, in countless ages before the time of Gautama, and would continue to preach in ages to come.</p>
+<p>Hindiiism, therefore, like all other creeds, was contained in the Dharma of Buddhism, and the great object of Gautama’s advent was not to uproot the old religion, but to purify it from error and restore it.</p>
+<p>It was on this account that he regarded the Hindi gods as occupying a place in his own system, though not without some modification of the nature of their supposed position, offices, and functions.</p>
+<p>And here it will be necessary to give an account of the later Buddhist theory of twenty-six successive tiers of heavens, one rising above the other (p. 213).</p>
+<p>In the centre of the world-system stands, as we have seen, the vast mass of the mythical mountain Meru. On the upper portion of this stupendous axis of the universe and above the eight chief hells and the worlds of animals, ghosts, demons, and men, is situated the lowest heaven of the gods, where abide the four Maha-rajas, ‘great champions, or guardians of the earth and the heavens against the demons, who are ever engaged in assailing them from their world below. These four are represented in full armour, with drawn swords; one quarter of the heavens being assigned to the guardianship of each; viz. the East to Dhrita-rashtra, king of the Gandharvas ; the South to Viriidhaka, king of the Kumbhandas ; the West to Virapaksha, king of the Nagas; the North to Kuvera (Vaisravana), king of the Yakshas. The inhabitants of this heaven are called Catur-maharaja-kayikas, or simply Maharajika-devah. Above this lowest heaven, and on the highest summit of the world’s axis, Meru, is enthroned the god Sakra (Indra), known in the Veda as god of the atmosphere. He is a lord of a heaven of his own, and no god is more popular among Buddhists or oftener named in their legends ; yet he is inferior to Mahabrahma and to Mara (p. 208). Buddha himself was Indra in some of his births (p. 111). To this heaven he ascended to preach the Law to his mother (see pp. 414-418).</p>
+<p>Hence we may infer that in the early days of Buddhism, Indra, who was perhaps the chief god of the Rig-veda, was still the favourite god of the people.</p>
+<p>His heaven forms the second tier, reckoning from the lowest: upwards (see p. 213), and is called Trayastrinsa (Tavatinsa), that of the thirty-three divinities—as recognized in the Vedic hymns—consisting of the three groups of eleven Rudras, eight Vasus, and twelve Adityas, together with personifications of Heaven and Earth.</p>
+<p>The remaining heavens of the gods, which rise in succession above the lowest and above Indra’s and therefore in the sky above Mount Meru, are the third, fourth, fifth, and sixth. These are not illuminated by the sun and moon, since the gods who live in them give out a sufficient light from their own persons. The first of them, or third of the heavens, is inhabited by beings called Yimas. They were known to the Brahmans and probably presided over the periods of the day. They are called ‘strifeless,’ because they have not to take part in the war constantly being waged by the gods of the two lower heavens against the demons (Asuras), who are unable to advance into the regions above Meru.</p>
+<p>The fourth heaven is that of the Tushitas or ‘ perfectly contented beings. It is a peculiarly sacred region, as it is the home of all the Bodhi-sattvas destined to become Buddhas. Gautama Buddha once dwelt there (p. 113), and Maitreya now presides in it.</p>
+<p>The fifth heaven is . inhabited by the Nirmanarati-devah, that is, ‘beings who constantly enjoy pleasures provided by themselves.’</p>
+<p>The sixth heaven, and the highest of the Deva-lokas, is the abode of the Para-nirmita-vasa-varti-devah, ‘beings who constantly enjoy pleasures provided for them by others.’ These beings are also called Maras, and are ‘lords of sensuous desires.’ When the theory of races of gods was invented, it led to the figment of millions of Maras ruled over by a chief Mara, who tempts men to indulge their passions (pp. 28, 33, 41), and is always on the watch to enter the citadel of the body by the gates of eye, ear, etc. (see note, p. 129). One of Mara’s names is Kama, ‘desire.’ He is superior to all the gods of the worlds of sense, even to Sakra or Indra. In every Cakravala or Universe of worlds there is a Mara, He is sometimes called the Buddhist Satan, but this is misleading. He is rather a superior god, whose power consists in exciting sensual or carnal desires.</p>
+<p>So far, then, the heavens are all worlds of sense,—like the earth and the lower regions,—and are spheres inhabited by beings who have sexual feelings and live active lives, But at this point in the ascent upwards all sensuality ceases, and we are introduced to beings who enjoy a higher condition of existence in which there is no distinction of sex, and all sensuous desires and objects have lost their hold over the frame—a condition supposed to be induced by the exercise of mystical abstract meditation (Dhyana, Pali Jhana).</p>
+<p>The importance of Dhyana or intense abstract meditation in the Buddhist system has been pointed out before (p. 32). It is the chief religious exercise in which a true follower of Buddha can engage, and although it is divided into four stages, the man who exercises himself perfectly in any one of the four, becomes so sublimated and refined that he cannot be re-born in any of the sensuous heavens, or in any region lower than the Brahma worlds.</p>
+<p>The first stage of Dhyana consists in fixing (Dharana) the mind and at the same time exercising the thinking faculties on some object, in such a way that a state of ecstatic joy and serenity is attained.</p>
+<p>The second consists in concentrating the mind or soul so intensely on itself that the thinking faculties cease to act and only ecstatic joy and serenity remain.</p>
+<p>In the third, nothing remains but perfect serenity.</p>
+<p>The fourth is a trance-like condition of utter indifference and torpor, in which there is neither any exercise of thought, nor any conscious joy or serenity, but the whole being is released from the fetters of sense and soars to a transcendental condition, characterized by latent energy and a power of working miracles (p. 133).</p>
+<p>These four stages of abstract meditation must not be confused with the four earnest reflections and the five contemplations (pp. 49, 127), which are not so abstract and require more earthly objects on which to be exercised.</p>
+<p>The fourth and last Dhyana is also called Samadhi, and properly means such a perfect concentration of the soul's faculties, that the soul becomes merged in itself, It is often used to denote an ecstatic condition, scarcely to be distinguished from trance or hypnotism or catalepsy. Those devotees in India who practise it are buried, not burnt, and their tombs are called Samadhs,</p>
+<p>To return now to Buddhist Cosmology, the theory of later Buddhism is that he who has practised the first Dhy4na will rise at death to one of the three tiers of heavens connected with that first Dhyana, i.e. to the first and lowest of the four groups of worlds of true form (rapa), in which all sexual distinctions are obliterated.</p>
+<p>This first or lowest group consists of the worlds of the Brahmas, a high order of gods divided into three classes with three tiers of abodes,</p>
+<p>The first class of Brahma gods, inhabiting the first or lowest of the tiers of the Brahma abodes, consists of the Brahma-parisajja devah, or beings who constitute the retinue of the god Maha-brahma—the chief of all the Buddhist gods.</p>
+<p>The second class of Brahma, gods, inhabiting the second tier, consists of the Brahma-purohita devah, ‘beings who are the ministers of Maha-brahma,’</p>
+<p>The third class of Brahma gods, inhabiting the highest of the three tiers, consists of the Maha-brahmas, ‘ great Brahmas,’ of whom Maha-brahma is the chief.</p>
+<p>The inhabitants of these three worlds are sometimes called the Brahma-kayika devah, ‘ gods having a Brahma form.’</p>
+<p>It is important, however, to note that Brahma or Maha-brahma, sometimes called Brahma Saham-pati, } ‘lord of those who have to suffer’, is the king of all the - higher heavens (p. 214), ruling there, as Mara and Indra do in the lower worlds and heavens of sense and desire. Out of deference to Brahmanism he has been adopted as the chief god of the Buddhist Pantheon, and yet he is far inferior to the Buddha.</p>
+<p>Furthermore, it is to be observed that every Cakravala or ‘system of worlds’ (see p. 120) has its own Maha-brahma ruling over its own higher heavens, and that as there are countless Cakra-valas, so there are countless Maha-brahmas. Nor is any of these chief gods eternal. Each has to pass into some other form of existence at the end of vast periods of time, and is then succeeded by another. Gautama Buddha himself was born four times as Maha-brahma (see p. 111).</p>
+<p>The second group of worlds of true form has also three tiers of heavens like the first, and is assigned as an abode to those who have risen to the second degree of contemplation. ‘</p>
+<p>The characteristic of these three heavens is that they are regions of true light—not of the sun’s light, but of mental enlightenment, and each of the three is inhabited by beings who have raised themselves to different heights of knowledge and intelligence.</p>
+<p>In the first are the Parittabha (Parittabha) devah, ‘beings of circumscribed or limited enlightenment ;’ in<sup id="fnref:p252-1"><a class="footnote-ref" href="#fn:p252-1">6</a></sup> the second are the Apramanabha (A ppamanabha) devah, ‘beings of infinite light ;’ in the third are the Abhasvara (Abhassara) devah, ‘ beings of the clearest light.’</p>
+<p>The third group of worlds of true form has again three tiers of heavens, which are assigned to those who have raised themselves to the third stage of contemplation.</p>
+<p>The peculiarity of these three seems to be that they are regions of the greatest purity, and that each of the three is the abode of beings distinguished by higher and higher degrees of purity. In the first are the Paritta-subha (Paritta-subha) devah, ‘gods or beings of limited purity;’ in the second are the Apramanasubha (Appamana-subha) devah, ‘beings of unlimited ‘purity ;’ in the third are the Subha-kritgna (Subhakinna) devah, ‘beings of absolute purity.’</p>
+<p>The fourth group of worlds of true form has seven tiers of heavens, occupied by those beings who have risen to the fourth or highest grade of abstract meditation (Dhyana), which is really a state of meditating on nothing and of complete indifference to all concrete objects. These beings are the emancipated Arhats who have delivered themselves from the cycle (Samsara) of constant re-birth (p. 134).</p>
+<p>In the first tier are the Vrihat-phala (Vehapphala) devah, ‘ beings enjoying great reward ;’ in the second are the Asaiijii-sattiva (Asaiifia-satta) devah, ‘beings lost in total unconsciousness ;’ in the third are the Avriha (Aviha) devah, ‘beings who make no efforts ;’ in the fourth are the Atapa (Atappa) devah, ‘ beings who never endure any pain;’ in the fifth are the Sudaréa (Sudassa) devah, ‘beings who see clearly ;’ in the sixth are the Sudaréino (Sudassi) devah, ‘ beings of beautiful appearance ;’ in the seventh are the Akanishtha (Akanittha) devah, ‘ highest of all beings.’ In this last must be included all Arhats and Pratyeka-Buddhas.</p>
+<p>High above the worlds of true form and above the abode of pure contemplative beings, rise the four heavens of formless entities—beings who have no material frames, even of the subtlest kind, but are mere abstractions, such as the Dhyani-Buddhas (pp. 202, 203).</p>
+<p>In the first of these formless heavens (Arapa-loka) are the Akasanantyayatana devah, ‘beings who are capable of conceiving the idea of infinite space ;’ in the second are the Vijfidnanantyayatana devah, ‘ beings who are capable of conceiving the idea of infinite intelligence ;’ in the third are the Akifi¢anyayatana devah, ‘ beings who can conceive the idea of absolute nonentity,’ or, in other words, that nothing whatever exists anywhere; in the fourth and highest of al] are the Naivasalijfidndsaiijiidyatana devah (Nevasafiiiandsaiifidya’-), ‘ beings who abide in neither consciousness nor unconsciousness. This is the most sublime of all conditions, but these heavens belong to mystical Buddhism.</p>
+<p>Subjoined is a synopsis of all the heavens and their inhabitants explained above (see Koeppen i. 260).<sup id="fnref:p254-1"><a class="footnote-ref" href="#fn:p254-1">7</a></sup></p>
+<p>Heavens of beings possessing true forms.</p>
+<p>First Dhyana.</p>
+<p>(7) Heaven of the Brahma-parisajja dev&amp;h.</p>
+<p>(8) Heaven of the Brahma-purohit&amp; dev&amp;h.</p>
+<p>(9) Heaven of the Maha-brahm&amp; devah.</p>
+<p>Second Dhyana.</p>
+<p>(10) Heaven of the Parittabha dev&amp;h.</p>
+<p>(11) Heaven of the Apramanabha devah.</p>
+<p>(12) Heaven of the Abhasvara devah.</p>
+<p>Third Dhyana.</p>
+<p>(13) Heaven of the Paritta-subh&amp; devah.</p>
+<p>(14) Heaven of the Apramina-subha devah.</p>
+<p>(15) Heaven of the Subha-kritsn&amp; devah.</p>
+<p>Fourth Dhyana.</p>
+<p>(16) Heaven of the Vrihat-phala devah.</p>
+<p>(r7) Heaven of the Asafijfii-sattva devah.</p>
+<p>(18) Heaven of the Avrih&amp; devah.</p>
+<p>(19) Heaven of the Atapa devah.</p>
+<p>(20) Heaven of the Sudaraa devah.</p>
+<p>(21) Heaven of the Sudarsino devah.</p>
+<p>(22) Heaven of the Akanishtha devah.</p>
+<p>Heavens of formless entities.</p>
+<p>(23) Heaven of the Akasanantyayatana devah.</p>
+<p>(24) Heaven of the Vijfianinantyayatana devah.</p>
+<p>(25) Heaven of the Akiféanyayatana devah.</p>
+<p>(26) Heaven of the Naiva-safijfianasafjfiayatana devah.</p>
+<p>This elaborate description of higher and higher conditions of future existence may be contrasted with the reticence of the Bible and its simple allusion to a new heaven and a new earth, wherein dwelleth righteousness.</p>
+<p>The description, however, belongs to later Buddhism. It enables us to understand the true position of the Buddhist gods. They merely constitute one of the six classes of beings, and, as they have to go through other forms of life, are inferior to Arhats and Buddhas.</p>
+<p>Maha-brahma is often named, whereas Vishnu, the popular god of the Hindis, is neglected. In point of . fact he was, as we have seen, represented by Padma-pani (Avalokitesvara, p. 198), who seems to have taken 7 his place in later Buddhism. —</p>
+<p>At all events the more modern form of Vishnu called Krishna, who is generally worshipped by the lower orders of Hindis as the most popular god of medizval Hindiism, has not been adopted by the inhabitants of Buddhist countries.</p>
+<p>When I was at Kandy in Ceylon I found one solitary shrine (Devali) dedicated, not to Krishna, but to Maha- Vishnu. It was near the well-known Tooth-temple and appeared almost deserted. The shrine was at the end of a bare room, and contained a small silver-gilt image of Maha-Vishnu (as Vishnu is called when worshipped by Buddhists, just as the chief of the Brahma gods is called Maha-Brahma) about half a foot high. In the hands of the image wasa thin metal bar with a kind of locket or amulet suspended from it, while round its neck was a long rosary and in front of the body a large plate for offerings, The folding doors of the sanctuary had representations of the sun and moon.</p>
+<p>Turning to the god Siva, we may note that he was adopted by later Buddhism in his character of Yogi, or Maha-yogi (see ‘Brahmanism and Hindiiism,’ p. 83). Then, as the Buddhism of the North very soon became corrupted with Saivism and its accompaniments, Saktism, Tantrism, and Magic, so in Northern countries various forms of Siva—such as Maha-Kala, Bhairava, Bhimaand of his wife (Parvati, Durga, etc.), are honoured, and their images are found in temples. Sometimes bloody sacrifices are offered to them.</p>
+<p>Among the female deities forms of Tara are chiefly worshipped, and regarded as Saktis of the Buddhas.</p>
+<p>It is even held by the disciples of the more advanced Maha-yina—especially in Nepal—that there are five Saktis or female Energies (corresponding to the’ five human Buddhas) whose names are given in corresponding order thus -— Vajra-dhatri, Lo¢ana, Mamaki, Pandara, and Tara or Tard-devi (the latter being the Tara par excellence) }.</p>
+<p>But the goddess Tara was also worshipped by Buddhists in India proper ; for we find that Hiouen Thsang alludes to having seen images of Tara Bodhi-sattva? in the country of Magadha.</p>
+<p>I may mention, too, that at Buddha-Gaya, not far from the Vagisvari temple, which contains the circular so-called Vajrasana or thunderbolt-seat of Gautama (see p. 395), I noticed a small shrine with an image of Tara-devi, which, from the crown of fresh flowers encircling its head, appeared to have been recently worshipped by some Buddhist pilgrims, who had arrived on the day of my visit in 1876.<sup id="fnref:p257-1"><a class="footnote-ref" href="#fn:p257-1">8</a></sup><sup id="fnref:p257-2"><a class="footnote-ref" href="#fn:p257-2">9</a></sup></p>
+<p>The god Indra, usually called Sakra (Sakka), is, as we have seen, the most popular god of the early Buddhist Pantheon (pp. 51,207). He is a friendly deity and never exerts evil influences over men, like Mara. On the contrary, if any good man is in need of his services he descends from his own heaven to render assistance; and the fact of his aid being required is made known to the god by his throne becoming hot.</p>
+<p>The Dharma-pada (107, 392) mentions Agni, god of fire, and again (48), Antaka, god of death, sometimes identified with Mara or with Yama, ‘ruler in Hell” A form of Yama called Yamantaka is also recognized.</p>
+<p>In Ceylon I observed several shrines to Kanda- Kumara, a form of Skanda (son of Siva), who is said to have received the gift of healing from Buddha.</p>
+<p>There also I observed shrines of Saman (sometimes spelt Samanta, sometimes Sumana), the tutelary deity of Adam’s Peak, which is thence called Samanta-kito and Sumana-kito.</p>
+<p>Then there were shrines dedicated to a demoniacal goddess called Pattini (regarded sometimes as _protecting from small-pox), and to certain good and evil genii, called Naths (Nathas ?) in Burma.</p>
+<p>No doubt the worship of devils and demons existed in Ceylon long before the introduction of either Brahmanism or Buddhism. At Colombo in 1877 I witnessed a so-called devil-dance, performed late at night before the then Governor, Sir William Gregory.</p>
+<p>First, three men dressed in coarse, loose, jet-black dresses, engaged in a wild dance together. They had shaggy hair, blackened faces daubed with white paint, and a set of six or eight long projecting false teeth, which protruded far below the lower lip, sometimes one, sometimes two at a time. Their legs were completely covered with small bells, which rattled like chains when they moved. In their hands they held three flaring torches, branching from one handle. At intervals they increased the glare and smoke from these torches by sprinkling resin upon them.</p>
+<p>Their dance was of the wildest description, in a circle, sometimes moving in and out, and crossing each other, and all the while beating the ground violently with their jingling legs, which kept time to the noisy music of tom-toms, flageolets, hortis, etc., played by attendant musicians. These three men were supposed to represent the various forms of typhus fever. At intervals during their dance they assumed frightful black masks with hideous open mouths.</p>
+<p>Then with them were two other dancing demons dressed in red, not so hideous in appearance, who also danced holding torches. These represented another form of devil. They danced in the interval of the two performances of the black devils. There were also three men dressed in reddish garments, who formed part of the group and moved about quietly among the others. They were described to me as devil-charmers or exorcisers.</p>
+<p>Every disease—every calamity has its presiding demon, and all such demons are the servants of Buddha,</p>
+<p>In regard to the other supernatural beings and figments of Hindi mythology adopted, with a few unimportant modifications, by Buddhists, the first that call for mention are the Pretas (see p. 121). The Pretas are beings of the nature of ghosts and goblins who have recently inhabited the earth, and are often of gigantic size and terrific appearance, with driedup limbs, hairy countenances, enormous bellies, ever consumed with hunger and thirst, and yet never able to eat and drink by reason of their contracted throats. Some are represented as trying to swallow sparks of fire; others try to eat up dead bodies, or their own flesh. Possibly this form of re-birth was invented to deter the laity from withholding food from the monks. The Pretas inhabit a region above the hells. Some, however, assign them habitations above the surface of the earth or in desert places on the earth itself.</p>
+<p>The Asuras or Daityas are evi] demons who, like the _ Titans of Greek mythology, are always at war with the gods. They dwell under the foundations of Mount Meru, as far underneath the surface of the earth as their great enemy Indra is above it. In short, if he may be supposed to live at the zenith, they live at the nadir, and their battle-field is on the slopes of Meru.</p>
+<p>Closely connected with them are the Rakshasas, who are also enemies of the gods and are represented as monsters of frightful form and man-eating propensities, They haunt cremation-grounds and cemeteries and waylay human beings in solitary places to devour them.</p>
+<p>Then there is a class of very malignant demons called Pisdéas (described in ‘Brahmanism and Hindiism,’ p. 242), who are the authors of all evils.</p>
+<p>On the other hand, the Yakshas and Yakshinis are a class of good genii ruled over by Kuvera, ‘god of wealth,’ who is often referred to in Buddhist writings under his patronymic Vaisravana (Pali Vessavano) *. These beings are commonly represented in sculptures in human form and held to be harmless, though some Buddhist legends describe them as cruel. Stories are told about some of them being converted to Buddhism.</p>
+<p>Then come the Nagas, who are constantly alluded to. They properly belong to a class of serpent-demons, having human faces with serpent-like lower extremities, who live in one of the lower regions below the earth called Patala, or under the waters. They are introduced into Buddhist sculptures as worshippers of the Buddha and friends of all Buddhists, but usually represented as ordinary men. The N aga Muéalinda (also Muéilinda), who sheltered Buddha, was a real serpent (see p. 39). Naga-kanyas or female Nagas (serpents from the waist downwards) are also not uncommon?, In Kashmir Nagas are connected with fountains and the sources of rivers,</p>
+<p>Then there are the Mahoragas, ‘ great dragons,’ who also belong to the N. aga class of demons,</p>
+<p>We ought also to notice the Kumbhindas, a class of demons who attend on Viritidhaka (p. 206); the Garudas,<sup id="fnref:p261-1"><a class="footnote-ref" href="#fn:p261-1">10</a></sup><sup id="fnref:p261-2"><a class="footnote-ref" href="#fn:p261-2">11</a></sup> a bird-like race ruled over by the mythical Garuda, king of birds and enemy of the Nagas and serpents; the Apsarases, or nymphs produced at the churning of the ocean. These last are sometimes described in Hindi mythology as the Hiris of Indra’s heaven, who are assigned to heroes killed in battle. In Buddhist sculptures they are represented as beautiful females, who are properly the wives of Indra’s celestial musicians called Gandharvas.</p>
+<p>Finally, mention should be made of the Kinnaras and Kinnaris—beings who ought properly to be represented with human bodies and equine heads, and are, like the Gandharvas, heavenly musicians. It is even recorded in one legend that the Buddha himself in a former life was a Kinnari.</p>
+<p>All this proves the close connexion of Buddhism with the Hindiism which, like Buddhism, grew out of Brahmanism. In short, the one mythology is so inter- - penetrated with the other, that Buddhism in making proselytes throughout Eastern Asia could not avoid propagating Hindi mythological doctrines along with its own.</p>
+<p>The consequence was that Hindiism, though often regarded as an unproselyting and wholly national religion, really exercised a vast influence outside its own boundaries and among alien races.</p>
+<p>It is, at any rate, a remarkable fact that no mythological system has ever spread over so large an area of the earth’s surface as that which, originating in India, was accepted to a great extent by all Buddhist communities. And this Indo-Buddhistic system of mythology, with its, to us, absurd idolatry, rests on an extremely subtle form of pantheism, which is not to be brushed aside as too contemptible for investigation.</p>
+<p>It is usual to denounce all such systems as simple Heathenism ; but ‘Heathenism’ meazis the religion of ‘the nations’—the religion evolved by the men of all countries out of their own imaginations and by their own natural faculties, without the aid of any true supernatural revelation.</p>
+<p>And assuredly this religion of human nature is still a strong citadel entrenched behind the formidable forces of pride, passion, prejudice, and ignorance. Yet the walls of the fortress have numerous weak places, which the wise missionary, armed with the still more powerful forces at his command, will endeavour to discover and quietly undermine. By patient and quiet working he must win the day.</p>
+<p>With man, speed and rapidity of action are supposed to be the chief evidences of progress and the chief factors in success. The Evangelist, on the other hand, is a worker for God and a fellow-worker with God, and ought not to be discouraged by the tardy advance of the Truth which he advocates. He may have his moments of despondency, but he has only to look around and observe that God works everywhere throughout His own Universe by slow and almost imperceptible processes. The ripe fruit falls from the tree in a second, but its maturity is not effected without a whole year of gradual preparation.</p>
+<p><em>Scan pages 236–263 of the <a href="https://www.indianculture.gov.in/rare-books/title=Buddhism,_in_its_Connexion_with_Brahmanism_and_.../nid=2308602">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p238-1">
+<p>especially to the latter.&#160;<a class="footnote-backref" href="#fnref:p238-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p238-2">
+<p>The use of the passive participle in an active sense is not uncommon in Sanskrit, but is generally confined to verbs involving some idea of motion.&#160;<a class="footnote-backref" href="#fnref:p238-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p240-1">
+<p>See Beal’s Records, i. 114, note 107.&#160;<a class="footnote-backref" href="#fnref:p240-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p241-1">
+<p>Professor Legge tells us that an intelligent Chinese once asked him whether ‘the worship of Mary in Europe was not similar 1”&#160;<a class="footnote-backref" href="#fnref:p241-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p243-1">
+<p>Legge’s Translation, p. 46. Beal, i. 180, ii. 220. According to Schlagintweit, a historical teacher named Mafiju-éri taught in the eighth or ninth century A. D.&#160;<a class="footnote-backref" href="#fnref:p243-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p252-1">
+<p>Even the Brahmas, after immense periods of life in the Brahma heavens, have to go through other births in one of the six ways of migration. Saham-pati may therefore mean ‘the lord of sufferers,’ ‘all life involving suffering,’ and this excludes the idea of his ‘being lord over the Buddha who has not to be born again.’&#160;<a class="footnote-backref" href="#fnref:p252-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p254-1">
+<p>Heavens of beings liable to sensuous desires. (x) Heaven of the four Maha-rajas. (2) Heaven of the Trayastrinéas. (3) Heaven of the Yamas. (4) Heaven of the Tushitas. (5) Heaven of the Nirmana-rati-devah. (6) Heaven of the Para-nirmite-vaéa-vartins.&#160;<a class="footnote-backref" href="#fnref:p254-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p257-1">
+<p>See Wright’s Nepal, p. 43.&#160;<a class="footnote-backref" href="#fnref:p257-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p257-2">
+<p>Beal's Records, ii. 103, 174.&#160;<a class="footnote-backref" href="#fnref:p257-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p261-1">
+<p>The images of this deity represent him as coarse and ill-favoured in form! (his name infact signifying ‘deformed ’). He has sometimes three legs. As guardian of the northern quarter he is sculptured on the corner pillar of the northern gate of the Bharhut Stipa. He had a metropolis of his own, according to Hinda mythology (as we know from the Megha-dita), called Alaka, on the Himalayas.&#160;<a class="footnote-backref" href="#fnref:p261-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p261-2">
+<p>A very interesting specimen of ancient sculpture representing a Naga-kanya may be seen in the museum of the Indian Institute, Oxford. It belongs to a collection of Buddhist antiquities lent by Mr. R. Sewell, of the Madras Civil Service.&#160;<a class="footnote-backref" href="#fnref:p261-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="lecture-viii.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 7. LECTURE VIII">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+7. LECTURE VIII
+</div>
+</div>
+</a>
+<a href="lecture-x.html" class="md-footer__link md-footer__link--next" aria-label="Next: 9. LECTURE X">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+9. LECTURE X
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

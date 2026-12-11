@@ -1,0 +1,651 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-ic-2308602-text/lecture-vi.html">
+<link rel="prev" href="lecture-v.html">
+<link rel="next" href="lecture-vii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a1322a3bfc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. LECTURE VI - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-lecture-vi" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. LECTURE VI
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Buddhism (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhism-in-its-connexion-with-brahmanism.html" class="md-nav__link">
+<span class="md-ellipsis">
+BUDDHISM, IN ITS CONNEXION WITH BRAHMANISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-for-pronunciation.html" class="md-nav__link">
+<span class="md-ellipsis">
+RULES FOR PRONUNCIATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhism.html" class="md-nav__link">
+<span class="md-ellipsis">
+BUDDHISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LECTURE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LECTURE IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LECTURE V
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. LECTURE VI
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-vi.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. LECTURE VI
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-lecture-vi" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 LECTURE VI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LECTURE VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. LECTURE VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. LECTURE IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. LECTURE X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. LECTURE XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. LECTURE XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. LECTURE XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. LECTURE XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. LECTURE XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. LECTURE XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. LECTURE XVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. LECTURE XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-lecture-vi" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 LECTURE VI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-lecture-vi">Chapter 5: LECTURE VI<a class="headerlink" href="#chapter-5-lecture-vi" title="Permanent link">&para;</a></h1>
+<h2 id="51-lecture-vi">5.1 LECTURE VI<a class="headerlink" href="#51-lecture-vi" title="Permanent link">&para;</a></h2>
+<p>How could a life of morality be inculcated by one — who made all life proceed from ignorance, and even virtuous conduct in one sense a mistake, as leading to continuity of life, and therefore of suffering? How could the Buddha's first commandment be, ‘ Destroy not,’ when his ideal of perfection was destruction ? How could he say, ‘be active,’ when his theory of Karma (pp. 110, 114) made action conduce to misery?</p>
+<p>The inconsistency is evident, but it is no less true that, notwithstanding the doctrine that all existence entails misery, and that all action, good or bad, leads to future births, Gautama taught that the life of a man in higher bodily forms, or in one of the heavens, was better than a life in lower forms, or in one of the hells, and that neither a higher form of life nor the great aim of Nirvana could be attained without righteous action, meditation, and true knowledge.</p>
+<p>Buddhism, indeed, as we have seen, could not hold forth as an incentive to good behaviour any belief in a Creator rewarding and punishing his creatures according to their works, or pardoning their sins. It could not inculcate piety ; for in true Buddhism piety was impossible ; yet like Manu (II. 6) it made morality (sila) the basis of Law (Dharma) ; it stimulated good conduct by its doctrine of repeated births, and by pictures of its numerous heavens, and it deterred men from unrighteous acts by its terrible places of torment.</p>
+<p>Let it then be made clear from the first that Buddhism, in inculeating morality, used no word expressive of morality, as founded on the love and fear of God, or of sin as an offence against God.</p>
+<p>In Buddhism the words klega (kileso), ‘pain,’ and akusala, ‘demerit,’ take the place of ‘sin,’ and its perfect saint is said to be ‘free from pain’ (nishklega) and from demerit, not from sin in our sense. By an unrighteous act it meant an act producing suffering and demerit of some kind (p. 113), and it bade every man act righteously in order to escape suffering and to accumulate merit (kusala), and thus work out his own perfection—that is to say, his own self-extinction.,</p>
+<p>Doubtless Buddhism deserves credit for laying stress on right belief, right words, right work, instead of on ceremonial rites; and on the worship of Hindi gods; but it had its own idea of right. It urged householders to abandon the world, or else to be diligent in serving its monks for the working out of their own salvation ; and while making morality, meditation, and enlightenment its indispensable factors in securing perfection, it made perfection consist in freedom from the delusion of ‘I am;’ and in deliverance from an individual existence inseparably bound up with misery.</p>
+<p>Mark, too, another contradiction. It inculeated entire self-dependence in working out this kind of perfection, and yet it set before its disciples three guides; namely, the Buddha’s own example, the Law (Dharma), and the example of the whole body of monks and perfected saints (Sangha).</p>
+<p>We now turn to its fuller moral system, keeping this distinct from its philosophy and metaphysics, and freely admitting that there are in Buddhist morality many things, true, honourable, just, pure, lovely, and of good report.</p>
+<p>It is fair to point out at the outset that Buddhist morality was not a purely external matter. It divided men into the outwardly correct and internally sincere. The mere outwardly correct Buddhists might include monks as well as laymen, though a higher standard of profession was expected of monks. The internally sincere were the really earnest seekers after perfection (monks and laymen), and were divided into four classes, representing four conditions of the inner life, lower, higher, still higher, and highest, culminating in perfect Saintship, Arhatship, and Nirvana (p. 132).</p>
+<p>At the same time there was not much hope of saintship except through celibacy and monkhood; for in true Buddhism the notion of holy family-life was almost a contradiction in terms.</p>
+<p>Of course the Buddhist moral code soon passed beyond the eightfold path propounded by Gautama in his first sermon (see p. 44), and Dr. Oldenberg has shown that in the absence of a systematically arranged code, we may still trace out amid a confusion of precepts the three leading duties of external moral conduct (sila), of internal mental concentration (samadhi), and of acquiring true wisdom (pafifia = prajiia). Compare Dr. Wenzel’s ‘ Friendly Epistle,’ 53.</p>
+<p>The five fundamental rules of moral conduct (pafiéasila or pafida-sila) were promulgated early :—</p>
+<p>1. Kill not any living thing. 2. Steal not. 3. Commit not adultery. 4. Lie not. 5. Drink not _ strong drink. These five, having reference chiefly to one’s neighbour, were called the fivefold law for all classes, including laymen. They were taken from Brahmanism, but in the vows of the Sannydsi the fifth was not included. It was Buddhism probably that first interdicted strong drink. It prohibited too what the Brahmans allowed—killing for sacrificial purposes.</p>
+<p>Five others of a more trivial character for monks (often given in a different order, p. 78) were added :—</p>
+<p>6. Hat no food, except at stated times. 7. Use no wreaths, ornaments, or perfumes, 8, Use no high or broad bed, but only a mat on the ground. 9g. Abstain from dancing, singing, music, and worldly spectacles. 10. Own no gold, or silver of any kind, and accept ‘none (Maha-vagga I. 56). [This Buddhist Dasa-sila may be contrasted with the Mosaic Decalogue.]</p>
+<p>All ten were binding on monks only, and for the third was then substituted ‘ be absolutely chaste.’</p>
+<p>Sometimes not only the first five but the first eight were held to be binding on laymen.</p>
+<p>Another was added in later times:—Never think or say that your own religion is the best, Never denounce the religion of others (see p. 90).</p>
+<p>Then, although only the first half of the eightfold path (p. 44) was said to be necessary for lay-brethren, the whole was for monks, who also had to observe the special practices already described (p. 76).</p>
+<p>All gambling and games of chance were prohibited (Tevijja-Sutta II). Compare Manu IX. 221-228.</p>
+<p>Sometimes five renunciations are named:—of wife, of children, of money, of life, of craving for existence in future births.</p>
+<p>Then sometimes three (sometimes four) corrupting influences (asava = asrava) are enumerated—of lust (kama), of life, of ignorance, (of delusion.)</p>
+<p>Most important to be got rid of are the ten fetters (samyojana, p. 45) binding a man to existence :—</p>
+<p>1. Belief in the existence of a personal self or Ego (sakkaya-ditthi); 2. Doubt (vicikitsa); 3. Ceremonial practices (silabbata = sila-vrata) ; 4, Lust or sensuality (kama) ; 5. Anger (patigha); 6. Craving for life in a material form (riipa-riga) either on earth or in heaven; 7. Longing for immaterial life (ariipa-raga) in the higher heavens; 8. Pride (mana); 9. Self-exaltation (auddhatya); 10. Ignorance. Of these, 1, 3, and 4, with ditthi, ‘wrong belief, are the four constituents of Upadana, ‘clinging to existence’ (p. 109).</p>
+<p>The seven jewels of the law (p. 49) are—t1. the five (or four) meditations or reflections (bhavana); 2. the four right exertions; 3. the four steps to supernatural power; 4. the five moral forces; 5. the right use of the five senses ; 6. the seven limbs of knowledge (see p- 5°); 7. the eightfold path (see p. 44).</p>
+<p>The five above-named reflections are—r1. on the thirty-two impurities of the body; 2. on the duty of displaying love (Maitri) towards all beings; 3. on compassion for all who suffer ; 4. on rejoicing with all who rejoice ; 5. on absolute indifference (upeksha) to joy or sorrow. These contemplations (bhavana) take the place of prayer. The first is also one of the four Satipatthanas (p. 49). They must not be confused with the four stages of meditation (Dhyana, p. 209).</p>
+<p>These (reckoning only four meditations) make up the 37 steps to Nirvana, already given at pp. 49, 50.</p>
+<p>There are also six (or ten) transcendent virtues, Paramitas, ‘leading to the further shore,’ for Arhats; viz. 1. Giving (Dana) to all who ask, even the sacrificing of limbs or life for others; this is most important; 2. Virtue or moral conduct (Sila) ; 3. Patience or tolerance (Kshanti); 4. Fortitude or energy (Virya); 5. Suppression of desire (Nekkhamma = naishkamya), or, according to some, profound contemplation ; 6. Transcendental wisdom (Pajfiiia = Prajiia). To which are added— 7, Truth (Satya); 8. Steadfast resolution (Adhishthana) ; 9. Good-will or kindness (Maitra); 10. (Highest of all—) Absolute indifference or apathy (Upeksha), resulting in a kind of ecstatic quietude.</p>
+<p>This kind of memorial tabulation in lists of 4,5; 7+ 85 10, etc., is of course a product of later Buddhism.</p>
+<p>I now give examples from the Dharma-pada :—</p>
+<p>‘ By oneself is evil done ; by oneself is one injured; by oneself is evil left undone ; by oneself is one purified; no one purifies another.’ (Compare Manu IV. 240.)</p>
+<p>‘Better than dominion over the earth, better than going to Heaven, or having sovereignty over the worlds, is the attainment of the first step in sanctification.’</p>
+<p>‘Not to commit evil, to accumulate merit by good deeds (kusalassa upasampada), to purify the heart, this is the doctrine of the Enlightened’ (165, 178, 183).</p>
+<p>‘ As a frontier town is guarded! within and without, so guard thyself.’ (Dh. 315.)</p>
+<p>‘He who holds back rising anger like a rolling chariot, him I call a real driver; any other merely holds the reins.’ (Dh. 222. Compare Manu II. 88.)</p>
+<p>‘Let a man overcome anger by gentleness, let him overcome the evil by good; the parsimonivus by liberality, the liar by truth.’ (Dh. 223. Manu VI. 47, 48.)</p>
+<p>‘The fully enlightened finds ‘no satisfaction even in heavenly pleasures ; but only in suppression of desires,’</p>
+<p>‘One by one, little by little, moment by moment, a wise man frees himself from personal impurities as a refiner blows away the dross of silver.’ (Dh. 187, 239.)</p>
+<p>‘ There is a treasure laid up in the heart, a treasure of charity, purity, temperance, soberness. A treasure, secure, impregnable, that no thief can steal; a treasure that follows after death. (Compare Manu IV. 241.) Universal science, all the perfections, supernatural knowledge, supreme Buddhaship itself this treasure can procure.’ (Childers’ Nidhi-kanda.)</p>
+<p>The following are some of the blessed states described in the Mahamangala-sutta. They prove that Gautama required married men to discharge their duties faithfully.</p>
+<p>‘The succouring of mother and father, the cherishing of child and wife, and the following of a peaceful calling, this is the greatest blessing’ (maigalam uttamam)..<sup id="fnref:p170-1"><a class="footnote-ref" href="#fn:p170-1">1</a></sup> ‘The giving alms, a religious life, aid rendered to relations, blameless acts, this is the greatest blessing.’</p>
+<p>‘Reverence and humility, contentment and gratefulness, the hearing of the Law at the right time, this is the greatest blessing.’</p>
+<p>‘Patience and lowly speech, association with religious men, recitation of the Law at the right time, this is the greatest blessing.’</p>
+<p>‘Self-mortification and chastity, discernment of the noble truths, perception of Nirvana, this is the greatest blessing,’</p>
+<p>In the Anguttara (II. iv. 2) it is said that no adequate return can be made by children to parents ‘even by menial service’ With Gautama, to honour father and mother was better than to worship the gods of heaven.</p>
+<p>Many other examples might be given. Not only was a man forbidden to kill, he was never to injure.</p>
+<p>Then in the Rajovada Jataka we have the story of the one king ‘ who overcomes the strong by strength, the soft by softness, the good by goodness, and the wicked by wickedness ;’ and of the other king ‘ who ‘conquers anger by calmness, the wicked by goodness, the stingy by gifts, the liar (alika-vadinam) by truth.’</p>
+<p>Other precepts require a man to exercise charity and respect towards all aged persons, teachers, servants, and animals. He was to set an example of self-sacrifice.</p>
+<p>It is recorded of Gautama Buddha that on one occasion he plucked out his own eyes, and that on another he cut off his own head, and that on a third he cut his own body to pieces to redeem a dove from a hawk.</p>
+<p>Yet we repeat that with all this apparently sublime morality no true idea of sin, as displeasing to a Holy God, was connected with the infraction of the moral code. Nor did a Buddhist always avoid harming others from any true reverence for life. He was to cherish. the life of others, but his chief motive was the fear. that by not doing so he would entail the misery of continuous life on himself; and his chief motive for avoiding anger was that it was incompatible with that equanimity, which ought to characterize every wise man who aimed at the extinction of his own personality.</p>
+<p>The ease with which charitable acts might be per-. formed is amusingly illustrated by a story told in Huc’s travels in Tibet. A certain zealous fellow-traveller (who considered that it was quite possible to be at the same time a good Buddhist and a good Christian) invited the French missionaries to co-operate with him in performing charitable acts to commemorate the termination of a fatiguing journey, especially by providing worn-out travellers, like themselves, with horses. The missionaries pleaded their own poverty, but to their surprise were told that they were only required to ‘draw horses on paper, which were taken to the edge of a precipice, thrown up into the air, and, certain formularies being recited, were carried away by the wind and changed into real horses by the power of Buddha.</p>
+<p>Let us by no means, however, shut our eyes to the praiseworthy feature of the Buddhist system mentioned at page 125—its recognition of the need of inner purity. and sanctification—an inner Buddhism of the heart, without which even a monk was no true Buddhist. Of course the Law could be observed superficially without anv real heart-belief or heart-purity.</p>
+<p>When the inner heart-condition of a Buddhist is’ described, he is said to be walking on one of four paths (cattaro Magga), and is then called Ariyo (= Arya), ‘worthy of reverence’ (distinguished from Prithag-jana, ‘an ordinary professing Buddhist’). To avoid confounding these paths with the eightfold path (p. 44) it would be better to speak of them as four stages of inner sanctification. Dhyana, ‘ meditation, of four kinds, is the chief means of entering and passing through these stages (p. 32), which once entered can never be abandoned.</p>
+<p>The first stage is that of the man—be he monk or layman—who is just converted, by an inner awakening, to true heart-Buddhism. This man has freed himself from the first three fetters—namely, delusion of self, doubts about the Buddha's doctrine, and dependence on external rites (p. 127). He is called Sotapanno, ‘one who has entered the stream’ (Srota-apanna), inevitably carrying him onwards—though not necessarily in the same body—to the calm ocean of Nirvana, and his state is called Sotapatti. He can only be re-born as a god or man, but not in the four lower births (p. 121)-</p>
+<p>Mark that the doctrine of ‘perseverance’ is a remarkable feature in this phase of the Buddhist system.</p>
+<p>The second stage is that of the man who has nearly freed himeelf from the first five fetters, but has @ sufficient number left to cause one more birth on the earth. He is called Sakad-agami (Sakrid-ag’).</p>
+<p>The third stage is that of the man who is quite free from the first five fetters. Such a man can only be re-born in a Brahma heaven, from which he reaches Nirvana. He is therefore called An-agami, ‘one who will not come back to earth.’</p>
+<p>The fourth stage is that of the completely freed man who attains Arhatship (Arahattam) in this life, and will at death experience no re-birth. There is, of course, a difference between one who has only just entered each stage of the journey and one who has reached the terminus. And this Arhatship is open to all (even to women), though only likely to be attained by true monks or true nuns. The name Arhat (Pali Araha, in Ceylon Rahat), ‘most deserving’ (root arh), is significant of the highest merit; for the Arhat is perfect, freed from all pain (nishkleSa), from all the ten fetters, from all attachment to existence (upadana) whether on earth or in heaven, and from all re-creative Act-force. He has already entered Nirvana, and while still living he is dead to the world. He is the Jivan-mukta, ‘ emancipated living man,’ of the Yoga. By the force of the fourth Dhyana, he has gained the Abbijias (Abhifiia), or ‘ transcendent faculties of knowledge,’ the inner eye, inner ear, knowledge of all thoughts, and recollection of previous existences, and the extraordinary powers over matter called Iddhi (= Riddhi). In short he is Asekha, ‘one who has nothing to learn.’</p>
+<p>Although, theoretically, a layman and even beings existing in other spheres, might enter the stream leading to Nirvana or Arhatship (see pp. 90, 139) without becoming monks, yet it is evident that as a rule it was only likely to be entered by persons who renounced the world and led a celibate monastic life.</p>
+<p>First, the simple Arhat (described above), who has attained perfection through his own efforts and the doctrine and example of a supreme Buddha, but is not himself such a Buddha, and cannot teach others how to attain Arhatship, though he associates with others.</p>
+<p>Secondly, and second in rank, but far above the simple Arhat, the Pratyeka-Buddha or Solitary Saint, who has attained perfection for himself and by himself alone, and not as a member of any monastic Order, nor through the teaching of any supreme Buddha (except in some former birth). This solitary hermit-like Arhat— .a kind of concentration of isolated or selfish sanctityis symbolized by a rhinoceros. He does not appear on earth at the same time with a supreme Buddha, and has not the same epithets (p. 23) applied to him.</p>
+<p>Thirdly, the supreme Buddha or Buddha par excellence (once a Bodhi-sattva), who, having by his own self-enlightening insight attained perfect knowledge (sambodhi), and having, by the practice of the transcendent virtues (p. 128) and through extinction of the passions and ofall desire for life, become entitled to that complete extinction of bodily existence (pari-nirvana), in which the perfection of all Arhatship must end, has yet delayed this consummation that he may become the Saviour of 3 suffering world—not in the same manner as the God-sent Saviour of Christianity, but by teaching men how to save themselves. This is the supreme Buddha, the founder of the whole monastic Order, immeasurably superior both to Pratyeka-Buddhas and to all mere Arhats.</p>
+<p>He said of himself (Maha-vagga I. 6, 8),—‘I am the all-subduer (sabbabhibhi); the all-wise; I have no stains ; through myself I possess knowledge ; I have no rival (patipuggalo) ; I am the chief Arhat—the highest teacher ; I alone am the absolutely wise (Sambuddha); Iam the Conqueror (Jina) ; all the fires of desire are quenched (sitibhiito) in me ; I have Nirvana (nibbuto).’ See p. 42 of this volume.</p>
+<p>This seems a marvellous assumption on the part of one who never claimed to be other than a man; yet he had taken the idea from Brahmanism, which held that its saints could surpass all gods (Brahma only excepted).</p>
+<p>Such supreme Buddhas, who are perfect knowers, and also perfect teachers of the truth, are only manifested on the earth at long intervals of time.</p>
+<p>Gautama is the fourth Buddha of the present age (Bhadra - Kalpa). He was a Kshatriya; his three mythical predecessors—Kraku-ééhanda, Kanaka-muni, and Kasyapa—having been sons of Brahmans. He isto be followed by the fifth Buddha, Maitreya (a name meaning ‘ full of love towards all beings ’), but not until the doctrine of Gautama has passed out of men’s memory after five thousand years (p. 181). In their previous existences Gautama and his predecessors were, (see pp. ‘98, 112,) Bodhi-sattvas', ‘ beings who have knowledge (derived from intellect) for their essence, a name borne by all destined to become supreme Buddhas as well as by the first of Gautama’s successors, Maitreya.</p>
+<p>This coming Buddha is, as we shall see hereafter,<sup id="fnref:p176-1"><a class="footnote-ref" href="#fn:p176-1">2</a></sup> an object of universal reverence among later Buddhists of all sects as a kind of expected Messiah or Saviour. Often, indeed, he is more honoured than Gautama himself, because he is interested in the present order of things, as well as in the future, while Gautama Buddha and all his predecessors have passed away into non-being.</p>
+<p>Twenty - four mythical Buddhas (the first being Dipamkara, ‘ Light-causer’) are held to have appeared ' before Gautama in preceding cycles of time. Many particulars about them are given, including their birthplaces, the length of their lives and their statures. Gautama himself is said to have met some of them during his transmigrations. Even the trees under which they achieved supreme wisdom are enumerated.</p>
+<p>Sometimes the last six of the twenty-four are reckoned with Gautama Buddha as constituting seven principal Buddhas 2, who seem to have been grouped together to correspond with the Brahmanical seven Manus of the present Kalpa. Usually, however, Gautama is held to be the last of twenty-five Buddhas.,</p>
+<p>Clearly, then, the principal lines of Buddhist moral teaching all converge to one focus—to the perfected<sup id="fnref:p177-1"><a class="footnote-ref" href="#fn:p177-1">3</a></sup><sup id="fnref:p177-2"><a class="footnote-ref" href="#fn:p177-2">4</a></sup> Arhat or rather to a still brighter point of light in the perfect Buddha waiting for his reward—the nectar of the eternal state of complete Nirvana.</p>
+<p>And this compels us to attempt some explanation of Nirvana. In the first place forty-six synonyms of it are given in the Abhidhanappadipika, e.g. Mokkha or Mutti, ‘deliverance,’ Nirodha, ‘ cessation,’ Tanhakkhaya (trishni-kshaya), ‘ destruction of lust,’ Arapa, Khema, Kevala, Apavagga, ‘ emancipation,’ Nibbuti (= nirvriti), ‘quietude,’ Amata (Amrita), ‘deathless nectar:</p>
+<p>The following is from Rhys Davids’ Jataka (p. 4): ‘Qne day the wise Sumedha fell a-thinking, thus :-— “ Grievous is re-birth in a new existence, and the dissolution of the body in each successive place where we arere-born. I am subject to birth, to decay, to disease, to death. It is right, being such, that T should strive to attain the great deathless N irvana, which is tranquil, and free from birth, decay, sickness, grief and joy.</p>
+<p>‘« For as in this world there is pleasure—the opposite of pain—so where there is existence there must be its opposite, the cessation of existence; and as where there is heat there is also cold which neutralizes it, so there must be a Nirvana that extinguishes (the fires of) lust and the other passions ; and as in opposition to a bad and evil condition there is a good and blame-<sup id="fnref:p178-1"><a class="footnote-ref" href="#fn:p178-1">5</a></sup> what way shall I arrive there?’ but if he does not seek it, the fault is not that of the pond ; even so where there is the lake of the great deathless Nirvana.”</p>
+<p>What, then, is the proper definition of Nirvana (Pali Nibbana)? In venturing on an explanation of so controverted a term, I feel rather like a foolhardy person walking barefoot over thorny ground. Nevertheless I may fearlessly assert two things about it.</p>
+<p>The first is, that the term Nirvana was not originated by Gautama. It was an expression common to both Brahmanism and Buddhism, and most of its synonyms such as moksha, apavarga, and nirvriti are still common to both. It was current in Gautama’s time, and certainly occurs in the Maha-bharata, parts of which are of great antiquity.</p>
+<p>In the later episode, too, of that poem called Bhagavad-gita, V. 24, we find the following :—</p>
+<p>‘That Yogi who is internally happy, internally satisfied and internally illumined, attains extinction in the Supreme Being, and becomes that Being’ (Yo ’ntahsukho ‘ntararimas tathantarjyotir eva yah, Sa Yogi Brahmanirvinam! Brahma-bhito "dhiga&lt;éhati).</p>
+<p>The second point is that it would be about as unreasonable to expect that Nirvana should always be explained in one way as to restrict Brahmanism and Buddhism—two most elastic, comprehensive, and Protean systems, which have constantly changed their front to suit changing circumstances and varying na<sup id="fnref:p179-1"><a class="footnote-ref" href="#fn:p179-1">6</a></sup> tional peculiarities at different: epochs and in different countries—to one hard and fast outline.</p>
+<p>It is certainly singular that although the term Nibbana (Sanskrit Nirvana)—like some of the crucial theological terms of Christianity—has led to endless discussions, it does not occur often in the Pali texts. The word Arahattam (see p. 133) 18 more common.</p>
+<p>Nirvana, of course, originally means ‘the state of a blown-out flame.’ Hence its first meaning is properly restricted to the complete extinction of the three chief fires! of lust, ill-will, and delusion, and a total cessation of all evil passions and all desires’, especially of the desire for individual existence (name and form).</p>
+<p>Following on this is the state of release from all pain and from all ignorance, accompanied by a sense of profound rest—a state achieved by all Arhats while still living in the world®, and notably by the Buddha at the moment when he attained Buddhahood, forty-five years before his final Pari-nirvana. Nirvana then is not necessarily the annihilation of all existence. It is the absence of klesa (p. 124), as in the Yoga system, and corresponds very much to the Brahmanical Apavarga, described in the Nyaya, and defined by a commentator, Vatsyayana, to be Sarva-duhkha-cheda (‘the<sup id="fnref:p180-1"><a class="footnote-ref" href="#fn:p180-1">7</a></sup><sup id="fnref:p180-2"><a class="footnote-ref" href="#fn:p180-2">8</a></sup><sup id="fnref:p180-3"><a class="footnote-ref" href="#fn:p180-3">9</a></sup></p>
+<p>But besides Nirvana we have the expression Pari-nirvana. This is not merely the blowing out of the fires of the passions but also the entire cessation of re-births, with extinction of all the elements or seeds of bodily existence. This took place when the Buddha died or ‘ passed away’ after innumerable previous deaths. Practically, however, in Buddhism the death of every ordinary being amounts to this kind of Nirvana; for, if there is no recollection of any former state of existence in the new being created by Karma, what is every death but utter personal extinction ?</p>
+<p>Now with regard to the Nirvana of Arhatship, no one can have come in contact with the natives of India in their own country, without observing that for @ genuine aristocratic Brahman to allow others to see him give way to any passion, to exhibit any emotion or enthusiasm, is regarded as a proof of weakness.</p>
+<p>We can easily understand, therefore, that when the Buddha exhorted his followers to strive after a wholly impassive condition, he addressed a sym pathetic audience.</p>
+<p>Long before his exhortations were heard in India, his fellow-countrymen held persons in the highest respect who claimed to have entirely suppressed their passions. The only peculiarity in Gautama’s teaching was that he made this object incumbent on all true Buddhists alike, without exception. And this state of absolute imperturbability is well indicated to the eye by the usual attitude of the images which, after Gautama’s death, were carved to represent him—an attitude of passionless composure, and dignified calm.</p>
+<p>In the interesting Pali work Milinda-prasna (Milindapafiha), containing a conversation on the subject of Nirvana between King Milinda (Menander) and the monk Nagasena (supposed to have lived about 140 B.c.), the latter compares it to the pure water which quenches fire, and to the fathomless Ocean freed from trouble and impurities, which no river, however vast, can fill to overflowing ; and to the Air, which cannot be seen or explained, though it enters our bodies and fills us with life; and to Space, which is eternal and infinite, and beyond the power of man to conceive,</p>
+<p>I trust I shall not shock my Indian friends if I illustrate this condition by a comparison of my own drawn from the animal creation. In crossing the Indian Ocean, when unrufiled by the slightest breeze, I have sometimes observed a jelly-fish floating on the surface of the transparent water, apparently lifeless. The creature is evidently neither asleep nor awake. It certainly is not thinking about anything, and its consciousness is doubtful. All that can be affirmed about it is that it seems to be drinking in the warm fluid in a state of lazy blissful repose.</p>
+<p>No Buddhist, at least, could look at such a sight without being reminded of this idea of Nirvana—the idea of, so to speak, floating in perfect repose and peace and cessation from all pain, and all work, and even all thought, on a kind of ocean of half conscious, half un- ° conscious beatitude. It is not consciousness, neither is it unconsciousness, It is symbolized by a full-blown, perfectly formed lotus—a frequent emblem of perfectionreposing on a calm mirror-like lake.</p>
+<p>With regard to Pari-nirvana '—the complete termination of migrations and passing away of all the elements of bodily existence—if this is to be distinguished from the Brahmanical idea of absorption into an impersonal spirit—whereby the Ego of personal identity is destroyed—it is a distinction without much difference.</p>
+<p>Strictly, however, in Buddhism the dissolution of the body leaves no surviving personality or individuality, and consequently Pari-nirvana is not properly described either as absorption into a void (siya) or as annihilation. It is simply the absolute termination of a series of conscious bodily organizations. The Buddha himself evaded dogmatic definitions, and would probably have said :—it is not life, neither is it non-life; it may be compared to infinite space (éinya) which is not to be comprehended or explained.</p>
+<p>We should also bear in mind that although Nirvana and Pari-nirvana constitute the ultimate goal to which the morality of a true Buddhist tends, they have little place either in the aims or thoughts of the ordinary adherents of Buddhism at the present day.</p>
+<p>The apex of all the desires, the culminating point of the ambition of most of the religiously-minded Buddhists of modern times, points to a life in one of the heavens, while the great mass of the people aim only<sup id="fnref:p183-1"><a class="footnote-ref" href="#fn:p183-1">10</a></sup><sup id="fnref:p183-2"><a class="footnote-ref" href="#fn:p183-2">11</a></sup></p>
+<p>It only remains for me to caution those who may be impressed with the beauty of some of the precepts of the moral code and its theory of perfection, as ending in Pari-nirvana, against deducing therefrom too optimistic an estimate of the Buddhist system. Buddhist morality is like a showy edifice built on the sand. It is a thoroughly fair-weather structure, incapable of standing against flood, storm, and tempest.</p>
+<p>It may be summed up in a few words as a scheme for the establishing of a paradox—for the perfecting of one’s self by accumulating merit with the ultimate view of annihilating all consciousness of self—a system which teaches the greatest respect for the life of others, with the ultimate view of extinguishing one’s own.</p>
+<p>It must, in short, be clearly understood that if any comparison be instituted between Buddhism and Christianity in regard to the self-abnegation, or self-sacrifice which each claims to inculcate, the self to be got rid of in Buddhism is not the selfishness condemned by Christianity, but rather the self of individuality—the self of individual life, and personal identity.</p>
+<p>To be righteous in a Christian sense a man must be God-like, and to be righteous in a Buddhistic sense @ man must be Buddha-like; but the righteousness of the Buddhist is not the perfection of holiness by the extinction of sin committed against God, but the perfection of merit-making, with the view of earning happiness for himself in a higher state hereafter.</p>
+<p>For every Buddhist is like a trader who keeps a ledger, with a regular debtor and creditor account, and a daily entry of profit and loss. forbidden to store up a money-balance in a worldly bank, but he is urged to be constantly accumulating a meritbalance in the bank of Karma.</p>
+<p>In conclusion, let the Buddha enforce his own moral teaching in his own way, by allegory and illustration drawn from real life:—When asked by a Brahman ‘why he did not plough and sow and earn his own bread?’ he replied to the following effect: ‘I do plough and sow and eat immortal fruit (Amata= Amrita); my plough is wisdom (pafiiia) ; my shaft is modesty ; my draught-ox, exertion ; my goad, earnest meditation (sati); my mind, the rein. Faith (saddha) in the doctrine is the seed I sow ; cleaving to life is the weed I root up; truth is the destroyer of the weed ; Nirvana and deliverance from misery are my harvest.’ (Kasi-bharadvaja-sutta of the Sutta-nipata.)</p>
+<p>This may be compared with St. Luke viii, 11-1 5; but have we not here a contrast rather than a comparison ?</p>
+<p>Perhaps some may think that the contrast is not unfavourable to Buddhism. Nay, possibly some may complain that I have not enlarged sufficiently on the remarkable resemblance between certain moral precepts in the Buddhist code and in the Christian. I admit this resemblance—I admit that both tell us: —not to love the world; not to love money ; not to show enmity towards our enemies; not to do unrighteous or impure acts—to overcome evil by good, and to do to others as we would be done by.</p>
+<p>Nay, I admit even more:—I allow that some Buddhist precepts go beyond the corresponding Christian injunctions. For Buddhism prohibits all killing—even of animals and noxious insects. It demands total abstinence from stimulating drinksdisallowing even moderation in their use. It excludes all who aim at perfect sanctity from the holy estate of matrimony. It bids a man, if he strives after perfection, abandon the world and lead a life of monkhood. In truth, its morality is essentially a monkhood-morality. It enjoins total abstinence, because it dares not trust human beings to be temperate. How indeed could it trust them when it promises them no help, no divine grace, no restraining power ?</p>
+<p>The glory of Christianity is that having freely given that grace and that power to man, it trusts him to make use of the gift. It seems to speak to him thus :— Thy Creator wills to trust thee and to be trusted by thee; He has endowed thee with freedom of choice, and therefore respects thy liberty of action. He imposes no rule of total abstinence in regard to natural desires ; He simply bids thee keep them within bounds, so that thy moderation may be known unto all men; He places thee in the world amid trials and temptations and says to thee, ‘My grace is sufficient for thee’ and by its aid thou mayest overcome them all.</p>
+<p>Yes, the grand difference between the morality of Buddhism and the morality of Christianity is not in the letter of the precepts, but in the principle and motive power brought to bear on their application.</p>
+<p>Buddhism says :-—Be righteous by yourselves, and through yourselves, and for the getting rid of all life in yourselves. Christianity says :—Be righteous through In a word, Buddhism founds its morality on self. Christianity founds its morality on Christ.</p>
+<p>The Buddha said to his followers :—Take nothing from me, trust to no one but to yourselves.</p>
+<p>Christ said, and says to us still:—Take all from me; take this free gift. Put on this spotless robe. Eat this Bread of Life. Drink this Living Water.</p>
+<p>Think you that any one who receives a priceless gift, is likely willingly to insult the Giver of it? Think you that any one who accepts a snow-white robe is likely willingly to soil it by impure acts? Think you that any one who tastes life-giving Bread is likely to relish husks? or that any one who draws deep draughts at a living Well is likely to prefer the polluted water of a stagnant pool ?</p>
+<p>Beware, then, of judging by the mere letter; or, should you insist on so judging, bear in mind that many of the precepts of Buddha are a dead letter, because the Buddha is dead; just as the Sermon on the Mount would be a dead letter, if Christ were dead.</p>
+<p>Finally, let me say to the admirers of Buddhism :—</p>
+<p>If you insist on placing its moral code on the same level with that of Christianity, ask yourselves one plain question—Who would be the more likely to lead a godly, righteous, and sober life, a life of moderation and temperance, a life of holiness and happiness—the man who has learnt his morality from the dead, the extinct Buddha, or the man who draws his morality and his holiness from the living, the eternal, the life-giving Christ ?</p>
+<p><em>Scan pages 164–187 of the <a href="https://www.indianculture.gov.in/rare-books/title=Buddhism,_in_its_Connexion_with_Brahmanism_and_.../nid=2308602">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p170-1">
+<p>The body is often compared to a city with nine gates or aper-. tures, which have to be guarded (viz. two eyes, ears, nostrils, etc.).&#160;<a class="footnote-backref" href="#fnref:p170-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p176-1">
+<p>In fact Gautama remained a Bodhi-sattva until he was thirty-four or thirty-five, when he attained perfect enlightenment and Buddhahood.&#160;<a class="footnote-backref" href="#fnref:p176-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p177-1">
+<p>Their names are Dipamkara, Kaundinya, Mangala, Sumanas, Raivata, Sobhita, Anavama-darsin, Padma, Narada, Padmottara, Sumedhas, Sujata, Priya-daréin, Artha-darain, Dharma-darsin, Siddhartha, Tishya, Pushya, Vipasyin, Sikhin, Visva-bha, Krakuéandas, Kanaka-muni (or Konagamana), K4ayapa.&#160;<a class="footnote-backref" href="#fnref:p177-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p177-2">
+<p>Beginning with Vipasyin. These are the only Buddhas mentioned in the Digha-nikaya. If the coming Buddha Maitreya is reckoned, then Vipasyin must be omitted. less one, so where there is evil Birth there must also be Nirvana, called the Birthless, because it puts an end to all re-birth.&#160;<a class="footnote-backref" href="#fnref:p177-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p178-1">
+<p>Just as a man who has fallen into a heap of filth, if he beholds afar off a great pond covered with lotuses of five colours, ought to seek that pond, saying, ‘ By&#160;<a class="footnote-backref" href="#fnref:p178-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p179-1">
+<p>The expression Brahma-nirvana is repeated several times afterwards. Mark, too, that one of the god Siva’s namea in the Mahé bhérata is Nirvanam.. cutting off of all pain’). In short, it is Arhatship.&#160;<a class="footnote-backref" href="#fnref:p179-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p180-1">
+<p>Raga, dvesha, moha. Eleven fires are sometimes enumerated.&#160;<a class="footnote-backref" href="#fnref:p180-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p180-2">
+<p>Dr. Rhys Davids holds that the Buddha only advocated the suppression of good desires ; Dr. Fausbill says ‘ desire in all its forms.’ I agree with the latter.&#160;<a class="footnote-backref" href="#fnref:p180-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p180-3">
+<p>When I was on the confines of Tibet, this was described to me by a Tibetan scholar as the unchangeable state of conscious beatitude.&#160;<a class="footnote-backref" href="#fnref:p180-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p183-1">
+<p>at escaping one of the hells, and elevating themselves to a higher condition of bodily existence in their next birth on this earth, and perhaps on that very part of this earth which is the scene of their present toils, joys, and sorrows.&#160;<a class="footnote-backref" href="#fnref:p183-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p183-2">
+<p>Or Anupadi-iesha, that is, Nirvana without remains or remnants of the elements of existence. See Childers’ Pali Dictionary, 8.v.&#160;<a class="footnote-backref" href="#fnref:p183-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="lecture-v.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. LECTURE V">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. LECTURE V
+</div>
+</div>
+</a>
+<a href="lecture-vii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. LECTURE VII">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. LECTURE VII
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

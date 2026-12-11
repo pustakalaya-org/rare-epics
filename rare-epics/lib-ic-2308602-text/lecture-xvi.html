@@ -1,0 +1,663 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-ic-2308602-text/lecture-xvi.html">
+<link rel="prev" href="lecture-xv.html">
+<link rel="next" href="lecture-xvii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a1322a3bfc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>15. LECTURE XVI - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#151-lecture-xvi" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+15. LECTURE XVI
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Buddhism (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhism-in-its-connexion-with-brahmanism.html" class="md-nav__link">
+<span class="md-ellipsis">
+BUDDHISM, IN ITS CONNEXION WITH BRAHMANISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-for-pronunciation.html" class="md-nav__link">
+<span class="md-ellipsis">
+RULES FOR PRONUNCIATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhism.html" class="md-nav__link">
+<span class="md-ellipsis">
+BUDDHISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LECTURE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LECTURE IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LECTURE V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LECTURE VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LECTURE VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. LECTURE VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. LECTURE IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. LECTURE X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. LECTURE XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. LECTURE XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. LECTURE XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. LECTURE XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. LECTURE XV
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+15. LECTURE XVI
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-xvi.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+15. LECTURE XVI
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151-lecture-xvi" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 LECTURE XVI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. LECTURE XVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. LECTURE XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151-lecture-xvi" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 LECTURE XVI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-15-lecture-xvi">Chapter 15: LECTURE XVI<a class="headerlink" href="#chapter-15-lecture-xvi" title="Permanent link">&para;</a></h1>
+<h2 id="151-lecture-xvi">15.1 LECTURE XVI<a class="headerlink" href="#151-lecture-xvi" title="Permanent link">&para;</a></h2>
+<p>On several occasions during my travels through all parts of India, I asked intelligent Pandits how they could reconcile the gross idolatry and fetish-worship which meet the eye at almost every step throughout the length and breadth of their land, with the doctrine repeatedly declared to be the only true creed of Brahmanism—the doctrine that nothing really exists but the one eternal, omnipresent Spirit of the Universe (named Brahman or Brahmi) }.</p>
+<p>The answer I generally received to this inquiry was, that spiritual worship was at first the only form of religion dominant in India, till the Buddhists set the example of worshipping material objects and images (pratima-pija).</p>
+<p>Of course it is impossible to say what amount of truth there may be in this accusation. It seems probable that material impersonations of the forces of nature existed before the Buddha’s time. Yet there is no evidence of the prevalence of actual idolatry at the time when the Rig-veda was composed. Nor is there any very clear allusion to it in Manu. Nor have any images of Hinda gods been found which are<sup id="fnref:p505-1"><a class="footnote-ref" href="#fn:p505-1">1</a></sup> so ancient as some Buddhist images. At the same time nothing is said about image-worship in the Buddhist Pitakas. The statement that the Buddha himself sanctioned idolatry is wholly legendary (see p. 177). Nor is there any proof that carved images of his person were common in India till several centuries after his death.</p>
+<p>The Bharhut sculptures of about the second century B.c.—though representing many scenes connected with the Buddha (see pp. 408, 523)—exhibit no representations of the Buddha himself. Nor are there any on th Sanchi gateway of still later date.</p>
+<p>The only objects of reverence in the Bharhut sculptures, according to Sir A. Cunningham, are Bodhi-trees, Wheels, the Tri-ratna, symbol, Stipas, and foot-prints (see pp. 521-522 of these Lectures). The bas-reliefs on the railing at the Buddha-Gaya Temple, which is of a little earlier date, agree in making the Tree, Wheel, Triratna, and Stipa the great objects of reverence. On the other hand, in the edicts of king Asoka veneration for the Bodhi-tree alone is enjoined. Among the historical scenes represented in the Bharhut sculptures, are the processions of the kings Ajata-éatru and Prasenajit on their visits to the Buddha; ‘the former on his elephant, the latter in his chariot, exactly as they are described in the Buddhist chronicles,’ There are also bas-reliefs which seem to represent Rama, during his exile, besides images of other gods, Yakshas and N agas, but no figure of Buddha himself is to be seen anywhere.</p>
+<p>Yet it is undeniable that in the early centuries of our era, images of Gautama Buddha and other Buddhas and<sup id="fnref:p507-1"><a class="footnote-ref" href="#fn:p507-1">2</a></sup> Bodhi-sattvas had become common among the Buddhists in every part of India.</p>
+<p>One of the oldest statues of the Buddha that has yet been brought to light is the colossal image (now in the Calcutta Museum) dug up in the ruins outside the ancient temple at Buddha-Gaya (p. 390), the date inscribed on which corresponds to about a.D. 142. The engraving (opposite) is from a photograph of this statue, belonging to Sir A. Cunningham?. The thick lips are certainly remarkable. The attitude was probably the ‘argumentative’ or ‘teaching’ (described at p. 481). Another colossal statue of about the same date was. found by Sir A. Cunningham at Sravasti (see p. 408).</p>
+<p>It was indeed by a strange irony of fate that the man who denied any god or any being higher than himself, and told his followers to look to themselves alone for salvation, should have been not only deified and worshipped, but represented by more images than any other being ever idolized in any part of the world. In fact images, statues, statuettes, carvings in bas-relief, paintings, and representations of him in all attitudes are absolutely innumerable. In caves, monasteries, and temples, on Dagabas, votive Stipas, monuments and rocks, they are multiplied infinitely and in endless variety, and not only are isolated images manufactured out of all kinds of materials, but rows on rows are sculptured in relief, and the greater the number the<sup id="fnref:p508-1"><a class="footnote-ref" href="#fn:p508-1">3</a></sup> greater religious merit accrues to the sculptor, and—if they are dedicated at sacred places—to the dedicator also.</p>
+<p>And not only images of the Buddha, but representations of every object that could possibly be connected with him, became multiplied to an indefinite extent.</p>
+<p>The gradual growth of what may be called objective Buddhism, and the steps which led to every kind of extravagance in the idolatrous use of images, may be described in the following manner :-— It was only natural that the disciples of an ideally perfect man, who had taught them that in passing away at death he would become absolutely extinct, should have devised some method of perpetuating his memory and stimulating a desire to conform to his example. Their first method was to preserve the relics of his burnt body, and to honour every object associated with his earthly career. Then, in process of time, they began to worship not only his relics but the receptacles under which they were buried, and around these they placed sculptures commemorative of his life and teaching. Thence they passed on to the carving or moulding of small statuettes of his person in wood, stone, metal, terra-cotta, or clay, and on these they often inscribed the well-known Buddhistic formule mentioned before (see p. 104). Eventually, too, painting was pressed into the service, and frescoes on walls became common. Indeed in some temples paintings take the place of images, as objects of adoration.</p>
+<p>It seems likely that the use of images and paintings was at first confined to the brotherhood, and it is alleged that they were only honoured and not worshipped. But the more the circle of uncultured and unthinking Buddhists became enlarged, the more did visible representations of the founder of Buddhism become needed, and the more they became multiplied.</p>
+<p>Nor was this all. The reaction from the original simplicity of Buddhism led to a complete repudiation of its anti-theistic doctrines. It adopted polytheistic superstitions even more rapidly and thoroughly than Brahmanism did. People were not satisfied with representations of the founder of Buddhism. They craved for other visible and tangible objects of adoration—for the images of other Buddhas and Bodhi-sattvas—of gods many and lords many—insomuch that a Buddhist Pantheon was gradually created which became peopled with a more motley crowd of occupants than that of Brahmanism and Hindiism.</p>
+<p>Furthermore, it was only natural that the manufacture of the whole array of divinities and semi-divinities, of saints and sages, should have been committed to the monks. They alone possessed this privilege. They alone, too, had the power of consecrating each image by the repetition of mystical texts and formularies. And when images and idols were thus consecrated, they were believed to be animated with the spirit, and to possess all the attributes of the beings they represented.</p>
+<p>In fact, the development of every phase of idolatrous superstition reached a point of extravagance unparal- Jeled in any other religious system of the world. The monks of Buddhism vied with each other in the ‘ pious fraud’ with which they constructed their idols. They so manipulated them that they appeared to give out light or to flash supernatural glances from their crystal eyes. Or they made them deliver oracular utterances, or they furnished them with movable limbs, so that a head would unexpectedly nod, or a hand be raised to bless the worshipper. Then they clothed them with costly vestments, and adorned them with ornaments and jewels, and treated them in every way as if they were living energizing personalities,</p>
+<p>It ought, however, to be noted here, that in some temples images of the Buddhas and Bodhi-sattvas were said to exist which were not manufactured or consecrated by monks. They were believed to have been self-produced, or to have been created supernaturally out of nothing, or to have emerged in a miraculous manner out of vacuity. The child-like faith of uncultured and imaginative races in the virtue supposed to be inherent in such images was perhaps not surprising. The power of working all kinds of miracles was gradually ascribed to them ; sicknesses were said to be healed by them, rain to be produced, and the course of nature itself to be subject to their direction and control.</p>
+<p>The two Chinese pilgrims Fi-hien and Hiouen Thsang are never tired of describing the wonders’ supposed to have been wrought by the statues and idols they saw during their travels, especially by the marvellous sandal-wood statue mentioned before (see p. 408).</p>
+<p>The following tradition in regard to this image, narrated by Fa-hien (Legge, 56, 57), 18 especially interesting as showing that the general belief among all classes of Buddhists in his time was, that Gautama Buddha himself was the first to sanction the making of visible representations of himself :— When Buddha went up to the Trayastringa heaven and preached the law for the benefit of his mother for ninety days, Prasenajit longing to see him, caused an image to be carved in Gosirsha sandal-wood, and put in the place where he usually sat. When Buddha, on his return, entered the Vihara, this image immediately left its place, and came forth to meet him. Buddha then said to it: ‘Return to your seat. After I have attained Pari-nirvana you shall serve as a pattern to the four classes (paths, see p. 132) of my disciples.’ Thereupon the image returned to its seat. This was the very first. of all the images of Buddha, and that which men subsequently copied.</p>
+<p>In Hiouen Thsang’s narrative, which is of much later date (see p. 413), we find the following account of this celebrated sandal-wood image (Beal, ii. 322) :— At the town of Pima (Pi-mo) there is a figure of Buddha in a standing position made of sandal-wood. The figure is about twenty feet high. It works many miracles, and reflects constantly a bright light. Those who have any disease, according to the part affected, cover the corresponding place on the statue with gold-leaf, and forthwith they are healed. People who address prayers to it, with o sincere heart, mostly obtain their wishes. This is what the natives say: ‘This image in old days, when Buddha was alive, was made by Udayana, King of Kausambi (see p. 412 of these Lectures). When Buddha left the world, it mounted of its own accord into the air, and came to the north of this kingdom to the town of Hv-lo-lo-kia (Urgha 1).’</p>
+<p>With regard to the form and character of the countless images now scattered everywhere, they vary according to country and period (see p. 485). It should be observed, however, that Buddhism, when it began to encourage idolatry, did not make it hideous by giving monstrous shapes to its idols. In this respect early Buddhism contrasted very favourably with Hincountries, adopt the practice of endowing their idols with extra heads and arms to symbolize power, or of inventing grotesque combinations of the human figure ' with the shapes of elephants, birds, serpents, and other animals. They seemed rather to have tried in the first instance to neutralize the tendency to extravagant symbolism common among all Eastern peoples, by delineating their great teacher as an ideal man, simply and naturally formed, according to the Buddhist, ideal of perfection with symmetrical limbs, and a dignified, calm, passionless, and majestic bearing. What can be a greater contrast than the four-armed elephant-headed village-god of India,—Ganeéga, son of Siva’—and the ‘purely human figure of the Buddha as shown in his statues !</p>
+<p>Nevertheless it must be admitted that in process of time the representations of Gautama Buddha developed certain peculiar varieties of form as well as differences in attitude. These differences, indeed, constitute a highly interesting topic of inquiry, and perhaps deserve more attention than they have hitherto received in any treatise with which I am acquainted.</p>
+<p>Without going minutely into every point, we may begin by noting’a few general characteristics common to all the Buddha’s images.</p>
+<p>In the first place, they all represent Gautama as clothed—not naked. In this respect they present a pleasant contrast to the images of Jaina saints; for, as<sup id="fnref:p513-1"><a class="footnote-ref" href="#fn:p513-1">4</a></sup> already pointed out, Gautama discountenanced all extremes of bodily mortification, and disapproved the practice of going about nude, according to the custom of Hindi devotees. In the Dharma-pada it is said, ‘Not nakedness, not matted hair, not dirt, not fasting, nor lying on the ground, nor smearing with ashes, nor sitting motionless can purify a mortal who has not overcome desires.’</p>
+<p>Gautama’s robe was drawn gracefully over his shoulders like a toga, but probably the right shoulder was always left bare on formal occasions. The Pitakas give no clear information as to this point. In Indian statues the robe is sometimes represented as fitting so closely to the body that the figure seems garmentless1; its presence being merely denoted by a line running diagonally over the left shoulder across the breast, and under the right arm. This line frequently looks so like a cord that some have mistaken it for the thread to which, as a Kshatriya, Buddha was entitled 2. In some ancient images no trace of the line is left, but they are not really nude. Most Indian images have the right shoulder bare (even in the case of nuns). Of course in colder climates both shoulders are covered. Even in Southern countries some have both shoulders covered, or the right partially so.</p>
+<p>In contradistinction to the clothed images of the Buddha, all the representations of his great opponent<sup id="fnref:p514-1"><a class="footnote-ref" href="#fn:p514-1">5</a></sup><sup id="fnref:p514-2"><a class="footnote-ref" href="#fn:p514-2">6</a></sup> and rival Deva-datta (see pp. 52, 405) make the latter unclothed, like a Jaina ascetic, or only partially clothed up to the waist. Deva-datta is also represented as shorter in stature than the Buddha.</p>
+<p>Other characteristics generally to be observed in the earlier images of Gautama Buddha are:—the impassive tranquil features, typical of complete conquest over the passions, and of perfect repose ; the absence of all decoration and ornament; the long pendulous ears, which occasionally reach to the shoulders! ; the circle or small globe or lotus 2, or auspicious mark of some kind, on the palm or palms of the supinated hands (as well as often on the soles of the feet), and the short knobby hair, often carved so as to resemble a close-fitting curly wig.</p>
+<p>It must not be forgotten that Gautama signalized his renunciation of the world by cutting off his hair with a sword, and the resulting stumps are said to have turned into permament knobs or short curls °.</p>
+<p>In images brought from Burma and Siam a curious horn-like protuberance on the crown of the headeither tapering to a point, or rounded off at the ex-<sup id="fnref:p515-1"><a class="footnote-ref" href="#fn:p515-1">7</a></sup><sup id="fnref:p515-2"><a class="footnote-ref" href="#fn:p515-2">8</a></sup><sup id="fnref:p515-3"><a class="footnote-ref" href="#fn:p515-3">9</a></sup> tremity—is noticeable. Often, too, sculptures found in India show the rounded form of this excrescence.</p>
+<p>Some think that it represents an ascetic’s mass of hair coiled up in a top-knot on the crown of the head, as in images of the god Siva. Others regard it as the rough outline of what ought to be an Ushnisha or peculiar crown-like head-dress, such as may be seen in many later images of the Buddha. Some legends declare that the Buddha was born with this Ushnisha, which was indicative of his future supremacy.</p>
+<p>Others, again, maintain that this protuberance (sometimes lengthened out so as to be as high as the head itself) was a peculiar growth of the skull, and one of the marks of a supreme Buddha indicative of supernatural intelligence ; just as in other images (especially those brought from Ceylon) five flames—in shape like the fingers of a hand—are represented issuing from the crown of the head (see p. 453), to typify the Buddha’s diffusion of light and knowledge throughout the world.</p>
+<p>It is said that this outgrowth of the Buddha's skull has been preserved as a sacred relic in a town of Afghanistan near Jalalabad.</p>
+<p>In many representations of the Buddha, a Nimbus or aureola of glory encircles the head (see p. 478), and in some images rays of light are represented as emerging from his whole body. An image with a halo of this kind surrounding the entire figure was seen by me in a temple near Kandy in Ceylon (see p. 453).</p>
+<p>In Nepal many images represent Buddha holding his alms-bowl, but these are not common in other places. With regard to the size of the images, they vary from diminutive examples, two or three inches long, to colossal statues twelve, eighteen, twenty, thirty, forty, or even seventy feet high. They are generally carved in stone or marble, but sometimes in metal, sometimes in wood, and occasionally moulded in clay.</p>
+<p>Much difference of opinion prevails as to the Buddha’s actual stature. When I asked the opinion of Buddhist teachers in Ceylon, they all agreed in assigning to the founder of their religion a majestic bodily frame, not only gifting him with the possession of the thirty-two distinguishing marks of a perfect man and supreme Buddha (see p. 20), but with great height and imposing presence. A common idea is that the eighteenfeet statues represent life-size. According to other legends the Buddha’s stature reached to twenty cubits. In China, the mythical history of Buddha gives him a height of only sixteen feet?. His arms are by some said to have been so long, that he was able to touch his knees with his hands without stooping, and if we are to take the supposed impress of his foot on Adam’s Peak and in Siam as the measure of his stature, he must have been the most gigantic giant that ever lived. Even one of the most enlightened natives of Ceylon, the late Mr. James d’Alwis—a convert to Christianity—told me, in explanation of the abnormal size of the eye-tooth at Kandy, that he was convinced that all human beings were taller in Buddha’s time, and that Gautama was taller than his fellow-men of those days, and was about eight feet high. It was his<sup id="fnref:p517-1"><a class="footnote-ref" href="#fn:p517-1">10</a></sup> opinion that as sin increases in the world, so men’s stature decreases. Probably the Buddha was tall, even for the North-west of India, where the average of a man’s stature is about five feet eight or nine inches.</p>
+<p>As to the attitudes of Gautama’s images, they may be classed under the three heads of sedent, erect, and recumbent. I use the word ‘sedent’ for what - ought to be called a squatting position, with the legs folded under the body. Images which represent a figure sitting in European fashion are rare.</p>
+<p>Four principal images represent the four principal events in Buddha’s life, as shown in the Sarnath sculpture engraved on the opposite page (compare p. 387).</p>
+<p>The first sedent attitude may be called the ‘ Meditative. The example below is described at p. xxx. 15.</p>
+<p>This represents the Buddha seated, in meditation, on a raised seat under the sacred tree, with the two hands supinated, one over the other.</p>
+<p>The second sedent attitude may be called the ‘Witness-attitude.’ It is perhaps the most esteemed of all, and is represented in a good sculpture delineated below (from Sir A. Cunningham’s photograph, see p.</p>
+<p>SAASAAAISARAE rata xXx. 17). This represents Gautama at the moment of achieving Buddhahood after his long course of medita- _ tion, seated on a lion-throne (sinhadsana) with an ornamental back, having two lions carved below (compare p- 394). His legs are folded in the usual Indian fashion, the feet being turned upwards, while the right hand hangs over the right leg and points to the earth, and the left hand is supinated on the left foot. He has an aureola round his head and a mark—perhaps the caste-mark of a Kshatriya—on his forehead, and an umbrella over the sacred tree. This attitude is well shown in the Sarnath sculpture (facing p. 477).</p>
+<p>The tradition is that at the moment of his enlightenment Gautama was taunted by the evil being Mara with being unable to give any proof or sign of his Buddhahood. Thereupon Gautama pointed, not to heaven as a Brahman might have done, but to, the earth beneath his feet, calling it to witness. Then a six-fold earthquake and other miraculous phenomena followed}.</p>
+<p>At this time, too, the evil being Mara sent his enchanting daughters (p. 34) to seduce the Buddha. This is shown in the engraving facing p. 477.</p>
+<p>The incident of calling the earth to witness is thus mentioned by Hiouen Thsang :— Tn the Vibara, was found a beautiful figure of Buddha in a sitting position, the right foot uppermost, the left hand resting, the right hand hanging down. He was sitting facing the east, and as dignified in appearance as when alive. The signs and marks of a Buddha were perfectly drawn. The loving expression of his face was like life. Now it happened that a Sramana, who was passing the night in the Vihara, had a dream, in which he saw a Brahman who said :— ‘Iam Maitreya Bodhi-sattva. Fearing that the mind of no artist could conceive the beauty of the sacred features, I myself have come to delineate the figure of Buddha. His right hand hangs down, in token that when he was about to reach Buddhahood the evil Mara came to tempt him, saying, “ Who will bear witness for you?” Then Tathigata dropped his hand and pointed to the ground, saying, “‘ Here is my witness.” On this an earth-spirit leapt forth to bear witness.’ (Beal’s Records, ii. 121, abridged.)</p>
+<p>This ‘ Witness-attitude’ is also shown in the annexed<sup id="fnref:p521-1"><a class="footnote-ref" href="#fn:p521-1">11</a></sup> statues that remained in the exterior niches of the ancient Buddha-Gaya temple before its restoration. The two seal-like circles on each side contain the usual ‘Ye dharma’ formula (see p. 104 and p. xxx. 18).</p>
+<p>The third sedent pose or position may be called the ‘Serpent-canopied.’ This is commemorative of the legend that Gautama, when seated in meditation after his attainment of Buddhahood, was sheltered from a violent storm by the expanded hood of the Naga, or serpent-demon Muéalinda (see p. 39), while the coils of the snake were wound round his body, or gathered under him to form a seat. Similarly the ascetic form of Siva is often represented under a serpent-canopy.</p>
+<p>Only one example of this has been found at Buddha- Gaya. Such images, however, are common in the south, and their prevalence there is not difficult to account for. Indeed, the connexion of Buddhism with the serpent-worship of southern countries and with the Nagas of Hinda mythology (see p. 220 of these Lectures), was one inevitable result of its readiness to graft popular superstitions on its own doctrines '.</p>
+<p>I procured a good specimen of the ‘ Serpent-canopied ’ Buddha during my stayin Ceylon. It is made of heavy brass, and curiously enough represents Buddha with an aquiline nose. It has the five rays of light before alluded to (see pp. 453, 475) issuing from the crown of his head. See the frontispiece opposite title-page.</p>
+<p>In some images an umbrella. alone, and in some, as at p- 478, both an umbrella and tree form the canopy.</p>
+<p>The fourth sedent posture may be called the ‘ Argumentative’ (Tarka) attitude (as shown in the engraving opposite p. 477). It represents Gautama with the thumb and finger of the right hand touching the fingers of the left, and apparently going through the heads of his doctrine*, and enforcing it, as he usually did, by reiterations. This is sometimes called the ‘Teaching’ attitude.</p>
+<p>Often the ‘Ye dharma’ formula (see p. 104) is carved either under or at the side of images in this attitude.<sup id="fnref:p523-1"><a class="footnote-ref" href="#fn:p523-1">12</a></sup><sup id="fnref:p523-2"><a class="footnote-ref" href="#fn:p523-2">13</a></sup> The fifth may be called the ‘Preaching’ attitude. It is often erect. The Buddha has one finger raised in a didactic manner. Monks in the present day often read the Law and preach in the same manner.</p>
+<p>The sixth attitude also—as a rule—comes under the erect class, and is often scarcely to be distinguished from the last. It may be called the ‘Benedictive’ attitude (A8irvada). See the engraving opposite p. 477.</p>
+<p>It represents the Buddha in the act of pronouncing a benediction, the right hand being raised. This attitude is sometimes sedent. Even to this day Buddhist monks bless laymen in a similar attitude. Occasionally the figure with the hand upraised has a crown, and an ornamental head-dress; but it may be taken for granted that all images of the Buddha which represent him with a crown of any kind after his attainment of Buddhahood, are comparatively modern and incorrect.</p>
+<p>On the other hand, it is clear that even ancient sculptures, when they represent him as a prince, may correctly give him decorations and a head-dress.</p>
+<p>The seventh’ attitude may be called the ‘Mendicant.’ This also is a standing figure, holding a round alms-bowl in one hand, and sometimes screening it with the other (compare p. 40). Examples of this attitude are rare. There are no real mendicants in Buddhism. No monk ever begs, he only receives alms.</p>
+<p>The eighth and last attitude is recumbent, and this is perhaps as important as the second, though not so common (see the uppermost figure opposite to p. 477)- It represents the moribund Gautama lying down on his right side, with his head turned towards the north, and his right cheek resting on his right hand, about. to pass away in the final consummation of Pari-nirvana (see pp. 50, 140). In many representations of this attitude, the usual five rays of light often mentioned before are made to issue from the crown of the head. A colossal image of this kind was seen by me in a temple near Colombo, and there is a good example of it in the Indian Institute at Oxford’. In some carvings of the dying Buddha a few attendants are represented, who hold umbrella-like canopies over the recumbent figure, or bow down reverentially before it. It has been asserted that this scene—as commemorative of the grand consummation of the Buddha's career through countless existences—is held in as much reverence by Buddhists as the crucifixion is by Christians.</p>
+<p>The representation of the Buddha in the act of being born is found in sculptures and bas-reliefs, but is never found as a separate image. It represents him springing out of the side of his mother (note, p. 180). This birth-scene is occasionally carved on temples. It is shown in the lower part of the engraving (opposite page 477). The god Brahma is seen receiving the new-born child, while Indra stands on his right and the mother’s sister (i.e. nurse, p. 24) is on her left.</p>
+<p>Some representations of the Buddha, or of certain forms of the Buddha—such as Amitabha—show a sedent figure emerging from a lotus-blossom, or seated on a pedestal formed of lotus-leaves, this flower symbolizing perfection.<sup id="fnref:p525-1"><a class="footnote-ref" href="#fn:p525-1">14</a></sup> It must not be forgotten that in every country the images of the Buddha are generally moulded according to the type of countenance prevalent in each country. Hence the contour and expression of face differ in Ceylon, Burma, Siam, Tibet, Mongolia, China, and Japan, although as a rule the features are calm, mild, meditative, and passionless.</p>
+<p>In Burma the people are merry; hence the images sometimes have a twinkle in the eye and smiling lips.</p>
+<p>In China, again, examples sometimes occur of images which do not exhibit Buddha as the ideal of a man who has conquered his passions, but rather with the figure and features of a self-indulgent libertine; while others again portray him with a grim aspect.</p>
+<p>We now pass on to the representations of other Buddhas, Bodhi-sattvas, saints, gods and goddesses.</p>
+<p>Often two other images are associated with that of Gautama Buddha himself.</p>
+<p>And, first of all, his image was joined with the other two persons of the earliest Triad (see p.175), viz. Dharma (the Law) and Sangha (the Monkhood). A sculpture, in a broken and imperfect condition, representing this earliest Triad, and dating from the ninth to the tenth century, was found at Buddha-Gaya, The image of Buddha, under an umbrella-like tree, is in the centre; that of the Saigha is on his right, with a full-blown<sup id="fnref:p526-1"><a class="footnote-ref" href="#fn:p526-1">15</a></sup> lotus (p. 177, note 2), and having one leg hanging down, while that of Dharma (a female) is on his left with a half-blown lotus. A drawing of this (from Sir A. Cunningham’s photograph) is given below :—</p>
+<p>In Nepal the image of Dharma is always that of a sedent female, who is supposed to be an embodiment of supreme wisdom (prajiia paramita), and sometimes has four arms (see note, p. 178).</p>
+<p>Next come the images of the Buddhas who preceded Gautama, especially Kasyapa Buddha, Kanaka-muni, and Kraku-ééhanda. It is often mentioned that the images of one or other of these three, as of the Bodhi-sattvas, are set up side by side with that of Gautama.</p>
+<p>Then, of course, there are the images of the five Dhyani-Buddhas. Perhaps the commonest of these is that of Amitabha (see p. 203), but images of Akshobhya and Ratna-sambhava are by no means rare.</p>
+<p>Then as to the Bodhi-sattvas, of whom Maitreya is the first and the only one worshipped by Buddhists of all countries (see p. 182), Fa-hien records that he saw in Northern India a wooden image of Maitreya Bodhi-sattva eighty cubits high, which on fast days emitted a brilliant light. Offerings were constantly presented to it by the kings of surrounding countries (Legge, 23).</p>
+<p>Hiouen Thsang (Beal, i. 134) also describes this image of Maitreya as very dazzling, and says it was the work of the Arhat Madhyantika, a disciple of Ananda. He saw another image of Maitreya made of silver at Buddha-Gaya, and another made of sandal-wood in Western India. The latter also gave out a bright light. Probably these images were covered with some kind of gilding.</p>
+<p>In the present day the images of Maitreya often represent him with both hands raised, the fingers forming the lotus-shaped Mudra, the body yellow or gilded, and the hair short and curly.</p>
+<p>Passing next to the images of the triad of mythical Bodhi-sattvas, Maiiju-éri, Avalokitegvara, and Vajra-pani (p. 195), we may gather from what has been already stated (p. 196), that the interaction of Buddhism and Hindiism affected both the mythology and imagery of both systems. Yet it does not appear that the images of the Bodhi-sattva Maiiju-sri were ever unnaturally distorted. They are quite as human and pleasant in appearance as those of Gautama and Maitreya. In general Majiju-sri is represented in a sedent attitude, with his left hand holding a lotus, and his right holding the sword of wisdom, with a shining blade to dissipate the darkness of ignorance (see p. 201). His body ought to be yellow.</p>
+<p>It was not till the introduction of the worship of Avalokitesvara that the followers of Buddha thought of endowing the figures of deified saints with an extra number of heads and arms.</p>
+<p>The process of Avalokitesvara’s (Padma-pani’s) creation and the formation of his numerous heads by the Dhyani-Buddha Amitabha, is thus described (Schlagintweit, p. 84, abridged) :—</p>
+<p>Once upon a time Amitabha, after giving himself up to earnest meditation, caused a red ray of light to issue from his right eye, which brought Padma-pani Bodhi-sattva into existence ; while from his left eye burst forth a blue ray of light, which becoming incarnate in the two wives of King Srong Tsan (see p. 271), liad power to enlighten the minds of human beings. Amitabha then blessed Padma-pani Bodhi-sattva by laying his hands upon him, so that by virtue of this benediction, he brought forth the prayer ‘Om mani padme Him.’ Padma-pani then made a solemn vow to rescue all the beings in hell from their pains, saying to himself:—‘If I fail, may my head split into a thousand pieces!’ After remaining absorbed in contemplation for some time, he proceeded to the various hells, expecting to find that the inhabitants, through the efficacy of his meditations, had ascended to the higher worlds. And this indeed he found they had done. But no sooner was their release accomplished than all the hells again became as full as ever, the places of the out-going tenants being supplied by an equal number of new-comers. This so astounded the unhappy Bodhi-sattva that his head instantly split into a thousand pieces. Then Amitabha, deeply moved by his son’s misfortune, hastened to his assistance, and formed the thousand pieces into ten heads.</p>
+<p>Schlagintweit states, and I have myself observed, that Avalokitesvara’s eleven heads are generally represented as forming a pyramid, and are ranged in four rows. Hach series of heads has a particular complexion. The three faces resting on the neck are white, the three above yellow, the next three red, the tenth blue, and the eleventh—that is, the head of his father Amitabha at the top of all’—is red. In Japanese images the heads are much smaller, and are arranged like a crown, the centre of which is formed by two entire figures, the lower one sitting, the other standing above it. Ten small heads are combined with these two figures.</p>
+<p>The number of Avalokitegvara’s hands ought to amount to a thousand, and he is called ‘a thousandeyed,’ as having the eye of wisdom on each palm. Of course all these thousand arms and eyes cannot be represented in images. Still there is an idol in the British Museum which represents him with about forty arms, two of which have the hands joined in an attitude of worship. _</p>
+<p>A remarkable description of an image of Avalokitesvara seen by Sarat Chandra Das (so recently as 1882) in the great temple at Lhassa occurs in his ‘Narrative’ (which I here abridge) :—<sup id="fnref:p530-1"><a class="footnote-ref" href="#fn:p530-1">16</a></sup><sup id="fnref:p530-2"><a class="footnote-ref" href="#fn:p530-2">17</a></sup> places of ancient India, and many other rare articles pounded together and made into paste, with the milk of a red cow and a she-goat. This paste the king touched with his head, and prayed to the all-knowing Buddhas and the host of Bodhi-sattvas, that by the merit of making that image, there might be god-speed to the great work he had undertaken—namely, the diffusion of Buddhism in Tibet.</p>
+<p>The gods, Buddhas, saints, etc. filled the aerial space to listen to his prayer.</p>
+<p>The king then ordered the Nepalese artist to hasten the completion of the image, and with a view of heightening its sanctity, obtained a sandal-wood image of Avalokitesvara from Ceylon and inserted it inside, together with the relics of the seven past Buddhas. When the work was finished, the artist said:— __</p>
+<p>‘Sire, I cannot say that I have made this image, it has passed into self-grown existence.’ Then a current of lightning flashed forth from its feet. Afterwards, the souls of the king and his queen are said to have been absorbed into it, in consequence of which this image is called ‘ the five-absorbed self-sprung.’</p>
+<p>It is recorded in another tradition that a wonder-working image of Avalokitesvara was set up in a monastery near Kabul, and another in Magadha near the Ganges. Any worshipper who approached these idols in devotion and faith were favoured with a personal vision of the saint. The statues opened, and the Bodhi-sattva emerged in bright rays of light (compare Koeppen, i. p. 499).</p>
+<p>Originally, and still in Tibet, Avalokitesvara (otherwise called Padma-pani) had only male attributes ; but in China this deity (as we have already mentioned at p- 200) is represented as a woman, called Kwan-yin (in Japan Kwan-non), with a thousand arms and a thousand eyes. She has her principal seat in the island of Poo-too, on the coast of China, which is a place of pilgrimage. Museum, one with sixteen arms and the other with eight.</p>
+<p>Images of the third mythical Bodhi-sattva—the fierce Vajra-pani, ‘ holding a thunderbolt in one hand’— like one form of Siva—are almost as common as those of the merciful and mild Avalokitesvara. He has been described in a previous Lecture (p. 201).</p>
+<p>In the Pitt-Rivers collection at Oxford there is an image of this Bodhi-sattva engaged in combating the power of evil. It is remarkable that the figures of three monkeys are carved underneath, one stopping his ears with his hands, another stopping his eyes, and another his mouth, to symbolize the effort to prevent the entrance of evil desires through the three most important organs of sense.</p>
+<p>With regard to the images of female deities we may observe that Tara, the wife or Sakti of Amogha-siddha (p. 216), is represented as a green sedent figure; her right hand on her knee, her left holding a lotus..</p>
+<p>A standing image of the goddess Pattini (p. 217 of this volume) may be seen in the British Museum.</p>
+<p>In a temple which I visited near Darjiling I saw the image of the Padma-sambhava or ‘lotus-born’ form of Buddha occupying the centre of the altar, with the images of Gautama Buddha and of Buddha Ayushmat, or the ‘ Buddha of Life,’ on each side.</p>
+<p>Sir R. Temple (Journal, p. 212) relates how in a chamber of a Sikkim monastery there were three figures, the central of which, with a fair complexion, was Amitabha, that on its right Gautama Buddha, and on its left Gorakh-nath (see p. 193 of this volume).</p>
+<p>In the monastery of Galdan (p. 441) Mr. Sarat Chandra Das saw the golden image of Tsong Khapa (with his golden chain and his tooth and his blockprints), along with the images of Amitabha, Gautama, Maitreya, Bhairava (the awful defender of Buddhism), Yama ‘ the lord of death,’ and his terrific messengers.</p>
+<p>In the great Cho Khang at Lhassa (see p. 459) he saw images of Avalokitesvara, Maiiju-sri, Maitreya, Kuvera, Padma-sambhava, with an immense number of others, and especially one of the terrific goddess Paldan (or Pandan) who is feared all over Tibet, Mongolia, and China, as the greatest guardian deity of the Dalai and Tashi Lamas and of the Buddhist Dharma. He found her shrine infested with mice, who are believed to be metamorphosed monks,</p>
+<p>At Sera (p. 442) he saw images of the Buddha in his character of ‘demon-vanquisher, along with Maitreya (in -silver), Avalokitesvara, the six-armed Bhairava, the goddess Kali, Dolkar (= Tara, p. 271), the Tantrik Vajra-varahi, the sixteen Sthaviras (pp. 48, 255), and a great variety of others.</p>
+<p>At Radeng (p. 273) he saw a golden image of Milaraspa (p. 384).</p>
+<p>In the monastery of Sam ye (p. 448) he saw images of the Indian Pandits who brought Buddhism into Tibet, with a vast number of other images.</p>
+<p>At Tashi Lunpo he saw golden images of Buddha and Maitreya, besides images of 1000 other Buddhas (p. 189), and the four guardians of the quarters (p. 206).</p>
+<p>At Yarlung he saw an image of Vairoéana Buddha, besides images of the sixteen Sthaviras, and a givantic image of the king of the Nagas, and a terrific representation of the demon Ravana (of the Ramayana).</p>
+<p>At Mindolling he saw fresco paintings of the six classes of beings (p. 122) inhabiting the six corresponding worlds. Of course delineations of the Jatakas (p. 111)and pictures of all kinds were common in monasteries and temples everywhere.</p>
+<p>The two wonder-working images brought from Nepal and China have been already mentioned (p. 271).</p>
+<p>As an illustration of the monstrous superstition and idolatry prevalent in modern Buddhist countries, I venture, in conclusion, to quote, with abridgment, the . following description of an idol seen by Miss Bird in Japan (see her ‘ Unbeaten Tracks in J apan,’ published by Mr. Murray) :—<sup id="fnref:p534-1"><a class="footnote-ref" href="#fn:p534-1">18</a></sup></p>
+<p><em>Scan pages 505–534 of the <a href="https://www.indianculture.gov.in/rare-books/title=Buddhism,_in_its_Connexion_with_Brahmanism_and_.../nid=2308602">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p505-1">
+<p>See my ‘Brihmanism and Hindiism’ (published by Mr. Murray of Albemarle Street), pp. 2-20.&#160;<a class="footnote-backref" href="#fnref:p505-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p507-1">
+<p>[Skt.] OF A COLOSSAL STATUTE OF BUDDHA, PROBABLY ONCE IN THE</p>
+<p>ARGUMENTATIVE OR TEACHING ATTITUDE (see p. 481). Found in the ruins close to the south side of the Buddha-Gaya temple,</p>
+<p>the date (S.64=4.D. 142) being inscribed on the pedestal.</p>
+<p>[To fuce page 467.&#160;<a class="footnote-backref" href="#fnref:p507-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p508-1">
+<p>Another ancient statue but not so old, though of a highly interesting type, was procured by me (for the Indian Institute at Oxford) from Buddha-Gaya on the occasion of my last visit in 1884, through the kind assistance of Mr. Beglar. It is in the erect attitude.</p>
+<p>Hh2&#160;<a class="footnote-backref" href="#fnref:p508-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p513-1">
+<p>See ‘ Brahmanism and Hindiism,’ p. 214.&#160;<a class="footnote-backref" href="#fnref:p513-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p514-1">
+<p>A good example of this tight-fitting robe is afforded by the ancient statue of the Buddha, mentioned at p. 467, note.&#160;<a class="footnote-backref" href="#fnref:p514-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p514-2">
+<p>When Gautama renounced his family and caste, he doubtless discarded the cord, just as a true Sannyasi is required to do (p. 78).&#160;<a class="footnote-backref" href="#fnref:p514-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p515-1">
+<p>In the Jaina statues, the lobes of the ears, so far as I have observed, always touch the shoulders,&#160;<a class="footnote-backref" href="#fnref:p515-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p515-2">
+<p>Some think that this represents the wheel of the Cakra-varti emperor, or the wheel of the law, or the cycle of causes, or the continual revolution of births, deaths, and re-births. Dr. Mitra maintains that a lotus, and not a wheel, is always intended, though the lotus is often so badly carved that it may pass for any circular ornament.&#160;<a class="footnote-backref" href="#fnref:p515-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p515-3">
+<p>Dr. Rajendralala Mitra considers that curly locks were given to Gautama Buddha because the Possession of curls is believed to be an auspicious sign. Some have actually inferred from the curl-like knobs, that Buddha was a negro!&#160;<a class="footnote-backref" href="#fnref:p515-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p517-1">
+<p>See Dr. Edkins’ ‘Chinese Buddhism ’ (p. 256). E FOUND BY SIR A. CUNNINGHAM AT [Skt.] NEAR [Skt.] Mlustrating the four principal events in Gautama Bud dha’s life--his birth from his mother’s side, his attai of Bud dhahood under the tree, his teaching at Benares, and his passing away in plete Nirvana, (Date of the sculpture, about 400 A.D.) [To face page 477-&#160;<a class="footnote-backref" href="#fnref:p517-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p521-1">
+<p>'? See Lalita-vistara (Calc. ed.), pp. 402, 403, 449, IL 6-14.&#160;<a class="footnote-backref" href="#fnref:p521-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p523-1">
+<p>See my remarks on the worship of serpents in ‘ Brahmanism and Hindiism, p. 319; and Fergusson’s great work, ‘Tree and Serpent Worship.&#160;<a class="footnote-backref" href="#fnref:p523-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p523-2">
+<p>There is a striking parallel in a well-known picture by Bernardino Luini (of the Milan school) of ‘ Christ disputing with the Doctors’ to be seen in our National Gallery.&#160;<a class="footnote-backref" href="#fnref:p523-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p525-1">
+<p>Procured for me by Mr. Burrows, of the Ceylon Civil Service.&#160;<a class="footnote-backref" href="#fnref:p525-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p526-1">
+<p>See especially an image in the British Museum. In China Bas-relief images of Buddha are sometimes inserted by Buddhist priests in large mussel-shells while the animal is living, and are covered by it with a coating of mother of pearl. This they call a miracle. An example is in the Indian Institute, presented by Mrs. Newman Smith.&#160;<a class="footnote-backref" href="#fnref:p526-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p530-1">
+<p>Next to the image of Buddha, the most conspicuous figure was that of Chanrassig (i.e. the eleven-faced Avalokitesvara). The origin of this is ascribed to King Sron Tsan Gampo (p. 271 of this volume). Once the king heard a voice from heaven, saying that if he constructed an image of Avalokiteivara of the size of his own person, all his desires would be fulfilled.</p>
+<p>Thereupon he proceeded to do so, and the materials he used were a branch of the sacred Bodhi-tree, a portion of the Vajrasana, some soil from an oceanic island, some sand from the river Nairafijana, some pith of Gosirsha sandal-wood, a portion of the soil of the eight sacred&#160;<a class="footnote-backref" href="#fnref:p530-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p530-2">
+<p>The sculptured figures of Padma-pani observed by me in the caves of Elora represent him with Amitabba in his head-dress.&#160;<a class="footnote-backref" href="#fnref:p530-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p534-1">
+<p>In one shrine is a large idol spotted all over with pellets of paper, and hundreds of these may be seen sticking to the wire-netting which protects him. A worshipper writes his petition on paper, or, better still, has it written for him by the priest, chews it to a pulp and spits it at the divinity. If, having been well aimed, it passes through the wire and sticks, it is a good omen, if it lodges in the netting the prayer has probably been unheard.</p>
+<p>On the left there is a shrine with a screen, to which innumerable prayers have been tied. On the right sits one of Buddha's original sixteen disciples (see p. 47 of these Lectures). A Koolie with a swelled knee applied it to the knee of the idol, while one with inflamed eyelids rubbed his eyelids on it!&#160;<a class="footnote-backref" href="#fnref:p534-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="lecture-xv.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 14. LECTURE XV">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+14. LECTURE XV
+</div>
+</div>
+</a>
+<a href="lecture-xvii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 16. LECTURE XVII">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+16. LECTURE XVII
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

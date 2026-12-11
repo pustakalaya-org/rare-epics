@@ -1,0 +1,757 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-ic-2308602-text/lecture-xvii.html">
+<link rel="prev" href="lecture-xvi.html">
+<link rel="next" href="lecture-xviii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a1322a3bfc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>16. LECTURE XVII - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#161-lecture-xvii" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+16. LECTURE XVII
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Buddhism (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhism-in-its-connexion-with-brahmanism.html" class="md-nav__link">
+<span class="md-ellipsis">
+BUDDHISM, IN ITS CONNEXION WITH BRAHMANISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-for-pronunciation.html" class="md-nav__link">
+<span class="md-ellipsis">
+RULES FOR PRONUNCIATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhism.html" class="md-nav__link">
+<span class="md-ellipsis">
+BUDDHISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LECTURE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LECTURE IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LECTURE V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LECTURE VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LECTURE VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. LECTURE VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. LECTURE IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. LECTURE X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. LECTURE XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. LECTURE XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. LECTURE XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. LECTURE XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. LECTURE XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. LECTURE XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+16. LECTURE XVII
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-xvii.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+16. LECTURE XVII
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#161-lecture-xvii" class="md-nav__link">
+<span class="md-ellipsis">
+16.1 LECTURE XVII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. LECTURE XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#161-lecture-xvii" class="md-nav__link">
+<span class="md-ellipsis">
+16.1 LECTURE XVII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-16-lecture-xvii">Chapter 16: LECTURE XVII<a class="headerlink" href="#chapter-16-lecture-xvii" title="Permanent link">&para;</a></h1>
+<h2 id="161-lecture-xvii">16.1 LECTURE XVII<a class="headerlink" href="#161-lecture-xvii" title="Permanent link">&para;</a></h2>
+<p>Next to the subject of images and idols comes that of certain sacred objects which Buddhists of all Schools —whether adherents of the Hina-yana or Maha-yana systems—hold in veneration ; for example, relics, relic-receptacles or Stiipas, foot-prints, trees, utensils, bells, symbols, and animals.</p>
+<p>The narratives of the Chinese travellers, frequently mentioned before, teem with descriptions of such objects. Take, for instance, Fa-hien’s account of the district of Nagara, near Peshawar in Northern India (Legge, 34-40), in which several sacred objects are stated to exist—such as a fragment of Buddha’s skull, one of his teeth, portions of his hair and nails, his alms-bowl, his staff (contained in a wooden tube, so heavy that even a thousand men could not lift it), his robe, and the impression of his shadow. This was at the beginning of the fifth century of our era.</p>
+<p>Fi-hien’s statements are confirmed by Sung-Yun, the next Chinese traveller mentioned before (p. 161 of this volume), who started on his journey rather more than a century after Fa-hien.<sup id="fnref:p535-1"><a class="footnote-ref" href="#fn:p535-1">1</a></sup><sup id="fnref:p535-2"><a class="footnote-ref" href="#fn:p535-2">2</a></sup> the staff of Buddha, in a wooden case covered with gold-leaf. The weight of this staff is sometimes so heavy that a hundred men cannot raise it, and: at other times it is so light that one man can lift it. In the city of Na-kie (Nagarahara) is a tooth of Buddha and also some of his hair, both of which are contained in precious caskets. Morning and evening religious offerings are made to them. We next arrive at the cave of Go-pila, where is the shadow of Buddha. To anyone entering the cavern, and looking for a long time (or, from a long distance) at the western side of it opposite the door, the figure, with its characteristic marks, appears; on going nearer, if gradually grows fainter and then disappears. On touching the place where it was, there is nothing but the bare wall. Gradually retreating, the figure begins to come in view again, and foremost is conspicuous that peculiar mark between the eyebrows (irna), which is so rare among men. Before the cave is a square stone, on which is a trace of Buddha's foot (Beal’s Translation, p. cvii, abridged).</p>
+<p>Hiouen Thsang, the third traveller, confirms the statements of his predecessors in regard to the relics in this district, and adds as follows :—</p>
+<p>There is another little Stipa, made of the seven precious substances, in which is deposited the eye-ball of the Buddha, large as an Amra fruit, and bright and clear throughout. It is deposited in a sealed-up casket (Beal, i. 96).</p>
+<p>It is easy to perceive from the above extracts that the worship of certain sacred objects connected with the founder of Buddhism had become even in Fa-hien’s time a marked feature of Buddhism. In fact, the number of such objects increased so rapidly that before long it became usual to classify them under three heads as which once formed part of the Buddha's body, such as a bone, a tooth, a hair, a nail. - (2) Paribhogika, ‘objects possessed or used by the Buddha,’ such as his seat, alms-bowl, drinking-vessel (kumbha), staff, vestments, and even his spittoon. Under this division is placed the Bodhi-tree.</p>
+<p>(3) Uddesika, objects worshipped as in some way commemorative of the Buddha or of some event or incident in his life.</p>
+<p>It would be difficult to decide under which of these categories the sacred books containing the Buddha's Law are to be placed, and yet they are deeply revered, and at the present day almost deified, as if they were intelligent and omniscient beings. They are wrapped in costly cloth or silk, and their names are mentioned with the addition of honorific personal titles. Occasion- \~ ally such sacred books are placed on a kind of rude altar, near the road-side, that passers-by may place offerings of money upon them'.</p>
+<p>Without attempting, therefore, to follow any particular classification, we proceed to notice some of the chief objects in the order of their importance, beginning with relics.</p>
+<p>Relies.</p>
+<p>Adoration of relics constitutes an important point of difference between Buddhism and Brahmanism; for Brahmanism and its offspring Hindtism are wholly opposed to the practice of preserving the ashes, bones,<sup id="fnref:p537-1"><a class="footnote-ref" href="#fn:p537-1">3</a></sup> hair, or teeth of deceased persons, however much such individuals may have been revered during life.</p>
+<p>I remarked in the course of my travels through India that articles used by great religious teachers—as, for example, robes, wooden shoes, and seats—are sometimes preserved and venerated after their death. All articles of this kind, however, must, of course, be removed from the body before actual decease ; for it is well known that, in the minds of Hindi, ideas of impurity are inseparably connected with death, and contamination is supposed to result from contact with the corpses of even a man’s dearest relatives. Nor is the mortal frame ever held in veneration by the Hindis as it was by the ancient’ Egyptians, and as it generally is in Christian countries.</p>
+<p>Even the living body is regarded as a mass of corruption, a thing to be held in contempt, and a constant impediment to sanctity of life. How much more then ought every part of a dead body to be got rid of without delay! Hence in the present day a corpse is burnt, and its ashes are generally scattered on the surface of sacred rivers or of the sea.</p>
+<p>It is true that the bodies of great Hindi ascetics and devotees are exempted from this rule. They are usually buried—not burnt. Not, however, because the mere corporeal frame is held in greater veneration, but because the bodies of the most eminent saints are supposed to lie undecomposed in a kind of trance, or state of intense ecstatic meditation (samadhi).</p>
+<p>The Buddhist, too, is a thorough Hindi in contemning the living body ; but when the corpse is burnt, he does not scatter the ashes on rivers. He takes measures to preserve them.</p>
+<p>We know that according to the teaching of Brahmanism the burning of a corpse is followed by religious ceremonies called Sraddhas'. The greater the number of Sriddhas which a living man is able to perform in behalf of his deceased relatives, the greater is the benefit which accrues to their souls; and if the dead man’s soul happens to be in one of the hells, the sooner it is released from its purgatorial pains.</p>
+<p>A true Buddhist, on the other hand, considers all such Sraddhas as useless; although it is certainly a fact that in the end the more developed Buddhism of the North invented similar ceremonies, called Bardo (see pp. 293, 334).</p>
+<p>True Buddhism, in short, has only one way of honouring ancestors, and only one method of keeping alive the memory of those perfected saints whose whole personality has become extinct, and whose transition into other forms of life has finally ceased.</p>
+<p>The calcined ashes, or certain unconsumed portions of the body—such as fragments of bone or hair or nails or teeth—are deposited in relic-shrines.</p>
+<p>Of course the most sacred of all Buddhist relics are those of the Buddha himself. It is said that after the cremation of his corpse the chief remains consisted of four teeth, the two cheek-bones, and fragments of the skull. But it is believed that, even before his death, portions of his hair and nails were preserved and placed<sup id="fnref:p539-1"><a class="footnote-ref" href="#fn:p539-1">4</a></sup> under Dagabas (Stiipas). One legend relates that when Gautama had decided on abandoning all worldly associations, his first act was to cut off the mass of his hair, with its ornament (éida-mani), and that these were taken up by the god Indra to the Trayastringa heaven, and there placed under a Dagaba and worshipped by the gods,</p>
+<p>Fa-hien, in a passage already alluded to, says that in the country of Nagara there is a particular spot where Buddha shaved off his hair and clipt his nails, and, having done so, proceeded to erect a lofty mound or Sttipa to enshrine them, as well as to be a model for all future Stipas (p. 504 of this volume).</p>
+<p>Hiouen Thsang relates a tradition that when the two travelling merchants Trapusha and Bhallika (see p. 40) were converted, the Buddha gave them at their own request some of his own hair and nail-parings, besides his alms-bowl, staff, and a portion of his clothing, and bade them deposit each article in Stipas or Dagabas. The two merchants, it is narrated, went home to their own country and acquired an enormous stock of religious merit by being the first to erect a Stipa for the reception of personal memorials of the great Buddha. According to a tradition the two merchants were from Burma, and the shrine which was erected to receive eight of his hairs afterwards developed into the great Rangoon Dagaba (Pagoda). It may be inferred from this legend (as Dr. Oldenberg has already remarked) that the care of the Buddha’s relics, and the institution of ceremonies in their honour, were in the first instance left to the devotion of religiously minded Buddhist laymen.</p>
+<p>‘ What are we to do,’ Ananda asks of the Master, when his end is drawing near’, ‘with the body of the Perfect One?’ ‘Let not the honours due to the body of the Perfect One trouble you, Ananda. Seek ye rather perfection for yourselves. There are, Ananda, wise men among the nobles, the Brahmans, and the citizens, who believe in the Perfect One; they will honour the body of the Perfect One.’</p>
+<p>Hiouen Thsang (Beal, ii. 40) also states that when certain Indian Rajas, eight in number, heard of the Buddha’s death, they collected armies and marched to Kusi-nara (p. 424) to seize portions of the relics; but the prince of Kusi-nara refused to give them up. In the end the matter was settled amicably, and the relics were divided, so that each of the eight princes might take a share. Then all departed to their own homes, and each prince built a Stipa over his own portion of the relics. The gods also took their portions.</p>
+<p>Fa-hien (chap. xxiii) alludes to the building of the eight Stipas, and adds that king Asoka destroyed them, and in their place built 84,000 others—one for the conservation of each atom of the elements of the Buddha's body ; the belief being that the bodies of all human beings consist of that number of elementary particles (see p. 423). The eight-fold division is described in ‘ Buddhist Suttas, pp. 133-136 (S. B. E. vol. xi).</p>
+<p>It appears probable that the earliest relics of his burnt body held in honour were his teeth; and of these again the most celebrated seem to have been his<sup id="fnref:p541-1"><a class="footnote-ref" href="#fn:p541-1">5</a></sup> four eye-teeth. One of the four is said to have been appropriated by the gods and another by the Nagas, while the third was taken to Gandhara in the north-west, and the fourth to Kalinga in the south-east.</p>
+<p>The first two eye-teeth have only mythical histories, and little is recorded of the third, but the fourth has gone through a series of terrestrial adventures, which have been much written about and would fill several volumes. One of the immediate followers of Gautama is said to have gained possession of it on the occasion of the eight-fold distribution of the great sage’s relics (p. 499), and to have conveyed it toa place afterwards called Danta-pura, ‘tooth-city',’ the capital of Kalinga (Orissa), where it is believed to have remained undisturbed for about 800 years. After that period it was seized, at the instigation of some Brahmans, by a powerful Hindi king who reigned at Pataliputra. Its vicissitudes and adventures for centuries afterwards were very varied. It was conveyed surreptitiously to Ceylon about the year 311 of our era by a princess of Kalinga, who concealed it in her hair. There it remained till 1315, when it was carried back to Southern India. After a time it was taken back to Kandy in Ceylon. Next it was seized by the Portuguese and carried off to Goa. Thence it was transported to Pegu, and finally the precious tooth-relic (datha-dhatu), or at least some imitation of it, was restored to the good people of<sup id="fnref:p542-1"><a class="footnote-ref" href="#fn:p542-1">6</a></sup> Kandy, where it is still preserved by them as a veritable Palladium, with every possible precaution against further outrage, although under the protecting egis of our government its security ought not any longer to be matter of anxiety.</p>
+<p>Every native of Ceylon (Lanka), whether Buddhist or Hindi, seems to feel that the welfare of his country depends on its careful conservation. At any rate the Sinhalese have placed their tooth-temple—called Dalada Maligawa—in the loveliest part of their beautiful island (see p. 454), amid richly wooded hills, from which may be obtained some of the most enchanting views in the world. The eye-tooth is in appearance like a piece of discoloured ivory about two inches? long, and one inch across in the thickest part. Indeed, all the supposed relics of the Buddha’s body, and the dress and implements he used, are of such a size as to make his worshippers believe that his stature far exceeded that of ordinary men.</p>
+<p>The tooth is enclosed in nine bell-shaped, jewelled golden cases, one within the other, each locked by a key, and each key consigned to the custody of a separate official. The interior cases increase in costliness till the most highly jewelled of all is reached, and within this on a golden lotus lies the relic. When I visited the tooth-temple in 1877, the cases were kept within iron bars in a dimly-lighted shrine—redolent with flower-offerings which exhaled an overpowering<sup id="fnref:p543-1"><a class="footnote-ref" href="#fn:p543-1">7</a></sup> . perfume—and in the very centre of the buildings of the temple. When the Prince of Wales visited Kandy in 1876, all the officials assembled to unlock the cases and exhibit the treasured relic.</p>
+<p>A detailed account of the tooth is given in a book called Dalada-vanga or Datha-vansa, said to have been written originally in ancient Sinhalese (Elu) about the year 310 of our era, and translated into the sacred Pali about the year 1200. This bock has been rendered into English by the late Sir Coomara Swamy. The tooth is also described in many other Pali and Sinhalese books, including the Maha-vansa.</p>
+<p>And here it may be remarked that one feature of the Buddha's relics was that they gave forth on special occasions celestial light, and had the power of working miracles. Sometimes a reverent circumambulation of the shrine which contained the relics was believed to be sufficiently efficacious in stimulating their miraculous powers. Sometimes they were taken out and exhibited. The following extract from Fa-hien reminds one of what takes place at Kandy in the present day :-— Then they replace the bone in the Vihara, under a Stipa of the seven precious substances (p. 528 of this volume) more than five cubits high (Legge, pp. 36-38, abridged).</p>
+<p>Fa-hien records a similar exhibition of the Buddha’s alms-bowl in the country near Peshawar :—</p>
+<p>When it is mid-day they bring out the bowl and make offerings to it. It may contain about two pecks, and it has a bright lustre. When poor people throw into it a few flowers, it becomes full. If the rich. throw in myriads of flowers, they are not able to fill it.</p>
+<p>He states that the Buddha’s robe was also brought out to be worshipped :— When there isa drought the people collect in crowds, bring out the robe, pay worship to it and make offerings, on which there is immediately a great rain from the sky (Legge, pp. 35, 39, abridged).</p>
+<p>The relics of all great saints in Buddhist countries were revered in a similar manner. At the same time it ought to be noted that the periodical exhibition of relics, before the eyes of worshippers, was not a usual occurrence (as it is in Roman Catholic countries). Indeed, as a general rule, the custom seems to have been to shield the ashes and remains of revered dead bodies from observation and lability to be touched. Hence they were commonly sealed up hermetically, as it were, in the interior of receptacles which effectually concealed them from view and protected them from disturbance.</p>
+<p>And this leads us to advert to the form and character of Buddhist relic-receptacles.</p>
+<p>It is probable that at a very early period, and even before the Buddha's time, the Hindi were accustomed to raise heaps or tumuli over the ashes of kings, great men, saints and sages, just as even to this day among the Sikhs of the Panjab, the ashes of great men are so honoured. Some think that the hemispherical domelike form of the tumulus was intended to represent a bubble—the most transitory of all material objects. In all likelihood the dome of the Safichi Stipa—which is thought to be as old as the time of Buddha—was constructed in memory of some great man.</p>
+<p>Such heaps were at first generally called Caityas, and afterwards Stipas (from the Sanskrit roots &amp; and styai, meaning ‘to heap together’); but Gaitya ultimately denoted a relic-structure in an assembly-hall (see p. 450), while the word Stipa denoted one in the open air. Then inside the Caitya or Stipa (Pali Thiipa, corrupted into Tope) there was a casketmade of silver, gold, stone, earthenware, etc.—in which were deposited the ashes, fragments of bone, or the teeth or nails of the deceased. And this relic-casket was called in Sanskrit Dhatu-garbha, or in Pali Dagaba (corrupted into Dagoba and afterwards into Pagoda)— that is, a repository of the elementary particles of which all bodies are composed.</p>
+<p>Then in time the word Dagaba (Pagoda) denoted the monument as well as the relic-casket. Moreover Caityas and Stipas were often mere pyramidal structures, enshrining images or marking important events (see p. 390), but not containing relics, Among the Hindis Caitya often denotes the sacred village-tree planted on a mound.</p>
+<p>The process by which the simple Gaitya or mound developed into more elaborate structures is remarkable. First came erections of stone or brick, generally bell-shaped or domed like bee-hives. These again ex-<sup id="fnref:p547-1"><a class="footnote-ref" href="#fn:p547-1">8</a></sup> panded into elongated pyramidal structures, springing from cylindrical or octagonal or hexagonal bases, and ornamented with images of Gautama, and resting on plinthlike foundations, the summits tapering into finials consisting of three, or seven, or nine, or eleven, or even fifteen tiers of umbrella-shaped ornaments (see note, p. 393).</p>
+<p>Then, again,in time, these elaborate Dagabas expanded into vast Pagodas of enormous height, as, for example, the Rangoon Pagoda (see p. 456) and that at Anuradha-pura in Ceylon.</p>
+<p>It is doubtful whether in early Buddhism Gaityas and Stiipas were ever empty monuments or cenotaphs. Probably all of them contained ashes, fragments of bone, teeth, or hair, though in some cases the most careful examination has failed to discover the vessel in which they were deposited. If made of fragile materials, it rapidly crumbled into dust. But Stiipas, even without relics, were themselves objects of reverence.</p>
+<p>In the later period of Buddhism the practice of carving, or moulding mere memorial or votive Stiipas, and dedicating them at sacred spots became common. The examples of this kind of Stipa which I saw unearthed at Buddha-Gaya have been described (p. 397).</p>
+<p>The engraving opposite to this page is a copy of one of these votive Stiipas which I procured for the Indian Institute through Mr. Beglar.</p>
+<p>At Mandalay there is a large Pagoda with about 620 smaller ones round it (in rows of six or seven deep). Each small Pagoda enshrines a tablet—exposed to view—on which some portion of the Law is engraved. Many small Pagodas are simply canopies of brick o some solid material erected over images.</p>
+<p>Outside the Buddhist convent near Darjiling, when I visited it in 1884, a monk was roughly moulding a number of small votive Stiipas in clay, with which he was probably mixing the powdered bones of some deceased Lama. Here is a copy of one exactly the size of the original :-—</p>
+<p>If broken open, a terra-cotta seal, inscribed with some sacred formula, would probably be found inside.</p>
+<p>Of course most of the Buddha’s chief disciples, such as Sariputta, Maudgalyayana, Kasyapa, Ananda, Upaili, each had Stiipas erected over their relics.</p>
+<p>Sacred Foot-prints.</p>
+<p>Next in importance to the worship of relics is that of foot-prints (Sanskrit Sri-pada or Sri-pida), Everywhere throughout Buddhist countries the supposed impressions of the Buddha's feet are ag much honoured as those of the god Vishnu are by Vaishnavas.</p>
+<p>When Fa-hien reached Gridhra-kita (see pp. 404, 406), he is said to have used words to the following effect: ‘1, Fa-hien, was born when I could not meet with Buddha, and now I only see the foot-prints which he has left’ (Legge, 83).</p>
+<p>It is well known that the practice of bowing down and honouring the feet is a thoroughly Asiatic custom. The idea seems to be derived from a kind of a fortiorz argument. If the feet, as the lowest member of the body, are honoured, how much more is homage rendered to the whole man. Hence children honour their parents, not by kissing their faces, but by prostrating themselves at their feet and touching them reverentially. Another reason for venerating the feet is well expressed in one of our hymns :—</p>
+<p>O let me see Thy foot-marks,</p>
+<p>And in them plant my own; and in Longfellow’s</p>
+<p>Foot-prints on the sands of time;</p>
+<p>Foot-prints which perhaps another,</p>
+<p>Sailing o'er life’s solemn main,</p>
+<p>A forlorn and shipwrecked brother,</p>
+<p>Seeing may take life again.</p>
+<p>This shows that even Europeans are familiar with the idea. There is a Roman Catholic church at Vienna which possesses a celebrated image of Christ on the Cross. On one occasion I visited this church and observed several worshippers kissing the feet of the image, while others—too short in stature to reach it with their lips—touched its feet with their fingers and then kissed their fingers. A similar honour is paid to the images of St. Peter at Rome, and indeed to that Aposile’s living representatives. The alleged foot-prints of Christ are not numerous, but they exist in certain holy places?.</p>
+<p>Every sentiment in the East is exaggerated, and it need not therefore be matter of wonder if a veneration for foot-prints has led to an excessive multiplication of these symbols, and to an excess of superstitious worship paid to them by Hindis of various sects in every part of India. No true Vaishnava will leave his house in the morning without marking his forehead with the symbol of Vishnu’s feet. In travelling from one place to another I often came across what appeared to be an empty shrine, but on a close inspection I found that it contained two foot-prints on a little raised altar made of stone. These are called Paduka ‘shoes,’ but are really the supposed impressions of the soles of the feet of the person to whom the shrines are dedicated. In 1876 I visited the celebrated Vishnu-pad temple at Gaya. Crowds were worshipping the foot-mark impressed on the bare stone, but concealed by offerings, and surrounded by a silver fence under a silver canopy (see ‘ Brahmanism and Hindiism; Pp. 309).</p>
+<p>It is true that Buddhists never imitate the practice<sup id="fnref:p551-1"><a class="footnote-ref" href="#fn:p551-1">9</a></sup> of the worshippers of Vishnu by marking their fore-heads with the supposed impressions of the Buddha’s feet, but they will nevertheless make long and toilsome pilgrimages to bow down before what they believe to be the impression of his foot on a rock,</p>
+<p>The Jainas, who are the only Hindi representatives of the Buddhistic system left in India, are quite as ardent foot-print worshippers. In 1884 I ascended Mount Parasnith (Paréva-nath) in Bengal at the same time with crowds of Jaina pilgrims who, like myself, toiled up the hill to visit the numerous Jaina temples scattered over the uneven surface at the summit, some five thousand feet above the plain. Our objects were very differemt, Theirs was the acquisition of merit, mine was the acquirement of knowledge. Lepers lined the rough pathway, and much additional merit was held to accrue to the pilgrims by distributing alms among them. I found that nearly every shrine at the summit consisted of a little doméd canopy of marble, covering two foot-prints of some one of the twenty-four Jaina saints (especially Parsva-nath) impressed on a marble altar. The soles of the supposed foot-prints were either white or black and marked with small gilded circles.</p>
+<p>Groups of worshippers bowed down before the shrines and deposited offerings of money, rice, almonds, raisins, and spices on the foot-marks. No sooner did they quit one shrine fur the next, than a troop of frolicking monkeys promptly took their place and scampered off with the edible portion of the objects offered.</p>
+<p>It is impossible to state positively when either Buddhism or Jainism first introduced foot-print worship, but the practice must have begun very early.</p>
+<p>With regard to this point General Sir A. Cunningham, in his account of the Bharhut Stipa—a Stipa which dates from the second century B. C.— says :—</p>
+<p>Foot-prints of Buddha were most probably an object of reverence from a very early period—certainly before the building of the Bharhut Stipa—as they are represented in two separate sculptures there. In the first sculpture the foot-prints are placed on a throne or altar, canopied by an umbrella, hung with garlands. A royal personage is kneeling before the altar, and reverently touching the foot-prints with his hands. The second example is in the bas-relief representing the visit of Ajata-satru to Buddha. Here, as in all other Bharhut sculptures, Buddha does not appear in person, his presence being marked by his two foot-prints. The wheel symbol is duly marked on both (p. 112, abridged).</p>
+<p>The General justly remarks that perhaps the worship of the Buddha's foot-prints may have sprung up in imitation of the homage alleged to have been paid by Maha-Kasyapa and 500 monks to his feet, which, it is said, were exposed to view when his body was lying on the funeral pile. The legend states that while the monks were in the act of bowing down in adoration before the feet, the funeral pile ignited spontaneously.</p>
+<p>On one of the gate-pillars of the ancient Safichi Stipa there is a sculpture of a foot-print marked with the wheel (Cakra, Pp. 522)symbol, which the late Mr. Fergusson ascribed to the early part of the first century of the Christian era.</p>
+<p>There are also sculptured representations of the Buddha's foot-prints at Amarivati, supposed to date from the second or third century of the Christian era. These representations are often carved on so-called altars or else placed before altars.</p>
+<p>But of all foot-prints, that on Adam’s Peak (the highest mountain in Ceylon, more than 7000 feet above the sea), supposed to have been left by the Buddha when he ascended thence to heaven, is the most celebrated.</p>
+<p>According to Fa-hien (Legge, p. 102), when Buddha was in Ceylon he planted one foot on the north of the royal city and the other on Sumana-Kita (Adam’s Peak), fifteen yojanas, or about a hundred miles, distant.</p>
+<p>This fancied impression of the Buddha's foot (believed by Christians to be that of St. Thomas, by Muhammadans to be that of Adam, and by Hindis to be that of the god Siva) is merely a shapeless hollow in the rock, five feet seven inches long by two feet seven inches broad, which would give the Buddha a stature of about thirty-five feet. It is said to have been discovered by a hunter at the beginning of the century before Christ, and, although very difficult of access, is annually visited by about 100,000 Buddhist pilgrims. Near it, on the summit of the mountain, ig a small temple dedicated to Saman (p. 217).</p>
+<p>In a shrine near the tooth-temple at Kandy, I saw a so-called facsimile of this foot-print. Those who are physically incapable of toiling up the mountain to bow down before the sacred impression on the rock, gain nearly as much merit by worshipping its copy. The shrine was filled with fragrant flowers recently deposited on the facsimile.</p>
+<p>Other foot-prints in various places throughout India, Burma, Siam, Tibet, Mongolia, and China, are from two to five feet long. A tradition is mentioned by Fa-hien (Legge, 29) that, when Buddha visited Northern India, he came to the country of Woo-chang or Udyana, and there he left a print of his foot, which appears long or short according to the ideas of the beholders.</p>
+<p>Another legend states that Buddha left the print of his left foot on Adam’s Peak, and then, in one stride, strode across to Siam, where he left the impression of his right foot.</p>
+<p>The Siamese hold their foot-print in as much reverence as the Sinhalese hold theirs. It is called Phra Bat, and, according to Mr. Alabaster, its appearance is like that of the foot-print on Adam’s Peak. Nothing is to be seen but a hole in the rock, about five feet long by two broad. A temple is built over it, and every precaution taken to protect it from over-zealous worshippers. Mr. Alabaster thus describes his visit to this sacred spot :—</p>
+<p>The grating which usually covers the foot-print was removed to enable us to see the bottom, but the temple was so dark that we could not ree much of it. We moved aside some of the offerings lying on it, but could see nothing of the pattern except the five marks of the toe-nails—five grooves in the rock—which some declare to have been mace with chisels. On inquiry we were told that the other marks were long ago destroyed by an accidental fire. Likeness to a foot there is none. Yet to this holy foot-print year after year crowds of Siamese flock with varied offerings, and even the most enlightened amongst them—the late King for instance—have observed and encouraged the practice. (‘ Wheel of the Law,’ p. 284, abridged.)</p>
+<p>The soles of the Buddha's feet are represented as quite flat, and all the toes of equal length. Each sole possesses, as we have seen (p. 20), one hundred and eight auspicious marks (mangala-lakkhana), and of these the principal is generally the wheel (Gakra), while around it are grouped representations of animals, inhabitants of various worlds, and symbols of different kinds. In all probability the idea is that all things are subject to the Buddha or belong to him; they are therefore metaphorically placed under his feet. (Compare the metaphor in Psalm viii. 6-8.)</p>
+<p>The one hundred and eight marks vary in various specimens. A good typical example (brought from Burma) of the impression of one foot may be seen in the British Museum. The sole is divided into compartments, each compartment containing a mark. There are five conch-shells, one in each of the five toes, this symbol being highly esteemed by Buddhists as well as by Hindis.</p>
+<p>Among the one hundred and eight auspicious marks on the Siamese foot-print are the following :—A spear, trident (tri-ratna), book, elephant-goad, Indra’s elephant, dragon (makara), ocean, golden ship, water with lotuses, conch-shell, four-faced Brahma, umbrella, king of Nagas, _king of horses, of tigers, of birds, sun, moon, ten mountains, peacock, flag of victory, deer, fish, water-jar. The wheel (Gakra) does not occur in Mr. Alabaster’s list (“Wheel of the Law,’ p. 290), but the two feet of the Amaravati Stiipa, described by Mr. Fergusson, have a wheel in the centre of the soles. Above is the Tri-ratna emblem with a Svastika symbol on each side. There are other Svastika marks, and others on the toes (see p. 523). The Skanda-Purana and Bhagavata-Purana give similar lists of marks on the sole of Vishnu’s foot.</p>
+<p>Sacred Trees.</p>
+<p>We now pass on to a brief consideration of sacred trees. Most persons are aware that the homage offered to trees and plants is not confined to Buddhism. It existed very early in Brahmanism and is still common everywhere throughout India (see my ‘Brahmanism and Hindiism,’ p. 330).</p>
+<p>Tn point of fact various forms of tree-worship prevail at the present moment in almost every part of the world where superstition and ignorance are ruling influences. Nor can we really condemn, as either unnatural or unreasonable, the feeling of veneration with which trees are generally regarded, bearing in mind the grateful shade and shelter which they afford, the beauty of their foliage, their importance as purifiers of the atmosphere, and the hundreds of useful purposes to which their wood, leaves, and fruit are applicable. According to Dr. E. B. Tylor (‘Primitive Culture,’ ii, 223), the North American Indians of the Far West often hang offerings on the trees to propitiate the spirits and procure good weather and good hunting. He adds that Mr. Darwin describes the South Americans as doing much the same.</p>
+<p>In Persia and other Eastern Countries trees may often be met with, the branches of which have been recently hung with offerings of cloth, rags, and even garments. deities or semi-divine beings or spirits is to this day _ very common, and we have already noted (p. 112) that during the period of Gautama’s Bodhi-sattvaship, in the course of which he had to undergo countless births in preparation for his Buddhahood, he was born forty-three times as a tree-god.</p>
+<p>In Siam, according to Mr. Alabaster, offerings are commonly made in the present day to the spirits or deities inhabiting trees. People hang various votive objects on the branches, or place them on a stand or altar beneath any particular tree whose deity they wish to propitiate. Moreover they are very averse to the cutting down of any trees of any kind, lest the treegods should be angry.</p>
+<p>‘Some years ago,’ says Mr. Alabaster, ‘when I employed my spare energy in showing the Siamese how to make roads in the, till then, roadless suburbs of Bangkok, I had to cut my lines through villages, temple - groves, orchards, plantations, and patches of jungle. For the “ wicked” duty of cutting down the trees, a gang of the lowest criminals was placed at my disposal.’ But he adds that the removal of any specially holy building or tree was interdicted by the Government.</p>
+<p>We have already seen that, according to the theory of later Buddhism, every Buddha is supposed to have his own special tree under which he sat and meditated, and in the end attained supreme knowledge (see p. 136). For example, there is the Pippala (also called Avattha, Ficus Religiosa) sacred fig-tree of Gautama Buddha, the Vata or Banyan-tree (Ficus Indica) of Kasyapa Buddha, the Udumbara (Ficus Glomerata) of Kanaka-muni; the Sirisha (Acacia Serisa) of Kraku-Céhanda ; the Sila (Shorea Robusta) of Visva-bhi; the Pundarika (White Lotus) of Sikhin'; the Patali (Bignonia Suaveolens) of Vipasyin.</p>
+<p>These six Buddhas with Gautama are sometimes held to be the seven principal Buddhas, and, according to some authorities, the tree of the future Buddha (Maitreya) will be the Iron-wood tree (Sideroxylon)’. Specimens of some of these trees are to be found growing in the area of the Buddha-Gaya temple, and several are represented in the sculptures of the Stipa of Bharhut (of the second century B.c.). On one of the pillars of that Stipa elephants are carved in the act of worshipping both the Pipal-tree and the Banyan-tree. In fact it must be borne in mind that Gautama Buddha is said to have meditated under both of these trees, and is therefore connected with both (see p. 39).</p>
+<p>It might have been expected, too, that the Sal-tree would have ranked next in sacredness to the Pipal and Banyan ; for according to one legend, Maya gave birth to Gautama while standing under a Sal-tree, and according to another legend, Gautama died on a couch placed between two Sal-trees (pp. 23, 50). This tree,” however, appears to be more honoured in connexion with the Buddha, Visva-bhii (p. 136, note 1).</p>
+<p>There are other trees which were held in veneration by Indian Buddhists :—for example, the Mango (Amra) and the Jambu, and the Asoka. The first of these appears frequently in sculptures, and is known by the<sup id="fnref:p559-1"><a class="footnote-ref" href="#fn:p559-1">10</a></sup><sup id="fnref:p559-2"><a class="footnote-ref" href="#fn:p559-2">11</a></sup><sup id="fnref:p559-3"><a class="footnote-ref" href="#fn:p559-3">12</a></sup></p>
+<p>Two other trees under which the Buddha is said to have meditated after his attainment of Buddhahoodnamely, the Muéalinda-tree! and the Rajayatana-treeare not identified.</p>
+<p>But among all trees revered by all Buddhists of all nationalities, the Asvattha or Pippala (Pipal), under which Gautama achieved Buddhahood and _ perfect knowledge, takes the precedence. In some Buddhist countries the climate prevents its introduction, but if it can by any means be made to grow, it is everywhere planted close to Buddhist temples, monasteries and Dagabas, and in many cases is the product of a seed brought from the supposed original tree at Buddha-Gaya.</p>
+<p>A tradition relates that Gautama during his lifetime directed Ananda to break off a branch from that original tree and to plant it in the garden of the Vihara, or monastery, at Srivasti—Gautama’s favourite place of residence—‘ He who worships it,’ said Gautama, ‘ will receive the same reward as if he worshipped me.’</p>
+<p>This is a mere legend resting on no historical basis; but the tradition which makes Gautama choose a seat under the sacred Pippala or Asvattha as the spot where the first stirrings of a divine afflatus and the first whisperings of divine communications—symbolized by the mysterious quivering and rustling of its leaves—<sup id="fnref:p560-1"><a class="footnote-ref" href="#fn:p560-1">13</a></sup> were likely to make themselves felt, points to a probable fact—a fact quite in harmony with what we have already noted in regard to his early Brahmanical education and ideas. We read in the Katha U panishad (VI. 1) that the root of the Asvattha-tree was identified with the Supreme Being, Brahman. In a passage of the Mundaka Upanishad (III. 1. 1) and in a Mantra of the Rig-veda (I. 164. 20) the same idea is alluded to. It is true that Gautama afterwards repudiated the possibility of any divine inspiration coming from any external source whatever, yet it is probable that when he first seated himself under the sacred fig-tree, which is even now regarded by the Hindiis as a manifestation of the god Brahma, he expected supernatural communications of some kind '.</p>
+<p>The history of the original sacred Pippala (Asvattha) tree, or as it is commonly called the Bodhi-tree (Bo-tree) of Gautama Buddha at Buddha -Gaya, has already been sketched in a previous Lecture (see pp. 392-394).</p>
+<p>Hiouen Thsang’s description of the tree, ag he saw it in the seventh century, has also been given (see p. 399): Fa-hien, who saw it at Buddha- Gaya in the fifth century, calls it the Patra-tree. The following is an - abridgement of what he says about it —<sup id="fnref:p561-1"><a class="footnote-ref" href="#fn:p561-1">14</a></sup> Mara sent three beautiful damsels to tempt him. The Bodhi-sattva put his toes down to the ground, and the young maidens were changed into old grandmothers. Buddha, after attaining perfect wisdom, contemplated the tree for seven days (Legge, p. 88).</p>
+<p>Fa-hien also saw the offspring of the original Bodhi-tree growing in Ceylon (Legge, p. 103).</p>
+<p>It is recorded that soon after Mahinda, son of Asoka, arrived in Ceylon (about 250 B.c.) for the purpose of propagating Buddhism, his sister, who had become a Buddhist Nun, also arrived there, and brought with her from King Aéoka a branch of the sacred Bodhi-tree of Buddha-Gaya. This was planted at Anuradha-pura, and the zealous Buddhists of Ceylon fully believe that the identical tree exists there still.</p>
+<p>An interesting account of the state of this tree or its descendant, about thirty years ago, is given in Sir Emerson Tennant’s ‘Ceylon’ (vol. ii. p. 613). I here give an abridged extract :— The Bo-tree of Anuradha-pura is in all probability the oldest historical tree in the world. Its conservaucy has been an object of solicitude to successive dynasties, and the story of its vicissitudes has been preserved in a series of continuous chronicles.</p>
+<p>It would almost seem to verify the prophecy pronounced when it was planted, that it would flourish and be green for ever.</p>
+<p>The degree of sanctity with which this extraordinary tree has been invested by Buddhista, may be compared to the feeling of veneration with which Christians regard the attested wood of the Cross.</p>
+<p>The other Bo-trees which are found in the vicinity of every temple in Ceylon are said to be all derived from the parent-tree at Anuradhbapura, but they have been propagated by seeds; the priesthood adhering in this respect to the precedent recorded in the Maba-vanéa (when Mahinda himself, taking up a fruit as it fell, gave it to the king to plant), and objecting religiously to lop it with any weapon.</p>
+<p>In the fifth century Fa-hien found the Bo-tree at Anuridha-pura in vigorous health, and its guardians displaying towards it the same vigilant tenderness which they exhibit at the present day. The author of the Mahd-vanaa, who wrote between the years 459 and 478 of our era, after relating the ceremonial which had been observed nearly eight hundred years before, at the planting of the venerated tree by Mahinda, concludes by saying :—‘Thus this monarch of the forest, endowed with miraculous powers, has stood for ages in Lank&amp;, promoting the spiritual welfare of its inhabitants and the propagation of true religion.’</p>
+<p>When Buddhism became thoroughly mixed up with Hindiism the Kalpa-tree or divine tree of Indra’s paradise was often introduced. It is supposed to have its terrestrial counterpart in some sacred spots on earth, and there to grant all desires, the worshipper having merely to stretch out his hand and take the gifts suspended from its branches’. In one sculpture it is represented pouring out coins on the ground. This kind of wishing-tree is believed to present, among other things, any food that its worshippers may ask for, and to present it ready-cooked, if cooking is needed.</p>
+<p>The miraculous tree which developed out of the Buddha's tooth-cleaning twig, when thrown by him on the ground, has been already described (see p. 419, and compare ‘ Brahmanism and Hindiism, p. 337).</p>
+<p>Sacred Symbols.</p>
+<p>Some of the sacred objects already described may be regarded as symbols. Of those which are more<sup id="fnref:p563-1"><a class="footnote-ref" href="#fn:p563-1">15</a></sup> strictly symbols the Tri-ratna ‘three-jewel’ emblem comes first. It is three-pointed, and the three points are simply emblematical of the Buddha, the Law, and the Monastic Order. It is often used as an ornament. Good examples may be seen in some of the Bharhut sculptures (see Sir A. Cunningham’s work). The central point is often the least elevated.</p>
+<p>The use of this triple symbol is another proof of the connexion between Buddhism and Hindiiism. Both delight in triads and in symbolizing triads}, but the Buddhist ‘ three-jewel’ symbol should not be confused with the Hindi Tri-sila, which is Siva’s trident used as a weapon in his warfare with the demons. The Tri-ratna is merely the analogue of the Tri-sila, as it is also of the triple horizontal mark on the forehead of Saivas, and of the Tri-pundra or triple frontal mark of the Tengalai sect of Ramanuja Vaishnavas. The two outer marks of the latter stand for Vishnu’s two feet and the middle for his consort Lakshmi *.</p>
+<p>Sir A. Cunningham was the first to show that the three fetish-like figures of Jagannath (Krishna) and his ‘sister and brother, at Puriin Orissa, were derived from three of the combined emblems of the Buddhist Triratna (compare p. 166 of this volume).</p>
+<p>Next to the Tri-ratna comes the Cakra or wheel. This symbolizes the Buddhist doctrine that the origin<sup id="fnref:p564-1"><a class="footnote-ref" href="#fn:p564-1">16</a></sup><sup id="fnref:p564-2"><a class="footnote-ref" href="#fn:p564-2">17</a></sup> the doctrine of a circle of causes and effects without beginning and without end. The wheel also typifies the rolling of this doctrine over the whole surface of the world (pp. 410, 423). It is perhaps one of the most important symbols of Buddhist philosophy. It is often represented as either supporting the Tri-ratna or supported by it, or the latter may be inserted in it.</p>
+<p>Observe that the Cakra or wheel is equally a Vaishnava symbol, but in the hand of Vishnu or of Krishna it is a circular weapon, hurled at a demon-foe.</p>
+<p>Another symbol is the Lotus-flower. Its constant use as an emblem, seems to result from the wheel-like form of the flower—the petals taking the place of spokes, and thus typifying the doctrine of perpetual cycles of existence—or from the perfection typified by the regularity of these petals, or from the idea that its expanded flower, reposing on a calm mirror-like lake, is a fit emblem of N irvana.</p>
+<p>The Wheel, the Tri-ratna, and the Lotus are 80 important, as symbols of Buddhism, that they are combined in the vignette on the title-page of this volume.</p>
+<p>Another symbol is the Svastika mark, consisting of two lines crossing ‘each other, the termination of each arm of the cross being usually bent round in the same direction'. Much controversy has been devoted to the origin and meaning of this symbol, which simply symbolizes good luck, and equally belongs to Hindiism.<sup id="fnref:p565-1"><a class="footnote-ref" href="#fn:p565-1">18</a></sup> Long ago I propounded a theory that it might represent the four arms of Lakshmi. I now think it a mere curtailed form of the Wheel, consisting of four spokes with a portion of the periphery of the circle. In my opinion, the four spokes may represent the four groups of worlds (i.e. the lower worlds and three groups of heavens, p. 213) circling in an eternal cycle. Sir A. Cunningham considers this symbol to be a monogram or interlacing of the letters of the. auspicious words su asti (svast?) in the Asoka characters.</p>
+<p>Another symbol is the Throne or seat of Buddha—a favourite emblem in many sculptures. In Cunningham’s ‘Stipa of Bharhut’ the throne of each Buddha is often represented under his Bodhi-tree (but without any image), and the thrones of the last four Buddhas are joined together in a single bas-relief. Sometimes the throne is covered by au umbrella with garlands, or the Buddha’s bow] may rest on it. Sometimes two foot-prints are on a foot-stool under the throne.</p>
+<p>Another venerated symbol is the Stipa (see p. 505): It is often an object of adoration in itself.</p>
+<p>I need scarcely revert to the Umbrella symbol (see p. 393). In Eastern countries it typifies supremacy. Ifa king is present no one else ought to carry an umbrella.</p>
+<p>The Sankha or Conch-shell is a very auspicious symbol, especially if the convolutions turn to the right in the Nandy-avarta form, as on the Buddha's foot (see p. 513).</p>
+<p>The Tibetan symbol of the ‘ Flying horse’ (Lung-ta) —able to transport a man round the world in one day—has been mentioned before; also the Norbu gem (see pp. 381, 528).</p>
+<p>It may be truly said that all animals are more or less venerated—though not actually worshipped—under the Buddhist system. How can it be otherwise when every Buddhist believes that the Buddha himself was incarnated in various animals during the period of his Bodhi-sattvaship (see p. 111) 2</p>
+<p>In the same way the Hindis believe that the god Vishnu was incarnated in animals, such as a fish, a tortoise, and a boar.</p>
+<p>Buddhism in this as in other respects is like Brahmanism and Hindiiism. The feeling of reverence for animals rests on the doctrine of metempsychosis. It is difficult for either a Hinda or a Buddhist to draw a line of demarcation between gods, men, and animals, when the same living being may exist as a god, a man, or an animal. It is on this account that in India animals appear to live on terms of the greatest friendship and mutual confidence with human beings.<sup id="fnref:p567-1"><a class="footnote-ref" href="#fn:p567-1">19</a></sup> meal, and levy a tax on the choicest delicacies at your dinner table; bats career triumphantly about your head as you light yourself to your bedroom; and at certain seasons snakes domicile themselves unpleasantly in the folds of your cast-off garments. (Quoted from my ‘ Brahmanism and Hindiism.’)</p>
+<p>Perhaps the most sacred animal in the estimation of all Buddhists is the elephant. This will be easily understood by recalling what has been said in a previous Lecture (see pp. 23, 24). In one of the Bharhut sculptures the white elephant is seen descending to enter the side of Gautama’s mother Maya (‘Stipa of Bharhut,’ p. 84). The elephant, says Sir A. Cunningham, is a favourite subject for delineation. It is represented in almost every possible position, as standing, walking, running, sitting down, eating, drinking, throwing water over its own back, and lastly, kneeling down in reverence before the holy Bodhi-tree.</p>
+<p>Probably the next sacred animal to the elephant is the deer. The Buddha was born eleven times asa deer (p. 111), and he delivered his first sermon in a deer-park (p. 42). The ‘goose’ (Hansa, sometimes called ‘a duck’ or ‘a swan’) is also very sacred. With regard to other animals, Sir A. Cunningham remarks :— lives in seasons when they would perish through the drying up of rivers and ponds (see p. 364).</p>
+<p>Dr. Eitel, in his Lectures (p. 136), points out that even pigs are held sacred, though not worshipped, by Northern Buddhists. We must not forget that the Buddha in two of his births was a pig (p. 112), that he died of eating pork, and that in sculptures of the Tantrik goddess Vajra-varahi—adopted by Northern Buddhists—a row of seven pigs is carved underneath her three-headed figure, one head being that of a pig.</p>
+<p>Miscellaneous Objects.</p>
+<p>Among these may be reckoned bells of various kinds. The prayer-bells common in Tibet, which are held in the hand and used during the chanting of prayers, have been already described (p. 323).</p>
+<p>In Burma bells abound everywhere. They are of all sizes, and often of immense weight, but are not used in the same way as in Tibet. Nor are they ever rung in peals or with a clapper. Their use is not to call people to religious services. It is no part of the business of monks or priests to summon the laity to any service. Every man worships on his own account, and for himself, and by himself, and no so-called priest reminds him of his religious duties, or is responsible if he neglects them.</p>
+<p>The real use of bells in Burmese temples is to draw the attention of the deities and spirits (Naths) to the act of worship, and so secure the due registering of prayer-merit. When a man has finished his repetitions, he strikes the bell with a piece of wood or other sacred implement lying near, and the more noise he makes the better. Mr. Scott informs us that every large pagoda has dozens of bells of all sizes, hanging outside, and one or two inside the central shrine. They are constantly dedicated by religious people, and thus multiplied ad infinitum.</p>
+<p>The form of dedication is inscribed on every bell, and is in the Pali language, though instances of the vernacular occur.</p>
+<p>The following is a portion of a remarkable inscription in the vernacular (Shway Yoe, i. 243, abridged) :— This bell was moulded with great care and much expense, and is humbly offered by Moung San Yah and his wife, who seek refuge in the boundless mercy of the pitiful Buddha, in the majesty of the eternal law, and in the examples of the venerable assembly. They humbly strive to gain merit for themselves, May the good Naths look smilingly on them. May the Naths who dwell in the air and the earth defend their two fat bullocks—which plough the fields—from evil creatures. May the guardian Naths of the house and of the city keep Chit Oo, their son, and little Mah Mee, their darling daughter, from harm,</p>
+<p>The weight of the bell is generally added to the dedication.</p>
+<p>There is a fine Burmese bell in the Indian section of the South Kensington Museum. It has a long Pali inscription, a portion of the translation of which I<sup id="fnref:p570-1"><a class="footnote-ref" href="#fn:p570-1">20</a></sup> the final plunge into Nirvana. We two, brother and sister (that is, husband and wife), have given this bell as an offering. The exact weight of the bell is 2500 kyats. We took our own weight in gold and silver and bright copper and other metal, and mixed them well together, in the year 1209 (1847 A.D.).</p>
+<p>Now I will record all the alms I gave and what I erected within the sacred enclosure. I gave a sacred flag-staff (see p. 380 of these Lectures), the price of which, with all expenses in putting up, was 500 rupees. At the foot of it I built four small pagodas. Outside I built @ monastery and a rest-house. Such are all the offerings. May I be freed from the Four states of Punishment, from the Three Great Calamities (war, famine, and plague), from the Eight Evil Places, from the Five Enemies, from unfortunate times and seasons, and from bad people. May I escape all these when I die.</p>
+<p>All the merits I have gained, may they be shared with my parents, teachers, and all my relations; with kings, queens, nobles, and all people in the thirty-one places of habitation throughout the universe. (See p. 121 of these Lectures.)</p>
+<p>Under the head of miscellaneous objects, we may note the seven precious minerals or substances to which allusion has frequently been made. They are gold, silver, pearl, sapphire or ruby, cat’s eye, diamond, and coral (Childers) ; but they vary, and some authorities substitute lapis lazuli for pearl. In Hindiism there are nine precious substances (nava-ratna).</p>
+<p>We may also enumerate here the seven treasures belonging to every universal monarch. These are :— 1. a wheel which, being set in motion by the monarch, rolls before him to establish the Law in his dominions; 2. an elephant; 3. a flying horse (see p. 523); 4. 2 jewel which on the darkest night illuminates the earth for seven miles round (p. 381); 5. a good queen or wife ; 6. a good minister or servant, who has the power of discovering hidden treasures; 7, a good general (compare Alabaster’s ‘ Wheel of the Law,’ p. 81).</p>
+<p>Supplementary Remarks on the Connexion of</p>
+<p>Buddhism with Jainism".</p>
+<p>Having during the progress of the foregoing Lectures, incidentally mentioned the subject of Jainism, T ought not to conclude them without explaining some of the chief points of difference between the system of the Jainas (conveniently contracted into Jains) and that of the Buddhists. The Jains in India, according to their own reckoning, number 1,222,000 ; but this is incorrect, for by the last Census they only number half a million. A great authority (Sir William Wilson Hunter) confirms this. (See his ‘Gazetteer’ and ‘ Indian Empire.’)</p>
+<p>Most scholars in the present day are of opinion that the Jaina Teacher Vardhamana Maha-vira (Nataputta) and Gautama Buddha were contemporaries, and that Jains were an independent sceptical sect, probably a little antecedent to the Buddhists, and were their rivals. At any rate it seems certain that the Niganthas? or<sup id="fnref:p572-1"><a class="footnote-ref" href="#fn:p572-1">21</a></sup><sup id="fnref:p572-2"><a class="footnote-ref" href="#fn:p572-2">22</a></sup><sup id="fnref:p572-3"><a class="footnote-ref" href="#fn:p572-3">23</a></sup> Dig-ambara Jains, that is, a sect of naked ascetics, existed before the Buddha’s time, and that the Tripitaka alludes to them.</p>
+<p>Probably Vardhamana Maha-vira (usually called Maha-vira) was merely a reformer of a system previously founded by a teacher named Parsva-natha. Not much is known of the latter, though he is greatly honoured by the Jains. His images are ‘serpent-canopied’ like those of Buddha (p. 480). His pupils are called Pasavactijja (for Parsvapatyiya, ‘belonging to the descendants of Parsva’). They were only bound by four vows, whereas Mahi-vira’s teaching imposed five vows.</p>
+<p>We have seen that Gautama Buddha, in the fifth century B.C., came to the conclusion that bodily austerities were useless as a means of obtaining liberation. His main idea seems to have been that liberation from the painful cycle of continued re-births, that is, from Samsara, was to be obtained by means of knowledge (Bodhi), evolved out of the inner consciousness through meditation (dhyana) and intuition ; whereas, in contradistinction to this Buddhist idea, the main idea of the Jain teacher Maha-vira seems to have been that liberation was to be obtained through subjugation of the passions and through mortification of the body (tapas). The term Jina, ‘conqueror,’ is used in both systems, but Gautama Buddha was a Jina or conqueror through profound abstract meditation, whereas Maha-vira was a Jina through severe bodily austerity.</p>
+<p>In fact, the Jains, like all other ascetics, were impressed with the idea that it was necessary to maintain a defensive warfare against the assault of evil passions, by keeping under the body and subduing it. They had also a notion that a sense of shame implied sin, so that if there were no sin in the world there would be no shame. Hence they argued rather illogically that to get rid of clothes was to get rid of sin; and every ascetic who aimed at sinlessness was enjoined to walk about naked, with the air or sky (Dig) as his sole covering (Dig-ambara).</p>
+<p>In the Kalpa-siitra of the Jains we read that Mahavira himself began his career by wearing clothes for one year and one month, and after that he walked about naked. Now Gautama Buddha was an opponent of Jain asceticism, and it seems to me probable that one of the chief points on which he laid stress was that of decent clothing. In the Dhamma-pada (141) occurs the sentiment that ‘Nakedness cannot purify a mortal who has not overcome desires.’ And again, in the Sekhiya Dhamma we have ‘properly clad’ ‘must a monk itinerate.’ (See p. 473 of these Lectures.)</p>
+<p>It is recorded in the Vinaya (Maha-vagga I. 6. 7-9) that Upaka, a man of the Ajivaka sect of naked ascetics, founded by Gosala (said to have been a pupil of Maha- Vira), met the Buddha just after his enlightenment, and noticing his bright countenance, asked him who had been his teacher? He replied, ‘Having gained all knowledge, I am myself the highest teacher.’ Thereupon the naked ascetic shook his head and went another road.</p>
+<p>Clearly these naked Niganthas, disciples of the Jain Teacher Maha-vira, were no friends of the Buddha. It</p>
+<p>Mm 2 seems to me even possible that Gautama’s great rival, Deva-datta (see pp. 405, 406), may have belonged to a Dig-ambara sect who opposed the Buddha on questions of stricter asceticism, especially in the matter of clothing ; for in ancient sculptures Deva-datta is generally represented naked or nearly so, and is usually in close proximity to his cousin Gautama Buddha, who, in marked contrast to the other, is always clothed. Evidently the question of dress was a crucial one, and in process of time a party seems to have arisen, even among the Dig-ambara Jains, opposed to strict asceticism in this particular.</p>
+<p>This party ultimately formed themselves into a separate sect, calling themselves Svetambaras, that is, ‘clothed in white garments.’ It is well known that in early Buddhism two similar parties arose, the strict and the lax. But the two Buddhist parties were ultimately reunited. The second council is supposed to have settled the controversy.</p>
+<p>Dr. Jacobi has shown that the separation of the two Jain sects must have taken place (according to the traditions of both parties) some time before the first century of our era,</p>
+<p>It appears probable that the strict Dig-ambaras preceded the more lax Svetambaras, though each sect claims to be the oldest. The two Jain sects have remained separate to the present day, though in all essential points of doctrine and discipline they agree.</p>
+<p>When I was last in India, in 1884, I ascended the two hills, Parasnath (for Parsva-nath) and Aba—both of them most sacred places in the estimation of the Jains, and covered with their temples. My ascent of the former has been already described (p. 509). I also visited Delhi, Jaypur, Ajmere, and some other chief Jain stations. Jaypur is the stronghold of the Dig-ambara Jains, and two intelligent Dig-ambara Pandits, named Phate Lal and Syoji Lal, visited me there. We conversed for a long time in Sanskrit, and I asked them many questions about their religion, and the points in which they differed from the Svetambara sect. ’ Three chief differences were stated to be: First, the Svetambaras object to entirely nude images of any of the twenty-four Jinas or Tirtham-karas accepted by both sects. Hence all Svetambara statues ought to have some appearance of a line round the middle of the body, representing a strip of cloth. In one respect the images of the Jinas differ from those of the Buddhas. They have a jewel-like mark on the breast. This is especially conspicuous in Parsva-nath. They are also of different colours, and have symbols (generally animals, such as a deer, tortoise, pig) connected with them.</p>
+<p>Secondly, the Svetambaras admit women into their order of ascetics just as Buddhists have their Bhikkhunis, or nuns ; whereas the Dig-ambaras, for obvious reasons, do not admit women.</p>
+<p>Thirdly, the Svetambaras have distinct sacred beoks of their own, which they call Angas, ‘limbs of the Law,’ eleven in number, besides others, making 45 Agamas, 11 Angas, 12 Upangas, 10 Painnas (Prakirnaka), 4 Milas, 6 Ghedas, 1 Anuyoga-dvara, and 1 Nandi. Dr. Bihler places the composition of the Angas in the third century B.c. Dr. Jacobi places them at the end of the fourth or beginning of the third century. They are written in Jain Prakrit (sometimes called Ardha-Magadhi, a later form than Pali), with Sanskrit commentaries. The Dig-ambaras substitute, for the Angas, later works, also written in more modern Prakrit (probably in the fifth or sixth century after Christ), and maintain that the Svetdmbara Canon is spurious. Both sects have valuable Sanskrit works in their sacred literature.</p>
+<p>I now add a few characteristics of both sects of Jains as distinguishing them from Buddhists.</p>
+<p>I need scarcely notice the fact that the Jains of the present day keep up Caste. The two Jain Pandits who came to me at Jaypur were Brahmans, and wore the Brahmanical thread. I believe this to be a mere modern innovation, which does not properly belong to the Jain system.</p>
+<p>More important are the following points :—The Jain saints, or prophets, are called by a peculiar name Tirtham-kara, ‘ford-makers,’ i.e, making a ford across the troubled river of constant births or transmigrations (Samsara) to the Elysium of Nirvana; whereas the name Tirtham-kara with the Buddhists means a ‘heretical teacher.” Then there are twenty-four Jain Tirtham-karas, whereas there are twenty-five Buddhas. Of the twenty-four Jain saints, the twenty-third and twenty-fourth—Paréva-nath (pp. 509, 529) and Mahavira—are the only historical personages. The others, beginning with Rishabha, are mythical. _ Next, the Jains have no Stiipas or Dagabas (p. 504) for preserving the relics of their saints,</p>
+<p>Still more important is the point that the Jains believe in separate individual souls (Jiva), whereas the Buddhists deny the existence of souls. Souls, according to the Jains, may exist in stocks, stones, lumps of earth, drops of water, particles of fire. In Buddhism there is, as we have seen, no true metempsychosis, but rather a connected series of metamorphoses, and this stops at animals; whereas the metempsychosis of Jainism extends to inorganic matter.</p>
+<p>With regard to the moral code two or three points may be noticed. The Jaina ‘three jewels’ are Rightbelief, Right-knowledge, and Right-conduct, whereas the Buddhist Tri-ratna consists in the well-known Triad—the Buddha, the Law, and the Monkhood.</p>
+<p>Then as to the five chief Moral Prohibitions—the fifth with Jains is: ‘have no worldly attachments ;’ whereas with Buddhists it is: ‘drink no strong drink.’ I believe the Buddhists to have been the first to introduce total abstinence from strong drinks into India. The Jains, too, lay even more stress than the Buddhists on the first prohibition :—Kill no living creature. They strain water before drinking, sweep the ground with a silken brush before sitting down on it, never eat in the dark, often wear muslin before their mouths to catch minute insects, and even object to eating fruits containing seed.</p>
+<p>Another interesting difference is that Jainism makes Dharma and Adharma, good and evil, or rather merit and demerit, two out of its six real substances—its fundamental and eternal principles (Astikaya)—the other four being matter (pudgala), soul (jiva), space and time. The Jains reject the Buddhist theory of the five Skandhas (see p. 109).</p>
+<p>Lastly, the prayer-formula of the Jains differs from the well-known ‘three-refuge’ formula of the Buddhists (‘I go for refuge to the Buddha, the Law, and the order of Monks’) thus : ‘ Reverence to the Arhats, to the Siddhas, to the Aéaryas, to the Upadhyayas, to all the Sadhus’ (Namo Arihantanam name Siddhanam name Ayariyanam name Uvajjhayanam name loe sabbasahinam).</p>
+<p>Time will not permit me to notice minor differences, such as the Jain rule that the hair should be painfully torn off, instead of cut off, etc.</p>
+<p>Certainly Jainism, when viewed from the stand-point of Christianity, is even a colder system than Buddhism, and has even less claim to be called a religion. Yet no system can show a greater number of temples. Every Jain who is noted for his piety builds a small temple. He never repairs the temples of others. At Palitana in Kathiawar, there is a whole city of Jain temples. Nor is it at all necessary that every temple built to hold a Jain saint should possess either priests or worshippers. What is aimed at is the acquisition of merit by the performance of pious acts.</p>
+<p>I must conclude by expressing my opinion that Andian Jainism is gradually drifting back into the current of Brahmanism, which everywhere surrounds it and attracts it. Jainism, like Buddhism, came out from Brahmanism, and into Brahmanism it is destined to return.</p>
+<p>LECTURE XVIII.</p>
+<p>In the previous Lectures I have incidentally contrasted the principal doctrines of Buddhism with those of Christianity.</p>
+<p>It will be my aim in this concluding Lecture to</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0547.jpg" alt="Page 547 of the scan: a picture, a plate or a page with little text." loading="lazy" width="484" height="773">
+<figcaption><strong>Scan page 547.</strong> Page 547 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 535–579 of the <a href="https://www.indianculture.gov.in/rare-books/title=Buddhism,_in_its_Connexion_with_Brahmanism_and_.../nid=2308602">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p535-1">
+<p>We then visited the Ki-Ka-lam temple near Nagira. This contains the yellow robe (Kashaya) of Buddha in thirteen pieces. Here also is&#160;<a class="footnote-backref" href="#fnref:p535-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p535-2">
+<p>Observe that Sang Yun, as there given, is more correctly spelt Sung Yun. follow } :— (1) Saririka (or Sarira-dhatu or simply Sarira), objects ? Compare Hardy’s ‘ Monachism,’ p. 212.&#160;<a class="footnote-backref" href="#fnref:p535-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p537-1">
+<p>See Hardy’s ‘Eastern Monachism,’ p. 192.&#160;<a class="footnote-backref" href="#fnref:p537-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p539-1">
+<p>See my ‘ Brahmanism and Hindiism,’ p: 303.&#160;<a class="footnote-backref" href="#fnref:p539-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p541-1">
+<p>‘Maha-p” p. 51. ‘Milinda Pafha, p. 177. ‘It is certainly noteworthy,’ says Oldenberg, ‘ that as the care for Buddha’s remains is not represented as belonging to the disciples, so the Vinaya texts are nearly silent as to the last honours of the deceased monks. To arrange for their cremation was probably committed to the laity.’</p>
+<p>‘Kk2&#160;<a class="footnote-backref" href="#fnref:p541-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p542-1">
+<p>Subsequently called Puri, and noted for the worship of Jagan-nath or Krishna, who became the successor of Buddha as an object of. worship (see p. 166 of this volume).&#160;<a class="footnote-backref" href="#fnref:p542-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p543-1">
+<p>Hardy’s ‘ Eastern Monachism,’ p. 224. The size of the tooth does not seem very preposterous, on the assumption of the truth of the tradition that Gautama attained to the stature of twenty cubits. In the city of He-lo (the present Hidda, west of Peshawar) there is the flat-bone of Buddha’s skull, deposited in a Vihira adorned all over with gold-leaf and the seven sacred substances. The king of the country revering the bone, and anxious lest it should be stolen, has selected eight individuals representing great families, and committed to each @ seal with which he should seal the shrine and guard the relic. At early dawn these men come, and after each has inspected his seal, they open the door. This done they wash their hands with scented water, and bring out the bone, which they place on a lofty platform, where it is supported on a pedestal of the seven precious substances. The king every morning makes his offerings and performs his worship. The chiefs of the Vaiayas also make their offerings.&#160;<a class="footnote-backref" href="#fnref:p543-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p547-1">
+<p>VOTIVE [Skt.] </p>
+<p>[Skt.] FOUND ar BUDDHa«-</p>
+<p>[Skt.]</p>
+<p>(Date about ninth or tenth century of our era.)</p>
+<p>[To face page 505.&#160;<a class="footnote-backref" href="#fnref:p547-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p551-1">
+<p>Mr. Lesley, in his ‘ Lectures on the Origin and Destiny of Man, states that there are two foot-prints sculptured on the summit of Mount Olivet, and worshipped by pilgrims as the marks left when Christ sprang into the sky at His ascension. There is another alleged - foot-print of Christ in the Mosque of Omar, and two foot-prints at Poitiers in France. There are two foot-prints of Ishmael in the temple at Mecca. This is mentioned by Mr. Alabaster (p. 262).&#160;<a class="footnote-backref" href="#fnref:p551-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p559-1">
+<p>shape of its fruit.&#160;<a class="footnote-backref" href="#fnref:p559-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p559-2">
+<p>Or according to some the Salmali or Silk-cotton tree (Simal).&#160;<a class="footnote-backref" href="#fnref:p559-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p559-3">
+<p>Spence Hardy’s ‘ Eastern Monachism,’ p. 215.&#160;<a class="footnote-backref" href="#fnref:p559-3" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p560-1">
+<p>I conjecture that the Muéalinda-tree may have been the Sandal, for it is described in Sanskrit literature as infested by snakes. The fact of a serpent having emerged from the roots of this tree and protected the Buddha instead of injuring him, may account for the sacred character of the sandal-wood statue (see p. 408).</p>
+<p>? Hardy’s ‘Eastern Monachism,’ p. 212. The Bodhi-sattva advanced to the Patra-tree, placed the Kuéa grass at the foot of it, and sat down with his face to the east, Then King&#160;<a class="footnote-backref" href="#fnref:p560-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p561-1">
+<p>T noticed a fine specimen of this tree growing in the courtyard of the temple of the god Brahma at Pokhar, near Ajmere, visited by me in 1884. Near it were two Banyan trees, a Nim tree, and Asoka tree. Brahma’s other temple at Idar was not visited by me.&#160;<a class="footnote-backref" href="#fnref:p561-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p563-1">
+<p>Compare my translation of ‘ Sakuntala, Pp. 90, 91 (fifth edition). The Christmas-tree with its suepended gifts offers a curious and interesting analogy. The wonderful tree described by Messrs. Hue and Gabet as seen by them (vol. ii. Pp. 53, Hazlett’s translation) can only be regarded as an example of a remarkably clever hoax.&#160;<a class="footnote-backref" href="#fnref:p563-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p564-1">
+<p>Mr. R. Sewell has written an interesting article on ‘Early Buddhist Symbolism,’ in which he connects certain symbols with solar jdeas derived from the West. Mr. Frederic Pincott thinks that the triple symbol stands for the ancient Y of the ‘Ye dharma’ formula.&#160;<a class="footnote-backref" href="#fnref:p564-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p564-2">
+<p>See my ‘Modern India,’ p. 193, published by Messrs. Tribner and Co., and ‘ Brahmanism and Hindiism,’ p. 127.&#160;<a class="footnote-backref" href="#fnref:p564-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p565-1">
+<p>The Jaugada inscription has two Svastikes, the arms in each of which are bent in opposite directions,&#160;<a class="footnote-backref" href="#fnref:p565-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p567-1">
+<p>Everywhere in India animals dispute possession of the earth with man. Birds build their nests and lay their eggs in the fields, untroubled by fears or misgivings, before the very eyes of every passer-by, and within the reach of every Village school-boy. Animals rove over the soil as if they were the landlords, Bulls walk about independently in the streets, and jostle you on the pavements; monkeys domesticate themselves jauntily on the roof of your house ; parrots peer inquisitively from the eaves of your bedroom into the mysteries of your toilet; crows make themselves at home on your window-sill, and carry off impudently any portable article of jewellery that takes their fancy on your dressing-table 3; sparrows hop about impertinently and take the bread off your table-cloth ; a solitary mongoose emerges every morning from a hole in your verandah, and expects a share in your breakfast; swarms of insects claim a portion of your mid-day The animals represented in the Bharhut sculptures are of two classes, the natural and the fabulous. The latter, however, are limited to three varieties, an elephant with a fish-tail, a crocodile with a fish-tail, and a winged horse; while the former comprises no lesa than fourteen quadrupeds, six birds, one snake, one fish, one insect, one crocodile, two tortoises, one lizard, and one frog. The quadrupeds include the lion, elephant, horse, rhinoceros, wild boar, bull, deer, wolf, monkey, cat, dog, sheep, hare, and squirrel. The birds comprise the cock, parrot, peacock, goose, wild duck, and quail. The snakes and fishes appear to be of only one kind. The solitary insect is a flesh-fly (p. 41, etc.).&#160;<a class="footnote-backref" href="#fnref:p567-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p570-1">
+<p>here give ;-—</p>
+<p>‘Without charity you cannot attain to Nirvina’—so it is written in the Pali Texts. I, the giver of this bell, was staying in the sweet-smelling town of Ma-oo—of which I collect the taxes for the king—and with me was my wife—my life’s breath—like to the pollen of a lily, from whom I will not be separated in all the existences which are to come, and out of which we hope soon to escape. We adore Buddha, that we may embark in the golden raft of the Noble Path, which will lead us to&#160;<a class="footnote-backref" href="#fnref:p570-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p572-1">
+<p>The expression Jainism corresponds to Saivism, just as Jaina does to Saiva. Consistency would require Bauddhism and Bauddha for Buddhism and Buddhist, but I fear the latter expressions are too firmly established.&#160;<a class="footnote-backref" href="#fnref:p572-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p572-2">
+<p>Nigantha (also spelt Niggantha) is from the Sanskrit Nir-grantha,&#160;<a class="footnote-backref" href="#fnref:p572-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p572-3">
+<p>having no ties or worldly associations.’&#160;<a class="footnote-backref" href="#fnref:p572-3" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="lecture-xvi.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 15. LECTURE XVI">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+15. LECTURE XVI
+</div>
+</div>
+</a>
+<a href="lecture-xviii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 17. LECTURE XVIII">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+17. LECTURE XVIII
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,610 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-ic-2308602-text/lecture-iv.html">
+<link rel="prev" href="lecture-iii.html">
+<link rel="next" href="lecture-v.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a1322a3bfc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. LECTURE IV - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-lecture-iv" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. LECTURE IV
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Buddhism (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhism-in-its-connexion-with-brahmanism.html" class="md-nav__link">
+<span class="md-ellipsis">
+BUDDHISM, IN ITS CONNEXION WITH BRAHMANISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-for-pronunciation.html" class="md-nav__link">
+<span class="md-ellipsis">
+RULES FOR PRONUNCIATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhism.html" class="md-nav__link">
+<span class="md-ellipsis">
+BUDDHISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LECTURE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE III
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. LECTURE IV
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-iv.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. LECTURE IV
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-lecture-iv" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 LECTURE IV
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lecture-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LECTURE V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LECTURE VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LECTURE VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. LECTURE VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. LECTURE IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. LECTURE X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. LECTURE XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. LECTURE XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. LECTURE XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. LECTURE XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. LECTURE XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. LECTURE XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. LECTURE XVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. LECTURE XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-lecture-iv" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 LECTURE IV
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-lecture-iv">Chapter 3: LECTURE IV<a class="headerlink" href="#chapter-3-lecture-iv" title="Permanent link">&para;</a></h1>
+<h2 id="31-lecture-iv">3.1 LECTURE IV<a class="headerlink" href="#31-lecture-iv" title="Permanent link">&para;</a></h2>
+<p>Pernaps the first point made clear by the study of the Buddhist Scriptures is, that the Buddha never seriously thought of founding a new system in direct opposition to Brahmanisni and caste. Even his Order or fraternity of Monks, which attained a world-wide celebrity and spread through a great part of Asia, was a mere imitation of an institution already established in India. He himself was a Hindi of the Hindis, and he remained a Hindi to the end. His very name, Gautama, connected him with one of the most celebrated Hindt sages, and was significant of his original connexion with orthodox Brahmanism. It is true he was a determined opponent of all Brahmanical sacerdotalism and ceremonialism, and of all theories about the supernatural character of the Vedas (see p. 53); but, being himself a Hindi, he never required his adherents to make any formal renunciation of Hindiism, as if they had been converted to an entirely new faith ; just as, if I may say so with all reverence, the Founder of the Christian Church, being Himself a Jew, never required His followers to give up every Jewish usage.</p>
+<p>Nor had the Buddha any idea of courting popularity as a champion of social equality and denouncer of all distinctions of rank and ancient traditionsa kind of Tribune of the people, whose mission was to protect them from the tyranny of the upper classes.</p>
+<p>There was, no doubt, at one time a prevalent opinion among scholars that Gautama aimed at becoming a great social reformer. It was generally supposed that he began by posing before his fellow-countrymen as a popular leader whose mission was to deliver them from the. tyranny of caste', But such an opinion is now known to be based on mistaken assumptions. What ought rather to be claimed for him is that he was the first to establish a universal brotherhood (Sangha) of ccenobite monks, open to all persons of all ranks. In other words, he was the first founder of what may be called. a kind of universal monastic communism (for Buddhist monks never, as a rule, lived alone), and the first to affirm that true enlightenment—the knowledge of the highest path leading to saintship—was not confined to the Brabmans, but open to all the members of all castes. This was the only sense in which he abolished caste. His true followers, however, constituted a caste of their own, distinguished from the laity. From the want of a more suitable term we are forced to call them ‘ monks?,’ And this Order of monks was not a hierarchy. It had no ecclesiastical organization under any centralized authority. Its first Head, Gautama, appointed no successor. It was not the depository of theological learning. Nor was it a mediatorial caste of priests, claiming to 1] plead guilty to having stated this myself in former days.<sup id="fnref:p112-1"><a class="footnote-ref" href="#fn:p112-1">1</a></sup> mediate between earth and heaven. It ought not to be called a Church, and it had no rite of ordination in the true sense. It was a brotherhood, in which all were under certain obligations of celibacy, moral restraint, fasting, poverty, itineration and confession to each other —all were dominated by one idea, and pledged to the propagation of the one doctrine, that all life was in itself misery, and to be got rid of by a long course of discipline, as not worth living, whether on earth or in heaven, whether in present or future bodies. Tke founding of a, monastic brotherhood of this kind which made personal extinction its final aim, and might be co-extensive with the whole world, was the Buddha's principal object.</p>
+<p>In point of fact, the so-called enlightenment of mind which entitled him to Buddhahood, Jed him at the early stage of his career into no abstruse or transcendental region of thought, but took a very practical direction. It led him to see that an association of monks offering equality of condition to high and low, rich and poor, and a haven of refuge to all oppressed by the troubles of life, would soon become popular. His Order started with first ten, then fifty, then sixty original members (see p. 45), but its growth soon surpassed all anticipations, and its ramifications extended to distant countries, where, like the branches of the Indian fig-tree, they sent down roots to form vigorous independent plants, even after the decay of the parent stem. On this account it was called the fraternity of the four quarters (Catuddisa, Maha-vagga VIII. 27. 5) of the globe.</p>
+<p>In brief, a carefully regulated monastic brotherhood, which opened its arms to all comers of all ranks, and enforced on its members the duty of extending its boundaries by itinerancy, and by constantly rolling onward the wheel of the true doctrine (Law), constituted in its earliest days the very essence, the very backbone of Buddhism, without which it could never have been propagated, nor even have held its own.</p>
+<p>But we repeat that in this, his main design, Gautama was after all no innovator ; no introducer of novel ideas.</p>
+<p>Monachism had always been a favourite adjunct of the Brahmanical system, and respect for monastic life had taken deep root among the people. Thus we find it laid down in its most authoritative exponent, Manu’s Law-book (Book VI), that every twice-born man was bound to be first an unmarried student (Brahma-¢ari); secondly, a married householder (Grihastha) ; thirdly, a liver in retirement (Vanaprastha) ; and fourthly a Sannyasi, ‘world-renouncer.’ Kshatriyas—like Gautama—as well as Brahmans, were subject to this law; and it is through these very states that Brahmans, even in the present day, are theoretically bound to pass (see illustration opposite).</p>
+<p>Hence monks of various kinds were common in Buddha’s time. They belonged to different sects, and took vows of self-torture, of silence, of fasting, of poverty, of mendicancy, of celibacy, of abandoning caste, rank, wife and family. Accordingly they had various names. The Brabman became a Sannyasi, ‘one who gives up the world.’ Others were called Vairagi, ‘free from affections ;’ Yogi, ‘seeking mystic union with the Deity ;’ Dig-ambara, ‘ sky-clothed,’ ‘ naked,’ Tapasvi, ‘ practising austerities ;’ Yati, ‘restraining desires ;’ Jitendriya,<sup id="fnref:p115-1"><a class="footnote-ref" href="#fn:p115-1">2</a></sup> ‘conquering passions;’ Sramana, ‘undergoing discipline; - Bhikshu, ‘living by alms;’ Nirgrantha, ‘ without ties.’ Such names prove that asceticism was an ancient institution. The peculiarity about Gautama’s teaching in regard to monachism was that he discouraged’ solitary asceticism, severe austerities, and irrevocable vows, though he enjoined moral restraint in celibate fraternities, conformity to rules of discipline, upright conduct, and confession to each other.</p>
+<p>His usual mode of designating his monks was by the old term Bhikshu (Pali Bhikkhu), ‘living by alms,’ to indicate their poverty. They were also called Sramanera and Sramana (Pali Samanera, Samana), as subject to monastic discipline’. Those who entered the stream leading to Arhatship (p. 132) were called Arya.</p>
+<p>The term Sravaka, ‘ hearers,’ seems to have been used in the Hina-yaina system to denote great disciples only, and especially those ‘great disciples’ (p. 47) of Gautama who heard the Law from his own lips, and were afterwards called Sthaviras and became Arhats (p. 133). They had also the title Ayushmat, ‘ possessing life.’</p>
+<p>We perceive again the close connexion between Brahmanism and Buddhism ; for clearly the Brahma- Giri and Sannyasi of the one became the Sramanera or junior monk, and Sramana or senior monk of the other.</p>
+<p>As to the name Sramana (from root Sram, ‘to toil },<sup id="fnref:p116-1"><a class="footnote-ref" href="#fn:p116-1">3</a></sup><sup id="fnref:p116-2"><a class="footnote-ref" href="#fn:p116-2">4</a></sup> bear m mind that, although Buddhism has acquired the credit of being the easiest religious system in the world, and its monks are among the idlest of men—as having no laborious ceremonies and no work to do for a livelihood—yet in reality the carrying out of the great object of extinguishing lusts, and so getting rid of the burden of repeated existences, was no sinecure if earnestly undertaken. Nor was it possible for men to lead sedentary lives, whose only mode of avoiding starvation was by house to house itinerancy.</p>
+<p>As to the form of admission, there was no great strictness in early. times, when all applicants were admitted without inquiry. It was only when the Order increased that murderers, robbers, debtors, soldiers and others in the King’s service, lepers, cripples, blind, one-eyed, deaf and dumb, and consumptive persons, and all subject to fits were rejected!.</p>
+<p>Originally it was enough for the Buddha to have said, ‘Come, be my disciple.’ This alone conferred discipleship. In time, however, he commissioned those he had himself admitted to admit others. Then the form of admission to the brotherhood was divided into two stages, marked by two ceremonies, which have been very unsuitably compared to our ordination services for deacon and priest. At any rate the term ‘ordination’ is wholly misleading, if any idea of a priestly commission or gift of spiritual powers be implied.</p>
+<p>The youthful layman who desired admission to the first degree, or that of a novice, had to be at least fifteen years old! (Maha-v’ I. 50); and such novices had to be at least twenty (from conception) before the second rite or admission to the full monkhood.</p>
+<p>The first rite was called pravrajya (pabbajja), ‘ going forth from home’ (Maha-v’ I. 12). Persons admitted to this first degree of monkhood were called Sramanera (Samanera), ‘novices, though they were also called ‘new’ or ‘junior monks’ (Navako Bhikkhu). They might be admitted by a senior monk without appearing before any formal conclave ; but not without the consent of their parents, and not without attaching themselves to a religious teacher (upadhyaya) after their admission. It is said that Gautama was urged by his father Suddhodana to require the sanction of parents, in rather touching and remarkable words, to the following effect :—</p>
+<p>‘The love for a son cuts into the cuticle (¢havi); having cut into the cuticle, it cuts into the inner skin (amma); having cut into the inner skin, it cuts into. the flesh; having cut into the flesh, it cuts into the tendons (nharu or naharu) ; having cut into the tendons, it cuts into the bones; having cut into the bones, it reaches the marrow (atthi-minja), and abides in the marrow. Let not Pabbajja, therefore, be performed by a son without his father’s and mother’s permission’ (Maha-vagga I. 54).</p>
+<p>The admission ceremony of a novice was extremely<sup id="fnref:p118-1"><a class="footnote-ref" href="#fn:p118-1">5</a></sup> simple, and confined to certain acts and words on the part of the candidate, witnessed by any competent monk. The Sangha, as a body, took no part in it. The novice first cut off his hair, put on three yellow ragged garments (tri-Civara), adjusted the upper robe so as to leave the right shoulder bare, and then before a monk repeated three times the three-refuge formula</p>
+<p>“I go for refuge to the Buddha (Buddham saranam gaé¢hami).’</p>
+<p>‘I go for refuge to the Law (Dharmam saranam gaé¢hémi).’</p>
+<p>“1 go for refuge to the Order (Sangham garanam ga¢chami).’</p>
+<p>Very remarkably, this, the only prayer of true Buddhism, resembled the Gayatri or sacred prayer of the Veda (repeated by the Brahma-éari) in consisting of three times eight syllables. But if the Buddhist novice had a right to the Brahma-&lt;ari’s sacred cord (upavita), this was probably abandoned on admission. He was then instructed in the Ten Precepts (Dasa-sila or sikkhapada, compare p. 126) or ten prohibitions (Maha-vagga I. 56), requiring ten abstinences (veramani) :—</p>
+<p>1. from destroying life (panatipato = pranatipata); 2. from taking anything not given (adinnddana); 3. from unchastity (abrahmaéariya); 4. from speaking falsely (musa-vada = mrisha-vada); 5. from drinking strong drinks (sura) ; 6. from eating at forbidden times (vikala-bhojana); 7. from dancing, singing, music, and worldly spectacles (visika); 8. from garlands, scents, unguents or ornaments; 9. from the use of a high or broad bed; 10. from receiving gold or silver. The prohibition not to receive money, even in return for religious teaching or any supposed spiritual benefits conferred, was held to be most important, and was for a long time obeyed, though in the end monasteries became owners of large property and landed estates.</p>
+<p>Of course the Upasampada, or admission to full brotherhood (described Maha-vagga I. 76), was a more formal ceremony. A conclave (Sangha) of at least ten monks was required. The candidate had to appear before them, but was first instructed by some competent and learned monk as to the nature of the rite and the questions he would have to answer. This instructor also directed him to choose some other monk competent to act as his Upadhyaya (upajjhaya) or teacher for five years after his admission, and made him provide himself with an alms-bowl and with the usual yellow monkish vestments. Then his first instructor presented himself before the conclave and informed them that the candidate was ready to be admitted. Thereupon the novice came forward, adjusted his upper garment s0 as to cover the left shoulder, bowed down before the feet of the assembled monks, seated himself on the ground, and, raising his joined hands, asked three times for admission to the full monkhood, thus:—‘I entreat the Sangha for admission to full monkhood (Upasampada), have compassion on me and uproot me (ullumpatu mam) from the world,’ repeated thrice.</p>
+<p>Thereupon he was questioned [not, as in our Ordination Service : ‘Are you inwardly moved by the Holy Spirit to take upon you this office?’ Not: ‘ Will you apply all your diligence to frame and fashion your own life and that of your family so as to be wholesome examples?’ but] thus:—Are you free from leprosy, boils, consumption, fits, etc.? Are you a male? Are you a free man and not in the royal service? Are you free from debts? Have you the consent of your parents? Are you full twenty years old? Have you an alms-bowl and vestments? What is your name? What is your teacher’s name ?</p>
+<p>If the answers were satisfactory the candidate was admitted. After admission no prayer was pronounced [such as in our Ordination Service: ‘We beseech Thee, merciful Father, send on Thy servant Thy heavenly blessing that he may be clothed with righteousness’?]; but he was informed that he was to trust to only four Resources (nissaya), and to abstain from four chief forbidden acts (akaraniyani). These four Resources and four Prohibitions were then communicated to him thus :—</p>
+<p>First the four Resources as follow :—({1) Broken morsels given in alms for food ; (2) Rags from a dustheap for clothes; (3) Roots of trees for an abode; (4) Liquid putrefying excreta of cows for medicine. Note, however, that, in practice, indulgences (atirekhalabha) were in all four cases allowed; such as, better food when it happened to be given, or when invited to dinner by rich laymen; linen, cotton, or woollen garments, if dyed yellow and in three pieces (but only one change was allowed); houses, huts, or caves to dwell in, when not itinerating ; ghee, honey, or molasses when out of health (Maha-v° I. 30. 4).</p>
+<p>Next the four chief Prohibitions (compare the Ten Prohibitions, p. 78), viz.:—(1) Unchastity and sexual acts<sup id="fnref:p121-1"><a class="footnote-ref" href="#fn:p121-1">6</a></sup> of any kind; (2) Taking anything not given, even a blade of grass; (3) Killing any living thing, even an ant, or worm, or plant; (4) Falsely claiming the extraordinary powers of a perfected saint (uttarimanussadhamma. Maha-v’ I. 78. 2).</p>
+<p>Clearly there were great temptations to gain celebrity by claiming such powers, or else this fourth prohibition would not have terminated the ceremony.</p>
+<p>So soon as a man was admitted to full monkhood, he went through a five years’ course of instruction in the entire doctrine and discipline, under the preceptor (Upadhyaya, Aéarya) who had been previously chosen and was required to be of at least ten years’ standing.</p>
+<p>This was a modification of the Brahmanical rule that a student (Brahma-¢ari) should study under his preceptor for thirty-six years, or less, until he knew the Veda.</p>
+<p>The full Buddhist monk had in theory to dwell under trees or in huts formed of leaves (pan-sala = panna-sala = parna-sala) ; but practically he resided in collections of simple mud or brick tenements, in cells, or in rows of caves hewn out of rocky hills. At any rate, collections of monastic dwellings, called Viharas', were his usual abode during Vassa (or the rainy season, see p. 82); and at such times he had fellow-monks (saddhiviharika) living in companies around him, or in the same monastery.<sup id="fnref:p122-1"><a class="footnote-ref" href="#fn:p122-1">7</a></sup> there was no central authority, no Chief Hierarch, no Archbishop whom he was bound ‘ reverently to obey.’</p>
+<p>Offences against the four forbidden acts were called Parajika, apatti, ‘offences meriting expulsion from the community of monks (Sangha).’</p>
+<p>Then there were thirteen Sanghadises&amp; apatti, as well as certain Dukkata or less serious offences, requiring only confession before the Sangha, and dealt with by a Sangha-kamma, or act of a conclave of monks imposing some penance. There were penances (Prayas- éitta) for lying, prevarication, abusive language, destroying vegetable or animal life, etc. (see Patimokkha, Pa¢ittiya dhamma, and pp. 62, 84). The following practices were also incumbent on all monks :—</p>
+<p>(1) The wearing vestments given by laymen (not purchased) and consisting of three lengths of yellowcoloured rags ; or, if entire lengths of cotton cloths were given, the saleable value had to be destroyed by tearing them into at least three pieces, and then sewing them together; (2) The owning no possessions except the three cloths, a girdle, bowl, razor, needle, and waterstrainer to prevent the swallowing of animalcule; ( ) The living only on food collected in a wooden’ bowl by daily going from house to house, but without ever asking for it; (4) The eating at mid-day the one meal so collected and at no other time; (5) The fasting on four prescribed days; (6) The abiding in one spot for three or four months during Vassa, ‘the rains’ (from middle of June to middle of October), when itineration would involve trampling on vegetable and insect life; (-) The refraining from a recumbent posture under all circumstances; (8) The visiting cremation-grounds for meditation on the corruption of the body.</p>
+<p>In truth it might almost be said that in every movement and action, in waking and sleeping, in dressing and undressing, in standing and sitting, in going out and coming in, in fasting and eating, in speaking and not speaking, the Buddhist monk had to submit to the most stringent regulations.</p>
+<p>It was a noteworthy feature in Buddhist monachism that monks were never allowed to appear in public in a state of even semi-nudity. ‘Properly clad, says the Sekhiya dhamma (4), ‘ must the monk itinerate.’ ‘Not nakedness,’ says the Dhamma-pada (141), ‘can purify a mortal who has not overcome desires. The monk’s three ‘garments (tidivara=tri-Givara) were an inner one (antara-visaka), another wound about the thighs (sahghati) and an upper robe (uttarasanga) worn loosely and brought round over the left shoulder. This constituted an important distinction between the Buddhist monks and the Jaina and other naked ascetics whose want of decency the Buddha condemned.</p>
+<p>The Buddhist monk’s daily life probably began by meditation and by his reciting or intoning (Bhana, Sara-bhafifia) portions of the Law, or by hearing it recited, followed perhaps by lessons in doctrine, or by discussions or by confessions. Next came itineration for food, followed by the one noon-day meal. Then came rest and further meditation and recitation, while possibly the senior monks preached to laymen. Such preaching took place especially during Vassa. In later times the daily duties were of a more varied kind, and included the teaching of boy pupils and many tedious ceremonial and ritualistic practices (see pp. 311-339).</p>
+<p>The efficacy of recitation of the Law was believed to be immense (see p. 318 and note story at p. 558). Although the laity took no part in these recitations, except as listeners, yet they had their ceremonies and rites and prayer-formularies (see pp. 340-386).</p>
+<p>Doubtless quarrels and faults of omission and commission occurred among the monks, especially during their residence together in Vassa (miscalledthe Buddhist Lent). We read of six monks named Chabbaggiya who were constantly committing offences. Hence a day called Pavarana (Pravarana), ‘invitation, was kept at the end of Vassa, when all were invited to assemble for confession and for felicitation and rejoicing, if harmony had been preserved.</p>
+<p>An important part of every monk’s duties was confession on Uposatha (Upavasatha) or fast-days (miscalled the Buddhist sabbaths)—which were kept at first on two days in each month, at full and new moon (corresponding to the Darga and Paurnamasa days of Brahmanism), and afterwards also at the intermediate days of quarter-moon. On these four Uposatha days the Patimokkha or general confession (p. 62) was recited. The confession was by monks to each other, not by laymen to monks, though the four days were also observed by laymen, and we know that Asoka enjoined periodical ceremonies, and expression of sorrow for sins on the part of all his subjects. Such confession did not cause remission of sin or absolution in our sense, but only release from evil consequences by perances (p. 62).</p>
+<p>We have learnt, then, that Buddhist monks were not under irrevocable vows, They undertook to obey rules of discipline, but took no actual vows—not even of obedience to a superior. Buddhist monkhood was purely voluntary, so that all were free to come and go. It had nothing hereditary about it like the rank of a Brahman.</p>
+<p>We have also learnt, that the term ‘priest’ is not suitably applied to Buddhist monks, For true Buddhism has no ecclesiastical hierarchy, no clergy, no priestly ordination ; no divine revelation, no ceremonial rites, no prayer, no worship in the proper sense of these terms. Each man was a priest to himself in so far as he depended on himself alone for internal sanctification.</p>
+<p>Evidently, too, all Buddhist monks were integral parts of one organic whole. It is true that in the end they were collected in various monasteries, each of which practically became an independent Sangha (each under one Head). But in theory all were parts of one and the same brotherhood, which was republican and communistic in its constitution. And this word Sangha cannot be correctly rendered by ‘church, if by that term is meant an ecclesiastical body with legislative functions, embracing clergy and Jaity united in a common faith and under one Head; for as founded by the Buddha, it was not this. It was simply a vast fraternity intended to embrace all monks of the four quarters (¢aturdisa) of the world, from the Buddha himself and the perfected Arbat (p. 133), to every monk of the lowest degree, but not a single layman. Indeed in its highest sense the Sangha comprised only true Nirvana-seeking monks who bad entered the paths of true sanctification (p. 132).</p>
+<p>And here observe that, notwithstanding the stigma attached to unmarried women in India, Gautama in the end permitted an Order of Nuns (Pali Bhikkhuni) and female novices (Samaneri, p. 47). The CGulla-vagga (X. 1. 3) relates how women were indebted to the intercession of a monk, Gautama’s cousin Ananda, for permission to form an Order, and how Mahi-prajapati, the Buddha’s nurse (p. 24), became the first nun; yet when Ananda first asked : ‘How are we monks to behave when we see women ?’ Gautama replied: ‘Don’t see them.’ ‘But if we should see them, what are we to do?’ ‘ Don’t speak to them.’ ‘But if they speak to us, what then?’ ‘Let your thoughts be fixed in deep meditation ’ (Sati upatthapetabba. Maha-parin’ V. 23).</p>
+<p>Clearly the Buddha was originally a misogynist as well as a misogamist, and wished his followers to be misogynists also. Even when he had been induced to admit the justice of the plea for women’s rights, he placed his nuns under the direction of monks. They could only be admitted by monks, and were subject to the male Order in all matters of discipline. They were under eight special obligations, one of which was to rise up in the presence of a monk, even if a novice.</p>
+<p>The Buddha’s exhortation to the first nun is noteworthy :—‘ Whatsoever, O Gotami (Maha-prajapati), conduces to absence of passion, to absence of pride, to wishing for little and not for much, to seclusion and not to love of society, to earnest effort and not to indolence, to contentment and not to querulousness, verily that is the true doctrine’ (Culla-v’ X. 5).</p>
+<p>It was certainly a great gain for a woman when she was permitted to become a nun (or a Theri); for, as a nun, she could even attain Arhatship. This is clearly laid down in Gulla-vagga X. 1. 3.4. No woman, however, could attain to Buddhahood without being born as a man, so that it could scarcely be said that in Buddha there is ‘neither male nor female.’</p>
+<p>Such, then, was the monachism which constituted the very pith and marrow of Buddhism. All truly enlightened disciples of Buddha were monks or nuns.</p>
+<p>Let us not forget, however, that in practice Buddhism admitted lay-brothers, lay-sisters, married householders and working-men, as necessary adjuncts.</p>
+<p>Yet they were only appendages. Of course the Buddha knew very well that it was not possible to enforce celibacy on all his followers. He knew that having prohibited his monks from making or taking money or holding property, they would have to depend on lay-associates and householders for food, clothing, and habitation, and that, if every layman were to become a monk, there would be no work done, no food produced, no children born, and in time no humanity—nay, no Buddhism—left.</p>
+<p>Universal monkhood, in short, might have been a consummation to be aimed at in some Utopia; but was practically unattainable. In fact Gautama had to take the world as he found it, and the very idea of a world perpetuating itself—according to his own theory of a constant succession of birth, decay, and reproductionimplied that a youth, on reaching manhood, married, had children, worked and earned a livelihood for their support. No man could impose this burden on others.</p>
+<p>Besides, the generality of people were in Gautama’s day what they are in India now-a-days—bent on early marriage, and resolute in working hard for a livelihood. Even Manu only enjoined celibacy on young religious students and on old men, though there were occasional cases of perpetual (naishthika) Brahma-arins.</p>
+<p>Without doubt, celibacy in instances of extraordinary sanctity has always commanded respect in India; but in no country of the world has married life been so universally honoured. It is not very likely, then, that the following sentiments, enunciated by the Buddha, could have met with general approval :—</p>
+<p>‘A wise man should avoid married life (abrahma- éariyam) as if it were a burning pit of live coals’ (Dhammika-Sutta 21).</p>
+<p>‘Full of hindrances is married life, defiled by passion. How can one who dwells at home live the higher life in all ite purity 2’ (Tevijja-Sutta 47),</p>
+<p>And in reality Buddha’s anti-matrimonial doctrines did excite opposition. The people murmured and said, ‘ He is come to bring childlessness among us, and widowhood, and destruction of family-life.’ Indeed, the two facts—first, that the foundations of Buddhism were not laid (as those of Christianity notably are), on the hallowed hearth of home and on the sacred rock of family-life with its daily round of honest work ; andsecondly, that the precept enjoining monkhood and abstinence from malriage was not combined with any organized ecclesiastical hierarchy under a central government, are sufficient to account for the circumstance that Buddhism never gained any real stability in India.</p>
+<p>No doubt lay-brethren were always welcomed; but they were bound to Buddhism by very slender ties in regard to dogma, and were only expected to conform to the simplest possible code of morality.</p>
+<p>Probably the only form of admission for a layman was the repetition of the 24 syllables of the three-refuge (tri-Sarana) formula :—‘I go for refuge to the Buddha, his Law and his Order’ (p. 78). He was of course required to obey the five chief rules of conduct (paiiéasila, p. 126), but he was already bound to do so by the rules of Hindi caste and family-religion. The chief test of his Buddhism was his readiness to serve the monks. It was for this reason, I think, that layadherents were not called, as might have been expected, Srivakas, ‘ Hearers,’ but simply Upasakas, ‘Servers, and in the case of women Upasikas. They could not be called disciples of Buddha in the truest sense, unless they entered his monastic Order.</p>
+<p>Of course the majority of Buddhist householders never cared to do this. Their chief religion consisted in giving food and clothing, earned by daily toil, to the monks!. If they failed in this, there was only one punishment. They were forbidden the privilege of giving at all, and so of accumulating a store of merit. No monk was allowed to ask them for a single thing. Of course, too, the majority of Buddhist householders<sup id="fnref:p130-1"><a class="footnote-ref" href="#fn:p130-1">8</a></sup> were worldly-minded ; they were no believers in ultra-pessimistic views of life. They looked for a life in some heaven, not Nirvana. Yet in theory all laymen might enter the paths of sanctification (p. 132), and thousands of earnest men are said to have done so'.</p>
+<p>A layman’s progress, however, towards Arhatship, except through monkhood and abandoning the world, was almost hopelessly barred. At page 264 of the Milindapaiiha it is implied that an earnest layman might become an Arhat, even while still a layman, but he had either to enter monkhood or else to pass away in Pari-nirvana (p. 140) at the moment of becoming so.</p>
+<p>The best proof of the truth of this view of the matter is, that after a layman had attached himself to the Buddha, the Law, and the Order, he was not required to undergo any ritual ceremony, like baptism, or to receive any stamp of membership, or to assume a peculiar dress, or to give up all belief in his family religion, or caste-customs. In short, he did not as a lay-brother break entirely with Hindiism.</p>
+<p>That universal tolerance was of the very essence of Buddhism is indicated by Agoka’s twelfth edict -—‘ The beloved of the gods honours all forms of religious faith—there ought to be reverence for one’s own faith and no reviling of that of others. Compare p. 126.</p>
+<p>Nor did Gautama himself ever set an example of intolerance. He never railed at the Brahmans. He treated them with respect, and taught others to do so; and even adopted the title Brahmana for his own saints and Arhats (Dhamma-pada 383-423).</p>
+<p>What he opposed was priestcraft and superstition, not Brahmanism ; as indeed other reformers had done before him. Probably the great receptivity of Buddhism was one of the causes that led to its decay in India.</p>
+<p>Yet Gautama’s victory over one of the most inveterate propensities in human nature—the tendency to seek salvation through a mediatorial caste of priests—was a wonderful achievement. This is proved by the fact that his followers in other countries became re-entangled in a network of priestcraft, even more enslaving than that out of which he had rescued them.</p>
+<p>It will be hereafter shown (pp. 278, 279, 339 of this volume) that the Buddhism of Tibet, with its Popelike grand Lamas—its cardinals and abbots, monks and mendicant friars, nuns and novices, canonized saints and angelic hosts, temples and costly shrines, monasteries and nunneries, images and pictures, altars and relics, robes and mitres, rosaries and consecrated water, litanies and chants, processions and pilgrimages, confessions and penances, bell-ringing and incense—is in everything, except doctrine, almost a counterpart of the Romish system. How little could the Buddha have foreseen such a development of his brotherhood of monks, whose chief duties were meditation and itineration!</p>
+<p>And what is to be said of the present condition of the Buddhist monkhood? Do we see anywhere evidences of that enlightenment of mind which Buddhism claims as its chief characteristic ?</p>
+<p>When I was travelling in Ceylon, I met a few learned and many intelligent monks (see pp. 256-258), but not a few seemed to me idle and indifferent.</p>
+<p>In Burma the monks are called Pungis (Phongies), and are a little more active. Every youth in Burma is supposed for a time to inhabit a monastery.</p>
+<p>In Tibet the monks are called Lamas (a lower title being Gelong) and constitute a large proportion of the population. They are slaves to gross superstitions. Some are mere devil-charmers, a belief in the power of evil spirits being the chief religion of the people.</p>
+<p>In China the monks are called Ho-shang (or Ho-sang). They constitute the chief section of the population who call themselves Buddhists, though, after all, they are not Buddhists in the true sense. Professor Legge informs me that he has known a few learned men among them, and learned works have been written by them. But the general testimony of Europeans in China is that the mass of the monks there are simply drones, or aimless dreamers, who go through their repetitions by rote. Almost all are conspicuous for apathy, inertness, and a vacant idiotic expression of countenance.</p>
+<p>Clearly we have in their condition an example of the fact that even moral restraint, if carried to the extreme of extinguishing all the natural affections and desires, must inevitably be followed by a Nemesis. Surely we have in these monkish fraternities an illustration of the truth that any transgression of the laws of nature, common-sense, and reason—any suppression of the primary instincts of humanity, must in the end incur the penalty attached to every violation of the eternal ordinances of God.</p>
+<p><em>Scan pages 111–133 of the <a href="https://www.indianculture.gov.in/rare-books/title=Buddhism,_in_its_Connexion_with_Brahmanism_and_.../nid=2308602">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p112-1">
+<p>Our word monk (derived from povayés, ‘ one who lives alone ”) must be taken to mean ‘one who withdraws from worldly life” Friar (i. e. frére, ‘a brother’) would in some respects be better ; but see p. 75.&#160;<a class="footnote-backref" href="#fnref:p112-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p115-1">
+<p>pO [Skt.] </p>
+<p>[Skt.] FSA</p>
+<p>1159 94g3 [Skt.] VT</p>
+<p>PORTRAIT OF MR. GAURI-SANKAR UDAY-SANEAR, C.S.I.</p>
+<p>NOW [Skt.] SRI SACCIDANANDA-SARASVATI. Seated, as a Brihman Sannyaal, in meditation (described at p. xiii of the Preface).</p>
+<p>(To face page 74.&#160;<a class="footnote-backref" href="#fnref:p115-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p116-1">
+<p>Although he discouraged, he did not prohibit monks from living solitary lives, See p. 132 a8 to the Pratyeka-Buddha, and note, p. 72.&#160;<a class="footnote-backref" href="#fnref:p116-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p116-2">
+<p>Some prefer to derive the Pali Samana (Samano) from the Sanskrit root Sam, ‘to be quiet’ Smaédnika, ‘frequenting burning grounds,’ is a later name, life being to monks a kind of graveyard. ? In the [Skt.] ‘Clay-Cart,’ a Sanskrit drama written in an early century of our era, a gambler becomes a Buddhist monk.&#160;<a class="footnote-backref" href="#fnref:p116-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p118-1">
+<p>T hear from Dr. Oldenberg that the mention in his ‘Buddha’ of twelve years as the minimum is a mistake. The age of eight mentioned by Prof. Rhys Davids as the minimum, must be a modern rule peculiar to Ceylon, if it be admissible at ail.&#160;<a class="footnote-backref" href="#fnref:p118-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p121-1">
+<p>I give these quotations to show the unsuitableness of the term ‘Ordination’ applied to Pabbajja and Upasampads in the 8. B. E. Strict discipline was supposed to be enforced, and yet&#160;<a class="footnote-backref" href="#fnref:p121-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p122-1">
+<p>In Maha-vagga I. 30. 4, five kinds of dwellings are named besides trees, viz. Viba&amp;ras, Addhayogas (a kind of house shaped like Garuda), storied dwellings (prasida), mansions (harmya), and caves (guha).&#160;<a class="footnote-backref" href="#fnref:p122-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p130-1">
+<p>To compare Western with Eastern Monachism would require a volume. The chief duty of the lay-brethren of the Cistercian monastery at Fountain’s Abbey was to wait upon the monks, procure food and cook it for them. We learn from the Times of December 24, 1885, that the same daty devolved on the Carthusian lay-brothers. ? The Chronicles of Ceylon state that 80,000 laymen entered the paths in Kashmir. Compare Divyavadana, p. 166, line 12; p.271, 12.&#160;<a class="footnote-backref" href="#fnref:p130-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="lecture-iii.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. LECTURE III">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. LECTURE III
+</div>
+</div>
+</a>
+<a href="lecture-v.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. LECTURE V">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. LECTURE V
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

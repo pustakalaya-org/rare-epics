@@ -1,0 +1,958 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-ic-2309977-text/index-2.html">
+<link rel="prev" href="glossary.html">
+<link rel="next" href="../lib-ic-2310452-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a1322a3bfc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INDEX - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#index_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INDEX
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">A View of the History, Literature, and Religion of the Hindoos (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-view-of-the-history-literature-and-religion-of-the-hindoos.html" class="md-nav__link">
+<span class="md-ellipsis">
+A VIEW OF THE HISTORY, LITERATURE, AND RELIGION OF THE HINDOOS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introductory-remarks.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTORY REMARKS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hindoo-mythology.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. HINDOO MYTHOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brumha-the-creationform-and-worship-of-brumha.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. BRUMHA THE CREATION—FORM AND WORSHIP OF BRUMHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="doorga-her-descent-reason-of-her-name-a-fable.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. DOORGA-HER DESCENT,—REASON OF HER NAME, A FABLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="usorus-their-conduct-at-churning-of-the-sea.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. USORUS, THEIR CONDUCT AT CHURNING OF THE SEA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="krishnu-his-birth-and-juvenile-exploits.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. KRISHNU, HIS BIRTH AND JUVENILE EXPLOITS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seetaradha.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. SEETA—RADHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="urdhu-nareeshwuru-its-origin.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. URDHU-NAREESHWURU, ITS ORIGIN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bramhuns-as-religious-guides-their-daughters-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. BRAMHUNS AS RELIGIOUS GUIDES ; THEIR DAUGHTERS, &C.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-cow.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE COW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gurooru-his-image-and-descent.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. GUROORU, HIS IMAGE AND DESCENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-toolusee.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE TOOLUSEE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gunga-her-image.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. GUNGA HER IMAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="worship-of-fish-and-books.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. WORSHIP OF FISH AND BOOKS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-different-kinds-of-shalgramu.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE DIFFERENT KINDS OF SHALGRAMU
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="different-kinds-of-temples.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. DIFFERENT KINDS OF TEMPLES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lunar-daysweekly-ceremonies.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. LUNAR DAYS—WEEKLY CEREMONIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="extracts-from-the-kurmu-vipaku-and-the-ugnee-poorant.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. EXTRACTS FROM THE KURMU-VIPAKU AND THE UGNEE POORANT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="judgment-of-men-after-death.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. JUDGMENT OF MEN AFTER DEATH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preparatory-duties-of-a-mendicant.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. PREPARATORY DUTIES OF A MENDICANT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-soivus-and-voishnuvus.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THE SOIVUS AND VOISHNUVUS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-shaktusaccount-of-the-bouddhus.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. THE SHAKTUS—ACCOUNT OF THE BOUDDHUS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rise-of-the-joinus.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. RISE OF THE JOINUS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nanuku-and-other-shikh-leaders.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. NANUKU AND OTHER SHIKH LEADERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="doctrines-of-the-followers-of-choitunyu.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. DOCTRINES OF THE FOLLOWERS OF CHOITUNYU
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="account-of-all-hindoo-sects.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. ACCOUNT OF ALL HINDOO SECTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="glossary.html" class="md-nav__link">
+<span class="md-ellipsis">
+GLOSSARY
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INDEX
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="index-2.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#index_1" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#index_1" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="index">INDEX<a class="headerlink" href="#index" title="Permanent link">&para;</a></h1>
+<h2 id="index_1">INDEX<a class="headerlink" href="#index_1" title="Permanent link">&para;</a></h2>
+<p>Absorption....into Brimha attained by dying in the Ganges, 170, s after death, 281 and 2b. note. defined 285, how obtained 286, how understood by the Booddhiis 308 and 7b. note, taught by the Shikh shastrtis 346,</p>
+<p>349. See Tiiptisya. Abstraction...of religious mendicants produced by drugs, 293. Accounts... ... of merchants opened on birth-day of Rami, 134. Acharyt.....---an order of priests who teach the védts, 186. Adee-Grint hit...sacred hymns of Nantkii 343, compiled by Brjoonu, 2b. doctrines of the Shikhs from the, 349—353. Adulterers. ...Instrument used for punishment of, 48 note. Alligators. .....children of Hindoos thrown to, 167, note, at Ginga</p>
+<p>Sagtri, 259. Altar....... ....of the Hindoos how made, 205, note. Ancestors......daily duties to deceased, 192, ttirptinti ceremony, 214, and shraddhis for them, 266. Animals,,.....sacrificed Jargely to Doorga, 69, 72, their blood, &amp;c., a proper offering to a goddess, 93, slain and offered to Urdht-nareeshwtirt, 148, when worshipped, 157, for sacrifices slaughtered under roofs before temples,</p>
+<p>179, offered’in burnt and bloody sacrifices, 204—</p>
+<p>212, atonements for killing. certain, 270, wsed cruelly traced to’sins of a former birth, 278. Seo</p>
+<p>Beasts: Offerings. Sacrifices. Anointing.....resemblance between the J ewish and Hindoo methods of, 244, note. - Arabians... ...worshippers of stones, 143. _ Architect.....- of the gods, Vishwi-Kurmit, 127, note. 187.- Arts...... .«....presided over by the god Vishwt-Kurmt, 137. Artificers...... worship Vishwi-Kurmt for success in business,</p>
+<ol>
+<li>Ascetics........perform tiptsya or bodily austerities, 203, dhyant</li>
+</ol>
+<p>\: for ascertaining a fact, 34, note. 217, perish by wild beasts, 253, why deified 305, note, joint chiefs generally gloomy, 329, reverence to, taught by</p>
+<p>Nantki, 343. See Mendicants. Asharhit.......festival when and why celebrated, 191. Ashriumit..........the four different states into which bramhtns enter, 291. Ashwinit...... festival when and why celebrated, 191. AS8..............-how and by whom tobe sacrificed, 210. ‘Atonement. for offences in perishing by cold, 253, for offences why demanded, 266, of what kinds, 267—278. Austerities,,.. effects of, on a mendicant, 291, of the Birmans, 310.</p>
+<p>See Absorption. Mendicants. Ttptsya. Bacchus.....,,,resembled to Shivti, 10, Doorga’s festival compared to that of, 73, note. Banks.....06i.: merit of worshipping on, of Ganges, 166. Banyan Tree..worshipped as that of Viti, 162. Bathing........incantation for drawing holy waters into Sooryt’s heaven while, 55, of Dodrga called Snani, 7], waters of sacred rivers used for, 163, in Ginga when recommended, 166, its benefits, 166—168, notes, ceremonies performed by a poorohitti for a man of property, 185, in the Ganges on what day meritorious 190, daily, 193, ceremonies for, 213, in sickness, 214, in Umritt-Stru held sacred by the</p>
+<p>Shikhs, 348. Bead-roll......how consecrated, 218. Beasts...........the cow, 154, monkey, (Htind6man) 155, dog, jackal and other animals worshipped, 157, ascetics devoured by wild, 253. Beggars....-.++ worshippers of Shéétiila, 108. See Mendicants. Bells.............suspended round the border of umbrellas fixed on ae tops of Booddhd temples, 309. Benares.........5ee Kashée. Bhadri..,.,...+ festival when and why celebrated, 191. Bhodttis.........a sort of demons, 18, note. Bhrigoo...... ».the father of Shookra or Venus, 59. Bhiiguwviitéee ...a name of Doorga.on her first appearance, 64, Kaléé,</p>
+<p>\~ a form of; 89:- Radha an incarnation of, 142, daughters of bramhtns worshipped as forms</p>
+<p>\: of, 151, revered by the Shakttis, 303. Bhungi.........2 favorite Shikh beverage,349, of what made, ib. note. Birds...........Giiroort, 158. Uroont, 159, Jutayoo, Shunkirti</p>
+<p>Chillt or Hagle of Coromandel, Khinjiint or Wagtail and others, worshipped, 160, of unlucky omen when perched on a Hindu’s house, how to be expiated, 160, note. Birth.»...:.-..proof of reality of a successive, 277, note, promise of</p>
+<p>\: deliverance from future, 278, in what kinds of happiness a person is subject to it, 281. See</p>
+<p>_ Transmigration. Birth-day...,..Htindoman why worshipped by Hindus on their, 155. Blindmess.......person born with, supposed to have destroyed the eyes of some one in a former birth, 278. Blood........-..of an animal a proper offering to a goddess, Bloody Sacrifices....--. ...See Sacrifices. Booddht or _ Mercury. ...bis form, birth, influences, 58, son of king Muhééputeé, 304. Gouttimt,a common name of, %b., chose an ascetic life, 1b., why deified, 305, his incarnations and doctrines, 306, teachings of, before exaltation, 308, how revered by the Cingalese, 1., temples in Ceylon and Burmah, 309, festivals of,</p>
+<p>309, 311, image, 310, priests, ib., Colleges, ib., Bure man account of incarnation of, 312—325, account from the Booddhii pooranti of, 385—340, Booddhits.......the same as the followers of Fo, 303, note, disbelieve a First Cause, 304. 307, rise of Booddhism, 40., persecuted by the Bramhtins, 305, 306, their emigration from Hindoostan, 306, religion when taken into Burmah and Ceylon, ib., their doctrines, 307,</p>
+<p>308, rewards and punishments, 307,commands to the common, 308, temples and worship, 309, festivals, 309—311, priests, 310, burn their dead, 312, deities, 2b. Booddhism....rise of, 804, Books. ,,,....--- deified, and the Hindu shastrtis when and how worshipped, 173. See Shastris. Bones... .......of persons burnt at a distance from the Ganges cast into it, 169, note. of a Sits cast into it, 237, of</p>
+<p>Krishnti in the belly of Jtigiinnathi’s image, note, 258. Bramhins.....prohibited from receiving offerings to Shiva, 12, families of, supported by Doorga temple revenues and offerings, 70, note, drinking spirits before Kaléé’s temple, 98, note, Rakshtistis are all, 144, offer boiled rice to Jigtinnat’hi or any other god, 128,</p>
+<p>Gosaéés enemies of, 136, worshipped with their wives and daughters, 151, if in trouble considered sinful, 170, forbidden to enter a village where the</p>
+<p>Mthabhartitti is not found, 174, note, worship the</p>
+<p>Shalgramt stone, 175, may perform ceremonies of religion, 185, becoming priests to ShGédrtis despised, 186, daily duties of, 1983—197, their ceremonies for bathing, 214, gifts of what kind made to,</p>
+<p>224, entertained, 225, their conduct at a Sutee, 245, called tigriidanéé receive first gifts at shraddhis,</p>
+<p>263, when unclean, 266, atonement for murder of,</p>
+<p>268, offences of, how to be atoned, 268—273, prostrate themselves before a dundéé mendicant, 296. Bramhiméé...the wife of a bramhiin, 222, bulls why so called and how treated, 264, note, atonement for murder of a, 268.</p>
+<p>.-offered by a Hindoo nurse to a neighbour's child, 119, note. Bramha......</p>
+<p>..the creator, 21, his form, worship and character &lt;b., heaven, 22, names, 28, Stirtiswtitéé daughter of,</p>
+<p>106, a name given to a class of priests supplying wood for burnt offerings, 187. Brimhi........the one God, 1, dying in the Ganges secures absorption into, 170, note, absorption how obtained into, 286. Briamhicharéés,.......... worshippers of female deities performing orgies with flesh, spirituous liquors, &amp;., 232, expect heaven for their works, 283, an order of mendicants, 296. Brimhi-pootib. .1.. .+.++.&amp; Viver, how worshipped ; children cast in it, 172. Bulee-dani.....ceremonies for bloody sacrifices, 212. Bull...---.......how to be sacrificed, 208, called bramhtinéé, how treated, 264, note. Bula-rami....a brother of Jigtinnat’hti drawn in his car, 128, his image : married to Reviitée, 129. Burial..... .++ alive of ten persons at Agra, 249. Burmah......-. Booddht religion when introduced into, 306, temples of Booddht in, 309. Burmans...--.translators and commentators of the Booddht</p>
+<p>Jatiis, 307, possess works of antiquity on various subjects, ib. religion of, composed of austerities their priests, 310, colleges, 311, burn their dead,</p>
+<p>312. See Booddhis. Burning.......of widows alive -with their husbands authorized by the Shastrtis, 235, of a leper in the Kamyt-miirtnii ceremony,:249;, of dead bodies by Hindoos how performed, 261; of the dead bythe Burmans, &#36;12, by the jointis, 329, by the Shikhs, 348. See Stitee. Burnt Offerings.-».......see Offerings. Burnt Sacrifices...........See Sacrifices. FUEL nna clarified used in burnt offerings, 154. Cannibals or</p>
+<p>Rakshisis..born giants, 114. Canopus... .--a star called Ugtstyti by the Hindoos, 52, note. Car..........-..of Jiginnat hi described, 128, diseased or distressed persons crushed beneath it, 129, ceremonies for dedication of a, 181, dying under wheels of Jégtnnat hii’s, 250—257. ’ Castes........ ... origin of, 21, of all descriptions worship Gtnga, 165, have their own priests, 186, of all kinds eat together at Jtigtinnat’ht-kshtitri, 257, atonement for offences of certain, 271, do not exist among the</p>
+<p>Booddbis 312, joints divided into the four Hindoo, 329, among the Shikhs, 349, and followers of</p>
+<p>Choittinyi, 355. See Sects. CHa a personification of the goddess Shtishtee, 112. Cattle... .......marriage of, 263. Celestial Beings.See Celestial Gods. Celestial Gods.of inferior note worshipped, 113, ‘the Usoords or giants, ib., the Rakshishtis or Cannibals, 114, Giindhitirvis and Kinntrtis or choristers: Vidya-dhtrus and Upstirtis or dancers, 115, Nayikas, companions of Dodrga, 117, Yikshtis or servants of</p>
+<p>Koovérti, 118, Pishachtis messengers of the gods</p>
+<p>Goodghikis, Siddhéés, &amp;c., ib.</p>
+<p>Goddesses.........very few; the distinguished are Dédrga, Strtiswiteé and Lukshméé, 119.—See Planets. Cemeteries......presided over by Shmtshant Kaléé, 102, note. Ceremonies....at Dodrgé’s festival, 68, of Snant to her, 71, to Kalee,</p>
+<p>91—99, to Lukshmt performed before a basket,</p>
+<p>105, to Shtishtéé for children, 111, of Hindoos celebrated with fireworks, &amp;., at night, 122 note, at worship of Vishni-kiirmti before implements of trade, 1387, of Bramhtin’s wives walking round their husbands, 152, of Chtikri, 7b., before Htinsoman considered disgraceful by sensible men, 156, of expiation on perching of unclean birds on a Hindoo’s house, 160, note of water and cow-dung to the tooltiséé plant, 161, waters of sacred rivers used for, 168, to Giihga performed in the name of Shivu,</p>
+<p>165, at the .Dishihtira. festival, 166, for dedication of temples, 180, of religion may be performed by bramhins, 185, on what lunar days meritorious, 190, description of weekly, monthly and daily, 190—192, for initiation into the Hindoo religion, 199, of a disciple to his gooroo, 200, for religious austerities, 203, for burnt sacrifices, 204, burnt offerings, 211, bloody sacrifices, 212, bathing,</p>
+<p>214, tirptinti 2b., pooja, 215, dhyant, jupt, 217,</p>
+<p>Stiivt, 218, Kuvuchti, Kamtinti and Mantint, 219,</p>
+<p>Vriitt, 220, Ooptivasa, 222, Dant, 223, for entertaining bramhins, 225, for reading and hearing the poorantis, 228, for sacred rehearsals, 229, for removing evils from bad omens, 231, while sitting ona dead body, ib., for removing, subduing or destroying enemies, 232, of burning widows alive,</p>
+<p>235246, of voluntary suicide, 246—249, of infanticide, 251, 252, on visiting holy places, 255—259, at death, 260, for repose of the soul, 261, for purifications, 266, for atonement of offences, ab., leading to absorption, 986, of the Joints, 329—331, of the Shikhs, 346—348.. Ceylon orLwnka.origin of name of, 43, note. Ramii’s bridge to, 132, note. Booddhti religion when carried into, 306, his temples in, 309. Chamuri........an appendage to royalty among the Hindus, 129, note. Chandali.......intercourse between a Bramhtin and the wife of a, how to be atoned, 270, atonement when bramhtins take food, water, &amp;c., from a, 271. Chaya..........a wife of Sdoryt, 34, mother of Shineé or Saturn, 61. Charms....,.-..trusted by Hindoos and Musselmen, 219, note. Children... ...excessive attachment of Hindoos to their, 49, note, of the Moon descended from Somit, 56, Chundée invoked for restoring health to, 87, Shtishtéé protectress of, 110, how carried 121, unlikely to live hung in a basket to a tree, 135, note, when seized with epilepsy cured by Pinchantint, 144, thrown to alligators, 167, note, cast into the river Brimhipootru, 172, burnt with a Stiteé, 242, fondled excessively, 276, note, attachment to religion of</p>
+<p>Hindoo female, how exhibited, 177, note, festival by Joints on birth of, 334, murder by Shikhs of female, 348, note, their ceremonies at birth of, 348.</p>
+<p>\: See Infanticide. Chinni-miistuka.........her image and worship, 82°. Christians.....honor Kaléé with presents, 100. Chitri-goopti.the recorder of Qtimut, judge of the dead, 279. Choristers......called Gaindhtirvis, and Kinntirts with horses heads,</p>
+<ol>
+<li>Choitru ........festival when and why celebrated, 192.. Choitunyt.....a mendicant god, 134, married to {Vishnoo-priya,</li>
+</ol>
+<p>135, his festivals, 136, another mendicant god in</p>
+<p>Bengal in form of, 137, ShéGdri gooroos and</p>
+<p>Voiragéé mendicants followers of, 202, his disciples, a branch of the Voishntivis, 302, their doctrines,</p>
+<p>354, leaders 355, works, 2b., and daily increase,</p>
+<p>356.—See Gosaéés. Chindeé....... his image, worship, 87, invoked for restoring children to health, ib.,a work on the wars of Kaléé, 97, read at the ceremony of worshiping the cow, 154. Chiindri Shékurw......,,,2 mountain near Chittagong containing inflammable air for kindling burnt offerings of pilgrims, 259. Chikri.......---an abominable ceremony described, 152. Chiimdri.... ...a planet called Somt or the moon, 56. Chingalese.....Boodhw’s doctrines how transmitted to the, 306, approach to an image of Booddht by, 308. Civilization...taught to mankind by Rishtibhi-dévii the Joint founder, 327. Clay......,,,---images generally thrown into the water, 183, how made, 184, Clothes....:......0f a Hindeo employed in secular concerns impure,</p>
+<p>214, note. Cocoanut... -..water drunk at the festival of Kojagtiri Lukshméé,</p>
+<ol>
+<li>Cold Regions..practice of perishing in, 253. Colleges.........students how admitted into the Birman, 310, rules for their observance, 2b., when received into the priesthood, 311, how built, 20. Coneh si cade. a shell blown at worship and festivals, 80, note. by men and women on entering a temple, 215, note. Conversation..of Hindoos regarding the transmigration of souls,</li>
+</ol>
+<p>276, among widows on talking over their sorrows,</p>
+<p>277, respecting the state of the dead, 284. Cooks...........Women at temple of Kaléé at Kaléé-ghati good,</p>
+<p>99, note. Coronation.... Waters of sacred rivers formerly used for, 163. Cow.......+..,.,.regarded asa form of Dodrga, 76, why created by</p>
+<p>Brtmha, 154, under what form and how worshipped, 2b., ill-used, 7b., punishment for sale of, 2b., daily duties to the, 192, atonement for killing a, 268, used cruelly, attributed to sins of a former birth,</p>
+<ol>
+<li>Cow-dung......how used, 154, punishment for neglect to burn, in cow-house, 155. ~ Creation.......by Brimha, 21. Cupid...,......known as Kundiirpt destroyed by Shivt, 18, called</li>
+</ol>
+<p>+ Kamt-dévt, 138. Cybele..........and Bacchus’ festival compared to Doorga’s, 73, note.</p>
+<p>priestesses of, resembled to dyasinéés of Piinchantnt, 143, note. opening of temple of, resembled to that of Vishnoo, 188, note. Dances..... «of prostitutes before Doorga, 71. Dancers.... ...known as Vidya-dhiris and Upstriis, 115. Dan%.... ......ceremony for presenting gifts, 223, of what kind, 224. Daughters.....of bramhtns till what _age worshipped, 151, why never prayed for by Hindoos, 219, note. destroyed by Rajpoots, 252. sa DGYEG ...what lunar, considered fortunate, 190, for religious ceremonies at festivals, bathing, and shraddu, 2d. Dead............ Yumi, judge of the, 47, Kaléé as Shmtshani-Kaleé dwells in the place of burning of the, 102, bodies.</p>
+<p>and bones brought to be burnt near the Ganges,</p>
+<p>169, ceremonies while sitting on a dead body, 231, for burning the, 261, how conversed on by Hindoes, 284, burnt by the Birmans, 312, by the</p>
+<p>Joints, 329, by the Shikhs, 348.—See Burning. Death..........name of Ramt written on a person at time of, 134, at Benares entitles to Shivii’s heaven, 146, heaven obtained at, on thinking of Gunga, 166, note.</p>
+<p>anxiety of Hindoos to die in sight of the Ganges,</p>
+<p>169, marks of Shalgramii shown at, 175, Sacrifice and fasts after, 210, 223. under the wheels of</p>
+<p>Jiginnat’hi’s car, 250, ceremonies, 260, untimely attributed to crimes in a former state of existence, 278.—See Happines. Infanticide. Judgment.</p>
+<p>Suicide. Déépii-mala,,.a great Shikh festival for bathing in the Umritii-</p>
+<p>Strt pool, 348. Deities.........future happiness of becoming, 281, of the Booddhis,</p>
+<p>307, 312.—See Celestial Beings. Celestial and</p>
+<p>Terrestrial Gods. Gods. Goddesses. Human</p>
+<p>Beings. Planets. Devotees.... «--of modern days do not expect absorption, 287, abstraction of certain, how produced, 7b—See Mendicants. Dhénkéé... ....a name of the pedal, 176. Dhiirmi Phakoort......-..a form of Shivti: his image, 144, festival, 145. Dhyanit........performed by old Hindoo ascetics to ascertain a fact,</p>
+<p>34, note, ceremony of meditation described, 217. Disciple........his duties to his gooroo, 200. Drei. s. what articles of,,renounced as a fast, 223. - Diseases......+. persons crushed befieath Jiigtinnat’ht’s car with, 120,</p>
+<p>250, cured by, tooltisée leaves, 161, attributed to crimes of a former birth, 278. Distress........the goddess Siddhéshwtiréé invoked in times of want and, 104. Doctrine....... of a constant incarnation taught by a mendicant god,</p>
+<p>137, of the transmigration of souls explained, 274, extracts from the Ktrmit vipakt, 2b., and Ugneepoorant thereon, 275, of judgment of men after death, 279, 280. of future happiness, 281, 287. of absorption, 285, of future punishments, 289, 290, of the Booddhtis similar to followers of Fo, 303,</p>
+<p>307, 308, 335, of Rishtbht-dévii the Joint founder,</p>
+<p>327, of the Joints, 329, 330, 340. of Nantki, 343,</p>
+<p>349—353, of the Shikhs, 346, and their leaders,</p>
+<p>349—353, of the followers of Choitinyt, 354, of</p>
+<p>Zoroaster, 366, 367—See Schism. Dog...,.. --+.+esworshipped in the form of Kalti-Bhoiriva and mentioned as unclean in the Mihabharuttt,.157, touching a bramhtin how to be atoned, 272. Doiviigniss....inoculators for small pox, 108. Doli..........,.a Swinging festival in honor of Krishn, 122, observae ~ ed also in honor of Rami, 134. Doorga..,... wife of Shivt, 17, mother of Ginéshi, 36, of Kartikéyt, 39, her descent, name, &amp;c., 64, resembled to</p>
+<p>Juno and Minerva, 64, note. festivals, image, 67, ceremonies, 68, sacrifices, 69, offerings, 70, dances to, 71, bathing or snant of, ib., worship at Raja</p>
+<p>Raj Krishnt’s at Calcutta of, 72, drowning of, 74, fables, 75, names, 76, forms and wars of, 76, 79.</p>
+<p>inferior forms of, 87—89, known as the village goddess, 146, Chundéé-Mundtpii temples dedicated to, 178, consecration of image of, 184, worshipped by the Shikhs, 346. Drink Offer-</p>
+<p>UNYS...-eeev0s to the gods and deceased ancestors, 214. Drought.......prayers offered by bramhiins at the side of the</p>
+<p>Ganges or other rivers at time of, 44, note. Drowning.....of Dédrga, 74, in the Ganges encouraged by the</p>
+<p>Shastrus, 170, benefits attained, 170, note. called</p>
+<p>Kamyt-mtrini, 246. Drugs...........used by religious mendicants for producing abstraction, 293. Dundée.........if in trouble or distempered, meritorious, 170, engages in the sacrifice of the ass, 210, an order of mendicants using a staff, 296, their appearance, dress, duties, &amp;c., ib., blesses those at his feet, 297, absorbed at death into Briimbi, 7b. Diskshina- fal 8 rayit......+-.worshipped similar to Kalti-rayt, 146. Dikshinapritis........a shell kept with the Shalgramit stone to prevent poverty, 174. Dushwhwra....a festival in honor of Gtinga’s descent to the earth how celebrated, 166, when called the Great Varoonéé, 168. Dyasinéés...... old women, devotees of Pinchaniint, 143, resembled to priestesses of Cybele, 143, note, attend on image of Dhtirmt T’hakoort, 145. Eagle of Coromandel...,,,.See Shunktri-Chillt. Earth... «.......Prithivéé, regent of the, 146, Dushthiira festival held in honor of Gunga’s descent to, 166, described by the Jointis, 329. Eclipse.........coincidence in customs of different nations respecting an, 62, note. Ekamra Kamijrit.........a place on the borders of Orissa containing 6,000 temples, where all castes eat together, 260. Elephant... ...a synonym of stupidity with Hindoos, 35, note. Enemies........ceremonies for removing, subduing or destroyi ing, 232. Englishmen...allowed by Hindoos to go to heaven from Kashée,</p>
+<p>257, merit..........0f bramhtns, 225. Epilepsy .......cared in children by Ptinchanint, 144. istate...........cannot be inherited without performing the shraddht, 265. Estimate.......of the number of victims of Hindoo superstition, 254. fivils......... ...following bad omens how to be removed, 231. Falsehood.......taunted by the Hindoos in Gtinga’s name, 169, expiation for sin of, 273, punished in future generations of a family, 289. Family.........daily ceremonies by whom performed on death ina bramhun’s, 192, misfortunes how to be prevented,</p>
+<p>230, conversation on the transmigration of souls,</p>
+<ol>
+<li>Fast....,.......0f the Hindoo compared to the Jewish, 120, note. on what days observed, 190, ceremonies for a, 222, kept strictly by widows, 278, note. Fees...... .......t0 priests how regulated, 186, taken by bramhins on marriage of daughters, 224, note. Feet,............0f bramhtins revered by their disciples, 151, resemf bled to the Jews, 151, note. Female..........how worshipped at the Chikr&amp; ceremony, 152, performs the Vriitt® or vow ceremonies, 220, of infamous character. employed to dance. and sing before Jigtinnat’ht, 258. Festivals....,..none in honor of Vishndo, 8, of Shivit particularly the</li>
+</ol>
+<p>Sunyas@é and swinging, 12, 15. of Indrt, 23, of</p>
+<p>Sooryt, 32, of Gindésht, 36, of Kartikéyi, 39, of</p>
+<p>Ugiieé, 41, of Yumi, 46, offerings made to the planets at, 54, of Dodrga, 67, of Bacchus and Cybele compared to Ddérga’s, 73, note. of Jigtddhatree,</p>
+<p>80, of Mooktti-Késhéé, &#36;1, of Unnt-poorna, 84, of</p>
+<p>Ginéshtjintinee, 85, of Krishni-Krora,ib., of Chtindéé, 87, of Kaléé, 95, of Lukshmés, 105, of Kajagtrt-</p>
+<p>Lukshméé, 106, of Sirtiswiitéé, 107, of Mutniisa,</p>
+<p>109, of Shtishtee, 110, Usoortis and Rakshists worshipped at, 113, of Krishnt, 120, of Gopéénatht, and Ugréd-dwéépt, 126, of Jigtinnat’ht,</p>
+<p>128, of Choittinyt, 136, of Vishwt-Kirmi, 137, of</p>
+<p>Kamti-dévi, 133, of Dhtirmt-Thakoori, 145, of</p>
+<p>Udrhi-narééshwtiri, 148, of Gtiroort the bird-god,</p>
+<p>159, of Diishtthiira or Giinga’s descent to the Earth,</p>
+<p>166, of the pedal, 176, of certain deities held annually, 191, of Voishakht, Jyoishthi, Asharht,</p>
+<p>Shraviint, Bhadrti, Ashwini, 2b, Kartikt, Ugriibaytn¥, Poushti, Maghti, Phalgooni, Choitrd when celebrated, 192, fasts precede, 223, of Booddht,</p>
+<p>309, 311, of the Joints, 333, 334, of the Shikhs, 348. Fire............Ugnéé invoked when works are done by agency of,</p>
+<p>41. used by Sagnikti bramhiins, 2b. First Cause...not believed in by the Booddhis, 307. Fish.........,,, worship of Vishnoo as incarnation of a, 173, adored in honor of Gtinga, 167, 173, called Lishti when and by whom worshipped, 178. Fiesh.............orgies by brtimhticharéés, 232, of certain kinds when eaten, how to be expiated, 271, eaten by Shilchs,</p>
+<ol>
+<li>Flowers........offered to the gods how used by Hindoos, 46, note.</li>
+</ol>
+<p>for worship of the gods gathered by young persons, 40, note. showered on birth of Ramu, 134, note. Fo............... followers of; similar to those of Booddht, 303. Food.............waters of sacred rivers used for, 163, of certain kinds when eaten, how to be expiated, 271, of what sort</p>
+<p>\: rejected by Voishntivis, 302. Forms...........0f Dodrga, 79, note. 87—89, of Kaléé of inferior note,</p>
+<ol>
+<li>Pie cow-dung used by Hindoos as, 155. Futwre State..expected by the poor for supporting the Cow, 154, contemned by Joint stinyaseés, 329.</li>
+</ol>
+<p>See Doctrine. Transmigration. Ganges..........profligacy of inhabitants on banks of, 48, note, her image and marriage, 163, descent, 164, why called</p>
+<p>Janhtivéé, 165,..mouths of, 165, note, by what names known in heaven, earth and patilt, 7b., her worship, 2b., festival, 166, how revered, 168, attachmerit of natives to the, 7b., encouraged by the</p>
+<p>Shastriis, 168, note. their anxiety to die in sight of the, 169, children and grown up persons drowned in the, 170, Vishnoo-mtndiri temples erected by the side of the, 178, bones of a Stitéé cast into the,</p>
+<p>237, children offered to the, 251, fight between</p>
+<p>Siinyaséé and Voiragéé mendicants for bathing first in, 294, note-—See Rivers. Gambling.. ... prevalent at the Car festival of Jtigtinnat’hi, 129, note. Ganja..........leaves smoked by Voiragéé mendicants, 298. Ganwputyus...worshippers of Gtnésbti, 36, a Hindoo sect, 303. Garlands.......used for adorning images, 151, by Greeks and Romans, 151, note, of flowers hung across Gtinga at the Dishthtira festival, 166, put by the priest on<sup id="fnref:p488-1"><a class="footnote-ref" href="#fn:p488-1">1</a></sup> Gifts..........-to learned Bramhiins on what lunar days meritorious,</p>
+<p>190, cannot be received from a shoodrt by bramhtins, 220, note. of what kind to be made, 223, how to be presented, 224, to be offered by a Shoodri,</p>
+<p>4b., at shraddhis first given to tgriidanéé bram-</p>
+<p>\: hiins, 263. Godavureé.....where Hindoos bathe in the, 172. God.............unity of, how far recognized by Hindoos, 1, maintained by Nantkt, 343, absorption into, 285, how believed by the Shikhs, 346. Gods.........»--of the Hindoos: 2, Vishnoo, 7b., Shivt, 9, Brimha, 21,</p>
+<p>Inért, 23, Sooryé, 31, Gtinésht, 35, Kartikéyi,</p>
+<p>37, Ugneeé, 40, Ptiviint, 42, Vuroont, 48, Yumi,</p>
+<p>46, trick for three blessings at once by a blind man on his, 82, note. dreaded by Hindoos, 2b.</p>
+<p>note.—worshipped by the lower orders : Ptnchantint, 143, Dhtrmt-Thakoort, 144, Kaloo-</p>
+<p>Rayt, 145, Kali-Bhoiriivi, 146, Sheéttila, Ghétoo,</p>
+<p>4b., cow called mother of, 154, daily duties to the,</p>
+<p>192, tiirpiint ceremony to the, 214, repeating names of the, 217, forms of praise and prayer to, 218, 219.</p>
+<p>future happiness in the heaven of the, 281, and 2b., notes.—in strange..shapes: Urdhti-narééshwiri,</p>
+<p>147, Krishni-Kaléé, 148, Hurée-Htri, 149, Joints revere Hindoo, 829. See Celestial and Terrestrial</p>
+<p>Gods. Celestial Beings. Human Beings. Planets. Goddesses... .... DO6rga, 64, Singht-vahinee, 79, Muhisht-mtirdineeé</p>
+<p>80, Jtigtiddhatree, ib., Mooktti Késhéé, 81, Tara, 2b.,</p>
+<p>Chinnt-mistiika, Jigudgouréé, 82, Vigilamooktee,</p>
+<p>Prityingira, 83, Unntpoornt, 84, Gtinésht-jintnéé, 85, Krishni-Krora, 7b., Vishalakshéé, 8&amp;6,</p>
+<p>Chundéé, 87, of inferior note as forms of Doorga,</p>
+<p>87—89, inferior forms of Kalée, 89, 102. Lukshmee,</p>
+<p>105, Kojagtrt-Lukshmeé, 106, Strtiswtiteé, &lt;b.,</p>
+<p>Shééttla, 107, Miintisa, 108. Shushteé, 110. See</p>
+<p>Celestial and Terrestrial Goddesses. Planets. Rivers. Gooroos.........bramhtin religious guides worshipped, 151, initiating incantation received from, 199, qualifications of, ib., duties of a disciple to his, 201, anecdote of a dying, 202, office hereditary, %b., disputes between disciple and assistant, 203, Shrivunu-Béligolt principal residence of the Joint, 329. Gooroo Govindi Singhi..the last Shikh leader, 344, more political than religious, 2b. Gooroo-mita..the national council of the Shikhs, when and by whom convened, 344. Gopeé-nathi...a form of Krishnt, 125, a celebrated image of him at</p>
+<p>Ugrii-dwéept, 1b., festival, 2b.. Gopalit...... ... his image, 125, how and by whom found, ib. Gosaéés.... .... leaders of the worshippers of Krishnti, 120, note, successors of Choittinyt, 186, 355. revenue derived at marriages by, 1b.,at the head of mendicant voiragéés,</p>
+<p>294, marriage peculiar to, ib—See Choitiinyi. Gouttmit,,,...a common name of Booddhi, 304. Gratitude. ....not a virtue with Hindoos, 225, note. Grihis........or stars ; why so called, 54, note.—See Planets. Gunga.........See Ganges. Gunga- Sagi- 7ih...+.... «ean island visited by pilgrims for its waters, 259. Gindhirvis..</p>
+<p>.celestial choristers, 115. Gundharvi- Seni..... ...a son of Indrii: encounters an Upsiira, 116.</p>
+<p>his form and descent, 35, honored in religious and civil concerns, 36, festivals, worship, &lt;b., first writer of the Muhabharittw, 2b., note. names, 37. Gunéshi-juher image and festival, 85. naneé... 2. Guroort,.....</p>
+<p>-his image and descent, 158, the carrier of Vishnoo, b., protector from snakes, 7b., note. names, 159.</p>
+<p>...a place of pilgrimage~where the shraddhti for deceased relatives is performed, 257. OAR ES es.</p>
+<p>.. Flowers offered to..gods placed by Hindoos behind the head in tuft of, 46, note. of women devoted to</p>
+<p>Dhtrmti T’hakoord on death of eldest child, 145, of Khalsa Shikhs allowed to grow when initiated,</p>
+<ol>
+<li>Happiness. ,..</li>
+</ol>
+<p>after death of four kinds, and how obtained, 281, of the heavens of the gods, ib., by what works merited, 282, 283, conversations on the state of the dead in, 284, difficult to be obtained by the Shoodri and Hindoos generally, 2b., degrees among Booddhtis of, 307.—See Heaven. Health. .....</p>
+<p>...Sooryu invoked for, 33. Heaven......</p>
+<p>..-of Vishnoo, 9, of Shiv, 19, 20, of Briimha, 22, of</p>
+<p>Indri, 26, of Sooryt, 34, invocation for bringing waters into it while bathing, 55, Kartikéyi has no separate, 40, of Ugnee, 41, of Pivint, 43, of Virunu, 45, how to be merited, 51, of Yimi, 7b., of Shivi attained on dying at Benares, 146, by thinking on</p>
+<p>Ginga at death, 166, note, by drowning in the</p>
+<p>Ganges, 169, by planting certain number of trees,</p>
+<p>227, by perishing in cold regions, 253, awarded by</p>
+<p>Yuimti to the good, 279, of the gods and Koovért</p>
+<p>281, what kind of works entitles to, 282, 283.</p>
+<p>difficult of attainment by the Shéodrii and Hindoos generally, 284, of the Booddhis, 308, of the Joints, note, of Nanikt, 350, note. Heils...........0f different kinds for the wicked, 280, 288, illiberal persons doomed to, 284. names and nature of various, 288, attempt to emancipate the wicked by</p>
+<p>Ravtint from, 289, of the Booddhis, 307, 308. Herme...,.,--.compared to image of Jigtinnat’hi, 127 noie. Hermit..........life led by Rishtibht-dévi, 327. Hingoola... ... Offerings by pilgrims to the regents of the cave of,</p>
+<ol>
+<li>Himavit......a mountain, 163, the parent of Gtinga, 163. Hindoos.......,.attached immensely to the river Ganges, 168, and encouraged by the shastris, 2b. note. their anxiety to die in sight of it, 169, their own cooks, 225 note.</li>
+</ol>
+<p>annually perishing as victims of superstition, 254.</p>
+<p>how influenced by doctrine of transmigration of souls, 275. generally indulge no hope of heaven and troubled at death, 285, Jointis approach to the orthodox, 329. Holy Places....ceremonies on visiting Téért’hi-st’hant or, 255. where to be found, 256. names of the principal, 257, why visited by pilgrims, 257—260. HOW «. .2-.cn: ceremonies for burnt offerings, 211. Honor,,........formerly paid to Kaléé by Hindoo Rajas, 96. TLOTSE:, 006.5 +05 sacrifice by Rami of a, 133, meritorious, 133 note, how to be sacrificed, 208. Hospitality,,..to strangers, meritorious, 225. Hota....... ....a class of priests how employed, 187. Host of Hea-</p>
+<p>VEN. ...-+-+... worshipped, 52, their origin, 58.—See Planets. Houses... .+----0f Birman priests how built, 311. Human Beimgs.........consisting of brambtins or religious guides, 151, their daughters, and wives, how worshipped, ib.,a female how adored as Chtikrii, 152, sacrificed, 205. Htinooman ...the monkey god; his adventures to recover Sééta,</p>
+<p>131, an incarnation of Shivi, 155, his image, descent, worship, ib., marriage of two monkeys celebrated by Raja of Nudééya, 76., stories of, 156. Hiréé...........a form of Krishnti worshipped by followers of Choitiny, 354. Huréé-dwart.the mouth of the Ganges, why visited, 260. Hures-Hurt,.appears in one body as Vishnoo and Shivi, 149. origin of image, 7b. Husbands......wives of bramhiins worship their, 152, adored in the Savitréé Vriitt ceremony, 221. Idol.......... ...Books worshipped as an, 173, ceremonies for dedication and setting up of an, 181, worship rejected by Nantikt, 343. See Images. Illuminations of different kinds to be seen in Gting&amp;’s festivals on the river, 168, note.</p>
+<p>of Kaleé at Kaléé-ghatii near Calcutta, 97, honored Image... i...</p>
+<p>by kings, merchants, 99, and even by Christians,</p>
+<p>100, Substitute for Strtiswtitéee’s, 106, of Gopalt how found, 125, of Jigtunat’hii compared to Hermoe, 127, note. adorned with garlands, 151, note.</p>
+<p>of gods anointed with milk, &amp;c., 154, ceremonies at setting up of an, 166, dishonorable to trade in,</p>
+<p>176, of inferior deities put under trees, 179, of what made, 182, consecration of, 183, how deified 184, trial of godship of, 185, of Booddht how approached by the Cingalese, 308, of monsters in temples of</p>
+<p>Booddhi, 310, of Gomiitésh wirt-swaméé 331, note.</p>
+<p>of Nantikti never made, 343. Immoriality...conilicts between the Usoortis and the gods for, 1138, water of, 114.</p>
+<p>when first used by the gods for destroying effects of Incantations..</p>
+<p>poison, 19 note. while bathing for drawing holy waters into Sooryt’s heaven, 55, used for destroying cattle, goods &amp;¢.,and for diseases, 232.</p>
+<p>of Vishnoo, 2. 7. 173, of Brimha 22, of Dodrga, a jackal, Incarnations.</p>
+<p>75, birth, of Ravunt seventh of the Hindoo,</p>
+<p>134, four principal, ib. doctrine of a constant, taught by 4 mendi¢ant god in Bengal, 137, Radha proved to be Bhtigtiviitee’s, 142, Htinooman one of</p>
+<p>Shivit’s, 155, of Booddht contained in the Jatts,</p>
+<p>306, their number and designation, ib., 307. of</p>
+<p>Booddht by the Biirmans, 312—325, of Rishtbhtdévii the founder of the Jointis, 326, of Parshwtnatht a Joint leader, 327, of the Hindoos in the</p>
+<p>Shikh shastrts, 346.</p>
+<p>his form, worship &amp;c., 23, stories of, 24, heaven, 26, names, 31.</p>
+<p>exposed by mothers to rays of the sun to sleep, 119 In famits....---.</p>
+<p>note. how destroyed, 251. 252, cast to alligators by pilgrims in Gtinga-Sagiirti, 259.—See Infanticide.</p>
+<p>where and by what people practised, 251, 252 car- Infanticide...</p>
+<p>ried on by the Rajpoots and Jattis, 252, promised heaven, 283.</p>
+<p>into the Hindoo religion, 199, of the Shikhs, 347. of Tnitiation......</p>
+<p>the disciples of Choittinyt, 355.</p>
+<p>atonement for killing, 270. Insects... ..-..</p>
+<p>Shé@étula worshipped for removal of, 146. Jackal.........an incarnation of Dodrga, 75, by whom worshipped,</p>
+<p>157, passing on a Hindoo’s left hand unlucky 20. Jatus...........the histories of Booddhi’s incarnations, 306, their number, 4b. work of the ten jattis highly revered,</p>
+<p>307, their names, 2b. translated by the Birmans ib. Teméé Jatii account of Booddhit’s incarnation,</p>
+<p>312—325. Jésvimukirit.image of the mendicant, why placed near Booddht in temples, 310. Janhivee.......a name why given to Ramu, 160. Jhooliuné-yat-;</p>
+<p>10-++,.....+--&amp; Swinging festival in honor of Krishnu, 121. Joiniis.........where found, 326, rise of, 2b. Rishtbht-dévi their \: founder, 7b. successive leaders of, 327, incarnation of Parshwt-nat’ ht a leader of the, 2b. Mtha-veért:</p>
+<p>last of the Joint yojéés, 328, mendicant chiefs of the, where located, 329, doctrines and ceremonies of, 329, 330. their heaven, 330, daily duties, 331,</p>
+<p>332. festivals, 333, sects, &#36;34, Bramhinical account of the, 334, Mr. Colebrooke’s observations on, 340—342. Judgment......of men after death by Ytmt, 279. 280, witnesses against criminals atthe, 280 note, of the wicked to different hells, 280. Jugidgouréé..image and worship of, 82. Jiguddhatréé.her image and festival, 80. Jugtinnat hu. form of image ; origin, 127, temples, &lt;b. festivals,128,</p>
+<p>Dévil&amp; temples sacred to, 257. worshipped by pil-</p>
+<p>‘grims, 1b., bones of Krishniti in belly of, 258, note.</p>
+<p>See Car. Jingunnat hi-</p>
+<p>K shittra. ...1n Orissa where pilgrims resort to worship Jtiginnat’hw, 257. Juginnat ht Cae Tirkkn - Piunchantmis.... ...a learned Hindoo and stealer of Pinchaniint’s image</p>
+<p>‘ 144 note, temple how endowed 182. description of ear of, 128, dying under its wheels 250, 257. Juno..........-..resembled to Doorga, 64 note. Jannku.........the father of Seéta. Jupiter or Vrihuisputée.,...worshipped as a planet 58, compared to Shivii as</p>
+<p>- three-eyed, 90 note. resembled to Kaléé, 93 note. Jupi... ....-....ceremony for repeating the names of the gods 217. Juritkaru......a sage; husband of Mintsa 108. Jutayoo........a bird god ; friend of Ramti 160. Jitts...........a people in Agra destroying female children 252. J yoisht hit...,..festival when and why celebrated 191. Kalté...........her image ; anecdotes of it, 90, human sacrifices ‘and other horrid rites to, 91,92, worshipped by thieves,</p>
+<p>98, resembled to Jupiter, 93, note. festivals, 95, honored formerly by Hindoo Rajahs, 96, image at</p>
+<p>Kaléé-ghatti described, 97, adored by kings, merchants, &amp;c., 99, and Christians, 100, value of monthly offerings to, 102, inferior forms of, 4b.,</p>
+<p>Chiindéé-mindipt temples dedicated to, 178 Kaliki: poora- Nite-.....+----Tecited in Bengal, 228. Kaloo-Rayt...a form of Shivt, 145, his image, 1b. worshipped by woodeuntters, 346. Kalu - Bhoiriiviy,...««...a naked Shivi, 146, his name as regent of Kashéé,</p>
+<p>(Benares) ib. worshipped as a dog, 157. Kamiinit......a ceremony for petitioning a god, 219. Kamu-dévi....the Indian Cupid, 138, his image and festival, 7b.</p>
+<p>story of, 139, names, 7b, Kami-Linga See Unadee-Lingt. Kamytt - MupUNI........a suicide by drowning in the Ganges, 246, 247, instances of, 248; burning a leper, 249, burial alive of ten persons, 4b... See Suicide, Kamiu-ptta...-yogéé mendicants of Shivt, how distinguished, 296. Kanchéé.......a town in Telinga-famous for quarrels and murders between Vishnoo and’Shiva disciples, 260. Kartikéyia.....his form, descent, 37, worship, festivals, 39, names,</p>
+<p>40, never married, 2.; Kartik... ....festival when and why celebrated, 192. Kashee (Benares).......Shivi under name of Kalt-Bhoirtivé regent of, 257, persons entitled to his heaven on dying in, ab.</p>
+<p>why resorted to by pilgrims, ib. a great seat of</p>
+<p>Hindoo learning, 4d. deification of every one dying at, 278 note. merit of Soivyts visiting, 302. ° Kétoo.........the descending mode, 62, note. 114, a planet, 68,</p>
+<p>\: image of, ab. Khalsas........Shikh warlike disciples of Govindht-Singht in the</p>
+<p>Punjab, 347. en Khéchurit......a common dish in Bengal ; how composed, 70, note. Khelanta yogeé.a class of mendicants imitating Shivi, 295, their dress 20. Khoolasas......Shikh disciples of Nantki, 347. K hanjunt...the Wagtail bird; a form of Shivt, 160. _ Khitrsoo... ...a river whose waters are never drunk by Hindoos,</p>
+<p>Ad, note. Kings....+.+,,. honor Kaléé, 99, may atone for sins of subjects, 273, temples erected by the Booddhi, 301. Kinnuris......celestial choristers with horses heads, 115. Koilasiz.........heaven of Shiva, 19. Koiyooms.. ...See Colleges. Kojagurts-</p>
+<p>Lukshméé....a form of Lukshméé 106. her worship and festival, 2b. Koombhi-kir-</p>
+<p>Nib,...- ++. famous rakshtist, 115. Koomoodt.....a flower expanding at rising of the moon, 56, note. Koovért.......the god of riches served by Yikshis, 118, his forms,</p>
+<p>4b. and heaven, 281. K 06706 -kshititrit............a place near Delhi visited by pilgrims, 260. K d0sha- dweept.,...+...,..the residence of Gtroort, the bird god, 159. Kosha and</p>
+<p>Koshéé... ...copper cups used by bramhtins in their daily duties</p>
+<ol>
+<li>Koureé..... ,..shells from the Maldives passed for money, 46, note.</li>
+</ol>
+<p>dropped by a Sutéé used as a charm, 237. Krishnii,......his birth and juvenile exploits, 119, image and festivals, 120, posterity of, destroyed by a bramhtin’s curse, 120, notesimage of Radha always accompanies that of, 123, followers, 2b., stories of, 124,</p>
+<p>Rast-mtincht’ temples designed for image of, ib., bones of, in the belly of Jigiinnat’hi, 258, note. pilgrims visit © birth-place, &amp;c., of, 259, Stikéé-bhavi mendicants worship, 295, Krishna - Kaléé......-.....origin name of, 149. Krishni, Kroeee her image, festival and history, 85. Krittika.......a patronymic of Kartikéyi, 40, note. Kidroo.,.....,. mother of serpents, 158. enmity between her and Bie descendants of Guiroord, 2b. Kulpi.......... Booddhii belief of universe being destroyed at end of i a, 308, defined by the Cingalese, ib. Kualpit-sodtrt..a work containing the Joint doctrines, 329. festival for reading it, 334. Kuviichit,......a ceremony for prayer to the gods, 219. Kuriiviit,.......an instrument used by devotees for cutting off their heads, 249. Kushyupi.....the father of Rivéé or the Sun, 55, of the Usoorts,</p>
+<p>113, of Giroort a bird god, 158. Kuveéra-piint -</p>
+<p>6é8............an order of mendicants founded by Kiivéért, a Mus- “a8 : selman, renouncing secular affairs, 295. Lavmps......... suspended in the air in honor of the gods, 230. LAAd.++0.+presented as gifts to bramhtins, 224 note, secures heayen, 224.; Laverna... ...resembled to Siddhéshwiréé as protectress of thieves,</p>
+<p>104, note. Learning.......patronised by the goddess Tara, 82, Siiriiswititéé goddess of, 206, Kashéé the greatest seat of Hindoo,</p>
+<p>257, of others in a former birth evidence of a man being learned, 278. TASC eter neces destroyed by the Joints, 331. Lingtt.......,.,.an image of Shivi 10, resembled Phalli of the Greeks, wb., of two kinds, 11, Mtndiri temples dedicated to the, 177, Shiva worshipped daily before the, 192,</p>
+<p>Soivyts adore the, 302.—See Unadéé-Lingt. Vanu-Linet. Liquids.........Shashtni, an instrument for drying up, 66, note. Liquor.........consumed at the Chikri ceremony by measure, 152, orgies by brtimhticharéés with spirituous, 232, used by the Shakttis in worshipping Bhiigtvutee,</p>
+<ol>
+<li>
+<p>TOUS. oes eccses a plant venerated by the Hindoos, 10. Lukshmée.......her image, worship, festival, 105, names, 106. Lukshninis....a brother of Rami, 134. Linka or Ceylon........+..why so called, 43, note, Ramis bridge over the sea to, 132, note... See Ceylon. Lust............ personified in the god Hivee-Htirt, 150. Maghit......... a festival when and why celebrated. 192. Mal.............a caste playing with snakes, devoted to Mintsa, 109, Pe Vishwti-ktirm presides over, 137. Manunit.......a ceremony for making vows, 219. Manisi........ceremony for meditating on Vishnoo’s attributes by dtindeé mendicants, 296. Market... .......Kalé2 invoked on going to, 97. Marks... s+... of Htinddman’s disciples similar to those of Shivii's,</p>
+</li>
+<li>
+<p>Marriage.......of Shivi, 17, Kartikéyti never married, 40, of Yumi,</p>
+</li>
+</ol>
+<p>51, of Buli-ramti to Reviitee, 129, of Choitiinyt,</p>
+<p>135, of widows taught by him, 2b. superintended and dissolved by Gosaéés 136,Kamt-dévu adored at, of two monkeys by the Rajah of Nudéeya, 155, of the Gtinga to Santtinoo, 163, pedal worshipped. at</p>
+<p>176, of “tattle, 263 note. atonement for certain kinds of, 271, ceremonies cannot be performed by a widow, 278 note, of Gosaéés, 294, forbidden to</p>
+<p>Booddht priests, 310, of Rishtbhii-dévi, 326,</p>
+<p>Joint ceremonies of, 329, of Shikhs similar to Hindoes, 348, caste strictly regarded by them in, 349. Mars or Mingult,,,-..»..a planet worshipped, 55. Matter......,... Eternity of, believed by Booddhts, 307. Medicine... ...waters of sacred rivers used for, 163. Meditation....See Dhyant. Mendicantsor</p>
+<p>Saints......their four different states and duties, 291, 292, present vicious state, 293, account of twenty kinds of, 294—298, stories at Gtinga Sagtrti island of certain, 298, 299, of a yogéé in the Sunderbunds,</p>
+<p>300, number who live as, 7b. how treated by the</p>
+<p>Hindoos, 301, Soivyts rarely seen, 302, among</p>
+<p>Voishnivis, ib. of the different sects, 308, famale</p>
+<p>Booddht priests supposed to be, 310, priests live as, ib, chiefsof the Jointis where located 329, Joinit’s constrained to be, 2b. names and duties of their yogéés, 332, 333. among the Shikhs, 348, follow- \: ers of Choitiinyt chiefly, 356. Merchanis.....honor Kaléé with presents, 101, open accounts on</p>
+<p>Rami’s birth-day, 134. Mercury or</p>
+<p>Booddhi....a planet, 57, resembled to the bird god Giroori,</p>
+<p>158. See Booddht. Merit... ....»....0f hospitality to strangers, 225, of digging pools, 226, of planting trees, 227, of cutting roads, 2b., of hearing and reading the poorantis, 228, of visiting holy places, 256, of persons in a former birth traced to present prosperity,»278, works of, conduct to</p>
+<p>Yutmii's palace, 279, of the good how rewarded, 2b., of what kinds entitles to celestial happiness, 282,</p>
+<p>283, doctrine of, held by Booddhts, 307, their works, 308, Joint belief in ‘Wyo of, 330. See Works. Metal. ....... ...of which i images are made, 182. Metempsychosis.origin of doctrine of, 275, its unhappy effects on the Hindoos, 7b. See Transmigration. Milk..........-.0f the cow how used for burnt offerings, 154. Minerva.......resembled to Didrga, 64, note. Ramt’s birth likened to that of, 134, note. Misfortunes... Vishnoo revered for removing, 146, in a family how</p>
+<p>‘to be prevented, 230. Mooktn K éshee her form; festival celebrated with liquor; benefits promised to worshippers, 81. Moon or Som a planet, worshipped 56, who called children of the, ib,, Krishnti Kaléé adored, at wane of, 148, waters of immortality said to “fill its bright parts, ‘ 158. Monkey......... See Hindman. Monuments.. -of stone erected by the river side at Benares to Siteés,</p>
+<p>245, note. Mounas, vase, ..dlevootees peculiar for perpetual silence, 297, their dress, &amp;c., 75, = Mountain....-of gold, rice, &amp;c., presented as gifts, 224, note. .; Miuhabharati first written by Gtinéshi: from mouth of Vyastidévi,</p>
+<p>36, note, dog mentioned as unclean in, 157. purifies the place where read, 174, note, recited in</p>
+<p>; Bengal, 228. Miha-Kali...a form of Shivi, 11. Muha-mayz....known as Doorga, 66. Muha-poorooshit...........a name of distinguished Hindoo saints, 298. Miha-putéé....a king, father of Booddhi, 304. Muha-ve6ri....the last of Joint yogéés, 327, his incarnation, ib. early life, 328, becomes an ascetic, ib, encounter with bramhins, 2). his disciples, 329, festival, 333. Mihishimurdinéé....her image and worship, 80. Mungiult or</p>
+<p>Mars......,..form and evil influences of, 57. Miniisa........ her image, descent and festival, 108, queen of snakes,</p>
+<ol>
+<li>Music...--.....of heaven represented as coming from horses months;</li>
+</ol>
+<p>115, note. Mussulmen...honor Kaléé, 100; becoming Shikhs forbidden to eat beef, 347. Muthi-dha-</p>
+<p>7€68.....,,..-.&amp; Class of mendicants found at holy places, 259. Noaiyikas...... female companions of Doorga, 117, their duty, ib. Names...--»...0f gods repeated in the jiivii ceremony, 217. Nanukit......... founder of the Shikh sect, 342, his birth, travels, &amp;.,</p>
+<p>2b., attached to forms of devotion, 343, family and death, #b., successors, 2b., their works, 344, doctrines.</p>
+<p>of, 343, 349-353. See Shikhs. Nantskis piunt- *heés.......+-.mendicant followers of Nantikt, 295. Narayint.....revered as the one God by the Shikhs, 346. Naya.........,,,devotees similar to the Ramtitiis, except in marks on.</p>
+<p>the forehead, 295. Neeliu-kinti....or blue throated ; aname of Shivi, 19, note. Nimati...-......devotees similar to the Ramiittis in dress, &c; 295, have a different spiritual head, ib. Nityanundi...a disciple of Choitinyi, 136. ne Nodes...,,,....-Rahoo and Kétoo described as the-ascending and.</p>
+<p>descending, 114. Notritit... ...... a rakshist, 114, one of the ten guardian deities of the earth 2b., his worship, 2). Noimishit.....- a forest near Lucknow celebrated for reading the ae poorants to 60,000 disciples by the sage Soota, 259. Nadi U- ‘ dé... +....,...the guides of sacred rivers, 163. Oath....-»...---how taken by the Hindoos on refusal to swear on water of the Ganges, 168, on what made and how ratitied, 239. Offences »+-...++. atoned in perishing by cold, 253, atonement why demanded for, 266, of what kinds to be expiated,</p>
+<p>967—273. See Punishment. Offerings......of what kind made to Dodrga, 70, numerously presented to Kaleé, 99, their monthly value, 102, of swine to Minitsa, 109, to Jiigtinnat ht, 128, clarified butter used in burnt, 154, to Gtinga, 166, on escaping from dangers on water, 167, burnt, 211, how given, 212, in a person’s name after decease called Shraddht, 262, not made by the Joints to the Shraddhi, 329. See Ceremonies. Gifts. Sacrifices, Offspring... ... Kartikéyt propitiated for, 39. Omen..ss+..+eeceremony for removing evils from bad, 231, expiation when birds of unlucky, perch on a Hindoo’s house,</p>
+<p>160, note. Onions.....+++ -why forbidden to the Hindoos, 287. Oodiiyunacharjyu...,,.2 learned bramhtin-and persecutor of the Booddhis, \: 306. Oopwwasit......ceremony for fasting, how conducted, 222. Oordhdo.vahoo.stinyasée mendicants famed for holding up the right arm in one position, 297. Ordeal....-.---when resorted to, 168. Orgies..........of impurity with flesh, spirituous liquors, &amp;e., by brimhbicharéés, 232. Panit....,.......chewed by natives of what composed, 70 note. Parijati........a tree in Indri’s heaven reputed for fragrant flowers, Parshwi-nat hii.a Joint leader, 327, his incarnation, 2b. Parvuiéé.......2 name of Doorga, 17. 64. Passions.......not overcome disentitles to celestial happiness, 284, subdued how shown by ascetics, 293. Pedal,...........when worshipped, 176. See Trees. Wood. Petitions.......how offered, 219. See Vows. Phalgdoni.....a festival when and why celebrated, 192. Phallus......... resembled to the Lingt, 10. Philosophers...of the Hindoos little affected by the sense of honor found in their writings, 287. Pilgrims.......Names of places visited by, 257—259, with incurable distempers fast in Voidytinat’hii till death, 259. Pilgrimage.....Principal places of Hindoo, 257. See Holy Places. Pishachus...... messengers of the gods guarding sacred places, 118. Planets.......,.worshipped in a body and separately, 54, sacrifices to, ib., 210, images of, ib., fees for worship 55,</p>
+<p>Somt or Chindra, the moon, 56, Mutngtla or</p>
+<p>Mars, 57, Booddht or Mercury, 1b., Vrihtisptitee or Jupiter, 58, Shookra or Venus, 59, Shtineé or</p>
+<p>Saturn, 61, Rahoo, 62, Kétoo, 63. Points...... ...story of the forty-nine, 42, note. Poison.........power of, how first destroyed by incantation, 19, note, of serpents expelled by the téolusee plant, 161. Poita.....--..---Pedal worshipped at investiture of the, 176. Polygamy.....not prohibited by the Booddhis, 312. Pédja...........ceremonies how to be performed, 215, Dhyant used during, 217. See Worship. Pools ...........ceremonies for consecrating, 181, of water given as gifts, 224, merit of digging, 226. Poornabhishekit,,, ..-.....performed as orgies with flesh, spirituous liquors &amp;e.</p>
+<p>by brumbichareés, 232. Pooranis.. ...Book when worshipped at recital of any of the, 173, when read attended by Stdtshyt priests, 186, ceremonies for hearing and reading the, 228. Poorohitiz......an order of priests, 185, ceremonies performed by, 2b.</p>
+<p>fees, 186, qualifications of a, 2b., how rewarded, 2b. Posterity......of Krishnti destroyed by a bramhitin’s curse, 120, note. Potters.........the principal god-makets, 184. Poittshit......+++ a festival when and-why celebrated, 192. Pougan........ Birman Koiyooms to be seen in the ancient city of,</p>
+<ol>
+<li>Poverty.+.....&lt;prevented by keeping the shalgramt stone, 174. Praise... .......offered to the gods in the Sttivu ceremony, 218, repeated to certain distinguished names of Joint ogées 332.. Preyer... cress offered to the gods in the Kiiytichti ceremony 219. Precipices...... Life renounced by Hindoos in falling from, 249. Priesis..........the Poorohitt 185. Acharyt, Stdtshyt 186. Brimha,</li>
+</ol>
+<p>Hota &amp;c., 187. their employments 185—187, dress of 187, orders of Booddhi, 310. forbidden to marry, ib., their life, 2b., are schoolmasters, 7b., students when called as, 311. precepts to them ib., houses 2b., investiture 7b., of the Shiks called Griint’héeé 345. Prithiveé...... regent of the earth and worshipped at all great festivals, 146. Proserping.....compared to Kalee, 91, note. Prosperity....Liikshméé the goddess of, 105, conversation of Hindoes on the transmigration of souls in, 276. attri-</p>
+<p>- buted to merit in a former birth 2b. Prostitutes. ...celebrate Stirtiswtitée’s festival, 107, profess religion of Choittinyti, 186, expect heaven, 283. Prukrité......a name of Dodrga on first appearance, 64. Prithivéé... ...mother of Seéta, 133. Priitishtha....4 ceremony for dedicating trees, 227. Prutyangira..why invoked, 83, forms of petition to, 1b, story respecting her, 84. Priyagi.....-. union of the rivers Ginga, Yimoona and Strtiswitee where pilgrims chose a voluntary death, 257. Panchantni.a form of Shivt, 144, image &lt;b., how worshipped, 2b., propitiated when children are seized with epilepsy, ib., story of his image being stolen, 144, note. Punishment...doctrine of future, 288, in different hells, 2b. their names and nature, 7b. prevented by atonement,</p>
+<p>288 note, dreaded by Hindoos, 289, Raviint’s attempt to emancipate the wicked from, ib. Booddht states of, 307, of the wicked, 308, by the Joinus.—</p>
+<p>See Hells. Purijications.how conducted and when necessary, 266. Puram-hangsth,.........,.mendicants hold no human intercourse, 297, their peculiarities, dress, &amp;c., ib. Puvunis,.......his birth, festival, 42, adultery, heaven, names, 43, father of Htindoman, 155. Quarrel... between Dddrga and. Shiva, 147, 148, Stinyaséé and</p>
+<p>Voiragéé mendicants for bathing first in the</p>
+<p>Ganges, 294, note. 5 Radha,..&lt;:i2.. mistress of Krishnt; 120, 141, image accompanies</p>
+<p>Krishnii’s, 123, 141, wife of Aytint-ghosht a cowherd, 141, an incarnation of Bhtgtiviitee, 142. Rahoo........,. his image and influences, 62, when received his form, ib., interposes in an eclipse, 7b, names, 63, the ascending node, 62, note, 144. Rain... ........ Virani propitiated for, 84, how obtained by the Shalgramu stone, 175. Rajalis cs: honor Kaléé, 96. Rajipootus...destroy their daughters, 252, murder infants, 2b. Rakshuisiis or Cannibals..their forms, 144, names of the distinguished, 70. all</p>
+<p>-bramhiins, 7b. Ramahéots....mendicant followers of Ramt, 134, their marks, 7b. Ramayiini...Number of, and by whom composed, 90 note. history of Ramti table of contents of, 130, Valméekee writer of, 133. Raméshwirt (Ramiseram).why famous as a place of pilgrimage, 259, visited by 1s wandering mendicants, 2b. Ramit,..,.......bis history, 130, war with Ravint, 130—133, bridge of, to Lunka, 132 note. his death, 133, image and festi-</p>
+<p>-yal, 134, worshipped by Ramttt mendicants, 295. Romuti..... .mendicants worshipping Rami, 295, where born, ab., their dress, 7b., smoke intoxicating herbs excessively, 2b. Ramin Shiruni Paelts...a successor to certain mendicant god, 137, taught the doctrine of a constant incarnation, ib. Rasit............2 festival of Krishni, 121, its indecent celebration,</p>
+<ol>
+<li>Ravini..... ...a giant who reigned at Ltinka (Ceylon), 130, his wars with Ramt for Séeeta, 131, death, 133 note. visits</li>
+</ol>
+<p>Yumt to emancipate the wicked from hell, 290. Rawviiteé........ wife of Buli-ramt, 129. Red Powder ...thrown at passengers in the Doli festival, of what composed, 122, note. Refreshment...supplied by road-ways to travellers, meritorious, 228. Religion.....-.attachment of Hindoo female children to, 277, note.</p>
+<p>of Booddht the most ancient in India, 304. Religious Austerities.See Ascetics. Mendicants. Ttptsya. Rent... ..... .... paid as first instalment in villages at certain festivals,</p>
+<ol>
+<li>Rishubhu-déhh os soos a Hindoo, the founder: of the Joint sect, 326, his birth, incarnations and marriage, %b., titles, S21, doctrines, ib. was a hermit, ib. his disciples, 7b.</li>
+</ol>
+<p>successors, 2b. Sée Joinus. Rivers.......... waters of the Khtirso6 never drunk by Hindoos, 44, note. dead tooliiséé plants committed to, 161, of both genders worshipped, 163, Giinga, 7b. its worship, 2b. certain places of it held sacred, ib. other deified, 171, 172. See Ganges. © Roads,..... ...cut and planted with fruit trees for travellers, mentorious, 227. Roodrakshts... necklaces worn by Hindoos, 38 note. when used by</p>
+<p>Soivyts, meritorious, 302. Rookminéé.’..a wife of Krishné, 142, worshipped at his festivals, Rutée............ wife of Kamiti-dévi, the Indian Cupid, 138. Rut’ har.........the car festival of Jiginnat’ ht, described, 128. Riuvee (the Sun)........his form, worship, influences, 55, called Sooryt, 26.</p>
+<p>commits a rape, 2b. Sacrifice, s:....Bramhtns necessary to every, 23, note. of blood to ; Dodorga and Krishnt Kalee, 69, 148. of men’ to</p>
+<p>Kaléé, 91, of a horse, meritorious, 133, note. to the river Brimht-pootri,172.rulesfor burnt, 204. proofs from the shastriis of human, 205, recent instances of the practice, 207 of a bull, horse, 208, an ass;</p>
+<p>at birth of a son, 210, after death, %b., to the nine planets, &amp;c., 2b., 211. bloody, 212—See Infanticide.</p>
+<p>Offerings. Suicide. Stitee. Sadhaweeé.....+. ceremony of burning widows alive with their husbands, 235.—See Sutee. Sagnikis.... ... bramhtns use fire, 41. MOUNAR. 6.08 of the Hindoos live in perpetual intoxication, 283, famed for austerities notorious for vice, 2b. of the</p>
+<p>Jointsspread over the universe, 330. See Mendicants. Salmacis.,.....2 nymph resembled to Huréé-Htri, 149, note. Santunéo.......married to the river Gtinga, 1653. Saturn. ... ...resembled to Shivi, 11, note. to Shtineé, 36. 61, note. Savitree-vrutits..... 2.2. ceremony of wives worshipping husbands, 221. Schools......... where held for educating Shikh children, 349. Schoolmasters.among the Booddhiis are priests, 310. Schism. ........of Booddht regarding a First Cause, &amp;c. 304, 339, of the Jointis respecting a Creator, 329. 340, of</p>
+<p>Choittinyt, 354.—See Doctrine. Seulpture... ...on stone images in what state found, 183. Scurvy......-..Ghétoo worshipped for.removal of, 146. Seu...... ....-- churned by the) Usooritis or giants, 113, formation of the seven seas, 164, note. Sects............0f the Hindoos ; the Soiviis, Voishnitivtis, 302, Shakttis, 303, Souris,, Gantiptityis, 2b. Booddhts, 303.</p>
+<p>335, Joints, 326, how divided, 334, Bramhinical account and Mr. Colebrooke’s observations regarding them, 334, 340-342, Shikhs, 342, followers of</p>
+<p>Choittinyi called Gosaéés, 354, account of all the</p>
+<p>Hindoo, 356—363. Seeta..2 wife of Rami, 130, her history, ib. adventures of</p>
+<p>Htind6man for her recovery, 131, image, 141, pilgrims resort to Mithila the birth-place of, 259. Servants....... of Koovérti called Ytkshits, 118, inferior celestial beings with gods as, ib. Sesamum......seeds used in the tirptini: ceremony, 214. Shaktis......-..followers of Dodrga, 75, a Hindoo sect worshipping</p>
+<p>Bhigtiviteé, 303, their marks, &amp;c., ib., generally pbramhiins, 7b., resemble the Soivts in dress, 4b., not mendicants, 7)., ceremonies, 1b., use spirituous liquors, 7b. 2 A Shalgrami....kept between tooliiséé leaves, 161, the cetites or eagle stone of various kinds, 174, brought from mount</p>
+<p>Giindtkéé, ib., called by different names, ib., why deified, ib., representative ofthe gods, 175, polluted by a Shdddrii’s touch, 176, Vishn6d worshipped daily before, 192. See Lingt. Stones. Shastris ,,....deified and worshipped, 273, where read or sung in temples, 179, ceremonies, for singing, 229, allure to duty by promises of reward, 285, of the Booddhis in what contained, 307, revered by the</p>
+<p>Shikhs, 345.—See Books. Sheds... ... ...erected for travellers by public roads, meritorious, 228. Shéétula......-her image, 107, invoked for preventing small pox,</p>
+<p>108, worshipped by beggars, ib. adored by Hindoo females when itch afflicts the family, 2b. image of, made of silver, 182. Shikhs... ......Nantkt founder of the, 342, other leaders, 343, grew powerful under Govindt-Singht, 344, their national council when called, ib. shastrtis, 345, divisions, 347, initiation, 347, festivals, 348, ceremonies, ab. schools 349, castes, 2b. number of chiefs among,</p>
+<p>4b. doctrines, 349—353. Shivit... ... +his forms and worship, 9, 10, 187, festivals, 12, marriage, 17, names, 18, heaven, 19, image made of quicksilver, 188, worshipped by stinyaséés, 294. Shivii-poort....heaven of Shivi, 148, note. Shmishana- Kuléé.......2 form of Kaléé presiding over cemeteries, 102. Shoodrit........eating leavings of a bramhtin meritorious, 49, note.</p>
+<p>cannot offer boiled rice to Jagiinnat’ht, 128, if in trouble or distempered, meritorious, 170, touching a shalgramt,.impure, 176, ceremonies, 199, how</p>
+<p>&amp; to present gifts to bramhiins, 224, attains heaven with difficulty, 284. Shookrior Ve- NUS........-..his form, 59, preceptor and priest to the giants 7b., his blindness, 7b., names, 61. Shooléé....,...,.an instrument for impaling criminals, 314, note. Shraddhu...,,.on certain lunar day, meritorious, 190, to be repeated \: monthly, 191, observed by few, 193, for deceased relations by pilgrims at Guya, 257, rites for repose of the soul, 261, of three kinds, 262, how performed</p>
+<p>262—266, for deceased ancestors, 266, Jointis do not present offerings to, 329: See Ceremonies.</p>
+<p>Offerings. Sacrifices. Shora,,.....+...a ceremony for trying the godship of images, 185. Shreé bhagtvuutir.,. ... -. recited in Bengal, 228,read by voishntivi bramhitns 303. Shoshwnt... ...an instrument for drying up liquids, 66, note.’ Shravunu. ....festival when and why celebrated, 191. ‘ Shraviint-Béeligolt.... ...the principal residence of the Jointi gooroos, 329. Shiinée.,,. ....vesembled to Saturn, 36, 61 note. his form, 61, evil influences, ib. image made of iron, 182. Shunkari-</p>
+<p>Chillu....., or Eagle of Coromandel, 160, called the bramhtinés kite, 2b. an incarnation of Doorga, ib. Shtrevures. ...mendicants known as Booddhts avoiding the destruction of animal life, 296. Shushtéé........her image, 110, protectress of children, &lt;b., festivals, Shyama.... ...a festival of Kaléé, 95, held monthly by certain Hindoes, 191. Sickness.. ......Tooliiseé leaves offered to Shalgramti to recover from, 175, bathing in, 214, prayers on a Joint mendicant’s, 334. Siddhéshwiréé..........-&amp; form of Kaléé worshipped by thieves, 104. Siddha Chikri-pooja.....a great Joint festival, 333, how celebrated, 2b. Siddhx -pooroosht.......a name why given to Hindoo saints, 298. Sindhukatéé..an instrument used by thieves for cutting through stones, &amp;c., 94. Singht-vahineéé ,,........a form of Doorga, 79, image and worship, 2b. Sins.............0f men how destroyed, 154, of what.kind forgiven by bathing in Ginga, 166, note. 168—170, how punished in different hells, 288, of some kind send generations to hell, 289, among Hindoos and Booddhis called mortal, 320.—See Hells. Punishment.</p>
+<p>Transmigration. Sirkars.......... who called, 67, note. Skin...........Ghétoo invoked for remoyal of scurvy or blotches of, 146. skisndit-poorant......,..recited in parts in Bengal, 228. Sleep ... .......position in, 36 note. images of gods how laid to, 128 note. Small Poz.....Sheetiila worshipped for preventing, 188. Snakes... ... ...Miiniisa invoked to protect from bite of, 108, repetition of Giroorti’s name protection from, 158, incantation for handling, 232. Snant... ...,..ceremonies, 213, 214. of a bramhtin, 214.—See Bathing. Snanu-yatra..bathing festival of Jigtnnat’ hu, 128. Sowyits.........worship Shiv, 11, marks and customs, 302, a Hindoo</p>
+<p>\: ‘sect, ib. adore the lingt, ib. have no festivals, 7b.</p>
+<p>principally bramhiins, &lt;b. object to destroy animal life, 303. Some. (the , Moon)..,....image, worship, influences, names, 56. Son.,,,-....-.. ++ Sacrifice at birth of a, 210. Songs.........Indecency of, before Dodrga, 73, of the Shastris, how sung, 229. Soobhidra.. ...a sister of Jigiinnat’hi drawn in his car, 128. 142. Sooméroo... --% mountain, how transformed into island of Ceylon, Sooryit......++ his descent, form, worship, 31, festivals, 32, invoked for health, &amp;c., 33, anecdotes, 7b. heaven, names, 34, worshipped as Rtiveé or the Sun, 55, father of</p>
+<p>Shiinée or Saturn, 61, Uroont charioteer of, 159. Sooryti-lokiv....heaven of Sdoryt, 34. Sorrow. .... ...Conversation on transmigration of souls by widows</p>
+<p>In; 277. Souls......+-....in what time go to Yumt after death, 47, Shraddht for repose of, 261, why performed, 262.—See Doctrine. Shraddht. Transmigration. Sourtis..........worship Sddryt, 33, their customs, ib. a Hindoo sect adoring the Sun, 303. Spirit... ...--- Conditions of, believed by the Joints, 330. Spwnisy.... 0. drunk by bramhins before Kaléé’s temple, 98, note.</p>
+<p>commonly by Hindoos in secret, 234, note. when taken by brambtins how to be atoned, 271, used by Shikhs, 349.—See Liquor. Spiritual = Guide....cs.+0 Sée Gooroo. Spirituous Liquor.........see Liquor. Stones... ....’... worshipped as Pinchaniini, 143, by the Arabians, &lt;b.,</p>
+<p>Dhirmi ‘I’hakoort represented as a black, 144, worship of the Shalgramti and other, 174. 176, images of gods and goddesses, 183. Stivit...........a ceremony for praising the gods, 218. SEPANGETS ...-+6 merit of hospitality to, 225 —See Travellers. Sudushyt......priests regulating ceremonies, 186, engaged at festivals and reading of the poorantis, 2b. Suicide..........called Kamyi-Murtint, 246, by drowning in the</p>
+<p>Ganges, 247, of a leper and burial of ten persons at Agra, 249, in falling from precipices, 250, dying under wheels of Jiigitinnat’hi’s car, 7b. by pilgrims at Gtinga Sagtirti, 259, promised heaven, 283.—</p>
+<p>See Drowning. Stitee. Sukee-bhaviz...an order of mendicant bramhtns and other castes,</p>
+<p>295, followers of Krishnii assuming the manners of women, ib. Stunghika......the father of Rahoo, 62. Sungyuminée.the residence of Ytimi, judge of the dead where situated, 279. Sun or Ruvee..a planet, 55, worshipped by the Sourts, 303. Sunjee-viineé.. ¥ imit's judgment seat, 47. Stinyasees.......devotees at Shivu’s festivals, 12, mendicants worshipping Shivt, 294, their dress, 2b. fight between them and voiragéés for bathing first in Ginga, &lt;b.</p>
+<p>note. practices of Joint, 329.—-See Ascetics. Mendicants. Superstition...Number of Hindoos annually perishing as victims of, »</p>
+<ol>
+<li>Suruswiutee ... her descent, 106, wife of Vishn66, 2b. indecencies at her festival, 107, names, 1b. Shastriis how worshipped at festival of, 173. Sirtyoo........a river where Hindoos bathe, 172. Sutée............wife of Dodrga, 17, term applied to widows burning themselves with their husbands, 18, note. Dodrga when named, 64, authorised by the Shastriis, 235, ceremonies preceding, 236, instances of, 238, children burnt with, 242, permitted to alter resolution of being burnt, 244, calmness of a, 245, conduct of bramhitins at a, ib., number burnt, 246, promised heaven, 283, why reconciled to funeral pile, 285, note, Siutyt-bhama.a wife of Krishni, 142, worshipped at his festival, ab. Sutyt - Narayunu........image and worship of, 139. Suvurna........a wife of Sooryt, 34. Swaha. ...-».,,.married to Ugnee, 4d... Swine..........offered to Mtntisa, 109. Swinging......festival in honor of Shivt, 15. Tara,........,,.her image and worship, 81, patroness of learning, 82. Tax......-+-..-levied by Government on pilgrims to Giiya and Priyagt, 257, to Jiginnat’ht-kshttrt in Orissa, 258. Teert hus... ...sacred bathing places of Hindoos, 25, note. Teert hu-st ha- Tes. or holy places, 255, ceremonies on visiting, 2b. Teeth... .......cleaned with a stick by a bramhtn, when unlawful,</li>
+</ol>
+<p>194, note. Témee-Jati..... Borman account of Booddht’s incarnations, 312— Temples... ..- none to the OnE Gop. 1, or to Sddryt, 34, or Ginésht, 37, or Kartikéyt, 40, of Kalee at Kaléeghatti near Calcutta, 97, none to Shushtéé, 112, to</p>
+<p>Krishni numerous, 123, of Jigtnnat’hi, 127, of</p>
+<p>Rami, 134, of Dodrga contain images of the jackal</p>
+<p>157, called Mindiré, Déoolt, Pinchiti-ritnt, Vishnoo mundirt, &amp;c. described, 177—199, built in a square, 179, by whom generally erected, 7b. dedication of, 180, how endowed, 181, what kind of, worship in Shivtt and Vishn66, 187, 188, of Boodthe Joints, 331, note. of Nantiki at Déhtira where portion of his garment is kept, 343, of the Shikhs,</p>
+<p>348, of Choittinyti, 355.—See Ceremonies. Pddja.</p>
+<p>Worship. Terminus......2 Roman god worshipped with oily matter like Pwinchantnt, 143, note. Terrestrial Gods...... ...Krishnt, Gopal, Gope-nat ht, 125, Jigtnnat’hi, 127,</p>
+<p>Bili-ramt, 129, Choittinyt, 134, Vishwti-Kurma, ; y 137, Kamii-dévi, 138, Stityi-Naraytini, 139. desses.....,...5eeta, Radha, 141, Rookmineé, Siityti-bhama and ; Soobhtidra, 142. See Rivers. Thieves..........worship Kaléé, 93, Siddhéshwtireé a form of Kaleé,</p>
+<p>104, hung by the Shikhs, 349, numerous among mendicants of Choitiinyt, 356. Titans...... ...or giants of the Greeks resembled to the Usooriis, 113. Tolls............ formerly levied by a Mahrattah chief on pilgrims passing through his territories, toJ igtinnat’hu, 258.</p>
+<p>See Tax. Tongues........of Hindoo women put out when shocked or ashamed,</p>
+<p>90, offered to the-idol at Kaléé-ghatt and to Siteé, 207, note, Toolusee........a sacred plant worshipped, 161, cures diseases and expels poison of serpents, 1b.,planted in houses, 2b., placed beside.a dying man, ib., put into mouth of the dying in the Ganges, 169, leaves offered to</p>
+<p>Shalgramiti in sickness, 175.—See Trees. Torture........of various kinds practised at Dhtrmi-T’hakooru’s festival, 145. Trade.......--.ceremonies to Vishnt-ktirmt before implements of, 137. Transmigration..........0f souls defined, 274, extracts from the Ktrmt-vipak&amp; and Ugnéé-pooranti on it, 274, 275, its unhappy influence on Hindoos, 275, how conversed on, 276, believed by the Joints, 330—341, taught by the</p>
+<p>Shikh shastris, 346. Travellers......merit of hospitality to, 225, of pools dug to quench thirst of, 226, of planting trees for, 227. Trees..s.+........the tooltsée, 161, ishwitti, vitt, vikoolt, tirittkt-</p>
+<p>166, amiltikéé, vilvii and nimbi worshipped, 162, other sacred, 2b., never injured, cut or burnt, 162, note. become temples for worship, 179, how dedicated, 181, images made of nimbé, 183, merit of planting, 227. Triad........-.. Doctrine of the Hindoo, 20. Trident...--....marked on followers of Ramu, 184. Titptishwees....persons performing tipiisya, 286, authors of ancient</p>
+<p>Hindoo writings, ib., resembled to certain mendicants, 293. Titpiisya...... or religious austerities of what kind, 203, why performed, 204, ceremonies leading to absorption, 286, destructive of social life, &lt;8. Turmeric... -..used by Hindoos for cleaning the body, 87, note. Turpind......water offered to Yumi at, 46, ceremony of offering it daily to the gods, &amp;e., 214. Udwoiti.......a disciple of Choitinyt, 136. Ugnzé...........his form, descent and worship, 40, honored by fire,</p>
+<p>41, festival, heaven, names, 2b., what priests divide offerings to, 187. Ugneé-lokt....heaven of Ugnee, 41. Ughori-punt-. héé.... .......mendicants carrying a human skull with urine and ordure for alms, 296. Ugrithaytimtfestival when and why celebrated, 192. Ugustyts....... an eminent ascetic, 45, his birth, 2b., represented as the star Canopus, 52. Ukaleés......... Shikh worshippers of the eternal, 344, conveners of the Gooroomtta, 2b., note. Umbrella......of iron and gilt fixed on'tops of Booddht temples, 309. Umritu-Stiri..a pool called the waterof immortality by the Shikhs344. Umaravitée..heaven of Indrti, 26. Unadeé-lingii.the first stone black lingu, 11, called Kamit-lingt granting worshipper all desires, 44. Uncleanness..after death by bramhins, kshttriyts, &amp;c., how long continued, 262, of what kinds, 266.—See Purifica- . tions. Ungira.... ...father of Vrihtspiitéé or Jupiter, 58. Union... -s-;.. of the Ganges, Ytim66na and Stirtiswtitéé, rivers at</p>
+<p>Priiyagt, 163. 257, of Gundakéé, Striiyoo and</p>
+<p>Ganges, sacred, 172. Unity... ......0f God maintained by Nantka, 343. Unjtina........ mother of Htinddman, 156. Univeree.......destruction at end of a kilpt of the, believed by</p>
+<p>Booddhts, 308, Joint belief of a self-existent, 330. Unnt-poorna..her image and festival, 84, represented as rich, 85. Upstiris........female dancers of great beauty and mistresses of the gods, 115. Urdhti-naréésh- WUT. 2.02000 -united in one body as Shivé and Dodrga, 147, origin of image, ib., festival, 148. Urime...........discharged in midst of worship unfits persons to</p>
+<p>\: bathe, 44, note, of cow used for anointing images 154. Urjoont.... ...compiler of the Adéé-Grint’ht of the Shikhs, 343. Uroont.........a bird god, 159, elder brother of Gtiroort’ worshipped with Sooryt, ib., his image, 160. Oshwittit....... a tree representing Vishnoo, 161, called the ficus religiosa, 162. Usddris or Gi- ONES. a esies. enemies of the gods, 113, offspring of Kishytpi, b., their conduct at churning of the sea, 2. Uyodhya (Oude).the ancient capital of Ramti visited by Ramat pilgrims, 259. Vagnadinee...a name of the goddess Striswitée, 106. Valmeekee.....the writer of the Ramaytnit, 133. Vamachareés..engage in the abominations of the Chikra ceremony,</p>
+<p>153, worship the jackal, 157, belong to the shaktt sect, 303. Vanit-lingi....the second kind of black stone ling, 11. ro of Ptivtint, 43.</p>
+<p>MB taught by Acharydt priests, 186. Venus or Shook - nant 1th... s+. worshipped as a planet, 59, resembled to Likshméé,</p>
+<p>105, adored like Gitinga on escaping dangers on water, 167. Vesa... «.---.- resembled to Ugnéé in fire worship, 41, note. Victims... ....of Hindoo superstition annually perishing, 254. Vidya-dhuris.male and female dancers, 115. Vijnyit.......... wife of Yumi, 51. Vilwit..........a tree representing Shivu, 161, leaves used by Soivts in his worship, 302. Viniita..........mother of the bird god Giiroort, 158. Vishalakshéé..image, 86, offerings to, 2b. Vishnoo.......his form and incarnations, 2, images, followers, names, wives, 8, heayen, 9; revered for removing family misfortunes, 146, carried by. Gtroorti; 158, incarnate as a fish, 173, represented by the Shalgrami, 175, Pincht-riitnti and Nuvi-riitnti temples dedicated to, 177, worship in temples of, 188, voiragéé mendicants follow, 294. Vishwi Kirmit. ...+.....architect of the gods, 127,note, his form and festival,137. Voidytinat’hit.a place in Birboom, why visited by pilgrims, 259. Voikoont’hi....the heaven of Vishnoo, 9. Voishakhi......festival when and why. celebrated, 191. Voishniivis...follow Vishnos, 8, marks, &lt;b., 302, Choittinytis called,</p>
+<p>135, their idea of absorption, 286, note. called voiragéés, 294, reject animal food, 302, wear white garments, 1b. found principally in Bengal and</p>
+<p>Orissa, ib., very impure, 1b., chiefly mendicants, ib., read the Shréé-bhagivutt, 303. Votragéés....,,,revere the sacred books more than regular Hindoos,</p>
+<p>178, religious mendicants following Choittnyt,</p>
+<p>294, their marriage and life, ab. Voiraginees...wives of voiragé6é mendicants taken from female disciples of the Gosaéés, 294. Voituranzé ...a river to be crossed after death, 47,169, Hindoos \: bathe near Jigtnnat ht’s temple in the, 172, a black</p>
+<p>‘cow given to bramhins by sick-people not to cross the, 261. Vows. .....-....made in the Kamtint' ceremony, 220, performed by females called vritt, 7b., of Joint mendicants, 333.</p>
+<p>See Ceremonies. Offerings. Sacrifices. Vrihispitee or Jupiier......his image ; preceptor and priest to the gods, 58, in-</p>
+<p>. fluences, names, 59. Vrutw........-..a ceremony for vows by females, 220. Vagulamookheé.,..........her image and worship, 83. Vulee...,........a giant king worshipped on birth-day of the Usoorus, 1] Vukréshwtri.a place in Birboom frequented by pilgrims for its warm springs, 260. Vuroont......his form and worship, 43, story of him, 44, heaven, names, 45, the Indian Neptune adored on escaping dangers on-water, 167. Vuroonti-loku heaven of Viroont, 45. VEU: «2.5 -e, a tree representing Vishnoo, 161, called the banyan,</p>
+<p>\: 162, note. Wagtail........ See Birds. Khtnjtni. Wars............0f Dédrga, 76, of Kaléé described in a work called</p>
+<p>Chtindeéé, 97. Waters......... of holy places drawn into Sddryt’s heaven while bathing, 55, of immortality, 114, washing feet of bramhins drunk by disciples, 151, Cow worshipped before jar of, 154, of sacred rivers used for food, medicine, coronations, &amp;., 163, offerings to Gtinga for escaping dangers on, 167, used for swearing in</p>
+<p>Courts, 168, of the Shalgramt drunk, 175, merit of eo digging pools to supply travellers with, 226.” Water-Lily .. peculiarity of the, 35, note. Weavers...... widows burned alive with husbands, 244. Week. .......-- European and Hindoo mythology resembled in naming two first days of the, 190.—See Days. Wisdom...... secures future absorption, 281 and %b., note. Widows....... burning themselves with their husbands called Sttéé,</p>
+<p>18, note. fast on second day’s ceremony to Doorga,</p>
+<p>71, women not, while husband’s body is burning,</p>
+<p>133 note. Choittinyd taught marriage of, 135, fast of, 222 note. burnt alive with husbands authorized by shastrtis, 235, of yogéés buried alive with husbands, 244, conversing on transmigration of souls, note.—See Siiteé. Wiv8..ccccceccresees of Vishnu, 8, of Shivi, 17, of Sddryt, 34, of Ytmt,</p>
+<p>51, of Bilti-rami, 129, of Ramt, 130, of bramhtns worshipped, 151, and honored by female Shoddrts carrying water to sacred trees, 161, become gooroos to their children, 202, entertained at vriitts, 222, murdered by Shikhs why not punished, 348. Womens of Kaléé’s temple at Kaléé-ghatiti good cooks, 99, note, devote their hair to Dhtrmt-’hakoort on death of eldest child, 145, worship the pedal, 176, their daily ceremonies, 199, sing at sacred rehearsals,</p>
+<p>230, of age burn as Stitee, 243, of Hindoos very fond of their children, 276, note. how made Shikhs'</p>
+<p>347, held by them in slavery, 348. See Female. Wood......+.+a log called pedal described, 176, its worship, 4b.</p>
+<p>adored by women, 4b. festival in its honor by the</p>
+<p>Rajah of Nult-danga, 176. Wood-cutters..worship Kaloo-rayt for protection from wild beasts,146 Works... .......future happiness of what kind secured by, 281, relied on as meritorious, 288. See Merit. Worship........person discharging urine in, cannot bathe, 44, note.</p>
+<p>of lunar days, and weekly, monthly and daily ceremonies, 190—192,-of annual festivals, 191, in Booddhi temples, 309, of the Joints, 333, similar throughout India, Tartary, China, &amp;, 364—367.</p>
+<p>See Ceremonies. POdja. Writings...... Tapishwéés authors of most ancient Hindoo, 286.</p>
+<p>See Books. Yadoo-punt’- héé...........mendicants in the Punjab founded by Yadoo, 295. Yogees......... weaver widows buried alive with deceased husbands</p>
+<p>244, Muha-véerd last of the Joint, 327.—See</p>
+<p>Ascetics. Mendicants. Yoginéés... ...addressed for removing, subduing or destroying enemies, 232. Yugnit.... .....ceremonies for burnt sacrifices, 204. Yukshus......servants of Koovéri, god of riches, 118. Yumaliyu....residence of Ytimt, judge of the dead, 47. Yiimoona......a river where Hindoos bathe, 172. TU a his form and festivals, 46. 279, judge of the dead, 47, his palace, 70., fables of him, 48, heaven, marriage,</p>
+<p>51, names, 52, his messengers convey persons after death to judgment, 274, Ravinwt’s visit to, for emancipating the wicked, 290, believed in by the Shikhs,</p>
+<p>346.—See Death. Hells. Judgment. Punishment. Yungumi.....mendicants following’Shivt with a bell for alms, Zoroasters......doctrines of, 366, 367.</p>
+<p>Deptt of Arts</p>
+<p>Ova oF INDE</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0513.jpg" alt="Page 513 of the scan: a picture, a plate or a page with little text." loading="lazy" width="488" height="876">
+<figcaption><strong>Scan page 513.</strong> Page 513 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0514.jpg" alt="Page 514 of the scan: a picture, a plate or a page with little text." loading="lazy" width="608" height="985">
+<figcaption><strong>Scan page 514.</strong> Page 514 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 478–514 of the <a href="https://www.indianculture.gov.in/rare-books/title=A_View_of_the_History,_Literature,_and_Religion.../nid=2309977">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p488-1">
+<p>ek the image during worship, 181. Gééatis.....+......a ceremony for sacred rehearsals of the Shastrts, 229. GREGO..0..000+2- a god presiding over blotches of the skin and scurvy,</p>
+<p>AOL, TAB. ee Giants. 22.0... or Usooritis, 113, their conduct at the churning of the</p>
+<p>sea, ib,&#160;<a class="footnote-backref" href="#fnref:p488-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="glossary.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: GLOSSARY">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+GLOSSARY
+</div>
+</div>
+</a>
+<a href="../lib-ic-2310452-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

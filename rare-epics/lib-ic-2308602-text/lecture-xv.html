@@ -1,0 +1,693 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-ic-2308602-text/lecture-xv.html">
+<link rel="prev" href="lecture-xiv.html">
+<link rel="next" href="lecture-xvi.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a1322a3bfc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>14. LECTURE XV - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#141-lecture-xv" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+14. LECTURE XV
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Buddhism (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhism-in-its-connexion-with-brahmanism.html" class="md-nav__link">
+<span class="md-ellipsis">
+BUDDHISM, IN ITS CONNEXION WITH BRAHMANISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-for-pronunciation.html" class="md-nav__link">
+<span class="md-ellipsis">
+RULES FOR PRONUNCIATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhism.html" class="md-nav__link">
+<span class="md-ellipsis">
+BUDDHISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LECTURE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LECTURE IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LECTURE V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LECTURE VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LECTURE VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. LECTURE VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. LECTURE IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. LECTURE X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. LECTURE XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. LECTURE XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. LECTURE XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. LECTURE XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+14. LECTURE XV
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-xv.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+14. LECTURE XV
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#141-lecture-xv" class="md-nav__link">
+<span class="md-ellipsis">
+14.1 LECTURE XV
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. LECTURE XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. LECTURE XVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. LECTURE XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#141-lecture-xv" class="md-nav__link">
+<span class="md-ellipsis">
+14.1 LECTURE XV
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-14-lecture-xv">Chapter 14: LECTURE XV<a class="headerlink" href="#chapter-14-lecture-xv" title="Permanent link">&para;</a></h1>
+<h2 id="141-lecture-xv">14.1 LECTURE XV<a class="headerlink" href="#141-lecture-xv" title="Permanent link">&para;</a></h2>
+<p>Monasteries and Temples.</p>
+<p>Buppuist monasteries deserve a fuller notice than the incidental allusions we have made to them in previous Lectures.</p>
+<p>The duty of dwelling under trees, and not in houses, according to the example set by all the Buddhas (see p. 136), and especially by Gautama Buddha himself, during his long course of meditation (see p. 31), was in theory supposed to be binding on all true monks. ‘The root of a tree for an abode’ was one of ‘the four Resources,’ of which every monk was allowed to avail himself, and the enumeration of which formed part of the admission-ceremonies (see p. 80).</p>
+<p>At the same time certain dispensations or indulgences were specially granted at those ceremonies, one of which was permission to live in covered residences, when not itinerating. The five kinds of dwellings permissible under varying circumstances are described in Culla-vagea (VI. 1, 2). They are Viharas (monasteries), Addhayogas (i.e. houses of peculiar shape), storied dwellings (prasada) !, mansions (harmya), and caves (see note, p. 81 of this volume). It is clear that any painful exposure of the body to<sup id="fnref:p468-1"><a class="footnote-ref" href="#fn:p468-1">1</a></sup> the violent storms of India was incompatible with one of the principles of Buddhism, which, though it taught self-denial and self-sacrifice of a particular kind, deprecated all personal self-inflicted pain and austerity.</p>
+<p>Yet it appears (from Maha-vagga, ITI.15) that at the time of his first residence at Raja-griha (see p. 29 of these Lectures), the Buddha had not yet instituted ‘the Retreat’ during the rains (Vassa). Hence the monks were in the habit of going on their travels alike during winter, summer, and the rainy season.</p>
+<p>The people complained of this, and said that the monks in walking about during wet weather were unable to avoid crushing vegetable life and treading on minute living things. Thereupon the Buddha prescribed that the monks were to keep ‘ Vassa,’ and re-frain from peregrination during the rains.</p>
+<p>Soon afterwards, when the Buddha had left Raja-griha and had taken up his abode during Vassa in the Jeta-vana garden at Savatthi (see p. 407), a wealthy and pious layman (Upasaka) who had built a monastery (Vihara) for the monks, sent to invite them to reside in it, saying that he wished to hear them recite the Law and to bestow gifts upon them. The Buddha permitted them to go, but required them to return in seven days. He gave the same permission when another rich and pious layman had provided other residences and conveniences for the monks, such as a storied house, a mansion, a store-room, a cave, a refectory, a bathing room, a well-house, a pavilion, a park, etc.</p>
+<p>On the other hand, when, on a particular occasion, a monk wished to keep Vassa in a cattle-pen (Mahathat in that island, as Spence Hardy has pointed out, and as I myself observed during my sojourn there, the residences of the monks are of very simple construction, and often extremely mean in appearance. They are called Pan-silis (Panna-sala = Sanskrit Parna-sala) because supposed to be made of leaves. In general, however, they are constructed of wattle filled up with mud, the roof being covered with straw, or with the platted leaves of the cocoanut. They are always dirty and always abound in cobwebs,</p>
+<p>A monastery which I saw near Kandy consisted of an oblong rectangular court-yard, surrounded in the interior by a kind of roofed cloister or verandah, out of which opened the monks’ cells, lighted only from the sky above the court. The interior walls of both cloister and cells were begrimed with patches of dirt and masses of cobwebs, which are never touched for fear of breaking the first Buddhist commandment, ‘kill not’ (p. 126).</p>
+<p>Of course there are monasteries of a better and more imposing type, such as that attached to the Maligawa temple of the sacred eye-tooth on the Kandy lake (see Pp: 454).</p>
+<p>In Burma the ordinary residences of the monks appear to be simple in character, like those in Ceylon. In Siam, on the contrary, they are sometimes elaborate, and often have richly-covered entrances. At the same time the Siamese monks (according to Mr. Alabaster) are in the habit of itinerating a good deal, only remaining in their monasteries during the three months of rains, when residence there is imperative.</p>
+<p>Speaking of the larger and more imposing monasteries (Kyoung) in Burma, Mr. Scott says (I give his account in an abbreviated form) :— The monasteries are built of teak, or, sometimes in Mandalay and Lower Burma, of brick. The shape is always oblong, and the<sup id="fnref:p471-1"><a class="footnote-ref" href="#fn:p471-1">2</a></sup><sup id="fnref:p471-2"><a class="footnote-ref" href="#fn:p471-2">3</a></sup> by a heavy teak fence with massive posts and rails, seven or eight feet high. The laity, when they enter, take off their shoes and carry them in their hands. This rule applies to the highest in the land.</p>
+<p>The daily life of the monks inhabiting monasteries of this kind in Burma has been already described (see Pp. 311-314 of these Lectures).</p>
+<p>If we now pass to northern Buddhist countries we shall find that, as a general rule, the dwellings of monks are insignificant tenements of poor construction, attached to or built round small chapels or shrines. Sometimes the monks live in the rooms built over such chapels.</p>
+<p>Sir Richard Temple (Journal, ii. 207) visited a so-called monastery at Pemyangchi (in Sikkim), which consisted of a single building with two stories, In the upper some of the monks resided, and a chapel formed the lower.</p>
+<p>The temple-monastery I myself visited in British Sikkim, near Darjiling, is similar. The exterior appearance might be compared to that of some small Dissenting chapel in an English village. The thatched roof, which once gave it a picturesque appearance, has recently been removed, and a roof of modern construction substituted. The shrine or temple is on the ground floor, while the upper floor is the abode of the attendant priests, and seems also to serve as a store-room with cupboards for their equipments. The contents of the ground-floor temple, with its altar at the further end and shelves for the sacred books on one side, are very indistinctly seen, being only lighted up by a ‘dim religious light,’ when the door ig kept’ wide open. I noticed three images on the altar.</p>
+<p>The case is different when large numbers of monks congregate in particular places. In some districts of Ladak, Mongolia and Tibet, monasteries (or Lamaseries as they are sometimes called) have been erected, which for vastness, magnificence, and grandeur of situation amid splendid scenery, are unequalled in any part of the world.</p>
+<p>According to strict rule, retired localities should be chosen. Hence large monastic establishments are often found in solitary places! and elevated situations; for instance, in Ladak those at Lama Yurru and Hemis are more than 11,000 feet above the sea, and that at Hanle is 14,000feet. They resemble romantic castles towering upwards in the midst of rocks, crags, and snowy mountains.</p>
+<p>Another monastery at Kilang (Kyelang), in the British Tibetan province of Lahil (contiguous to Ladak), stands on the spur of a mountain, at an elevation of 12,000 feet, and is approached through grand ravines and glaciers, so that occasionally, after snow-storms, those who pass to and fro are buried in avalanches.</p>
+<p>The outer walls of large monasteries of this kind in secluded situations are generally lofty. Often they are made of stone or brick, plastered with mud and surmounted with little pinnacles and poles, on which are prayer-flags. Within the walls are cells for the monks, the abode of the Head or Abbot, a room for holding books, a temple, an assembly-hall, a refectory, storehouses, receptacles for musical instruments, masks,<sup id="fnref:p473-1"><a class="footnote-ref" href="#fn:p473-1">4</a></sup> staves, etc.; the buildings being often arranged in rows, and always intermixed with Stipas (see p. 504) and monuments. The walls of. the vestibules and of the great hall are usually ornamented with fresco-paintings, representing subjects from the Buddhist Jatakas (p.111). Generally there are corridors or covered cloisters lined with prayer-wheels, or open walks paved with stone, called in Sanskrit Gankramana (Pali, Cankamana), for the monks to perambulate up and down in meditation. These are supposed to be constructed after the pattern of the stone walking-places used by the Buddha himself (see p. 400).</p>
+<p>In the monastery at Kilang the roof of the great hall is supported by massive beams garnished with belts, swords, yaks’ tails, huge and terrible masks, and all sorts of odds and ends. On one side is a huge prayingwheel, on each revolution of which a bell is struck. A dim subdued light pervades the entire hall, exaggerating the ghastly hideousness of the figures '.</p>
+<p>To take as another instance —the monastery or Lamasery of Kunbum (or Kumbum) north of Tibet, celebrated as the birth-place of Tsong Khapa (p. 277); and situated, according to M. Huc, on a mountain intersected by a broad and deep ravine :—<sup id="fnref:p474-1"><a class="footnote-ref" href="#fn:p474-1">5</a></sup> those of the ordinary monks are simple cells. On all sides mystical sentences, in the Tibetan character, meet the eye (see p. 381), some inscribed on doors, some on walls and stones, or on linen flags fixed on poles.</p>
+<p>Almost everywhere are conical vessels, in which incense and odoriferous wood are burning; while numbers of Lamas circulate through the streets of the monastery in their red and yellow dresses—grave in their deportment, and, although under no obligation to silence, speaking little, and that little in a low voice.</p>
+<p>This Lamasery of Kunbum enjoys so great a reputation, that the worshippers of Buddha make pilgrimages to it from all parts of Mongolia, Tartary, and Tibet, and on the occasion of great festivals the confluence of strangers is immense. It is much frequented by Eastern Tibetans,</p>
+<p>Near Kunbum is a much smaller monastery, devoted to the study.of medicine. It is at the foot of a rocky mountain, on the heights of which dwell certain contemplative monks. M. Huc saw one of these hermits, who never communicated with the outer world except for food, which he drew up to his rocky cell by the help of a bag tied to a long rope (ii. 73).</p>
+<p>Some mention should also be made of the monasteries at Kuku khotun, ‘the blue city’ in Tartary. That town contains no less than five great Lamaseries and fifteen affiliated monasteries, with a grand total of 20,000 Lamas dwelling in them. The chief monastery is that of the ‘Five Towers’—not to be confounded with one of the same name in the Chinese province of Shan si.</p>
+<p>This latter is a celebrated place for burials (see p- 370), and pilgrims may there be edified by a sight of the Buddha's shadow impressed on a rock.</p>
+<p>Ff2</p>
+<p>Another example of a monastery in a remote situation is that of Kurun or Kuren (see p. 295), situated on the slope of a mountain in Mongolia. In this celebrated monastery of the Grand Lama Taranatha 30,000 Lamas (according to M. Huc) are lodged and supported. The plain at the foot of the mountain is constantly covered with tents of various sizes for the convenience of pilgrims. Hither throng the worshippers of Buddha from the most remote countries. Viewed from a distance, the white cells of the Lamas, built on the declivity in horizontal lines one above the other, resemble the steps of an enormous altar, of which the temple of the Taranatha Lama appears to constitute (in Roman Catholic phraseology) ‘the tabernacle.’ In this country TaranStha is the saint par excellence, and there is not a Tartar Khalka who does not take a pride in calling himself his disciple.</p>
+<p>Passing on now to Tibet, we find that in its principal provinces the number of monastic institutions connected _ With its two respective capitals of Lhassa and Tashi Lunpo, is more than a thousand, with 491,242 Lamas. This is the estimate of the latest traveller |.</p>
+<p>According to Huc, more than thirty large monasteries may be reckoned in the neighbourhood of Lhassa alone.</p>
+<p>Adverting for a moment to Lhassa itself, we may note that this ‘city of the gods’—the chief town of the province of U, situated on the Ki-Ghu river?—had in 1854 about 15,000 inhabitants within a circumference of two-and-a-half miles, According to a Chinese proverb, its chief inmates have always been ‘ priests, women, and dogs. Koeppen affirms that Lhassa has always been a greater nest of monk-priests than Rome has ever been.<sup id="fnref:p476-1"><a class="footnote-ref" href="#fn:p476-1">6</a></sup><sup id="fnref:p476-2"><a class="footnote-ref" href="#fn:p476-2">7</a></sup></p>
+<p>Doubtless its population is now increased, and includes a considerable proportion of laymen ; yet, in all likelihood, at least two-thirds of the inhabitants are monks; and it cannot be too often repeated that, according to the true theory of Buddhism, the only raison d’étre of the laity is to wait upon the monkhood.</p>
+<p>Moreover, Lhassa, next to Benares and Mecca, is, perhaps, the most frequented place of pilgrimage upon earth. Scarcely a day passes on which the streets do not overflow with crowds of pilgrims—some from every quarter of Tibet, some from Bhutan and other Himalayan regions, some from all parts of Mongolia. All meet here to worship the incarnated representative of the Bodhi-sattva (Avalokitesvara) manifested in the Dalai Lama —to receive his blessing, his consecrated pills, and his prayer-papers (see p. 331 of these Lectures), The residence of this Lamistic Pope is at Potala.</p>
+<p>In fact Potala on the north-west side of Lhissa is what the Vatican is to Rome. It existed in ancient times as a palace, but was rebuilt and converted into a palace-monastery by the celebrated fifth Dalai Lama Navang Lobsang, a.D. 1617-1682 (p. 292 of this volume), and from that time forward became the residence of all the Dalai Lamas, who had before lived either at Sera or at Brepung (Dapung, see p. 442).</p>
+<p>In its striking and unique position, it is even more imposing than the Vatican.<sup id="fnref:p477-1"><a class="footnote-ref" href="#fn:p477-1">8</a></sup> rising abruptly from the plain with three long summits or eminences,and watered at the base by the Ki-¢hu river, which flows into the great. Tsanpo. The south-western ridge is the so-called Iron-hill, on which is a monastery where Tsong Khapa himself is said to have taught. The north-eastern bears the name of the. Phagmo hill’, while the highest is the hill of Potala, with its palace-monastery towering in four stories to the height of about 367 feet, and ending in a cupola covered with plates of pure gold.</p>
+<p>From this vantage ground the incarnated Bodhi-sattva looks down on the crowds of pilgrims approaching to worship him, or kneeling at the foot of the hill. The buildings grouped in the vicinity are said to contain 10,000 rooms, for the accommodation of as many monks. Countless are the statues of Buddha, with other idols and images of saints, not to mention obelisks and pyramidal monuments, which meet the eye everywhere. All sacred objects are manufactured out of gold, silver, or copper, according to the wealth of those who have brought them as offerings. Two ascending avenues lead up from Lhassa to Potala, which are constantly thronged with foreign pilgrims, troops of Lamas in official vest-<sup id="fnref:p478-1"><a class="footnote-ref" href="#fn:p478-1">9</a></sup> ments, higher Lamas and courtiers in full uniform. Yet we are told that a solemn religious silence prevails, for the thoughts of all are fixed in meditation.</p>
+<p>I have already given an abstract of Mr. Sarat Chandra Das’ narrative of his visit to Potala, and his presentation to the Dalai Lama on June 10, 1882 (see p. 331 of these Lectures). I now add an account of Mr. Thomas Manning’s interview with the Dalai Lama on December 17, 1811. No European, except Mr. Manning’, has ever set eyes on a Dalai Lama, and no other Englishman has ever seen Lhassa (for M. Huc was misinformed ; Moorcroft was never there) :-—<sup id="fnref:p479-1"><a class="footnote-ref" href="#fn:p479-1">10</a></sup> lay his hands upon. The ceremony of presentation being over, the Munshi and I sat down on two cushions not far from the Lama's throne, and had tea brought to us. It was most excellent, and I meant to have emptied the cup, but it was whipped away suddenly, before I was aware of it. The Lama’s beautiful and interesting face and manner engrossed almost all my attention. He was at that time about seven years old; and had the simple and unaffected manners of a well-educated princely child. His face was, I thought, poetically and affectingly beautiful. He was of a gay and cheerful disposition; his beautiful mouth perpetually unbending into a graceful smile, which illuminated his whole countenance. Sometimes, particularly when he had looked at me, his smile approached to a gentle laugh. No doubt my grim beard and spectacles ‘somewhat excited his risibility. He inquired whether I had not met with molestation and difficulties on the road; to which I promptly returned the proper answer. A present of dried fruit was brought and set before me, and then we withdrew. (Mr. Clements Markham’s Tibet, p- 264, abridged.)</p>
+<p>As to the monasteries grouped around this Vatican of Lamistic Buddhism, we may make special mention of four, noting a few particulars,</p>
+<p>To begin with the oldest monastery, that of Lé brang, said to mean ‘ abode of Lamas 1) which was built by King Srong Tsan Gampo (see p. 271 of this volume), and founded in the seventh century. This ancient institution is in the very centre of Lhasta, and is regarded as the centre of the whole country, All the main roads of Tibet converge towards it. Doubtless the area of the monastery has been enlarged by occasional additions in the course of one thousand years, but not since it was partly rebuilt and restored in the seventeenth century. Its magnificent temple (Cho Khang)<sup id="fnref:p480-1"><a class="footnote-ref" href="#fn:p480-1">11</a></sup></p>
+<p>The immense number of monks inhabiting this monastery is proved by the fact that a huge cauldron is shown which holds more than 1200 gallons of tea for the Lamas who perform the daily services.</p>
+<p>The other three monasteries near Potala and La brang, according to Koeppen, are devoted to the study of magic and the art of exorcising. We may take them in the following order :—</p>
+<p>First, at a short distance north of La brang, stands the monastery Ramoche, ‘the great enclosure,’ which was the other ancient monastery built by Srong Tsan Gampo, or by one of his wives (see p. 271). It is now a great school of exorcism, and has a celebrated temple (see pp. 462, 463), containing the celebrated image of the Buddha, and also one of Nanda, Gautama’s step-brother and disciple. Those who study here may gain the degree of ‘ Doctor of Magic.’ Next comes the monastery of Moru (or Muru or Meru), close to the city. Itis noted for its order and cleanliness, and for its printing-press. Like the last, it contains a school for instruction in magic.</p>
+<p>Then, at a short distance east of La brang (according to Koeppen), is the monastery of Gar Ma Khian—the mother monastery of soothsayers, fortune-tellers, and exorcisers (Chos-kyong, see p. 266).</p>
+<p>Let us next turn to the three ancient ‘mother-monasteries’ of the Yellow sect—Galdan, Sera, and Dapung.</p>
+<p>Galdan (or Gahdan), the ‘heaven of contented beings’ (Sanskrit Tushita, see pp. 207, 213)—the oldest monastery of the Yellow sect—is situated on the hill of the already stated (pp. 278, 294), it was founded by Tsong Khapa a.p. 1409. It is three-quarters of a mile in circumference, and has 3300 monks.</p>
+<p>Sera, ‘the golden,’ founded by Tsong Khapa (p. 278), or by one of his disciples immediately after his death, lies about three miles north of Lhassa, on a declivity of a hill, over which passes the road leading to Mongolia. It has 5500 monks, and numerous temples, towers, and houses curving round like an amphitheatre. On the hills above the town are rows of cells of contemplative monks and recluses,</p>
+<p>Sera has three great temples several stories high, the halls of which are richly gilded. In one temple the staff of Gautama Buddha is preserved.</p>
+<p>Dapung (variously Dapua, Depung, Debung, Debang, Brepung, Brebung, Prebung), ‘rice-heap,’ so called from the shape of the hill, was also founded by Tsong Khapa three years before Sera, and is situated four miles west of the city of Lhassa. It has 7700 monks. The great temple in the middle ig surrounded by four small ones. One of these four belongs to the exorcisers and professors of magical arts, of whom there are nearly three hundred. In the centre of the monastery is a residence for the Dalai Lama, when he pays his annual visit. Numbers of foreigners study here, especially Mongolians. In front of the monastery stands a Stipa, which contains the bones of the fourth Dalai Lama, Jon Tan Yam Thso, who was of a Mongolian family.<sup id="fnref:p482-1"><a class="footnote-ref" href="#fn:p482-1">12</a></sup></p>
+<p>Mr. Edgar (Report, p. 41) mentions four other monasteries of the Yellow sect around Lhassa, Chemiling, Lengiling, Chechuling, and Kenduling!. The last is said to be the residence of the Regent (p. 286 of these Lectures). Sarat Chandra Das gives a long list of monasteries, some containing 5000 monks (e.g. Rnam rgyal grvatsang, Gongdkar rDorjegdan, etc.) and some 7000.</p>
+<p>We have next to describe the great monastery of the second Grand Lama of Tibetan Buddhism—I mean that at Tashi Lunpo, also belonging to the Yellow sect.</p>
+<p>Tashi Lunpo, near Shigatse, is the seat of government of the Tashi Lama or Panchen Lama (see p. 284 of these Lectures), and the second metropolis of Lamistic Buddhism. Our knowledge of this celebrated place is derived from the record of the journeys of Mr. Bogle and Captain Turner, as well as from the narratives of Indian explorers.</p>
+<p>According to some of these authorities, Tashi Lunpo is situated about 140 English miles in a nearly westerly direction from Lhassa. It is built on a level plain enclosed on all sides by rocky hills, through which a small river (the Painam) rushes into the great Tsanpo (Brahma-putra). The monastery is said to have been built by the first Dalai Lama, Gedun grub pa, in 1445 (see p. 291 of these Lectures), though the final seat of the Da'ai Lamas was at Lhassa. According to Koeppen four roads meet at Tashi<sup id="fnref:p483-1"><a class="footnote-ref" href="#fn:p483-1">13</a></sup> Nepal, and one to Bhutan..</p>
+<p>Near at hand, on the north-east side of the TashiLunpo monastery, on a rocky eminence protecting it from the cold winds, stands the fort of Shigatse (also written Shigatze), which, with its surrounding houses, forms the capital of the province of Tsang, just as Lhassa constitutes that of the province of U.</p>
+<p>Our fellow countryman, Mr. Bogle, commissioned by Warren Hastings to open communications between Bengal and Tibet, arrived at Tashi Lunpo in 1774. His description of it is to the following effect. I give it abbreviated (from Mr. Clements Markham’s Tibet) :— We passed by the foot of Tashi Lunpo, which is built on the lower declivity of a steep hill. The roof of the palace is all of copper-gilt. The building is of dark-coloured brick. The houses of the town rise one above another. Four churches with gilt ornaments are mixed with them. Altogether the town presents a princely appearance. Many of the courts are spacious, flagged with stone, and have galleries . running round them. The alleys, which are likewise paved, are narrow. The palace is appropriated to the Lama and his officers, to temples, granaries, warehouses, etc. The rest of the town is entirely inhabited by priests, who are in number about four thousand.</p>
+<p>The following is the substance of Mr. Bogle’s account of his interview with the Tashi Lama on November 8, 1774 (abbreviated from Markham’s Tibet) :— of wood carved and gilt, with some cushions above it, upon which he sat with his legs folded under him. He was dressed ina mitre-shaped cap of yellow broadcloth, with long bars lined with red satin, a yellow cloth jacket without sleeves, and a satin mantle of the same colour thrown over his shoulders. On one side of him stood his physician, with a bundle of perfumed sandal-wood rods burning in his hand ; on the other stood his cup-bearer. I laid the Governor’s presents before him, delivering the letter and the pearl necklace into his own hands, together with a white handkerchief on my own part, according to the custom of the country. He received me in the most engaging manner. I was seated on a high stool covered with a carpet. Plates of boiled mutton, boiled rice, dried fruits, sweetmeats, sugar, bundles ‘ of tea, dried sheep’s carcases, etc., were set. before me and my companion, Mr. Hamilton. The Lama drank two or three dishes of tea with us, but without saying any grace, asked us once or twice to eat, and on our retiring threw white handkerchiefs over our necks. After two or three visits, he used to receive me without any ceremony, his head uncovered, and dressed only in the large red petticoat worn by all fall monks, red boots, a yellow cloth vest, with his arms bare, and a piece of coarse yellow cloth thrown across his shoulders. He sat sometimes in a chair, sometimes on a bench covered with tiger-skins, and nobody but the cup-bearer present. Sometimes he would walk with me about the room, explain the pictures, or make some remarks upon the colour of my eyes, etc. For, although venerated as God's vicegerent through all the eastern countries of Asia, and endowed with a portion of omniscience and with many other divine attributes, he throws aside in conversation all the awful part of his character, accommodates himeelf to the weakness of mortals, endeavours to make himself loved rather than feared, and behaves with the greatest affability to everybody, particularly to strangers.</p>
+<p>In 1783, when Tashi Lunpo was visited by Captain Turner, the monastery consisted of 400 houses, many of which were built of stone and marble, and at least two stories high. They contained about 3700 monks (now 3800). Around the houses were gilded temples, pinnacles, pyramidal monuments (Stipas), and above all the palace of the Tashi Lama, forming a striking spectacle.</p>
+<p>Captain Turner had a remarkable interview with the Grand Lama at the neighbouring monastery of Terpaling, on December 4, 1783. He found the princely child, then aged eighteen months, seated on a throne, with his father and mother standing on the left hand. Having been informed that, although unable to speak, he could understand, Captain Turner intimated to him ‘that the Governor-General, on receiving news of his decease, had been overwhelmed with sorrow, and continued to lament his absence from the world until the cloud was dispelled by his re-appearance. The Governor hoped that he might long continue to illumine the world by his presence.’</p>
+<p>The infant looked steadfastly at the British envoy, and appeared to be listening to his words with deep attention, while he repeatedly. nodded his head, as if he understood every syllable. He was silent and sedate, and conducted himself with astonishing dignity. Captain Turner thought him one of the handsomest children he had ever seen. It seems that he grew up to be an able and devout ruler, gratifying the Tibetans by his presence for many years, and living to a good old age. ‘Tashi Lunpo was not visited by the French missionaries, but M. Huc informs us (ii. 157) that in 1846 the then Panchen Lama was 60 years of age,.and still vigorous. M. Huc was told that he was of Indian origin, and that he had declared of himself that his first incarnation had taken place in India some thousands of years before.</p>
+<p>Mr. Sarat Chandra Das, from whose notes of a journey in Tibet so many extracts have been already given, writes thus of his arrival at Tashi Lunpo on the gth of December, 1881 (the extract is not given literally, and is abbreviated) :-—</p>
+<p>In the afternoon we arrived at Tashi Lunpo. In front of the western entrance I noticed two Chortens (that is, ‘Caityas or Stipas,’ see p. 504 of these Lectures), one very large, with a gilt spire, and the other small. On entering the grand monastery, I mustered all my knowledge of Buddhist ceremonies and monkish etiquette, that I might not be criticised by the passing monks as one unacquainted with the duties of the wearers of the sacred costume. I walked slowly and with gravity, but secretly observing everything around me. There were a few yaks under the charge of three or four herdsmen, waiting probably for the return of some of their number from within the monastery. Some monks, riding on mules, passed us from north to south, A few parties with heavy grain packages on their backs were entering the monastery along with us. The rays of the sun, now slanting on the gilded spires of houses and tombs in the monastery, presented a very magnificent view to the eye.</p>
+<p>While residing in the monastery I saw people busily engaged in out-door work, such as collecting fuel and tending cattle. In fact, this was the busiest part of the year, when the Tibetans remain on the move for the purpose of buying and selling, at a time when the intensely cold winds wither up the vegetation, freeze the streams, harden the soil, and dry up the skin. The monks, like the lay-people, are remarkable for their habit of early rising. No monk within the walls of the monastery rose later than five in the morning, and the usual time for getting up was four a.m. © Those who slept later, without any special cause, were subject to correction. At three in the morning the great trumpet summons all the monks to the religious service in the congregation hall. Whoever fails to attend is punished next morning. No register is kept, yet the officer who superintends the discipline can tell what monk out of two thousand has absented himself on any particular day. I was the only man who slept up to six in the morning. The monks used often to remark that, were Ta regular monk of the monastery, the superintendent's birch would have stript my body of its flesh.</p>
+<p>About six miles from Tashi Lunpo, and on the road leading from it in a south-westerly direction towards the monastery of Sakya (see below), is the monastery of Narthang, whence issued one of the three copies of the Kanjur (p. 272) brought to Europe by Brian Hodgson.</p>
+<p>We have now to notice the two most important monasteries of the Red sect.</p>
+<p>First, Sam ye (Sam yas) is on the great river Tsanpo, about forty miles from Lhassa, in a south-easterly direction. It was the first monastery founded in the eighth century by Padma-sambhava, after King Khri Srong De Tsan’s restoration of Buddhism (pp. 271, 272). It is the metropolitan monastery of the Red-capped monks and Urgyanpa sect. Sam ye was visited by the Indian explorer Nain Singh in 1874, on hig final. journey to Lhassa’, and by Sarat Chandra Das in 1882. Many of its images are of gold, and it possesses an extensive library. Padma-sambhava was a master of Indian Yoga and magic. He is fabled to have worked many miracles—such as filling empty jars with divine water—at Sam ye. He undertook to expel all evil demons from Tibet, but was opposed by the Bon priests.</p>
+<p>The other chief monastery of the Red sect is that of Sakya (Saskya), situated about fifty-five miles from Tashi Lunpo, on the road leading in a south-westerly direction towards Nepal. It has four great sanctuaries and a celebrated library, and is surrounded by a large town, with temples and houses mostly painted red (p. 273).<sup id="fnref:p488-1"><a class="footnote-ref" href="#fn:p488-1">14</a></sup></p>
+<p>It should be noted that in all the large monasteries of Northern Buddhist countries, varied assortments of vestments, robes, costumes, and masks are kept for use in the religious dances, masquerades, and dramatic performances which are a characteristic of Northern Buddhism. Indeed, some of the richer monasteries possess extensive wardrobes of great value, and the monks in their masquerading dances change their costumes very frequently and with great rapidity (see pp. 347-350). —</p>
+<p>Note, too, that the libraries of such monasteries generally contain large and valuable collections of books. The 108 volumes of the northern canon called Kanjur, with the commentaries called Tanjur (see p. 272), constitute a library in themselves. In addition to these, there are vast numbers of other treatises written to elucidate the mysteries of Northern Buddhism, most of which are still a terra incognita to European scholars. It is well known that in medieval times some Buddhist monasteries became seats of learning, which might have vied with the most learned Universities established at that period in Europe.</p>
+<p>Temples.</p>
+<p>Although temples have been already adverted to as forming an important feature in all monasteries, and often an actual part of the edifice constituting the monastery ; it will be worth while to devote a short space of time to their separate consideration.</p>
+<p>In the earliest days of Buddhism neither temples nor halls nor rooms for meeting together (saigha-griha) were much needed. The monk recited the Law in the open air or in the houses of the laity. It was only when tT Gg collections of monks crystallized into regularly organized communities, and a kind of congregational recitation of the Law became a part of every day’s duty, that the monks required places of assembly like churches for the performance of religious services. —</p>
+<p>Such places of meeting were often, like the cells for the monks, excavated out of rocks. And, since relic-shrines called Caityas (as well as Stiipas, see p. 504) were erected at the further extremity of the excavated hall, the hall itself was generally called a Caitya.</p>
+<p>The two principal rock-excavated Caitya-halls visited by me were at Elora (also spelt Ellora and Elura) and at Karle (Karli). I was also much interested in a smaller one at the Nasik caves. In their interior structure they are all strikingly like ancient Christian churches.</p>
+<p>The Eloré Caitya forms one of the series of caves already mentioned (p. 169). It is probably as old as the sixth century of our era, and is of an elongated horseshoe shape, with a massive ribbed roof arched like that of a cathedral, supported on twenty-eight octagonal columns, over which runs a curious frieze, having on ita carved representation of a buffalo-hunt and boar-chase. There is a nave with side-aisles about 86 feet long by 43 broad. Moreover, over the entrance, supported by two square columns, is a gallery which may have served for a choir or for a band of musicians. A lofty solid Dagaba, in shape like a massive dome resting on a cylindrical base, stands at the further end of the nave, the aisles being continued round it, so that worshippers may circumambulate the apse. The front of this immense relic-receptacle is hollowed out to receive a colossal sedent figure of the Buddha, about 17 feet high’, with the Bodhi-tree carved in an arch above his head. Two images of attendants are in an erect attitude, one on each side, but are not so prominent as to draw off the eye from the immense central figure.</p>
+<p>The Brahmans have now appropriated this cave, and dedicated it to Visva-karma, the supposed patron deity of builders and carpenters. I was told that carpenters come from all parts of the country to worship the image in its Brahmanical character. As a token of honour, they smear it with red paint.</p>
+<p>I noticed a remarkable sculpture carved out of the rock near this cave-temple. It represented worshippers praying to Padma-pani to be delivered from fire, from sword, from captivity, from wild beasts, from snakes, and from the skeleton Death who is seen approaching.</p>
+<p>The Caitya cave at Karle, near Poona, which I visited in 1876, is in all its dimensions and arrangements similar to the Visva-karma cave at Elora, but is still larger, finer, and more imposing. It has a nave and side aisles, terminating in an apse, round which the aisle is carried. The whole is about 124 feet long by 453 feet broad and 46 feet in height. There are fifteen pillars on each side, separating the nave from the aisles, and under the dome of the apse is the Dagaba (or Gaitya)—a two-storied cylindrical drum, surmounted by a Tee ornament (p. 456), on which isa wooden umbrella. There is a cavity in the Dagaba for relics, though none are now to be found there.<sup id="fnref:p491-1"><a class="footnote-ref" href="#fn:p491-1">15</a></sup></p>
+<p>This wonderful excavation at Karle is one of the most magnificent monuments of ancient Buddhism, and one of the most interesting examples of early Buddhistic art to be seen anywhere in India. And, more than this, it is probably one of the most striking places of congregational worship to be seen anywhere in the world.</p>
+<p>Of course these rock-excavated churches soon developed into temples (Viharas) built of stone or brick, some of which were of a monumental character, like that at Buddha-Gaya, already described (see p. 390), while others were unpretending structures near villages, where the laity could repeat their prayers or make offerings. Others, again, formed the most important edifice among the group of buildings constituting a_ monastery.</p>
+<p>The village temples might more suitably be called chapels. All have some features in common. At the further end of a dimly-lighted room is an altar of stone or wood. On this are placed the idols, and around them are arranged vases and cups, in which the offerings of the laity are deposited. The larger edifices have vestibules, and at the entrance are generally rude images of the four great kings (p. 206), who are supposed to be the guardians of Buddhism (p. 206), while inside there are sculptures, frescoes, and pictures illustrative of the various births and transmigrations of the Buddhas and Bodhi-sattvas. In the precincts is always to be found a Bodhi-tree (Bo-tree, p. 519), if the climate and soil will admit of its being reared. The greater number of sacred structures, however, even those of a more important kind and more entitled to be called temples, are mere square or oblong rectangular buildings, without architectural design or ornamentation.</p>
+<p>In Ceylon I visited a temple of this kind on the shore of the Kandy lake. It consisted of a large bare room or - small hall, at the further end of which was a curtain concealing a highly venerated image of the Buddha. The attendant drew aside the curtain and showed us the image, which had representations of rays of light issuing from all parts of his body, as well as five rays emerging from the crown of his head. In the enclosure or ‘compound’ of the temple, was a bell-shaped Dagaba or relic-shrine of solid brick-work, covered with Chunam, and having a receptacle for lights in front of it. Close at hand was the usual sacred Pipal-tree.</p>
+<p>At Kelani, about eight miles from Colombo, is a larger and much more important temple which I also visited. Those who make pilgrimages to this temple gain great stores of merit. It contains a colossal recumbent image of the Buddha, thirty-six feet long, lying on his right side, and representing the founder of Buddhism when about to pass into Pari-nirvana (see p. 50). The image is protected by a screen, in the centre of which is a figure of the King of Serpents, while at the sides are gigantic images of the temple-guardians. Around the interior are fresco paintings of various incidents in the previous lives of the Buddha. There are also images of the Hindi gods Vishnu, Siva, and Ganesa (see p. 206). In the garden of the temple are residences for the monks, a cloister-like enclosure, a room with a good printing press, and an immense Pipal-tree.</p>
+<p>A still more important temple is that called the Dalada Maligawa or temple of the sacred eye-tooth, at Kandy in Ceylon. This is a very picturesque structure, situated on the margin of the lake close to the town. It has no surrounding walls, and is easily accessible to all comers. Steps lead up to a kind of open corridor, in which is the main entrance, and the walls of which are decorated with coloured frescoes of the eight principal hells—the supposed abode of evil-doers undergoing purgatorial torments during one of their states of existence (see p. 120)},.</p>
+<p>Some are represented in the act of being cut in pieces by demons, or fixed on red-hot iron spikes, or torn asunder with glowing tongs, or sawn in two with saws, or crushed between rocks, or consumed by flames entering the apertures of their bodies. The European visitor inquires with amazement how it is that a system so mild, merciful, and tolerant, should have invented the horrible tortures here exhibited. The explanation is not difficult, and his astonishment ceases when he is reminded that Buddhism, recognizing no moral Governor of the Universe, is compelled to resort to such artifices for the coercion and intimidation of evil-doers.</p>
+<p>Tn the interior of the building is the shrine, in which is preserved behind iron bars, the golden Dagaba or receptacle of one of the Buddha's eye-teeth (see p. 500). On each side are images, and when I visited the shrine, the whole chamber was redolent with the fragrance of masses of flowers—chiefly jasmine—recently deposited<sup id="fnref:p494-1"><a class="footnote-ref" href="#fn:p494-1">16</a></sup><sup id="fnref:p494-2"><a class="footnote-ref" href="#fn:p494-2">17</a></sup></p>
+<p>Behind the building I found an open quadrangle with » cells for the monks, and a residence for the Head of the monastery. Not far from the entrance was a spacious library, where I was greeted by a number of youthful monks, dressed in simple toga-like vestments, but with their right shoulders left bare. Some were engaged in writing. I therefore asked for a specimen of their penmanship. Upon which they wrote down for me on palm leaves, in the Sinhalese character, forty-eight epithets of the Buddha, such as the following :—God of the gods, Indra of Indras, Brahma of Brahmas, the Almighty, Omniscient, Existing in his own Law, Lord of the Law, Saviour of all, Conqueror, King of doctrine, Ocean of grace, Treasury, Jewel, Sun, Moon, Stars, Lotus, Ambrosia of the World, the Five-eyed one, the Bull, Elephant, Lion among men, stronger than the strongest, mightier than the mightiest, more merciful than the most merciful, more meritorious than the most meritorious, more beautiful than the most beautiful, etc.</p>
+<p>The temples in Burma are commonly called ‘ pagodas, a word corrupted from the Pali Dagaba (Sanskrit Dhatu-garbha), ‘receptacle of the (sacred) elements’ or relics of the body. They are also called Dagohn. According to Mr. Scott (‘ Burman,’ i. 184), the number of temples in Burma far exceeds those in Ceylon or Tibet or China. No village so poor as to be without its ‘neatly kept shrine, with the remains of others mouldering away around it ; no hill so steep as to be without its glittering gold or snow-white spire rising up to guard the place; no work of merit so richly paid as the building of a pagoda,’ Some are of simple construction, others elaborate; but of all the temples the great Rangoon pagoda is the grandest and most crowded with worshippers and pilgrims.</p>
+<p>The peculiar sacredness and popularity of this wonderful structure (said to have been founded 588 B.C.), arises from its containing relics of Gautama and his three predecessors, that is, eight hairs from Gautama’s head, the staff of Kasyapa, the robe of Kanaka-muni, and the drinking-cup of Kraku-&lt;¢handa (see p. 135 of these Lectures). The stately pile stands upon a mound —partly natural, partly artificial—cut into two rectangular terraces one above the other, the upper being 166 feet above the ground, and each side facing one of the cardinal points of the compass. The ascent is by very dilapidated steps, some of stone,some of ‘sur-dried bricks, worn almost into a slope by the bare feet of myriads of © worshippers.’ None but Europeans may ascend with covered feet. The stairs lead to a ‘broad, open flagged space, which runs all round the pagoda, and is left free for worshippers.’ From the centre of this springs, from an octagonal plinth, the ‘profusely gilt solid brick pagoda,’ which has a circumference of 1355 feet, and rises to a height of about 328, ‘or nearly as high as St. Paul’s cathedral.’ On the summit is ‘the Tee,’ a gilt umbrella-shaped ornament with many tiers of rings, on each of which ‘hang multitudes of gold and silver jewelled bells’ It was &lt; placed there at a cost of not much less than £50,0001,’ At the foot of the<sup id="fnref:p496-1"><a class="footnote-ref" href="#fn:p496-1">18</a></sup><sup id="fnref:p496-2"><a class="footnote-ref" href="#fn:p496-2">19</a></sup> at the sides, and their gilded interiors darkened by the vapour of thousands of burning tapers. ‘Hundreds of Gautamas,’ large and small, white and black, gilded and plain, sitting, standing, and reclining, surround the larger images, It is said that the great pagoda has been thrice covered with gold-leaf.</p>
+<p>There is a still higher pagoda (332 feet high) at Pegu, and the most ancient of all is at Arakan.</p>
+<p>Passing to Northern Buddhist countries, we find that the temples are generally simple, and not to be compared with the grand pagodas of Burma.</p>
+<p>For example, at Tassiding in Sikkim, Sir Richard Temple (Journal, ii. 204) found that the two principal temples were chapel-like structures with ‘ overshadowing umbrella-shaped roofs, thatched with split bamboos.’ The walls were of rough stone, the upper half being painted red. The interiors, which were dimly lighted, had two stories, the walls being covered with coloured frescoes illustrating the punishments in the various hells, ‘some of which would be suitable for illustrations of Dante’s Inferno.’ The ends opposite to the entrance were filled with images. In other parts of the chapels were praying-machines, and on shelves the remnants of a library of sacred Buddhist manuscripts. Sir Richard attended a religious service in one of these chapels, which consisted of a series of chants and invocations to a female demon called Tanma, represented by a hideous lay figure dressed in robes. According to tradition, it was the malevolent action of the twelve Tanmas in bringing pestilences on the Tibetans, that led them to send for Padma-sambhava, who introduced the debased Buddhism subsequently prevalent in Tibet (Note by Capt. R. C. Temple)..</p>
+<p>According to Dr. Schlagintweit (p. 189) and Koeppen the generality of temples in Mongolia and Tibet consist of one large square or rectangular room, with an entrance-hall or vestibule, which in Mongolia looks to the south and in Tibet to the east. ‘The inside surface is whitewashed or covered with a kind of plaster,’ and decorated with paintings representing episodes taken from the life of the Buddhas, or with pictures of gods and goddesses of terrible aspect. Generally images of the four great kings are placed here as guardians of the sanctuary (p. 206 of this volume). Sometimes there are side chambers, which may be compared to transepts, and give the building the form of a cross. These chambers often have shelves for the sacred books, wrapped in silk. In the corners are tables for images of the deities, religious dresses, musical instruments, etc. Other articles required for the daily service are hung up on wooden pegs along the walls. Benches for the Lamas are placed in the hall of the temple.</p>
+<p>The altar at the further extremity rises in steps made of wood, beautifully carved and richly ornamented. Upon these are arranged images of the Buddhas and Bodhi-sattvas, and especially the chief idol representing Gautama Buddha in some of his forms and attitudes. Here also are vessels for offerings, bells, Dorjes (p. 323), and other utensils used in religious worship. Among the latter may be seen the mirror (Melong, see p. 463) used in the ceremony described at p- 335. There is also a vase with peacock’s feathers, and a sacred book is never wanting.</p>
+<p>The vessels for offerings are of brass, and like teacups. They are usually filled with barley, butter, and perfumes, and in summer with flowers. Near at hand is a Chorten ‘(p. 380) containing relics, and having a niche with the image of a Buddha or Bodhi-sattva, to whom the temple may perhaps be dedicated.</p>
+<p>Finally, in the entrance-vestibule, at both sides of the door, as well as in the interior, stand rows of large and small prayer-cylinders, which are perpetually kept revolving by the attendant Lamas.</p>
+<p>Of course the temples at the great centres of Tibetan Buddhism in and near Lhassa, Tashi Lunpo, and other important places, are far more imposing. Indeed, for magnificence, few religious edifices in any part of the world can compare with them.</p>
+<p>The great temple (called Cho Khang) in the monastery of La brang at Lhassa is a kind of centre of the Lamistic Church. It is the first and oldest temple, and, as before stated (p. 440), the St. Peter’s of Lamism'.</p>
+<p>The facade of this vast structure looks to the east, and in front of it is a square place, with a kind of obelisk or monolith, commemorating the victory of the Tibetans over the Chinese in the ninth century, as well as more recent treaties of peace and friendship between the two countries. The main building is three stories<sup id="fnref:p499-1"><a class="footnote-ref" href="#fn:p499-1">20</a></sup> feet high’, and not far off is a poplar, said to have sprung ‘from the consecrated hair of Buddha.’ The portico of the temple consists of a colonnade of six thick wooden columns. The walls of the portico are covered with rude paintings, representing scenes in the biography of Gautama Buddha. In the middle are folding doors adorned with bronze carvings in relief. Through these is the entrance into the front hall, over -which is the first story. In the wall opposite to the entrance is a second door, on each side of which stand two colossal statues of the four great kings (see pp. 23, 51, 53, 54 of this volume).</p>
+<p>This second door leads into the interior of the building. On entering, the visitor finds himself in a vast temple, shaped like a basilica, divided by rows of columns into three naves and two transepts. The broad central nave is lighted from above by transparent oil-cloth instead of glass. This is the only light which finds its way into the temple, as there are no side windows. On the outside of the two secondary naves is a row of small chapels, fourteen on one side and fourteen on the other. The two transepts form the back-ground of the great hall, and are separated from the naves by a silver lattice-work. Here, at the ordinary services, are the seats of the inferior monks. From the west transept a staircase leads to another pillared transept, which forms the vestibule of the<sup id="fnref:p500-1"><a class="footnote-ref" href="#fn:p500-1">21</a></sup> sanctuary. In the middle of the sanctuary, which is square in form, is the altar for offerings. Beyond the altar, at the west side of the sanctuary, and therefore in the furthest recess of the whole building, is a quadrangular niche. In front of this niche on the left is the throne of the Dalai Lama, very lofty, richly adorned and furnished with five cushions, as is customary in the case of Grand Lamas. On one side of the Dalai Lima’s throne is a similar throne for the Panchen Lama, and then, in regular order, the thrones of the Khutuktus and other Avatara Lamas. The Khanpos and the whole non-Avatara monkhood have seats in the transept.</p>
+<p>Opposite to the throne of the Dalai Lama, on the right of the niche, is the chair of the Regent, which is less elevated than the thrones of the Avatara Lamas. Behind are the seats of the four ministers, which again are less elevated than those of the non-Avatara Lamas. At the west end of the niche is the high altar, which rises in numerous steps. On the upper steps are small images of deified saints, in massive gold or silver. On the lower ones, as on all Buddhist altars, are lamps, incense-holders, bowls for offerings, etc. On the highest elevation, behind silver and golden lattice-work, is the celebrated image of Gautama Buddha richly gilded. This image is said to have been constructed in Magadha during the lifetime of the Buddha. Others hold it to be self-produced ; and another tradition ascribes its origin to the god Visva-karma, who, instructed by Indra, constructed it with equal parts of five metals and five precious stones. Besides this highest object of worship, the temple contains countless images and pictures of Buddhas and Bodhi-sattvas (such as Dipamkara, Amitabha, Maitreya, the eleven-faced Avalokitesvara, Maiiju-sri, etc.), besides gods and goddesses}, and historical personages, such as Tsong Khapa, who have benefited the Lamistic church (among them being a statue of Hiouen Thsang), as well as relics, and gold and silver vessels, which are exhibited every year at the beginning of the third month.</p>
+<p>Mr. Sarat Chandra Das, who, in his ‘ Narrative,’ records his visit to the great Lhissa temple, informs us that when he was there, five thousand oil-burners were lighted in the court of the temple, and those before the principal image were all of gold. He found some of the subordinate chapels infested by mice, which are never touched, because supposed to be metamorphosed monks. He observed some Buddhists from Nepal chanting Sanskrit hymns, and others engaged in circumambulation, while the muttering of Om Mani padme Him (p. 372) was incessant.</p>
+<p>Mr. Sarat Chandra Das also describes a visit he paid to the famous shrine of Ramothe, before adverted to (see p. 441). I give his description in an abbreviated<sup id="fnref:p502-1"><a class="footnote-ref" href="#fn:p502-1">22</a></sup><sup id="fnref:p502-2"><a class="footnote-ref" href="#fn:p502-2">23</a></sup> paces brought us to the gate of the famous temple of Ramoche, erected by the wife of King Srong Tsan Gampo, the first Chinese princess who introduced Buddhism into Tibet. It is a lofty edifice, flat-roofed, and three stories high, surrounded by a stone wall, with s high and wide porch. About thirty monks were solemnly seated to perform a religious service, on two sides of a row of pillars which supported the roof. The image brought by the Nepalese princess, lay midway between the pillars. It was grand-looking ; and, though its face was gilded, its antiquity was manifest. In the northern lobby of the temple was a vast collection of ancient relics, such as shields, spears, drums, arrows, sabres, long knives, trumpets, etc. In a room to the left of the entrance, enclosed by iron lattice-work, were a few images considered especially sacred. We were also shown a brass mirror, called Melong, said to be possessed of wonderful properties.</p>
+<p>The history of the shrine, according to the same traveller, is this:—-The princess being thoroughly versed in astrology, found that there was a spot close to the new-built city of Lhassa which was connected with the lower regions of torment. On that plot of ground she erected the shrine of Ramoche, on the chief altar of which she placed the famous statue of Buddha, brought from China. In this way she hoped to intercept the passage (gati) of wicked people to a life in one of the hells (see p. 121). Whoever, at the time of death, was brought to this sanctuary, could only be born again in the worlds of either men or gods.</p>
+<p>Finally we come to the temple at the second great Metropolis of Buddhism :—</p>
+<p>Mr. Bogle (Markham’s Tibet, p. 100) describes the temple in the monastery at Tashi Lunpo as simply a long room or gallery containing thirteen gigantic figures made of copper gilt, all in a sedent attitude, with their legs folded under them. He found them all draped, with jewelled crowns and necklaces of coral, pearls, and other stones. The thrones on which they sat were also of copper gilt, and adorned with turquoises and cornelians. Behind them were a variety of conch-shells, set in silver, ostrich-eggs, cocoa-nuts, and other articles. At each end of the gallery was a large collection of books deposited in pigeon-holes. Mr. Bogle was present when the Tashi Lama himself entered the temple, and, as he passed along, sprinkled rice upon the images. This was a kind of consecration-ceremony.</p>
+<p>As an instance of the tolerant character of Buddhism and its readiness to accommodate itself to the indigenous creeds of the countries into which it was introduced, we may note, in conclusion, that in Japan may be seen Buddhist and Shinto temples side by side or. even occasionally combined in one building. Buddhism in fact adopted Shintoism in Japan just as it adopted Shamanism in Tibet. It took the deities and demi-gods of Shintoism and turned them into Bodhi-sattvas'.</p>
+<p>The subject of Monasteries and Temples naturally leads us to that of images and image-worship ; but this and the whole subject of ‘Sacred Objects’ must be re-<sup id="fnref:p504-1"><a class="footnote-ref" href="#fn:p504-1">24</a></sup><sup id="fnref:p504-2"><a class="footnote-ref" href="#fn:p504-2">25</a></sup></p>
+<p><em>Scan pages 468–504 of the <a href="https://www.indianculture.gov.in/rare-books/title=Buddhism,_in_its_Connexion_with_Brahmanism_and_.../nid=2308602">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p468-1">
+<p>? It is difficult to understand exactly what these Addhayoga, Prasada and Harmya were. In some Buddhist countries storied houses are considered objectionable, as no one likes to submit to the indignity of having the feet of another person above his head.&#160;<a class="footnote-backref" href="#fnref:p468-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p471-1">
+<p>inhabited portion is raised on posts and pillars, eight or ten feet above the ground. They are, like all the other houses in the country, only one story high ; for if it is an indignity to a layman to have anyone’s feet over his head’, it is much more so to a member of the brotherhood. The space between the ground and the floor is always kept open, and is never used except by the monastery school-boys. A flight of steps of stone or wood leads up to the verandah, which extends along the north and south sides, and frequently all round. From the raised floor thus reached, rises the building, with tier upon tier of massive roofs (in diminishing stages), giving the appearance of many stories when there is only one. The accommodation is simple. It consists in the main of a central hall divided into two portions, one level with the verandah where the scholars are taught, and most of the duties of the monastery carried on, and the other a dais, raised about two feet above the level of the rest of the building. Seated upon this, the monks are accustomed to receive visitors, and at the back, against the wall, are arranged the images of Buddha, a large one usually standing in the centre on a kind of altar, with candles, flowers, praying flags, and other offerings placed before it. On shelves alongside are a number of smaller figures of gold, silver, alabaster, clay or wood, according to the popularity of the monastery, and the religious character of the neighbourhood. Occasionally there are dormitories for the monks, but as arule they sleep in the central hall, where the mats which form their beds may be seen rolled up against the wall. The whole area of the extensive compound in which the monastery stands is enclosed&#160;<a class="footnote-backref" href="#fnref:p471-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p471-2">
+<p>This is curiously illustrated in a recent letter from a resident in Burma to the Editor of the Times newspaper, in which it is stated that about six months after King Theebaw had been deported, some of his things were exhibited by us in the lower rooms of the Rangoon Museum, to the great disgust of his Burmese admirers, who asked, ‘how we dared place their king’s things in a lower room where people could walk above them ?’&#160;<a class="footnote-backref" href="#fnref:p471-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p473-1">
+<p>It is for this reason that in the Tibetan language they are called Gonpa. On either side of the ravine, and up the slopes of the mountain, rise, in amphitheatrical curves, the white dwellings of the Lamas, each with its little terrace and enclosing wall, while here and there above them ‘tower the temples, with their gilt roofs glittering with a thousand colours.’ The houses of the superior monks are distinguished by pennants, floating above small hexagonal turrets, while&#160;<a class="footnote-backref" href="#fnref:p473-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p474-1">
+<p>So described in a pamphlet on Buddhist Monasteries in Lahoul, by a Moravian Missionary.&#160;<a class="footnote-backref" href="#fnref:p474-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p476-1">
+<p>Mr. Sarat Chandra Dae gives the names of 1026 monasteries. Koeppen makes 3000 monasteries and 84,000 Lamas.&#160;<a class="footnote-backref" href="#fnref:p476-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p476-2">
+<p>A small river flowing into the Tsanpo or Brahma-putra. Imagine a lofty structure erected on an isolated hill’,&#160;<a class="footnote-backref" href="#fnref:p476-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p477-1">
+<p>The hill is called Potala, and the palace-monastery is named after it. Koeppen says it has three peaks, but the illustration in Markham’s account of Manning’s journey (p. 256) shows three long summits rather than peaks. The hill is called Buddha-la by Huc (ii. 140), but Koeppen (ii. 341) is more correct in stating that Potala is the name of a sea-port on the river Indus, called Pattala by the Greeks, and now Tatta. There is a tradition that this Potala was the original home of the Sakya tribe (see p. 21 of this volume).&#160;<a class="footnote-backref" href="#fnref:p477-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p478-1">
+<p>Koeppen translates this by the German eau, but says it may also mean ‘ Hintere Berg.’ We rode to the foot of the mountain on which the palace is built, or out of which, rather, it seems to grow; but having ascended a few paces to a platform, were obliged to dismount. From here to the hall where the Grand Lama receives visitors is a long and tedious ascent. It consists of about four hundred steps, partly stone steps in the rocky mountain, and the rest mere ladders from story to story in the palace. Besides this, from interval to interval along the mountain, wherever the ascent is easy, there are stretches interspersed, where the path continues for several paces together without steps. At length we arrived at the large platform on which is built the hall of reception. There we rested awhile, arranged the presents, and conferred with the Lama’s Chinese interpreter. The Ti-mu-fu was in the hall with the Grand Lama. I was not informed of this until I entered, which occasioned me some confusion. I did not know how much ceremony to go through with one, before I began with the other. I made the due obéisance, touching the ground three times with my head to the Grand Lama, and once to the Ti-mu-fu. I presented my gifts, delivering the coin and the handsome silk scarf with my own hands into the hands of the Grand Lama. I then took off my hat, and humbly gave him my clean-shaven head to&#160;<a class="footnote-backref" href="#fnref:p478-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p479-1">
+<p>Messrs. Huc and Gabet failed in their attempt to obtain an interview with the Dalai Lama of 1846. is the St. Peter’s of Lamism (see p. 459).&#160;<a class="footnote-backref" href="#fnref:p479-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p480-1">
+<p>It may also mean temple of Lhassa and ‘ abode of gods,’ in which case La would be for Lha.&#160;<a class="footnote-backref" href="#fnref:p480-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p482-1">
+<p>Huc says ‘four leagues;’ Koeppen ‘drei meilen,’ which is incorrect.&#160;<a class="footnote-backref" href="#fnref:p482-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p483-1">
+<p>These are also mentioned by Sarat Chandra Das and by Markham (p. 130, note 3), and again, differently spelt, at p. 264, note 1. In the afternoon I had my first audience of the Tashi Lama, He is about forty years of age, of low stature, and inclining to be fat. His complexion is fairer than that of most Tibetans, and his arms are as white as those of a European ; his hair, which is jet black, is cut very short; his eyes are small and black. The expression of his countenance is smiling and good-humoured. He was upon his throne, formed&#160;<a class="footnote-backref" href="#fnref:p483-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p488-1">
+<p>For his services as an explorer and surveyor Nain Singh enjoys a Government pension, and has been awarded the gold medal of the Geographical Society. Sarat Chandra Das has been made a C.LE.&#160;<a class="footnote-backref" href="#fnref:p488-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p491-1">
+<p>My authority for all these details is Dr. Burgess’ Report.</p>
+<p>G g 2&#160;<a class="footnote-backref" href="#fnref:p491-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p494-1">
+<p>before them as offerings.&#160;<a class="footnote-backref" href="#fnref:p494-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p494-2">
+<p>Copies of these were made for me by a Sinhalese artist,&#160;<a class="footnote-backref" href="#fnref:p494-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p496-1">
+<p>pagoda are four chapels, having colossal figures of Buddha&#160;<a class="footnote-backref" href="#fnref:p496-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p496-2">
+<p>In this description I have chiefly followed Mr. Scott.&#160;<a class="footnote-backref" href="#fnref:p496-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p499-1">
+<p>high. Before the entrance stands a lofty flag-pole, forty</p>
+<p>? This description is based on Koeppen, ii. 234, and on the narrative of Sarat Chandra Das’ journey in 1881, 1882.&#160;<a class="footnote-backref" href="#fnref:p499-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p500-1">
+<p>Sarat Chandra Das mentions a‘ flag-pole forty feet high, on which are some inscriptions, two tufts of yak hair, and several yak and sheephorns.’ Possibly this may be the obelisk mentioned by Koeppen.&#160;<a class="footnote-backref" href="#fnref:p500-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p502-1">
+<p>form :—</p>
+<p>Our equipment was as usual a bundle of incense-sticks, clarified butter, and a few scarves. Our road turned westward by the side of @ long Mandong (see p. 380). I left it to my right-hand side, seeing that to have kept it on my left would have been heretical. A few hundred&#160;<a class="footnote-backref" href="#fnref:p502-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p502-2">
+<p>One of these is the terrific goddess Paldan (p. 491), worshipped by all Tibetans and Mongols, and identified with the goddess Kali.&#160;<a class="footnote-backref" href="#fnref:p502-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p504-1">
+<p>served for the next two. Lectures.&#160;<a class="footnote-backref" href="#fnref:p504-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p504-2">
+<p>My authority for this is Bishop Edward Bickersteth, the present Bishop in Japan.&#160;<a class="footnote-backref" href="#fnref:p504-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="lecture-xiv.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 13. LECTURE XIV">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+13. LECTURE XIV
+</div>
+</div>
+</a>
+<a href="lecture-xvi.html" class="md-footer__link md-footer__link--next" aria-label="Next: 15. LECTURE XVI">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+15. LECTURE XVI
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,605 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-ic-2308602-text/lecture-iii.html">
+<link rel="prev" href="lecture-ii.html">
+<link rel="next" href="lecture-iv.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a1322a3bfc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. LECTURE III - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-lecture-iii" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. LECTURE III
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Buddhism (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhism-in-its-connexion-with-brahmanism.html" class="md-nav__link">
+<span class="md-ellipsis">
+BUDDHISM, IN ITS CONNEXION WITH BRAHMANISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-for-pronunciation.html" class="md-nav__link">
+<span class="md-ellipsis">
+RULES FOR PRONUNCIATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhism.html" class="md-nav__link">
+<span class="md-ellipsis">
+BUDDHISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LECTURE II
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. LECTURE III
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-iii.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. LECTURE III
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-lecture-iii" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 LECTURE III
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LECTURE IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LECTURE V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LECTURE VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LECTURE VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. LECTURE VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. LECTURE IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. LECTURE X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. LECTURE XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. LECTURE XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. LECTURE XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. LECTURE XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. LECTURE XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. LECTURE XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. LECTURE XVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. LECTURE XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-lecture-iii" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 LECTURE III
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-lecture-iii">Chapter 2: LECTURE III<a class="headerlink" href="#chapter-2-lecture-iii" title="Permanent link">&para;</a></h1>
+<h2 id="21-lecture-iii">2.1 LECTURE III<a class="headerlink" href="#21-lecture-iii" title="Permanent link">&para;</a></h2>
+<p>PROBABLY most educated persons are aware that Buddhists have their own sacred scriptures, like Hindas, Parsis, Confucianists, Muhammadans, Jews, and Christians. It is not, however, so generally known that in one important particular these Buddhist scriptures, constituting the Tri-pitaka (p. 61), differ wholly from other sacred books. They lay no claim to supernatural inspiration, They contain the doctrines of Buddhism, but these are believed to be purely human—that is, they are held to be the product of man’s own natural faculties working naturally,</p>
+<p>The Tri-pitaka was never like the Veda of the Brahmans, believed to be the very ‘breath of God’!; the same care, therefore, was not taken to preserve every sound; and when at last it was written down the result was ' a more scholastic production than the Veda.</p>
+<p>Moreover, it was not composed in the Sanskrit of the Veda and Sastras—in the sacred language, the very<sup id="fnref:p93-1"><a class="footnote-ref" href="#fn:p93-1">1</a></sup> grammar and alphabet of which were supposed to come from heaven—but in the vernacular of the part of India in which Buddhism flourished, Indeed, it is a significant fact that while the great sages of Sanskrit literature and philosophy, such as Vyasa, Kumarila, and Sankara, in all probability spoke and taught in Sanskrit}, the Founder of Buddhism preferred to communicate his precepts to the people in their own vernacular, afterwards called Pali. Nevertheless, he never composed a single book of his own. In all probability he never wrote down any of his own precepts ; for if writing was then invented, it was little practised, through the absence of suitable materials. This is the more remarkable as Buddhism ultimately became an instrument for introducing literary culture among uncivilized races.</p>
+<p>All that Gautama did wasto preach his Dharma, ‘Law,’ during forty-five years of itineration, and oral teaching. It was not till some time after his death that his sayings were collected (p. 97), and still longer before they were written down. Itineration, recitation of the Law, and preaching were the chief instruments for the propagation of Buddhism.</p>
+<p>At present the Buddhist Canon is about as extensive as the Brahmanical?, and in both cases we are left in<sup id="fnref:p94-1"><a class="footnote-ref" href="#fn:p94-1">2</a></sup><sup id="fnref:p94-2"><a class="footnote-ref" href="#fn:p94-2">3</a></sup> doubt as to the date when the beoks were composed. How, then, did their composition take place ?</p>
+<p>All that can be said is that at three successive epochs after the Buddha's death, three gatherings of his followers were held for the purpose of collecting his sayings and settling the true Canon, and that a fourth assembly took place much later in the North.</p>
+<p>The first of these assemblages can scarcely with any fitness be called a Council. Nor can the fact of its meeting together in any formal manner be established on any trustworthy historical basis. It is said that a number of monks (about five hundred, called Mahasthavirah, ‘the'great elders, Pali Maha-thera) assembled in a cave called Sattapanni, near the then capital city of Magadha—Raja-griha, now Raj-gir—under the sanction of king Ajata-satru, during the rainy season immediately succeeding the death of Gautama, to think over, put tugether, and arrange the sayings of their Master, but not, so far as we know, to write them down.</p>
+<p>There, in all likelihood, they made the first step towards a methodical arrangement. But even then it is doubtful whether any systematic collections were composed. The assembled monks chose Kasyapa (or Maha-kasyapa, p. 47), the most esteemed of all the Buddha’s surviving disciples, as their leader, and chanted the Thera-vada (Sthavira-v’), ‘words of the elders,’ or precepts of their Founder preserved in the memory of the older men; the rules of discipline (Vinaya) being recited by Upali?, and the ethical precepts (Siitra), which constituted at first the principal Dharma? (par excellence, in contradistinction to the Vinaya), being imparted by Gautama’s favourite, Ananda (p. 47); while the philosophical doctrines—then undeveloped—were communicated by the president, Kasyapa. If any arrangement was then made it was probably in two collections—the Vinaya and Dharma (say about 400 B.¢.).</p>
+<p>In regard to the Dharma, two main lines were, in all likelihood, laid down as the basis of all early teaching. The first consisted of the four sublime verities, as they are called—that is, of the four fundamental truths originally taught by the Founder of Buddhism, namely, the inevitable inherence of suffering in every form of life, the connexion of all suffering with indulgence of desires, especially with craving for continuity of existence, the possibility of the cessation of sufferi ng by restraining lusts and desires, and the eightfold course leading to that cessation (see p. 44).</p>
+<p>The second line of doctrine probably consisted of an outline of the twelve-linked chain of causality (nidana), which traced back all suffering to a still deeper ori gin than mere lusts and desires—namely, to ignorance (p. 103).</p>
+<p>It is not, however, at all likely that any philosophical _ 7 Upili is said to have been originally the family barber of the Sakyas. Professor Oldenberg rightly remarks that this did not make him a man of low position, though he was probably the lowest in rank of all the early disciples of Gautama. or metaphysical doctrines were clearly and methodically formulated at the earliest assembly which took place soon after Gautama’s death. It is far more probable that the first outcome of the gathering together of the Buddha's disciples was the collecting of his precepts and the enforcing of rules of discipline for the monks, and this may have taken place soon after 400 B.C.</p>
+<p>After a time, certain relaxations of these rules or unauthorized departures from them (ten in number, such as reception of money-gifts, eating a second meal in the afternoon, drinking stimulating beverages, if pure as water in appearance’), began to be common. The question as to whether liberty should be allowed in these points, especially in the first, shook the very foundations of the community. In fact the whole society became split up into two contending parties, the strict and the lax, and a second Council became necessary for the restoration of order. All ten points were discussed at this Council, said to have consisted of 700 monks and held at Vaisali (Vesali, now Besarh), 27 miles north of Patna, about 380 B.c.2 The discussions were protracted for eight months, and all the ten unlawful relaxations<sup id="fnref:p97-1"><a class="footnote-ref" href="#fn:p97-1">4</a></sup><sup id="fnref:p97-2"><a class="footnote-ref" href="#fn:p97-2">5</a></sup></p>
+<p>It has been observed that this second Council stands in a relation to Buddhism very similar to that which the Council of Nicaea bears to Christianity.</p>
+<p>The exact date, however, of either the first or second assemblies cannot be determined with precision.</p>
+<p>Not long afterwards occurred the political revolution caused by the well-known Candra-gupta (= Sandrakottus)—sometimes called the first Asoka (or disparagingly, Kalasoka). This man, who was a low-born Sidra, usurped the throne and founded the Maurya ‘dynasty, after killing king Nanda and taking possession of Pataliputra (or Palibothra, now Patna, the then metropolis of Magadha or Behar), about 315 Bc. He extended the kingdom of Magadha over all Hindistan, and became so powerful that when Alexander’s successor, Seleukos Nikator (whose reign commenced about 312 B.c.), invaded India from his kingdom of Bactria, so effectual was the resistance offered by Gandra-gupta, that the Greek thought it politic to form an alliance with the Hindi king, and sent his own countryman, Megasthenes, as an ambassador to reside at his court.</p>
+<p>To this circumstance we owe the earliest authentic account of Indian customs and usages, by an intelligent observer who was not a native; and Megasthenes’ narrative, preserved by Strabo, furnishes a basis on which a fair inference may be founded that Brahmanism and Buddhism existed side by side in India on amicable terms in the fourth and third centuries B.C. There is even ground for believing that king Gandra-gupta himself favoured the Buddhists, though outward] y he never renounced his faith in Brahmanism.</p>
+<p>Gandra-gupta’s reign is thought to have lasted until 291 B.c., and that of his son and successor, Vindusara, from 291 to (say) about 260 B.c. Then came Gandra-gupta’s grandson, the celebrated Asoka (sometimes called Dharmagoka), who, though of Stdra origin, was perhaps the greatest Hindi monarch of India.</p>
+<p>It was about this period that Gautama Buddha's followers began to develope his doctrines, and to make additions to them in such a way that the Abhi-dharma or ‘further Dharma’ had to be added to the Satra which constituted the original Dharma (p. 56). Even in Gautama’s time there were great dissensions. Afterwards differences of opinion increased, so that before long eighteen schools of schismatic thought (p. 158) were established. The resulting controversies were very disturbing, and a third Council became necessary. It consisted of a thousand oldest members of the Order, and was held in the 16th or 17th year of Asoka’s reign at Patna (Patali-putra), about 244-242 B.C.</p>
+<p>This third Council was, perhaps, the most important; for through its deliberations the decision was arrived at to propagate Buddhism by missions. Hence missionaries, supported by king Asoka (see p. 66), were sent in all directions; the first being Mahinda (Mahendra), the king’s son, who carried the doctrine into Ceylon.</p>
+<p>Dr. Oldenberg has shown that in a part of the Tri-pitaka now extant, the first and second Councils are mentioned but not the third. The plain inference is that the portion of the Buddhist Canon in which the second Council is described cannot be older than that Council. Yet in all likelihood a great part of the Vinaya (including the Patimokkha and the Khandhaka, p. 62) was composed before the second Councilpossibly as early as about 400 B.c.—and the rest of the Canon during the succeeding century and a half before the third Council—that is, from 400 to 250 B.C. It was composed in the then vernacular language of Magadha (Magadhi), where all three Councils were held.</p>
+<p>It seems, however, probable that in each district to which Buddhism spread the doctrine of its founder was taught in the peculiar dialect understood by the inhabitants. It even appears likely that when Gautama himself lived in Kosala (Oudh) he preached in the dialect of that province just as he taught in Magadhi when he resided in Magadha. The Culla-vagga (V. 33. 1) makes him direct that his precepts should be learnt by every convert in the provincial dialect, which doubtless varied slightly everywhere. In time it became necessary to give fixity to the sacred texts, and the form they finally assumed may have represented the prevalent dialect of the time, and not necessarily the original Magadhi dialect?. This final form of the language was called Pali? (or Tanti). It<sup id="fnref:p100-1"><a class="footnote-ref" href="#fn:p100-1">6</a></sup><sup id="fnref:p100-2"><a class="footnote-ref" href="#fn:p100-2">7</a></sup> developed variations from the earlier Asoka inscription dialect, and from Magadhi Prakrit as now known.</p>
+<p>Some think that the Pali resulted from an artificial infusion of Sanskrit. It is said that nearly two-fifths of the Pali vocabulary consists of unmodified Sanskrit.</p>
+<p>At any rate, it was in this language that the Buddhist Law was carried (probably by Mahendra) into Ceylon, and the whole Canon is thought by some to have been handed down orally till it was written down there about 85 B.c. Oral transmission, we know, was common in India, but if edicts were written by Asoka (p. 67), why should not the Law have been written down also ?</p>
+<p>As, however, Pali was not spoken in Ceylon, the Pali commentaries brought by Mahendra were translated by him into Sinhalese, and the Pali originals being lost, were not retranslated into Pali till about the beginning of the fifth century of our era.</p>
+<p>Turning next to the final arrangement of the Pali Canon, we find that it resolved itself into three collections (called Tri-pitaka, Pali Tipitaka, ‘ Three baskets,’ the word pitaka, however, not occurring in the early texts), namely: 1. Vinaya, ‘discipline’ for the Order; 2. Sutra (Pali Sutta), ‘precepts,’ which at first constituted the principal Dharma, or moral Law (p. 56); 3. Abhi-dharma (Abhi-dhamma), ‘further Dharma,’ or additional precepts relative to the law and philosophy.</p>
+<p>This division was not logical, as each collection may treat of the subjects belonging to the others.</p>
+<p>Taking, then, in the first place, the Vinaya or discipline portion of the Buddhist bible, we ought to observe that a portion of it (the Patimokkha) is not only the oldest, but also the most important in its bearing on the whole theory of Buddhism. For, as we shall point out more fully hereafter, the Buddha's paramount aim was to convince others that to get rid of ignorance, gain knowledge, practise morality, and obtain deliverance, it was incumbent on a wise man to renounce married life and become a member of a monastic Order.</p>
+<p>Pure Buddhism, in fact, was pure monachism—implying celibacy, poverty, and mendicancy—and this could not be maintained without rules for discipline and outward conduct, which, as adopted by the Buddha, were simply a modification of the rules for the two religious orders of the Brahma-Cari and Sannydsi, already existing in Brahmanism.</p>
+<p>With regard to the classification of the Vinaya rules, they were divided into three sets: a. the Khandhaka, in two collections called Maha-vagga (Maha-varga), ‘great section,’ and Culla-vagga, ‘minor section’ (vagga =varga); 6, the Vibhanga (including the two works called Parajika and Paéittiya), or a systematic arrangement and explanation of certain ancient ‘release-precepts’ (pratimoksha-siitra, Pali Patimokkha) for setting free, through penances, any who had offended against the Order; ¢. Parivara-patha, or a comparatively modern summary of the above two divisions.</p>
+<p>Mark, however, that the Vinaya abounds in details of the life and teaching of Gautama.</p>
+<p>The second Pitaka, called Sutta (Sitra), ‘ precepts,’ contains the ethical doctrines which at first constituted the whole Buddhist Law. It consists of five Nikayas, or collections, viz. a. the Digha, or collection of 34 long suttas, among which is the Maha-parinibbana-sutta (one of the oldest parts of the Canon after the Patimokkha); b. the Majjhima, or collection of 152 suttas of middling length; c. the Samyutta, or collection of 55 groups of joined suttas, some of them very short ; d. the Anguttara, or miscellaneous suttas in divisions, which go on increasing by one (anga); e. the Khuddaka, or minor collection, consisting of fifteen works.</p>
+<p>According to one school, this fifth Nikaya is more correctly referred to the ALhi-dhamma Pitaka. In character, however, it conforms more to the Sutta. Of its fifteen works, perhaps the most important are the following six :—</p>
+<p>The Khuddaka-patha, ‘ short readings ;’ the Dhamma-pada, ‘precepts of the Law’ (or ‘steps of the Law,’ in twenty-six sections); the Jataka (with their commentaries), a series of stories relating to about 550! previous births of the Buddha (p. 111), which have formed the basis of many stories in the Pafida-tantra, fables of Asop, etc.; the Sutta-nipata, ‘collection of discourses ;’ the Thera-gatha (= Sthavira-g’), ‘verses or stanzas by elder monks ;’ Theri-gatha, ‘ verses by elder nuns.’</p>
+<p>The other nine are the Udina, containing 82 short suttas and joyous utterances of the Buddha at crises of his life; the Itivuttaka, ‘thus it was said’ (=ity ukta), 110 sayings of the Buddha; the Vimana-vatthu, on the mansions of the gods (which move about at will and sometimes descend on earth); the Peta-vatthu (=Preta-vastu, Peta standing for Preta and Pitri),<sup id="fnref:p103-1"><a class="footnote-ref" href="#fn:p103-1">8</a></sup> on departed spirits; the Niddesa, a commentary on the Sutta-nipita; the Pati-sambhida, on the supernatural knowledge of Arhats; the Apadina (Sanskrit Avadana), ‘stories about the achievements’ of Arhats; the Buddha-vansa, or history of the 24 preceding Buddhas (the Digha mentions only six) and of Gautama; the Gariya-pitaka, ‘ treasury of acts,’ giving stories based on the Jatakas, describing Gautama’s acquisition of the ten transcendent virtues (p. 128) in former births.</p>
+<p>The works included in this Sutta-pitaka frequently take the form of conversations on doctrine and morality, between Gautama, or one of his chief disciples, and some inquirer. As constituting the ethical Dharma, they are the most interesting portion of the Canon.</p>
+<p>With regard to the third Pitaka, called Abhi-dhamma (Abbhi-dharma, ‘further dharma’), which is held by modern scholars to be of later origin and supplementary to the Sutta (p. 62), it contains seven prose works?. Moreover, it was once thought to relate entirely to metaphysits and philosophy ; but this is now held to be an error, for all seven works treat of a great variety of subjects, including discipline and ethics. Metaphysical discussions occur, but it is probable that originally Buddha kept clear of metaphysics (see p. 98).</p>
+<p>Besides the numerous works we have thus described as constituting the Tri-pitaka or three collections of<sup id="fnref:p104-1"><a class="footnote-ref" href="#fn:p104-1">9</a></sup> works of the Southern Buddhists, there are the Pali commentaries called Attha-katha (Artha-katha, ‘telling of meanings'’), which were translated into Sinhalese, according to tradition, by Mahendra himself. Afterwards the original Pali text was lost and some of the commentaries were retranslated into Pali by Buddha-ghosha, ‘he who had the very voice of Buddha,’ at the end of the fourth and beginning of the fifth century of our era.</p>
+<p>The Maha-vanga or ‘history of the great families of Ceylon,’ a well-known work (written in Pali by a monk named Maha-naima in the fifth century and translated ‘by Turnour), gives an account of this writer?, It says that a Brahman youth, born near Buddha-Gaya in Magadha, had achieved great celebrity as a disputant in Brahmanical philosophy. This youth was converted by a Buddhist sage in India, and induced to enter the Buddhist monastic Order. He soon became renowned for his eloquence, and was on that account called Buddha-ghosha. He wrote a commentary, called Atthasalini, on the Dhamma-sangani, a work belonging to the Abhi-dharma. He also wrote a most valuable Pali compendium of Buddhist doctrine called Visuddhi-magga, ‘path of purity,’ and a commentary on the Dharma-pada containing many parables. He went to Ceylon about a.p. 430 for the purpose of retranslating the Sinhalese commentaries into Pali. His literary reputation stands very high in that island, and he was instrumental in spreading Buddhism throughout Burma.<sup id="fnref:p105-1"><a class="footnote-ref" href="#fn:p105-1">10</a></sup><sup id="fnref:p105-2"><a class="footnote-ref" href="#fn:p105-2">11</a></sup></p>
+<p>It may be noted that the two important Pali works, Maha-vanéa and Dipa-vansa (Dvipa-vanéa), perhaps the oldest extant histories of Ceylon, are also fairly authentic sources for Buddhistic history before Christ.</p>
+<p>Turn we now to the Mahayana or ‘Great Vehicle.’ This cannot be said to possess any true Canon distinct from the Tri-pitaka, though certain Nepalese Sanskrit works, composed in later times, are held to be canonical by Northern Buddhists.</p>
+<p>To understand this part of the subject we must revert to the great king Asoka. It is usual to call this second and more celebrated Asoka the Constantine of Buddhism. Being of Sidra origin he was the more inclined to favour the popular teaching of Gautama, and, as he was the first king who adopted Buddhism openly (about 257 B.c.) he doubtless did for Buddhism very much what Constantine did for Christianity.</p>
+<p>The Buddhist system then spread over the whole kingdom of Asoka, and thence over other portions of India, and even to some outlying countries. For gradually during this period most of the petty princes of India, from Peshawar and Kashmir to the river Kistna, and from Surat to Bengal and Orissa, if not actually brought under subjection to the king of Magadha, were compelled to acknowledge his paramount authority.</p>
+<p>This is proved by Aégoka’s edicts, which are inscribed on rocks and stone pillars? (the earliest dating from<sup id="fnref:p106-1"><a class="footnote-ref" href="#fn:p106-1">12</a></sup> about 251 B.c.), and are found in frontier districts separated from each other by enormous distances.</p>
+<p>These inscriptions are of the greatest interest and value, as furnishing the first authentic records of Indian history. They are written in a more ancient language than the Pali of Ceylon, and in at least three different dialects. Ten of the most important are found on six rocks and five pillars (Lats), though numerous other ‘monuments are scattered over Northern India, from the Indian Ocean to the Bay of Bengal, from the Vindhya range on the south to the Khaibar Pass on the north '.<sup id="fnref:p107-1"><a class="footnote-ref" href="#fn:p107-1">13</a></sup></p>
+<p>In these proclamations and edicts (one of which was ' addressed to the third Buddhist Council), king Asoka, who calls himself Priya-darsi (Pali Piya-dassi), issues various orders. He prohibits the slaughter of animals for food or sacrifice, gives directions for what may be called the first hospitals, i.e. for treating men and even animals medically, appoints missionaries for the propagation of Buddhist doctrines, inculcates peace and mercy, charity and toleration, morality and self-denial, and what is still more remarkable, enjoins quinquennial periods of national humiliation and confession of sins by all classes, accompanied by a re-proclamation of the Buddha's precepts. Asoka, in fact, became so zealous a friend of Buddhism, that he is said to have maintained 64,000 Buddhist monks in and around the country of Magadha, which was on that account called the land of monasteries (Vihara =the modern Bihar or Behar).</p>
+<p>No doubt it was Asoka’s propagation of Buddhism by missions in various countries—where it came in contact with and partly adopted various already existing indigenous faiths and superstitions—that led to the ultimate separation of the Buddhist system into the two great divisions of Southern and Northern.</p>
+<p>Indeed, the formation of a Northern School, as distinct from a Southern, became inevitable after the conversion of Kanishka, the Indo-Scythian king of Kashmir, who as Firoz Shah’s Lat; (2) another Pillar at Delhi, which was removed to Calcutta, but has recently been restored; (3) the Pillar at Allahabad, a single shaft without capital, of polished sandstone, thirty-five feet in height ; (4) the Pillar at Lauriya, near Bettiah, in Bengal; (5) the Pillar at another Lauriya, seventy-seven miles north-west of Patna. came from the North, and became a zealous Buddhist. He probably reigned in the second half of the first century (4.D.), and extended his dominions as far as Gujarat, Sindh, and even Mathura (see p. 167, note 2).</p>
+<p>It was during Kanishka’s reign that a fourth Council’ was held at Jalandhara in Kashmir, under Parsva and Vasu-mitra. It consisted of 500 monks, who composed three Sanskrit works of the nature of commentaries (Upadega, Vinaya-vibhasha, Abhidharma-vibhasha) on the three Pali Pitakas. These were the earliest books of the Maha-yana or Northern School, which afterwards formulated its more developed doctrines on the Indus, while the Pali Canon of the South represented the true doctrine promulgated on the Ganges. _</p>
+<p>Kashmir was a centre of Sanskrit learning, and Kanishka, who was a patron of it, became to Northern Buddhism what Asoka had been to Southern. Hence in process of time other Northern Buddhist books were written in Sanskrit, with occasional Gathas or stanzas in an irregular dialect, half Sanskrit, half Prakrit.</p>
+<p>It is usual to enumerate nine Nepalese canonical scriptures (Dharmas) :—1. Prajiia paramita, ‘transcendent knowledge,’ or an abstract of metaphysical and mystic philosophy ; 2. Ganda-vytha; 3. Dasa-bhimisvara (describing the ten stages leading to Buddhahood); 4. Samadhi-raja ; 5. Lankavatara ; 6. Saddharma-pundarika, ‘Lotus of the True Law;’ 7. Tathagata-guhyaka (containing the secret Tantric doctrines); 8. Lalita-vistara (giving a legendary life of Buddha);<sup id="fnref:p109-1"><a class="footnote-ref" href="#fn:p109-1">14</a></sup> 9. Suvarna-prabhasa. The eighth is probably as old as the 2nd century of our era, and next comes the sixth. Tibetan translations were made of all of them. These extend to 100 volumes and are collectively called Kanjur (strictly Ka-gyur or Kan-gyur). We owe our knowledge of these to the indefatigable Hungarian traveller, Alexander Csoma de Korés (see p. 326, 1).</p>
+<p>Copies of the Sanskrit works were brought to England by Mr. B. H. Hodgson. The sixth has been translated by Burnouf and recently by H. Kern. Dr. Rajendra-lala-mitra has edited the eighth. As to the non-canonical works M. Senart has edited part of the Maha-vastu, and Professor E. B. Cowell and Mr. R. A. Neil, the Divyavadina. They contain interesting old legends —some about the achievements of Asoka, some about Buddha himself, some perhaps from lost Vinaya books.</p>
+<p>As to the Pali written character, it is a question whether that current in the holy land of Buddhism, or in Ceylon, or in Siam (Kambodia), or in Burma—that is, Devanagari, Sinhalese, Kambodian, or Burmeseshould be used. Many think Burmese most suited to it, and in Europe the Roman character is preferred.</p>
+<p>It should be added that the recitation (Bhana, Sanskrit root Bhan, ‘to speak ;’ in Sinhalese spelt Bana) of the Law is one of the principal duties of monks, the reciter being called Bhanaka. A peculiar mode of intoning is called Sara-bhafifia (sara=svara). The Buddha, they say, is not extinct, for he lives in the Dharma and in the Sangha, in the Law and in the Brotherhood of monks who recite it. Hence the importance of recitation in the Buddhist system (p. 84).</p>
+<p><em>Scan pages 93–110 of the <a href="https://www.indianculture.gov.in/rare-books/title=Buddhism,_in_its_Connexion_with_Brahmanism_and_.../nid=2308602">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p93-1">
+<p>The Satapatha-brahmana (p. 1064) and the Brihad-aranyaka Upanishad (p. 455) affirm that the Rig- Yajur- Sima- and Atharvaveda, the Upanishads, Itihasas, and Puranas were all the breath (nihévasitani) of the Supreme Being. And Sayana, the well- known Indian Commentator on the Rig-veda, speaking of the Supreme Being in his Introduction, says, Yasya nibavasitam Vedah, ‘ whose breath the Vedas were.’&#160;<a class="footnote-backref" href="#fnref:p93-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-1">
+<p>How else can we account for Panini’s applying the term Bhash&amp; to colloquial Sanskrit? Professor E, B. Cowell holds that Panini’s standard is the Brahmana language as opposed to the Samhita of the Veda and to Loka or ordinary usage.&#160;<a class="footnote-backref" href="#fnref:p94-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-2">
+<p>According to Professor Rhys Davids, the Pali text of the whole Tri-pitaka, or trae Canon of Buddhist Scripture, contains about twice as many words as our Bible; but he calculates thut an English translation, if all repetitions were given, would be about four times a8 long. I should state here that in this chapter Koeppen, Childers, Rhys Davids, Oldenberg and others have been consulted, though I have not failed to examine the original Pali documents myself. ? Professor Oldenberg, in his preface to his edition of the Mah&amp;- vagga, shows that in early times there were only two divisions of the Pitaka, one called Vinaya and the other Dharma (Dhamma), which were often contrasted. were finally prohibited.&#160;<a class="footnote-backref" href="#fnref:p94-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-1">
+<p>The ten usually enumerated are the three above-named and seven others, viz. power of admitting to the Order and confession in private houses, the use of comfortable seats, relaxation of monastic rules in remote country places, power of obtaining a dispensation from the Order after the infringement of a rule, drinking whey, putting salt aside for future use, power of citing the example of others as a valid excuse for relaxing discipline.&#160;<a class="footnote-backref" href="#fnref:p97-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-2">
+<p>According to Professor Oldenberg’s calculation. The date is doubtful. A round number (say 350 B.C.) might be given.&#160;<a class="footnote-backref" href="#fnref:p97-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p100-1">
+<p>Professor Oldenberg places the locality of the Pali on the eastern coast of Southern India in the northern part of Kalinga (Puri in Orissa), and would therefore make it an old form of Uriya. That country he thinks had most frequent communications with Ceylon.&#160;<a class="footnote-backref" href="#fnref:p100-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p100-2">
+<p>Professor Childers thought that Pali merely meant the language of the line or series of texts, the word pali like tanti meaning ‘ line.’ Pali varies from the Prakrit of the Inscriptions, and from that of the dramas, and from that of the Jainas (which is still later and called Ardba-migadhi) by its retention of some consonants and infusion of Sanskrit. The Gatha dialect of the northern books is again different.&#160;<a class="footnote-backref" href="#fnref:p100-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-1">
+<p>eco is a round number. The text of the Jitakas has been edited by Fausbéll and translated by Rhys Davids and others. See a specimen at p. r12.&#160;<a class="footnote-backref" href="#fnref:p103-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p104-1">
+<p>The seven are called : 1. Dhamma-satigani, ‘enumeration of conditions of existence,’ edited by Dr. E. Miller; 2. Vibhanga, ‘ explanations ;’ 3. Katha-vatthu, ‘discussions on one thousand controverted points ;’ 4. Puggala-pafifiatti, ‘ explanation of personality ;’ 5. Dhatu-katha, ‘account of elements ;’ 6. Yamaka, ‘ pairs ;’ 7. Patthana, ‘causes.’&#160;<a class="footnote-backref" href="#fnref:p104-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-1">
+<p>A list of these is given in Childers’ Dictionary.&#160;<a class="footnote-backref" href="#fnref:p105-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-2">
+<p>See Introduction to Buddha-ghosha’s Parables, by Profesgor Max Miller; Turnour’s MahS-vania, pp. 250-253. _- af&#160;<a class="footnote-backref" href="#fnref:p105-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-1">
+<p>They are in two quite distinct kinds of writing. That at Kapurda-garhi—sometimes called Northern Asoka or Ariano-Pali—is clearly Semitic, and traceable to a Phoenician source, being written from right to left. That at Girnar, commonly called Southern Asoka or Indo-Pali, is read from left to right, and is not so clearly traceable. Tf it came from the west it probably came through a Pahlavi channel, and gave rise to Devanagari. General Cunningham and others believe this latter character to have originated independently in India. James Prinsep was the first to decipher the inscription character.&#160;<a class="footnote-backref" href="#fnref:p106-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p107-1">
+<p>See Dr. R. N. Cust’s article in the ‘ Journal of the National Indian Association’ for June, 1879, and one of his Selected Essays, and General Sir A. Cunningham's great work, ‘The Corpus Inscriptionum Indicarum.’ The General reckons thirteen rock inscriptions, seventeen cave inscriptions, and six inscribed pillars.</p>
+<p>The eight most important rock inscriptions are those on (1) the Rock of Kapurda-garhi(at Shabbaz-garhi), in British Afghanistan, forty miles east-north-east of Peshawar—this is in the Ariano-Pali character; (2) the Rock of Khilsi, situated on the bank of the river Jumné, just where it leaves the Himalaya mountains, fifteen miles west of the hillstation of Musgourie ; (3) the Rock of Girnar, half-a-mile to the east of the city of Junagarh, in Kathiawar; (4) the Rock of Dhauli, in Kuttack (properly Katak), twenty miles north of Jagan-n&amp;th ; (5) the Rock of Jaugada, in a large old fort eighteen miles weat-north-west of Ganjam in Madras; (6) Bairat; (7) Rapnith, at the foot of the Kaimur range; (8) Sahasaram, at the north-east end of the Kaimur. The second Bairat inscription is most important as the only one which mentions Buddha by name.</p>
+<p>The five most important pillars are: (1) the Pillar at Delhi known&#160;<a class="footnote-backref" href="#fnref:p107-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p109-1">
+<p>Hiouen Thsang states that the three commentaries were engraved on sheets of copper and buried in a Stipa. Beal, L. 152-156.&#160;<a class="footnote-backref" href="#fnref:p109-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="lecture-ii.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. LECTURE II">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. LECTURE II
+</div>
+</div>
+</a>
+<a href="lecture-iv.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. LECTURE IV">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. LECTURE IV
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

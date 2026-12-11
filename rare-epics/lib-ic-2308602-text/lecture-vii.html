@@ -1,0 +1,640 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-ic-2308602-text/lecture-vii.html">
+<link rel="prev" href="lecture-vi.html">
+<link rel="next" href="lecture-viii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a1322a3bfc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. LECTURE VII - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61-lecture-vii" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. LECTURE VII
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Buddhism (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhism-in-its-connexion-with-brahmanism.html" class="md-nav__link">
+<span class="md-ellipsis">
+BUDDHISM, IN ITS CONNEXION WITH BRAHMANISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-for-pronunciation.html" class="md-nav__link">
+<span class="md-ellipsis">
+RULES FOR PRONUNCIATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhism.html" class="md-nav__link">
+<span class="md-ellipsis">
+BUDDHISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LECTURE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LECTURE IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LECTURE V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LECTURE VI
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. LECTURE VII
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-vii.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. LECTURE VII
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-lecture-vii" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 LECTURE VII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lecture-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. LECTURE VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. LECTURE IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. LECTURE X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. LECTURE XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. LECTURE XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. LECTURE XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. LECTURE XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. LECTURE XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. LECTURE XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. LECTURE XVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. LECTURE XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-lecture-vii" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 LECTURE VII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6-lecture-vii">Chapter 6: LECTURE VII<a class="headerlink" href="#chapter-6-lecture-vii" title="Permanent link">&para;</a></h1>
+<h2 id="61-lecture-vii">6.1 LECTURE VII<a class="headerlink" href="#61-lecture-vii" title="Permanent link">&para;</a></h2>
+<p>Changes in Buddhism and its disappearance from</p>
+<p>India.</p>
+<p>In the preceding Lectures I have confined myself chiefly to the consideration of what may be called true Buddhism as taught by its Founder and as developed by his immediate followers and disciples during the first two or three centuries of its existence in the land of its birth, India.</p>
+<p>To attempt an explanation of all the subsequent phases of Buddhism would, as I have before stated, require the command of unlimited time. All I can hope to accomplish in the concluding Lectures is to give a very general idea of the nature of the changes Buddhism underwent before it died out in India, and of its corruptions in some of the countries bordering on India and in North-eastern Asia.</p>
+<p>And I may add that those who desire correct views on this subject, ought not to trust to mere inferences and theories founded on a critical perusal of the so-called Sacred Books of the Buddhists. For it is certain that without any practical experience of what Buddhism has become in modern times—I mean such an experience as can only be gained by residing or travelling in countries where Buddhism now prevails—the mere study of its ancient scriptures is likely to be misleading.</p>
+<p>At the same time book-knowledge is indispensable, and it is essential to bring to the study of later Buddhism a scholarlike acquaintance with Sanskrit and Pali. Even a knowledge of Tibetan ought to be added. Nor ought the inquirer to be ignorant of the science of comparative religion, seeing that the principles of that science may throw light on many difficult questions.</p>
+<p>For example, a student of comparative religion will be prepared to expect that all religious systems will diverge more or less from their original type in the hands of enthusiastic disciples, who are ever inclined to amplify their master’s teaching and to explain it differently according to each man’s peculiar temperament and mental bias, until in the end the original deposit of simple doctrine becomes overlaid with layer upon layer of adventitious matter.</p>
+<p>Nor will he be surprised to find that the tendency of every religious movement is towards deterioration and disintegration. Nor will it appear strange to him that the chief conservative force is antagonism. As time goes on disagreements among the followers of any great leader seem to be inevitable, and always lead to sectarian divisions and subdivisions. Yet it is this opposition of religious parties that usually operates to mitigate the worst extremes of corruption, and tends to bring about re-forming movements,</p>
+<p>Even the progress of Christianity—as history shows too well—furnishes illustrations of the law of deteriora tion, disintegration, and re-formation. At all events, it is certain that no mere study of the New Testament is likely to give a true idea of the varying condition of the Christian religion as exhibited at the present day in different parts of the world.</p>
+<p>But here it is important to caution the student of religions against forcing a comparison between two systems of doctrine like Christianity and Buddhism, which are radically and essentially opposed to each other.</p>
+<p>The unchristianlike incrustations and divisions which have marred the original teaching of the Head of our religion exist in spite of Christianity. They are not the result of any development of its first principles; whereas, on the contrary, the corruptions and schisms of Buddhism are the natural and inevitable outcome of its own root-ideas and fundamental doctrines.</p>
+<p>In proof of this let us revert for a moment to the insight we have gained into the origin of Buddhism.</p>
+<p>It will be seen that the most remarkable feature of the Buddha’s teaching, so far as it has been stated in the preceding Lectures, was that he altogether ignored the existence in human nature of any spiritual aspirations, affections, or instincts higher than or distinct from the natural aspirations, affections, and instincts of humanity; and of any force outside of human nature capable of aiding a man’s own efforts in his struggle for salvation. Not that he reviled, or poured contempt on the religion prevalent among his fellow-countrymen, but that he found no place in his system for an external Ruler and Controller of the Universe, and would have stultified his own teaching had he acknowledged a Supreme Creator, guiding and upholding all things by His will, and always at hand to co-operate with His creatures and listen to their supplications.</p>
+<p>If it were possible, in short, to condense into a categorical statement the scattered utterances of a man whose teaching was rarely dogmatic, we might affirm that it was to the effect that for any man to depend on a Being higher than himself, or to centre the noblest affections of his nature on a merciful, just, and holy God, whose presence he yearned for, whose aid he prayed for, and to whose image he longed to be assimilatedwas a mere delusion, though perhaps a harmless one. He therefore set aside every supposed supernatural revelation as useless and incapable of proof. He prescribed no prayer, he enjoined no form of worship, he established no real church, and instead of a priesthood or clergy, ordained to aid men in their progress heavenwards or to console them in the trials of life, he founded an Order of Monks pledged to denounce human life as not worth living, and bound to abstain from all participation in human affairs.</p>
+<p>It is true that he deserves commendation for having substituted moral conduct for useless superstitious rites, but his moral code had no other aim than the suppression of lusts and desires (p. 139, note 2), and his peculiar stoical philosophy had no other object than the removal of the ignorance which obstructed the path to true knowledge—the knowledge that all life is fraught with pain and misery, and not worth perpetuating.</p>
+<p>It is admitted, too, that its moral precepts were of a high order; but it promised man no divine aid in observing them, it supplied him with no motive power except the selfish hope of benefiting himself in future states of corporeal existence, and it provided no remedy in case his attempts to obey its injunctions ended in failure. How, indeed, could it do any of these things when its only idea of sin was not the infraction of God’s law, but the commission of an act fraught with evil consequences to the doer ?</p>
+<p>Furthermore, it was guilty of the inconsistency of bidding a man cherish a fellow-feeling for others and diligently engage in all good works, while it made his true salvation depend on his giving up all love for wife and children, and setting before himself, as his final goal, a condition of absolute indifference and inactivity.</p>
+<p>What, therefore, I am at present concerned to point out is that, if the essential doctrines of primitive Buddhism were of the character thus summarized, a rebound from one extreme to another became inevitable, and that such a reaction was due to the very nature of the original teaching of its Founder. In point of fact it was not a development that took place, but a recoillike the recoil of a spring held down for a time by a powerful hand and then released. And this resulted from the simple working of the eternal instincts of humanity, which insisted on making themselves felt notwithstanding the unnatural restraint to which the Buddha had subjected them; so that every doctrine he taught developed by a kind of irony of fate into a complete contradiction of itself.</p>
+<p>Let us take a few examples :-—</p>
+<p>Buddhism, we know, started with the doctrine that all idea of marriage, or of happy home-life, was to be abandoned by wise men—by all who aimed at becoming true Buddhists; in direct contradistinction, we may note, to the primary Christian truth that it is not good for created man to be alone, and that therefore his Creator created a help meet for him—a truth confirmed.in a remarkable manner by the Founder of the Christian Church when He gave the first sign of His divine commission at a marriage.ceremony. “What, then, followed on the Buddha's original unnatural teaching in regard to marriage ?</p>
+<p>Of course an immediate result was that, although according to the Buddha’s ordinance any one who aimed at perfect sanctity was bound to lead a celibate life, the rule against marriage was admitted to be inapplicable to the majority of human beings living in the world. The mass of the people, in short, were necessarily offenders against the primary law of Buddhism. Though called lay-Buddhists, they were not ‘wise men’ in the Buddhist sense of the term (pp. 86, 88). There is even evidence that among certain monkish communities in Northern countries the law against marriage was soon relaxed. It is well known that at the present day Lamaseriés in Sikkim and Tibet swarm with the children of monks, though called their nephews and nieces. And far worse than this, Buddhism ultimately allied itself with Tantrism or the worship of the female principle (Sakti), and under its sanction encouraged the grossest violations of decency and the worst forms of profligacy.</p>
+<p>It was the same in regard to the unnatural vow of<sup id="fnref:p193-1"><a class="footnote-ref" href="#fn:p193-1">1</a></sup> poverty. Monasteries and Lamaseries now possess immense revenues, and monks are often wealthy men.</p>
+<p>Then again, what resulted from the Buddha’s ignoring the existence of a God, and telling his disciples to abstain from depending on any Being higher than what man himself could become? Of course this was opposed to every man’s innermost sense of his own needs and of his own nature. For man is so constituted that, unless his faculties become perverted or distorted, he cannot be happy without loving and trusting a Being higher than himself. Nor can man in his secret heart regard either himself or any one of his fellow-men as a being worthy of his highest adoration. Nor can he set his affections on a blank or an abstraction. And so, in spite of the Buddha's teaching, his followers would act on their own convictions. They would believe in beings higher than themselves; if not in a personal Creator knowable and lovable by themselves who takes the initiative in loving His creatures and is the proper object of their loftiest affections. It was on this account that they ultimately converted the Buddha himself into the very God he denied, calling him ‘The chief god of all the gods’ (Devatideva).</p>
+<p>Again, what was the effect of the Buddha’s leading _ men to believe that all supernatural revelation was unneeded—that all enlightenment came from within, and that every man was competent to think out true knowledge for himself by the exercise of his own reasoning powers, in the way that the Buddha himself had done?</p>
+<p>Of course the result was that the generality of men who shrank from the effort of thinking out truth for themselves, and were wholly destitute of any faculty for doing so, insisted on believing in a revelation from an external power, and ended in attributing infallibility to the Buddha’s own teaching, and worshipping the Law of Buddhism—as a visible embodiment of their deceased teacher—with all the ardour of enthusiastic bibliolatrists.</p>
+<p>Furthermore, what followed on the Buddha's denying that any prayer, however earnest, could have any power to modify the operation of natural laws ?</p>
+<p>Of course men longed for some form of supplication to a higher power, and so the Buddha’s disciples not only composed prayer-formularies, but invested the mere letters and syllables of such forms with an efficacy which no other body of religionists has ever thought of attributing to prayer of any kind (p. 371).</p>
+<p>They not only repeated mystical sentences, which were called prayers, though really mere charms, believing that an occult virtue was inherent in the words, but invented a method of manufacturing such sentences (Dharani) like marketable commodities.</p>
+<p>They fabricated prayers, in fact, by machinery, inscribing them on wheels or on rolls inserted in cylinders, _which in the present day are made to revolve by hand or by the force of water and wind, and will possibly, with the spread of science, be impelled by steam-power, so that each revolution may count for an infinite number of repetitions, and be set down to the credit of the owner or manager of the mechanism.</p>
+<p>Yet again, what was the inevitable consequence of the Buddha’s rejection of the doctrine that any benefit could accrue to human beings from religious services conducted by regularly ordained priests, and of his instituting in their stead an Order of Monks, who were little better than a community of drones, contributing nothing to the wealth of the world, doing nothing of any utility to any one, and taught to regard inaction as the path of true wisdom ?</p>
+<p>Naturally, men craved for spiritual helpers, guides, and intercessors, and so by degrees these very monks conducted elaborate religious services, and a complicated hierarchy was organized in Tibet, even more intricate and far-reaching in its ramifications than that of the modern Romish Church.</p>
+<p>And once more, what resulted from the Buddha's objection to provide visible images and material objects of worship, with a view to stimulate devotion or aid meditation ?</p>
+<p>Of course concrete and objective Buddhism of some kind became a necessity. It became essential to make concessions to the weakness and infirmity of human nature, which required external aids, and declined to be devoted to an ideal void, or to meditate on a pure abstraction. Even the Founder of Buddhism himself seems to have felt, as we shall see, that his hold on the memory of his followers would depend on their venerating certain objects and symbols after his death. Unhappily for the purity of Buddhism, but quite in conformity with the inveterate tendencies of humanity, the Buddha’s disciples pushed veneration of external objects to an extreme. They were not contented with mere reverence shown to the relics of the Buddha's burnt body and the shrines containing them. They worshipped the tree under which he attained Buddhahood, the seat on which he sat, the prints of his feet, his shadow supposed to be impressed on rocks, the utensils he used, the books containing the Law, the wheel which symbolized both the propagation and the character of his doctrine, and finally bowed down before carved representations of his body and images of all kinds (p. 467).</p>
+<p>In Buddhist countries idols are far more numerous than among any other idolatrous people in the world.</p>
+<p>Lastly, what resulted from the Buddha’s teaching that the ultimate end to which men’s efforts ought to be directed was Nirvina—that is, the total extinction of all individual existence and personal identity ?</p>
+<p>Of course men instinctively recoiled from utter self-annihilation, and so the Buddha’s followers ended in changing the true idea of Nirvana and converting it from a condition of non-existence into a state of hazy beatitude in celestial regions, while they encouraged all men—whether monks or laymen—to make a sense of dreamy bliss in heaven, and not total extinction of life, the end of all their efforts.</p>
+<p>But it was not only this natural and inevitable recoil to the opposite extreme that ultimately brought about an entire change in primitive Buddhism. Another cause must also be taken into account.</p>
+<p>We have already explained the nature of the tie which bound Buddhism to Brahmanism, from the first day on which Gautama sat as a disciple at the feet of the Brahman philosophers Udraka and Alara (p. 29)- Now, although this tie was soon loosened, and although the Buddha struck out a line of his own, and a separation took place, yet the two systems stood on so much common ground that they were always ready to draw together again.</p>
+<p>At all events, it is probable that one system never expelled the other, and that the constant attrition and contact which took place between Brahmanism and Buddhism, led to a considerable splitting up of the original fabric of Buddhism, involving, of course, many divisions and subdivisions of Buddhistic thought, some of which were closely allied to the later developments of Brahmanical philosophy.</p>
+<p>In the Sarva-darsana-sangraha four principal sects of Buddhism are enumerated, which must have taken root early on Indian soil.</p>
+<p>These four were the Vaibhashika, Sautrantika, Madhyamika, and Yogaéara, Of these the first two with their subdivisions? were realistic, and were established —though not perhaps thoroughly formulated and systematized—in very early times, long before the council of Kanishka; while the two later schools are described as idealistic, the Madhyamika being a Buddhistic form of the Vedanta philosophy, and the Yogaéara agreeing generally with the Yoga system.</p>
+<p>Indeed there is good evidence that Buddhism developed in India a greater number of schools and phases<sup id="fnref:p198-1"><a class="footnote-ref" href="#fn:p198-1">2</a></sup> of thought than Brahmanism itself. . Some authorities enumerate eighteen divisions (corresponding perhaps to the eighteen original disciples, pp. 47-73) which existed in king Kanishka’s time—that is, in the first century of our era, while others specify thirty-two; and in the fourth century we find the Chinese traveller Fa-hien (p. 160) making allusion to as many as ninety-six (Dr. Legge’s translation, p. 62).</p>
+<p>We cannot wonder then that the author of the Sarva-darsana-sangraha expressed himself in rather strong language to the following effect :—</p>
+<p>‘Though the venerated Buddha be the only one teacher, his disciples are manifold ; just as when the sun has set, the thief and other evil doers, the theological student and others understand that it is time to set about their occupations, according to their several inclinations.’</p>
+<p>Yet, after all, it was chiefly in the North, and in consequence of the council held by Kanishka, India’s greatest Buddhist king after Asoka! (see p. 69), that the original features of Buddhism underwent the greatest change and became overlaid with coating after coating of extraneous matter. It was there, in Northern regions, in the valley of the Indus, that the Protean system called Maha-yana arose, and grew, by the operation of the usual laws of accretion, conglomeration,<sup id="fnref:p199-1"><a class="footnote-ref" href="#fn:p199-1">3</a></sup> disintegration, and reintegration, into a congeries of heterogeneous doctrines, including the worship of Bodhi-sattvas, deified saints, and personal gods,</p>
+<p>Naturally the adherents of this wider method spoke disparagingly of the simpler system prevalent in the South, whose sacred books were the Tri-pitaka of Ceylon written in the ancient vernacular (Pali). That system they designated Hina-yina, ‘the Lesser method,’ not denying however that their own enlarged system grew out of and included the simpler one.</p>
+<p>There arose, too, a third method, or ‘vehicle’ of salvation, called ‘the Middle method ’ (Madhyama-yana). This, however, is not so well known, and, being a compromise between the other two, never gained many adherents, though it is still recognised in Tibet—the Tibetans often speaking of Tri-yana, or ‘the three vehicles,’</p>
+<p>At all events, it is only necessary for practical purposes to recognize the distinction of the Great and Little Vehicle—the Maha-yana! and the Hina-yana. And it may be stated generally that the inhabitants of Neral, Tibet, China, Manchuria, Mongolia, and Japan have always shown a preference for the Maha-yana, or ‘Great Vehicle, while the people of Ceylon, Burma, and Siam have always preferred the ‘ Little Vehicle.’</p>
+<p>At the same time, it is important to note that while the Buddhists of Northern countries are supposed to be disciples of the Maha-yana or Great Way of<sup id="fnref:p200-1"><a class="footnote-ref" href="#fn:p200-1">4</a></sup> Salvation, the Buddhism of each Northern country differs greatly from that of the other, and that the countries nearest to India have still further complicated the Mahi-yana system by adopting mystical doctrines, and introducing magic and other practices supposed to aid in the acquisition of supernatural powers.</p>
+<p>It must also be borne in mind that, although the Maha-yana or Great Method originated on the Indus, and the Hina-yana or Little Method, on the Ganges, the two streams of teaching were not always confined to these two areas, even on Indian soil.</p>
+<p>In point of fact they were often intermixed, and the changes thus brought about in Buddhism will become more evident by referring to the narratives of three well-known Buddhist travellers from China.</p>
+<p>Buddhism was introduced into China between 58 and 75 of our era!, but it was not till much later that Chinese pilgrims visited India—the holy land of Buddhism.</p>
+<p>The first traveller of whom we have any record was a certain Chinese Buddhist monk named Fa-hien, who set out on a pilgrimage to India about the year 399 of our era, with the definite object of searching for and carrying back to China complete copies of the Vinaya or Rules of discipline for the Order. He wrote a very simple and straightforward account of his travels’— which lasted for fourteen years—and of his visits to all the spots in India held most sacred by Buddhists. He<sup id="fnref:p201-1"><a class="footnote-ref" href="#fn:p201-1">5</a></sup><sup id="fnref:p201-2"><a class="footnote-ref" href="#fn:p201-2">6</a></sup> was followed by a Chinese traveller of less mark, named Sung Yun, who started about 518 a.D., and seems to have ended his journey at Peshawar, or at least not to have penetrated much further South. Peshawar, we know, was a great Buddhist centre, and there was a fine Stipa there, containing the alms-bowl of Buddha. Then after another interval a much more celebrated Chinese pilgrim named Hiouen Thsang? started for India (a. p. 629-644). The narrative of his travels for about fifteen years is perhaps the best known and most commonly quoted of the three. In Chang Yueh’s preface? to these travels Hiouen Thsang is described as ‘a Doctor of the three Pitakas, and is said to have translated 657 works from the original Sanskrit. In all the districts through which he journeyed he learnt the dialects and investigated the deep secrets of religion.’</p>
+<p>All three travellers give information in regard to the prevalence of Buddhism in India up to the seventh century of our era, and the narratives of two—Fa-hien and Hiouen Thsang—are invaluable for the light they throw on the changes which Buddhism underwent in the interval of their travels. Here and there the pilgrims exaggerate, especially when they venture on numerical statistics or write from hearsay; but on the whole their accounts may be accepted, and we learn that Hiouen Thsang found some monasteries in ruins which were flourishing in Fa-hien’s time, and that the Maha-<sup id="fnref:p202-1"><a class="footnote-ref" href="#fn:p202-1">7</a></sup><sup id="fnref:p202-2"><a class="footnote-ref" href="#fn:p202-2">8</a></sup> yana had supplanted the earlier form of Buddhism, or rather co-existed with it in many parts of the South as well as of the North, and was to be found even in Ceylon?</p>
+<p>And this brings us face to face with the greatest change of all—the total dying out of Buddhism in the place of its origin. How is it to be accounted for that no adherents of either the greater or lesser Buddhist systems—of either the Maha-yana or Hina-yana—are to be found in India at the present moment ?</p>
+<p>The problem is difficult of solution, and I can only offer a few suggestions for its elucidation.</p>
+<p>In the first place, I think it may be confidently asserted that the disappearance of Buddhism from India was a very gradual process, and unattended by any serious or violent religious revolution.</p>
+<p>We have already alluded to the tolerant, liberal, and eclectic spirit which has characterized Buddhism evet since the period of its first promulgation at Benares.</p>
+<p>Such toleration of the doctrines and ideas of co-exist- — ing systems had its advantages, especially in the early stages of the Buddhistic movement. It certainly had a prophylactic effect in warding off violent attacks, and helped to promote the diffusion of Buddhism throughout the numerous countries to which it ultimately spread. In India itself, as we have already seen, Buddhism was never aggressive or combative. Its motto everywhere was persuasion and conciliation. Composure, tranquillity, and absence of acrimony were stamped on all its features. The very foundation on which it was reared—the very establishment of a celibate monastic Order, by means of which true knowledge was to be propagated—had in it something altogether agreeable to the spirit and usages of Brahmanism.</p>
+<p>We have seen, too, that the Buddha took care to show his respect for Brahmanical traditions, even while promulgating a philosophical theory and preaching doctrines opposed to all sacerdotalism, priestly privileges, supernatural revelation, and Vedic ceremonial.</p>
+<p>It does not, of course, follow that the great teacher, to whom the majority of Asiatic races have for centuries looked as their chosen example, had not the courage of his opinions, and was not competent to fill the réle of a religious reformer.</p>
+<p>The real fact was that he was too wise to enter upon any open crusade against inveterate customs and ideas. The peculiar calm of an Indian atmosphere, though occasionally disturbed by political storms sweeping from distant regions, has rarely been stirred by violent religious antagonisms, The various currents of Hindi religious life have flowed peacefully side by side, and reformers have generally done their work quietly. As for Gautama, there can be little doubt that his whole career was stamped with the impress of his early surroundings, and that he imbibed his tolerant ideas from the Brahmanism in which he had been trained.</p>
+<p>It has been usual to blame the Brahmans for their arrogant exclusiveness, but their arrogance has been rather shown in magnifying their own caste-privileges and carrying them to an extravagant pitch, than in preventing any discussion of their own dogmas, or in resenting any dissent from them.</p>
+<p>The very essence of Brahmanism was tolerance. Every form of opinion was admissible under a system which made every person and every object in existence manifestations of the one Being, Brahmi.</p>
+<p>The only delicate ground, on which it was dangerous for any reformer to tread, was caste. The only unpardonable sin was infringement of caste-rules. Nor was any one tempted to adopt the réle of a violent agitator, when all were free to express any opinion they liked without hindrance, provided they took care to abstain from any act of interference with caste-privileges.</p>
+<p>It does not appear, in short, that the preachers of either Buddhism, or Vaishnavism, or Saivism, or Saktism, or of any form of these sectarian systems, ever incurred the special animosity of the Brahmans or of each other, or ever indulged in very violent denunciations of each other's religious doctrines,</p>
+<p>In real truth, these systems of doctrine were all evolved out of Brahmanism. They were, therefore, not only tolerated by Brahmanism, but accepted as the inevitable outcome of its own pantheistic creed.</p>
+<p>No doubt each received at first a strong stamp of individuality from its founder, marking it off from other systems, but with the lapse of years the deeper shades of difference grew fainter. Then it became a question which should become merged in the other. In such @ competition between rival systems Buddhism had less chance of holding its own than either Vaishnavism or Saivism ; for its root-ideas—as we have seen—were not rooted in the eternal instincts of human nature.</p>
+<p>Buddhism, in fact, could never have maintained itself in India till the twelfth or thirteenth century of our era, had it not gradually, and to a great extent through interaction with Vaishnavism and Saivism, dropped its unnatural pessimistic theory of life and its unpopular atheistic character, and accommodated itself to those systems.</p>
+<p>But Buddhism in parting with its ultra-pessimism and its atheistic and agnostic ideas, lost its chief elements of individuality and its chief independent stand-point.</p>
+<p>Vaishnavism, on the other hand, was quite alive to its own interests, and had an eye to the spread of its own doctrines. It took care to adopt all the popular features of Buddhism. It vied with Buddhism in inculcating universal love, toleration, liberality, benevolence, and abstinence from injury. It preached equality, fraternity, and even in some cases the abolition of caste distinctions. It taught a succession of incarnations or rather descents (Avatara') of divine beings upon earth (as Buddhism taught a succession of Buddhas), and it even adopted the Buddha himself as one of the incarnations of Vishnu.</p>
+<p>This, indeed, is the best explanation of what has happened at Puri in Orissa, where a temple once<sup id="fnref:p206-1"><a class="footnote-ref" href="#fn:p206-1">9</a></sup> dedicated to Gautama Buddha, and supposed to contain a relic of his burnt body, was afterwards dedicated to the Jagannath form of Krishna and supposed to enshrine one of his bones, and where low-caste and high-caste both eat together the food cooked in the house of that popular god.</p>
+<p>The same may be said of the interaction which took place between Buddhism and Saivism ; for Saivism, of course, was quite as bent on the propagation of its own creed as other systems were. It vied with Buddhism in encouraging abstract meditation, and although it had less sympathy than Vaishnavism had with that system, it approached in some respects so closely to its rival, that when Buddhism disappeared from India, images of Gautama were converted into representations of Siva seated in profound contemplation.</p>
+<p>Ultimately, the interaction between the three systems proceeded to such a point that each was influenced and modified by the other; each learnt something, or adopted some practice from the other.</p>
+<p>It was thus, too, that Saktism, i.e. the worship of energy or force (Sakti), identified with Siva’s consort, was imported into Buddhism ; its doctrine of the self-evolution of all things from Prakriti having much that harmonized with the Buddhist theory of the origin of the Universe. Thus, too, even Tantrism in its worst forms became intermixed with Buddhistic practice.</p>
+<p>Enough, then, has been said to justify the assertion that Buddhism was not forcibly expelled from India by the Brahmans. It simply in the end—possibly as late as the thirteenth century of our era—became blended with the systems which surrounded it, though the process of blending was gradual.</p>
+<p>It would certainly be easy to prove from the records of the three Chinese travellers, that Buddhism and Bralimanism existed together in Northern and Central India as quite distinct systems till at least the seventh century of our era, if not always quite amicably, yet without any violent internecine conflict. Bitter controversies between the two rival creeds are without doubt clearly alluded to, and Fa-hien in one passage states that ‘the Brahmans with their contrary doctrine became full of hatred and envy in their hearts'.’ Yet, on the other hand, we find that at a Council held by the great Buddhist king Siladitya (Harsha-vardhana), whose meritorious acts are fully described by Hiouen Thsang (ch. v), and who had his capital at Kanauj, in the year 634 of our era’, controversial points relating to both Buddhism and Brahmanism were discussed in a tolerant spirit, though it is said that in discussing questions between the Northern and Southern Buddhists, the ‘ Little Vehicle’ was condemned.</p>
+<p>Again, the Buddhist drama called Nagananda, ‘joy of the snake world’, throws great light on the amicable<sup id="fnref:p208-1"><a class="footnote-ref" href="#fn:p208-1">10</a></sup><sup id="fnref:p208-2"><a class="footnote-ref" href="#fn:p208-2">11</a></sup><sup id="fnref:p208-3"><a class="footnote-ref" href="#fn:p208-3">12</a></sup> relations existing between the various sectarians and religionists in the days of king ‘Siladitya. It is the only Sanskrit play in which the Nandi or opening prayer invokes the power of Buddha, thus :—</p>
+<p>&lt;«“ On whom dost thou meditate, putting on a pretence of religious abstraction, yet opening thine eyes? See, saviour that thou art, thou dost not pity us sick with the shafts of Love. Falsely art thou compassionate. Who is more cruel than thou?” May Buddha, the conqueror, who was thus jealously addressed by the Apsarasas (daughters) of Mara (p. 34), protect you!’</p>
+<p>Professor E. B. Cowell has shown in his valuable Preface that both this play and the sister Hindi play called Ratnavali were probably put forth or at least patronised by Harsha-vardhana (Siladitya), and that both were probably acted at the same period, the king being as much a Hindi as a Buddhist. Hiouen Thsang praises Harsha-vardhana for his support of Buddhism, but in his description of the two Convocations held by that king, states that both Buddhists and Brahmans were equally honoured by him, and intimates that half his subjects held one doctrine and half the other. In the second Convocation which took place at Prayaga (now Allahabad) eighteen kings were present and 500,000 monks and laymen. On the first day the statue of Buddha was installed; on the second day that of the Sun, and on the third that of Siva. Alms were distributed to Brahmans and Buddhists alike, and even to the Nirgranthas or Jaina naked heretics.</p>
+<p>Again the well-known play called Malati-Madhava (by Bhava-bhiti, who lived at Kanauj in the beginning of the eighth century) has an opening prayer addressed to Siva, and yet a female Buddhist ascetic and her attendant constitute two of the principal dramatis persone, proving that an intermixture of the two creeds prevailed everywhere.</p>
+<p>It was also during the reign of Siladitya that the immense monastery at Nalanda near Raja-griha formed a seat of learning, which might suggest a comparison with the learned monkish communities and even with the universities of mediseval Europe’. In that monastery might be seen several thousand novices and monks of the eighteen Buddhist schools—all of’ them supported by royal grants, and thus enabled both to perform their religious duties, and to prosecute the study of philosophy, law, and science in literary ease. It is probable that if disputes and disagreements upon burning questions occurred, they rarely led to serious conflicts, and were not general throughout India, but confined to particular localities; and I think it may be safely affirmed that if Buddhism was ever anywhere persecuted, it never anywhere persecuted in return.</p>
+<p>I myself was much struck in a visit I paid to Elora in the Nizim’s territory by the evidence I there saw of the friendly tolerance which must have prevailed between Brahmans, Buddhists, and Jains. Brahmanical, Buddhist, and Jaina caves are there seen side by side, and their inmates no doubt lived on terms of fairly friendly tolerance, much as the members<sup id="fnref:p210-1"><a class="footnote-ref" href="#fn:p210-1">13</a></sup> of the Anglican, Roman Catholic, and Wesleyan communions live in Europe at the present day.</p>
+<p>Even at Benares, the stronghold of Brahmanism, I witnessed similar proofs of amicable mutual intercourse, and at Nasik—the Benares of Western India—the proximity of the Buddhist caves and ruined monasteries which I visited made it abundantly clear that Brahmans and Buddhists agreed to differ and to avoid serious quarrels.</p>
+<p>It must nevertheless be admitted, that in the extreme South of India, and perhaps eventually at Benares and a few other strongholds of Brahmanism, the difference between the systems became so accentuated as to lead to grievous conflicts. Whether blood was shed it is impossible to prove; but it is alleged, with some degree of probability, that violent crusades against Buddhism were instituted by Kumarila and Sankara—two well-known Southern Brahmans noted for their bigotryin the seventh and eighth centuries of our era. It does not appear, however, that they were very successful either in the conversion or extermination of Buddhists.</p>
+<p>It may, I think, be confidently affirmed that what ultimately happened in most parts of India was, that Vaishnavas and Saivas crept up softly to their rival and drew the vitality out of its body by close and friendly embraces, and that instead of the Buddhists being expelled from India, Buddhism gradually and quietly lost itself in Vaishnavism and Saivism. In fact, by the beginning of the thirteenth century very little Buddhism remained on Indian soil. In a philosophical drama, called ‘the Rise of the Moon of Knowledge’ (Prabodha-éandrodaya), written probably about the twelfth century, the approaching triumph of Brahmanism over Buddhism is clearly indicated; for the Buddhist and other heretical sects are represented as belonging to the losing side.</p>
+<p>Yet, after all, it is scarcely correct to say that Buddhism ever wholly died away in India. Its name indeed perished there, but its spirit survived, and its sacred places remain to this day. Its ruined temples, monasteries, monuments, and idols are scattered everywhere, while some of these have been perpetuated and adopted by those later phases of Hindiiism which its own toleration helped to bring into existence.</p>
+<p>At all events it may be safely affirmed that the passing away of the Buddhistic system in India was on the whole like the peaceful passing away of a moribund man surrounded by his relatives, and was at least unattended with any agonizing pangs’.<sup id="fnref:p212-1"><a class="footnote-ref" href="#fn:p212-1">14</a></sup></p>
+<p>LECTURE VIII. In the preceding Lecture we have endeavoured to</p>
+<p><em>Scan pages 188–212 of the <a href="https://www.indianculture.gov.in/rare-books/title=Buddhism,_in_its_Connexion_with_Brahmanism_and_.../nid=2308602">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p193-1">
+<p>This was remarked by Hooker when travelling in Sikkim. Sir Richard Temple in his Journals (II. 216) asserts that he often found married monks in Sikkim, and they make no secret of it. They are free to resign the monastic character when they choose.&#160;<a class="footnote-backref" href="#fnref:p193-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p198-1">
+<p>The Vaibhashika was divided into Sarvastivada (atsertion of the real existence of all things), Mahasanghika, Sammatiya (said to have been founded by Upali), and Sthavira; the Sautrantike had also its own subdivisions.&#160;<a class="footnote-backref" href="#fnref:p198-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p199-1">
+<p>Another great king was the celebrated Harsha-vardhana oF Siladitya of Kanauj, who flourished about a.p. 610-650, and who is said to have founded an era formerly much used in Northern India. He raled from the Indus to the Ganges, and his doings are described by Hiouen Thsang. (Beal's Records, I. 210-221.)&#160;<a class="footnote-backref" href="#fnref:p199-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p200-1">
+<p>The Mahi-yana is said to be connected with the Madhyamika and Yogiéara Schools, and the Hina-yana with the Vaibhashika and Sautrintika,&#160;<a class="footnote-backref" href="#fnref:p200-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p201-1">
+<p>Professor Legge’s Travels of Fa-hien, p. 28.&#160;<a class="footnote-backref" href="#fnref:p201-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p201-2">
+<p>Translated from the Chinese by the Rev. S. Beal and more recently by Mr. Herbert Giles and Professor Legge.&#160;<a class="footnote-backref" href="#fnref:p201-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p202-1">
+<p>According to Dr. Legge’s orthography this name should be written Hsiien Chwang.&#160;<a class="footnote-backref" href="#fnref:p202-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p202-2">
+<p>See Beal’s ‘Records of the Western World,’ which gives a translation of these travels in two volumes.</p>
+<p>It M ? Hiouen Thsang describes the Sthavira form of the Maha-yana 48 existing as far south as Ceylon. He found many monks studying both the Great and Little Vehicles in Central India. Beal’s Records, li. 247, 254, 257.&#160;<a class="footnote-backref" href="#fnref:p202-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p206-1">
+<p>As I have shown in ‘Brahmanism and Hindiiism, the term incarnation is not strictly expressive of the Hindi idea of Avatara, which means ‘a descent’ upon earth of a god, or of a portion of his essence, in various forms.&#160;<a class="footnote-backref" href="#fnref:p206-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p208-1">
+<p>Professor Legge’s translation, p. 56.&#160;<a class="footnote-backref" href="#fnref:p208-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p208-2">
+<p>There are four great Buddhist kings of India who may be called historical, the dates of whose reigns may be fixed with fair certainty :-— I. Gandra-gupta, who was at any rate a sympathiser with Buddhism, B.C. 315-291. 2. Asoka, a decided Buddhist, B.c. 259-222. 3. Kanishka (see p.69). 4. Siladitya, above. Some consider Kanishka to have founded the Saka era, dating from a. p. 78.&#160;<a class="footnote-backref" href="#fnref:p208-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p208-3">
+<p>Translated in 1872 by Mr. Palmer Boyd, and published with an interesting introduction by Professor Cowell.&#160;<a class="footnote-backref" href="#fnref:p208-3" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p210-1">
+<p>See Beal’s Records, ii. 167-172 ; a long account of this monastery visited by Hiouen Theang is there given.&#160;<a class="footnote-backref" href="#fnref:p210-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p212-1">
+<p>No doubt there are places in the South of India where there is evidence of some violent persecution. I may instance among the places I visited Tanjore and Madur&amp;. When I concluded the reading of a paper on this subject at the meeting of the Royal Asiatic Society on February 15, 1886, the then President, Colonel Yule, justly remarked that the members of two religious communions who hold very similar doctrines, often on that account hate and oppose each other all the more; but my point was that the ultra-tolerance which was of the very essence of both Brahmanism and Buddhism must have prevented actual persecution, except under special circumstances. Brihmanism was much more likely to have adopted Buddhism as part of its system, than to have persecuted and expelled it. In point of fact, the Brahmans, as is well known, are ready to regard any great teacher as one of Vishnu’s incarnations, and in this way are even willing to pay homage to the Head of Christianity.&#160;<a class="footnote-backref" href="#fnref:p212-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="lecture-vi.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. LECTURE VI">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. LECTURE VI
+</div>
+</div>
+</a>
+<a href="lecture-viii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. LECTURE VIII">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. LECTURE VIII
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

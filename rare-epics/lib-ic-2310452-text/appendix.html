@@ -1,0 +1,806 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-ic-2310452-text/appendix.html">
+<link rel="prev" href="conclusion.html">
+<link rel="next" href="index-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a1322a3bfc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>APPENDIX - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#appendix_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Tree and Serpent Worship (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tree-and-serpent-worship.html" class="md-nav__link">
+<span class="md-ellipsis">
+TREE AND SERPENT WORSHIP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tree-and-serpent-worship-or-illustrations-of-mythology-and.html" class="md-nav__link">
+<span class="md-ellipsis">
+TREE AND SERPENT WORSHIP: OR ILLUSTRATIONS OF MYTHOLOGY AND ART IN INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="note.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introductory-essay.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTORY ESSAY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-tope-at-sanchi.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE TOPE AT SANCHI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-tope-at-amravati.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE TOPE AT AMRAVATI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="conclusion.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONCLUSION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="appendix.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="appendix">APPENDIX<a class="headerlink" href="#appendix" title="Permanent link">&para;</a></h1>
+<h2 id="appendix_1">APPENDIX<a class="headerlink" href="#appendix_1" title="Permanent link">&para;</a></h2>
+<p>THE following two extracts are taken from a work entitled “Der Ehsten abergliubische Gebrauche Weisen und Gewohnheiten, von Johann Wolfgang Boecler, weiland Pastor zu Kusal in Ehstland und des Consistorii in Reval Assessor. Mit auf die Gegenwart beziiglichen Anmerkungen beleuchtet von Dr. Fr. R. Kreutzwald. St. Petersburg, Buchdruckerei der Kaiserlichen Akademie der Wissenschaften. 1854.”</p>
+<p>The first is curious, not only as showing the prevalence of Tree Worship in Esthonia at a very recent date, but more so as containing a form of prayer addressed to the Tree God which I have not met with elsewhere.</p>
+<p>Dr. Kreutzwald’s account of the Serpents, and their annual parliaments, accords with that reported by Castrén as occurring in Sweden (vide supra, p. 25). He does not profess to have seen snakes worshipped himself, but he quotes the late Provost Masing (I. 39.) as having in his boyhood seen tame snakes (unterirdishe Hauswirthe), who were fed and nourished by the peasantry, and honoured as household gods :—</p>
+<p>“Die Baumverehrung der Esten lisst sich aus der jiingsten Vergangenheit nachweisen und wird ohne Zweifel auch heutiges Tages manche Anbeter finden, obzwar — seit die unglaéubige Spottsucht unter den Nationalen selbst grésseren Spielraum gewonnen, und durch Aufhebung der Leibeigenschaft manche friihere Verhiltnisse veriindert worden, die Zahl der baum- und queliglaubigen Seelen jahrlich mehr einschmelzen und bei Ausiibung ihrer alten Gebrauche noch vorsichtiger werden diirfte, wodurch nach wenigen Jahren vielleicht alle sichtbaren Spuren verschwinden. Indessen méchten wir nicht verbiirgen, dass bei dieser spiegelglatten Oberflache auch der Meeresgrund tiberall ein ungetriibter sei. In den beiden ersten Decennien des laufenden Jahrhunderts, wo in solchen Dingen weniger Zuriickhaltung herrschte, haben wir in Allentacken, Wierland, Jerwen und Harrien heilige Baume mehrfach gesehen; sie standen unweit des Wohnhauses an einem geschiitzten Orte, genossen eine sorgfaltige Pflege und wurden gegen Beschidigungen in Acht genommen. Es waren in der Regel alte Linden, Eichen oder Eschen, erstere am hiufigsten. Nach der Mittheilung eines glaubwiirdigen bejahrten Nationalen wurden solche Baume wenigstens einmal im Jahre mit frischem Thierblut begossen, desgleichen musste, wenn eines geschlachteten Thieres Herzschlag zur sogenannten “ frischen Suppe” awérske leem — benutzt worden war, bevor ein Mensch davon gekostet hatte, eine Portion iiber des heiligen Baumes Wurzeln verschiittet werden, damit der Viehstand besser gedeihe. Am Johannis — Abend hing man in Wierland einen mit<sup id="fnref:p337-1"><a class="footnote-ref" href="#fn:p337-1">1</a></sup> heigefiigt wird, wenn’s etwas zu rathen giebt, was iiber eee an sv astand hinausgeht. Es ist uns nicht erinnerlich, Steine unter den heiligen aumen “amen wah, auch wussten wir damals keine besondere Aufmerksamkeit diesem Gegenstande zu wi men, nd, falls wirklich welche vorhanden gewesen, sie leicht unbeachtet kénnen geblieben sein, Nae fen Mittheilungen des Werrn Lagus aus der Fellinschen Gegend, soll unter dem Linden- Altar — re na altart al —immer ein Stein gestanden haben, auf den der Opferbringer seine Gaben hinste e, nachdem er vorher auf blossen Knien drei Mal von Osten nach Westen, und drei Mal wieder zuriick gerutscht war, wobei er sprechen musste: “ Empfange die Speise zur Opfergabe.” Dann wurden dem Stein zur Besiegelung des Bundes noch drei Kiisse gegeben und nun konnte man fortgehen. Auch sollen die Fellinschen Linden — was in Estland nicht der Fall war —auf einem “ Hiigelchen ” gestanden haben. In einem darauf beziiglichen Volksliede héren wir den Opferbringer sprechen</p>
+<p>Saada dénne sarwikuile, Sende Gliick du den Gehérnten,</p>
+<p>Kaitse meie kabjajalad, Wahre unsre Hufenfiissler,</p>
+<p>Warja meie warwaskannad, Schirme unsre Zehenhacken,</p>
+<p>Sorgaliste sigidusta. Das Gedeihen auch der Klauer.</p>
+<p>Wir wollen hier einen Estnischen “ Opfergebrauch ” ausfiihrlicher beschreiben. Der Opferbringer musste aus seinem Zeigefinger einige Blutstropfen ‘ritzen und dabei sprechen: “Ich nenne Dich mit meinem Blute und verlobe Dich mit meinem Blute, und bezeichne Dir meine Gebiéude zum Segnen, als Pferdestille und Viehstadeln und Hiihnerstangen ; lasse sie gesegnet sein durch mein “ Blut und deine Macht,”</p>
+<p>“Sei mir zur Freude, Du Allermachtigster, meiner Eltern Erhalter, mein Beschiitzer und meines Lebens Beschirmer! Ich flehe zu Dir aus Fleisches und Blutes Kraft: Empfange die Speise, die ich Dir darbringe zu Deinem Unterhalt und zu meines Leibes Freude ; bewahre mich als Dein gutes Kind, und ich werde Dich dankend preisen. Bei des allmachtigsten, meines “ eigenen Gottes Hilfe, erhére mich! Was ich aus Nachlissigkeit etwa Unvollkommenes gegen Dich gethan habe, das vergiss! Aber bewahre es treu im Gedichtniss, dass ich meine Gaben auf ehrbare Weise meinen Eltern zu Ehren und zur Freude und zur Vergeltung abgetragen habe. Ueberdies kiisse ich drei Mal niederfallend die Erde. Sei mit mir schnell im Thun und Friede ‘sei mit Dir bis hierher.” *</p>
+<p>In Wierland wurden die heil. Baume Hieoder Pelgepwud, in Harrien warjo-puud — “ Schutzbiiume ” genannt. Das hie wird von unsern</p>
+<p>Sprachkennern gemeiniglich durch heilig tbersetzt, andere wollen darunter einen Hain verstehen;</p>
+<p>von unserm N ichtkennerstandpunkte miussen wir hemerken, wie letztere Erklarung beziiglich auf d en einzelnen Baum durchaus unstatthaft erscheint, + Pelgt soll nach Hemn Lagus Taara’s Namen i</p>
+<p>The following two invocations to the in the original work in parallel columns,</p>
+<p>“O du Schlange, Unterird’sche,</p>
+<p>Erdkuchen, Erdbritchen, Spruch gegen den Unterirdischen,</p>
+<p>Unter die Erd’ hinab neun Klaftern, Erdviiterel</p>
+<p>In den Fels hinein acht Ellen ! Erdmiitt shen</p>
+<p>Hiilfe, Kehl’, Hiilfe, Seei’, Endjiineferchen</p>
+<p>Hane Titre nn got . Rasengrossmiitterchen, lilfe, lieber Her ! oe</p>
+<p>Den wesun d Tuara ¢ eseha ffen Euch des Silbers Weisses bring’ ich a FJ é ..</p>
+<p>Von der Mutter Leib bis sum Lebensend’ ! ot Gesundheit en</p>
+<p>Silber auf des Argen Zipfel . . cenen,</p>
+<p>Weisses Silber sei dem Feinde ! Bringe dann euch meinen Dank dar! * Wortgetreu aus dem Estnischen iber. i setzt, wie Hr. Lagus das Opfer ebet au ine<sup id="fnref:p338-1"><a class="footnote-ref" href="#fn:p338-1">2</a></sup></p>
+<p>Streckt sich jemand erhitzt auf den feuchten Erdboden, oder setzt er sich oder ein Glied seines Leibes im heissen Dampfbade dem kalten Luftzuge aus, so entsteht nicht selten ein feiner, brennend juckender Hautausschlag, der ausschwitzt und spater eine Kruste bildet. Mit dem Abfallen dieser ist die Krankheit beendet und ohne weiteres Genesung eingetreten (vgl. Hupel, nord. Miscel. III. 227). Diese Krankheit schreibt aber der Ehste dem Anhauche der Unterirdischen zu, die er gestért zu haben vermeint, und soll sie nach ihnen maa alused oder maa hingamvine (Erdhauch ; das norweg. alygust, Elbhauch, s. Grimm a. a. O. S 430) benennen (s. Rosenpl. a. a. O. I. 33 f£), Um den Zorn der Unterirdischen zu besdnftigen und von ihnen Heilung zu erlangen, schabt er nun als Opfer auf die Stitte etwas von seinem Silberschmuck oder einer Silbermiinze, nachdem er sie dreimal mit der Sonne um den erkrankten Theil bewegt (vgl. unten die Ammerkung zu No. 31, welches letztere jedoch auch scheint unterlassen zu werden (s. Hupel, topogr. Nachricht, II. 141). Dazu spricht er dann die Formel. Dieses Opfer geschabten Silbers ist bei ahulichen Anlassen auch in Schweden iiblich; der Opfergebrauch indess umstindlicher, s. E. M. Arndt, Reise durch Schweden III. 15 f.</p>
+<p>Dass aber zu diesem Opfer das edle Silber genommen wird, scheint sich aus der Vorstellung zu erklaren, welche Ehsten und Schweden von den Unterirdischen haben. Lagus erhielt von den feller Ehsten folgendes Bruchstiick</p>
+<p>Sie, die kleinen Unterird’schen,</p>
+<p>Die geheimen Schmid’ Allvaters,</p>
+<p>Schafften ihr Geschaft in Nachten,</p>
+<p>In den Naehten Mithgeschifte;</p>
+<p>Tags, da war der Ruhe Weile.</p>
+<p>Nach anderer Angabe hért man in schweigsamer Mitternacht, hilt man das Ohr an die Erde, das Schmeiden der Unterirdischen in den sieben Nachten von Weibnachten bis zum Neujabr und kann selbst unterscheiden, ob unter den Hammern Eisen, Silber oder Gold erklingt, Nach einer dritten Angabe, die auch als Lied vorhanden war, waren es wieder die Unterirdischen, welche dem Schlangenkénige seine Krone geschmiedet hatten. Der blendende Glanz dieser Krone lockte simmtliche Schlangen heran, dass sie in dem Sirtsosoo westlich vom Peipussee um den Konig einen Haufen von der Héhe eines grossen Heuschobers bildeten, aus welchem das Haupt des Kénigs gleich der Sonne hervorleuchtete.”</p>
+<p>ABSTRACT OF THE Nita-Mata, By Proressor E. B. CowELt.</p>
+<p>It is mentioned in the Réjataranginf that “the Bauddhas, in their hatred of the Séstras, abolished the ceremonial laid down by the Nfla-purdna ;” but the work entitled the Nila-Mata can hardly be the purdna there alluded to.* It is written in a very modern style, but, like other similar recent compilations, it may be founded on old materials. Much of it is occupied with the instructions of the Snake-king Nila to the people of Kashmir; but it is singular that Snake Worship is hardly alluded to in the copious list of offerings there enjoined throughout the Hindu year. The earlier portion of the work wears a partially Vaishnava character, bat some Saiva legends occur in the latter portion.<sup id="fnref:p339-1"><a class="footnote-ref" href="#fn:p339-1">3</a></sup></p>
+<p>The two manuscripts used for the present analysis contain respectively 81 pages and 312 pages; each manuscript has 15 lines in a page, but in the latter manuscript the pages are much smaller and the letters much larger. Both are very inaccurately written, and there are many eir respective texts. The poem seems to contain about 1,450 glokas. It is written variations in th and is supposed to be a continuation of the Mahabharata, and in the ordinary Anushtubh metre, consequently to be recited by Vaisampdyana to J. anamejaya, the great-grandson of Arjuna.</p>
+<p>The poem opens with Janamejaya’s asking Vaisamp4yana why the king of Kashmir is not represented as joining in the Mah&amp;bhdrata war, although the mandala of Kashmir was the principal one in the world. VaigampSyana replies by relating that the king of Kashmir, Gonanda, had been slain by Krishna among the Gdndb4ras on the Indus. Krishna appoints his rival’s widow as regent, and her son (Gonanda according to one manuscript, Govinda according to the other,*) did not join either P&amp;ndavas or Kauravas on account of his youth. This leads to some questions on the mythological history of Kashmir, and Vaigamp4yana then repeats a dialogue which had taken place between King Gonanda II. and the sage Brihadagwa, This dialogue is properly the Nila- Mata.</p>
+<p>Brihadagwa commences with an account of the destruction of the world by water at the end of the previous Manwantara, the preservation of Manu and his seeds in a ship which is fastened to the mountain now called Nau-bandhana, in the west of Kashmir; and when the world of living creatures is created again, Devi, as Kaémfr&amp;, becomes the land of Kashmir. The snakes, persecuted by Garuda, take refuge in the lake Satidesa, and anoint Nila as their king. Kashmir is subsequently ravaged by a demon named Jalodbhava, who is at length killed by Vishnu. Kasyapa then asks Vishnu that the country may be inhabited by gods and men, but the Snake-king demurs. Kagyapa threatens him with Pis4chas as his neighbours, and tells him that there is an island in<sup id="fnref:p340-1"><a class="footnote-ref" href="#fn:p340-1">4</a></sup><sup id="fnref:p340-2"><a class="footnote-ref" href="#fn:p340-2">5</a></sup><sup id="fnref:p340-3"><a class="footnote-ref" href="#fn:p340-3">6</a></sup><sup id="fnref:p340-4"><a class="footnote-ref" href="#fn:p340-4">7</a></sup><sup id="fnref:p340-5"><a class="footnote-ref" href="#fn:p340-5">8</a></sup></p>
+<p>Gonanda then asks Brihadaéwa what “the words of Nila” were. The sage then repeats the lesson as it was uttered by Nila himself to the Brahmin. Here follows a long list of the principal rites and ceremonies throughout the year, beginning with the full moon of Aéwayuja ; it contains some curious matter, but the N&amp;gas are hardly ever mentioned.</p>
+<p>At the close, Vaisamp4yana interrupts the original dialogue by the remark that Conanda did not obey these laws, and consequently fell at Mathur4, being slain by Balabhadra (ef. Rajat. I. 59-63).</p>
+<p>Gonanda then asks for some account of the principal N4gas who dwell in Kashmir. A long list of names follows, and some legends; and also a list of the principal deities worshipped there, and the benefits derived from visiting their shrines. Brihadaéwa then relates some lecends connected with several holy places in Kashmir. °</p>
+<p>The poem winds up with a return to the original interlocutors. Janamejaya asks Vaisampéyana to eulogize the glory of the river Vitast&amp;é, which closes the work.</p>
+<p>THE following translations of the rock-cut edicts of Asoka are reproduced here without note or comment, but literally, as they have already appeared several times in print. None of those yet given to the public can be considered as either perfect or complete, but the sense can in all cases be gathered from them, and they are sufficient for our present purposes. Two other copies of these edicts have been discovered since these translations were made,—one at the foot of the Himalayas, north of Meerut, and another in Cuttack. When these are published a more perfect translation may be possible. Those who desire further information are referred to Prinsep’s translation, J. A. S. B., VII. p. 219. et seqq.; to Professor Wilson’s J. R, A.S, XII. 153, et seq.; to Burnouf, “ Lotus de la Bonne Loi,” Appendix, p. 659, et seqq.; and to Mrs. Speir’s Life in Ancient India, p. 230, et seqq. The object for which they are introduced here, is neither to explain their text nor to comment on their doctrines, but to afford the reader of the previous pages a picture of Buddhism as it existed Bc. 250, in the words of its most ardent devotee and its principal promoter. This is done in order that he may compare it with Buddhism as presented 300 years afterwards in the sculptures at Sanchi; or as it appears 300 years after that time, in A.D. 350 at Amravati. This completes the means of comparison in so far as this work is concerned; but, as already mentioned, the frescoes at Ajanta afford a fourth picture 200 years more modern than Amravati; and again, 300 after that we have the Thibetan Lalita-Vistara. Unfortunately we still want, and it is feared are little likely to obtain, any contemporary record at the beginning of our series, 300 years before Agoka, but it is satisfactory to know that materials now exist for illustrating the other five epochs of Buddhism.</p>
+<p>TABLET I.</p>
+<p>This is the Edict of the beloved of the Gods, the Raja Piyadasi. The putting to death of animals is to be entirely discontinued, and no convivial meeting is to be held, for the beloved of the Gods, Raja Piyadasi, remarks many faults in such assemblies. There is but one assembly, indeed, which is approved of by the Raja, * * * which is that of the great kitchen of Raja Piyadasi; every day hundreds of thousands of animals have been slaughtered for virtuous purposes, but now, although this pious Edict is proclaimed that animals may be killed for good purposes, and such is the practice, yet as the practice is not determined, these presents are proclaimed, that hereafter they shall not be killed.</p>
+<p>TABLET II.</p>
+<p>In all the conquered territories of the Raja Piyadasi, even unto the ends of the earth, as in Chola, in Pida (the kingdom of Satyaputra), in Keralaputra (or Malabar), and in Tambapanni (or Ceylon), and to Antiochus the Yona Raja, and to those Princes who are allied with him, it is proclaimed that two designs have been cherished by Piyadasi,—one regarding men, and one relating to animals,—that everywhere wholesome vegetables, roots, and fruit-trees shall be cultivated, and that on the roads wells shall be dug and trees planted, to give enjoyment for both men and animals.</p>
+<p>TABLET III.</p>
+<p>King Piyadasi says:—This was ordained by me when I had been twélve years inaugurated in the conquered country; that amongst those united in the law, whether strangers or my own subjects, quinquennial expiation shall be held for the enforcement of moral obligations, as—duty to parents, friends, children, relations, Brahmins, and Sramans. Liberality is good, non-injury of living creatures is good, abstinence from prodigality and slander is good. The Assembly itself will instruct the faithful in the virtues here enumerated, both by explanation and by example.</p>
+<p>TABLET IV.</p>
+<p>In past times, during many hundreds of years, there have prevailed destruction of life and the injury of living beings, want of respect for kindred, Brahmins and Sramans. But now King Piyadasi practises the Law, the drum sounds, and the Law is proclaimed by processions of cars and elephants, and displays of fireworks. That which had not been seen for centuries, is now seen * * * in consequence of King Piyadasi’s commands that the Law be practised * * * And Piyadasi will cause the observance of the Law to increase ; and the sons and grandsons and great-grandsons of Piyadasi will cause its observance to increase until the Kalpa of destruction.</p>
+<p>TABLET V.</p>
+<p>They (the Mahdmitra) shall also be spread among the warriors, the Brahmins, the mendicants, the destitute, and others, without any obstruction, for the happiness of the well-disposed, in order to loosen the bonds ot those who are bound, and liberate those who are confined, through the means of holy wisdom disseminaeed by pious teachers, and they will proceed to the outer cities and fastnesses of my brother and sister, and wherever are any other of my kindred; and the ministers of morals, those who are appointed as superintendents of morals, shall, wherever the moral law is established, give encouragement to the charitable and those addicted to virtue. With this intent this Edict is written, and let my people obey it.</p>
+<p>TABLET VI.</p>
+<p>Hitherto attention bas not been given to reports and affairs incessantly or at all times, and on this account I decree that at all times,—even when I take recreation in the apartments of the women and children, or in conversation, or in riding, or in gardens in all places,—there shall be informers (Prativedaka) to make known to me the wishes of th e people; and everywhere I will occupy myself with the welfare of the people; and whatever I declare, or whatever the Mahamatra shall declare, shall be referred to the Council for decision made tome. This have I everywhere; Satisfaction in the pursuit of worldly affairs; the most worthy pursuit is the prosperity of th u ole world. My whole endeavour is to be blameless towards all creatures, to mak tl ‘ apy here below, and enable them hereafter to attain Swarga. With thi Vi i oon Edict has been written : ® view this moral may it long endure; and ma.</p>
+<p>. : ; Y My sons and great-ora s also labour for the universal good; but this is difficult without extreme exerting none: after me</p>
+<p>The beloved of the Gods, the Raja Piyadasi, desires that the ascetics of all the different beliefs (the Pdshandu) may everywhere dwell (unmolested) : they all aim at moral restraint and purity of disposition; but men have various opinions and various desires, and the ascetics obtain either all or merely a part (of what they want). However, even for him who does not obtain a large gift or alms, purity of disposition, gratitude, and steady devotion is desirable.<sup id="fnref:p343-1"><a class="footnote-ref" href="#fn:p343-1">9</a></sup></p>
+<p>TABLET XII.</p>
+<p>Piyadasi, the beloved of the Gods, honors all forms of religious belief, whether professed by ascetics or by householders, both by giving alms and by other modes of showing respect. But the beloved of the Gods does not esteem alms and marks of respect so highly as the increase of that which is the essence of renown. Now the increase of that which is essential for all forms of belief is of many kinds, but nevertheless the base of it is, for each of them, praise in words. Further, a man must honor his own faith without blaming that of another, and thus will but little that is wrong occur. There are even circumstances under which the faith of others should be honoured, and in acting thus, according to circumstances, a man increases his own faith and injures that of others. He who acts differently diminishes his own faith and injures that of others; he, whoever he may be, who honours his own faith and blames that of others out of devotion to his own, and says, moreover, Let us make our faith conspicuous; that man, I say, who acts thus merely injures the faith he holds: concord alone therefore is desirable. Further, let men listen to each law and follow it with submission, for such is the desire of the King, beloved of the Gods. Further, may men of all faiths abound in knowledge and prosper in virtue! And those who have faith in this or that religion should repeat this:—The King, beloved of the Gods, does not value alms or marks of respect so much as the increase of that which is the essence of renown and the multiplication of all beliefs. To this end great ministers of law, and superintendents of women * * * and other officers are appointed, and the fruit of this institution will be the speedy increase of all religions, as well as the illumination of the law.</p>
+<p>Extract from Tablet XIII, the rest being so injured that it does not admit of continuous translation :—;<sup id="fnref:p344-1"><a class="footnote-ref" href="#fn:p344-1">10</a></sup></p>
+<p>THe Hindu races worship three classes of deities,—the Grama devata, or village god; the Kula devata, or household god; and the Ishta devatd, the personal or patron god.</p>
+<p>Snake Worship is general throughout peninsular India, both of the sculptured form and of the living creature. The sculpture is invariably of the form of the Nag or Cobra, and almost every hamlet has its Serpent deity. Sometimes this is a single snake, the hood of the Cobra being spread open. Occasionally the sculptured figures are nine in number, and this form is called the “Nao nag,” and is intended to represent a parent snake and eight of its young, but the prevailing form is that of two snakes twining in the manner of the Esculapian rod.</p>
+<p>Some Hindus hold that the living snake is not worshipped as a devaté by any Hindu sect, but is reverenced in commemoration of some ancient event. If this be correct, it has, perhaps, relation to some astronomical occurrence. thers, however, maintain that it is as a devata that it is worshipped; but whatever be the origin of the adoration, the living snake is worshipped everywhere throughout Southern India, On these occasions the worshippers resort to the snake’s residence, called in Urdu the Aso S&#36; oily Samp ki hit, which they ornament with streaks of vermilion and daubs of turmeric, and of wheat flour, and they hang garlands of flowers near, strung on white cotton thread, and laid over wooden frames. Also, in the ninth Sravan, which occurs in the rainy season, the “ Nag panchamt” festival occurs, on which Hindus go in search of snakes, or have them brought to their houses by the “ Sanpeli,” the snake charmers who snare them. The snakes are then worshipped, and offerings are made to them of milk, and in nearly every house figures of snakes, drawn on paper, are fixed on the walls and worshipped. Those who visit the snakes’ hits, plant sticks around the hole, and wind white cotton thread around and over the sticks. The Mahratta women go, a number together, to the snakes’ hit, and, joining hands, circle five times round and round it, singing songs, and then prostrate themselves. They pour milk into the hole (they ought to give it to the snake). They hang festoons of Chernhela flowers and cucumber fruit, and sprinkle a mixture of sugar and flour (Sakr Suji).</p>
+<p>On the 25th January 1868 I halted in the temple of the Grama devat&amp; of Assaye, where Sir A. Wellesley defeated the Bhonslah. I there saw Hanuman with a lingam, and Basava, the bull, and the tulsi plant, and on the western wall of the temple was a cobra snake, drawn in white, which the worshippers said was travelling to Ceylon or Lank&amp;. They laughed when I said he would be long on his journey.</p>
+<p>In Southern India the deity under whose name the snake is worshipped is Subramini, whose shrine is said to be in the western part of Mysore, and the image there is described as a shapeless lump of earth.</p>
+<p>I have only once seen living snakes in the form of the Esculapian rod. It was at Ahmednuggur, in 1841, in a clear moonlight night. They dropped into the garden from over the thatched roof of my house, and stood erect. They were all cobras, and no one could have seen them without at once reccgnizing that they were in congress. Captain Havelock, to whom I showed these remarks, mentioned in reply that he once, in broad daylight, in the jungles, saw pythons, just as I have sketched them,* in the singular form of the Esculapian rod, but many natives mention having seen this sight. Natives of India believe that it is most fortunate to witness snakes so engaged, and they believe that if they. can throw a cloth at the pair to touch them with it, the cloth becomes a representative form of Lakshmi of the highest virtue, and is taken home to their houses and preserved as such.<sup id="fnref:p345-1"><a class="footnote-ref" href="#fn:p345-1">11</a></sup></p>
+<p>No Hi dinarily, will kill a snake, but turns aside on seei</p>
+<p>Monta xt Enatish sol and a Mahratta Brahmin has been educated at English schools, however, have no such reserve, informed me that he has killed three of them.</p>
+<p>Snakes are kept in houses in Ceylon and Guzerat, partly seemingly as objects of worship, and partly to destroy rats, but no similar practice prevails in the south-eastern parts of peninsular India..</p>
+<p>Cu. Ep. Batrour, M.D. Secunderabad, 23d January 1868.</p>
+<p>MEMORANDUM ON SNAKE WORSHIP.</p>
+<p>On the Nig Panchmee festival, which occurs, I think, on the fifth day of the Hindu month Bhadvon, in the rainy season, Nags (Cobras) are worshipped by most of the lower classes of the people in the Deccan, and more particularly in the Shorapore country. The principal of those classes in Shorapore are the Beydars, who are decidedly an aboriginal tribe, which is numerous in Mysore and in the southern Mahratta country. The Shorapore class came from Mysore and settled in Shorapore and the Rachore Doab, under chieftains who were originally servants of the Rajahs of Beejanugger, hut who became subjects of the Kings of Golburgah and Beeder, and of Beejapoor after the fall of the Beejanugger state. The Beydars have not mingled with other Hindu castes, and though they profess to be Hindus, they adhere to many of their original superstitions and ceremonies, which have nothing to do with Hinduism; they have little or no reverence for Brahmins, what there is indeed being sparingly afforded, except by the higher classes among them, who have adopted them as priests. The Snake festival, therefore, has very little of the elements of Brahminism in it, if there are any. The ceremonies are very simple: the worshippers bathe, mark their foreheads with red colour, and in small parties, generally families who know each other, go to places where Cobras (Nags) are known to live or to frequent. There are generally sacred stones in such places, to which offerings of flowers, ghee, &amp;., are made, and the stones are anointed with red colour and ground turmeric, prayers and invocations being made to the local spirit of the place and to the Serpents. Small new earthen saucers, filled with milk, are then placed near the stones, or near the Snake’s hole, if there be one. Cobras are fond of milk, and are believed to watch the ceremony, coming out of _their holes and drinking the milk, even while the worshippers are near, or sitting at a 1 very frtamts crounaance fr the wortigpa Shed te eee an ib is eteome after waiting awhile, depart, and visit the lace ne fi - " mae not Spb the worshippers, if the milk has disappeared the rite has been net wea ee en the result is anxiously examined;</p>
+<p>, ecepted, but not in so marked a degree as if the reptile had come out at once. These ceremonies end with a feast. ° of «family invariably esompary the le hed, rol cag fhe women and eile a vow has been made to a Serpent Deit The fr han vee wry val, but whenever \: é y. e first hair of a child which is shaved off when it has passed teething, and other infantine ailments, is frequently dedicated + S occasions the child is taken to the locality of the vow, th - ] 1° @ erpent. On such with other offerings of flowers, &amp;c., the child’s hair is co ‘bined, In every, we performed, and cooked near the spot, and Brahmins who attend receive 1: vess and thos</p>
+<p>TY case a feast follows, Teceive invitations. bive largess and alms</p>
+<p>, and relations and friends worship me the Sea monies: Poorna-abhishék, which belong, I think, to aboriginal customs, the portion, as emblematical of energy and wisdom. Most. of emma ve powever, of an Mconeceivably obscene and licentious character. The ya ese confined to the lowest classes, thoush tr: aps 1. _ Y are ne middle class sects, of obser, orig ant Perhaps resorted to by Brahmins ; but many of the<sup id="fnref:p346-1"><a class="footnote-ref" href="#fn:p346-1">12</a></sup> delusion that the divine energy of nature is to be obtained thereby, with exemption from earthly</p>
+<p>Although Snake Worship ordinarily belongs professedly to the descendants of aboriginal tribes, yet Brahmins never or rarely pass them over, and the Nag Panchmee is observed as a festival of kindly greeting and visiting between families and friends—as a day of gifts of new clothes or ornaments to wives or children, &amp;c.</p>
+<p>The worship of Gram Deotas, or village divinities, is universal all over the Deccan, and indeed I believe throughout India. These divinities have no temples nor priests. Sacrifice and oblation is made to them at sowing time and harvest, for rain or fair weather, in time of cholera, malignant fever, or other disease or pestilence. The Nag is always one of the Gram Deota, the rest being known by local names. The Gram Deota are known as heaps of stones, generally in a grove or quiet spot near every village, and are smeared some with black and others with red colour.</p>
+<p>Nag is a common name both for males and females among all classes of Hindus, from Brahmins downwards to the lowest classes of Sudras and Miéchhas. Nago Rao, Nagojee, &amp;c., are common Mahratta names, as Nagappa, Nagowa, and the like among the Canarese and Telugoo population.</p>
+<p>No Hindu will kill a Nag or Cobra willingly. Should any one be killed within the precincts of a village, by Mahomedans or others, a piece of copper money is put into its mouth, and the body is burned with offerings to avert the evil.</p>
+<p>It is, perhaps, remarkable that the Snake festival is held after the season or at the season of casting the skin, and when the Snake, addressed or worshipped, is supposed to have been purified. Some Brahmins always keep the skin of a Nag in one of their sacred books.</p>
+<p>In reference to the lower castes alluded to, 1 may mention those who practise Snake Worship with the greatest reverence :—1. Beydars. 2. Dhungars or shepherds, Aheers or milkmen, Waddiwars or stone-masons, Khungins or rope-makers, Brinjaras and other wandering tribes, Mangs, Dhéis, and Chumars, Ramoosees, Bhils, Gonds, and Koles, all which I believe, with many others, to be descendants of aboriginal tribes, partly received within the pale of Hinduism.</p>
+<p>Lingayets, who are schismatics from Hinduism, and who deny in toto the religious supremacy of the Brahmins, are nevertheless Snake worshippers, many of them bearing the name Nag, both male and female.;</p>
+<p>I cannot speak of the North of India, but in the whole of the South of India, from the Nerbudda to Cape Comorin, Snake Worship is now existent.</p>
+<p>Meapows Taytor, Col. M. N. 1.</p>
+<p>The festival of the Moonsa Poojah takes place each year about the end of August.</p>
+<p>The tribes that I have seen present at it were Bhowries, Dhangas, and Santhals, and the locality was at a large jungle village beside a range of low hills, to the west of the hill Beharinath, and to the south of the hill of Pachete.</p>
+<p>The snake catchers and charmers, at this period of the year, assemble and make a tour of the neighbouring villages, carrying snakes twisted around their necks and bodies, the chief of the procession being either carried on men’s shoulders, or riding on a buffalo. He generally has a rock boa or python hanging over his shoulders. The usual amount of beating of the Nagara, playing the flute, and singing, attends the procession, and large quantities of the favourite spirit “Mowha and sweetmeats are consumed.</p>
+<p>Presents are also made to the snake bearers, and general dissipation prevails.</p>
+<p>A. Vans Best, M.D.</p>
+<p>‘ Bengal Establishment.</p>
+<p>a ti ht a note</p>
+<p>In August last, when this work was going to press, Professor Goldstticker ene ; oe oe on the Naga tribes of Cashmere which he had received from H.S.H. Prince Frederic 0 . ne Holstein, who was then residing in the valley. My intention was to have added this no ‘ : - Appendix, but it now turns out most unfortunately that it has been mislaid and cannot . This is to be regretted, not only because it was an account of the Nagas of the presen ny y most intelligent and competent observer, but also because the Prince insisted most strongly - ' ie<sup id="fnref:p348-1"><a class="footnote-ref" href="#fn:p348-1">13</a></sup><sup id="fnref:p348-2"><a class="footnote-ref" href="#fn:p348-2">14</a></sup> ‘hOB BRU Ep ADL LAN FUCW] JOSEY FY wor Pub Any YAtsce Haws Bouisg Wabi</p>
+<p>NOI,—PL,LXXXIH, FIGJ, oduaryfluaolinca Gunybdunigsdauotlas do giarbisqpaewnystecronnars PSUWUNEUNERUREA In</p>
+<p>NOUll, PL,XC FIG7 N@IV—PL,LIH, Fic 2, N° V_PL,LXXXIX. faptheyoss used ithgon aq nppipnenReylaynandeliconse pepunwe WI pune dhyseed oo ty vaya vanngucaBnardanjvoddaveiny VYA FOC aReasaasio aad eis &gt; Hy WARVEAVTA Gabo RUSE MDT YL SEW Eu Gx hp WInLOs AX29OQ wag mm 52. NOVI—PLXC, FiG2, NOVII— PLXC, Ficl, NO VIi] —PL,LXXVIL., N° iXu.a.S. BENCAL,1887, PLY, MACKENZIE,M.S.: enya He ROPINMU RUG é et ye reer aye A 1 59 py mt al “ ea eG is ee pferengerssr Lu S AY, wel feog a2) wea sas Su rag Vn es i a OS or Be i is APD) cone 43 Aas A i: UR AY Pome { 1Addos PxIE UP wxx7ranesy Be ey uu<sup id="fnref:p349-1"><a class="footnote-ref" href="#fn:p349-1">15</a></sup></p>
+<p>The small figures in the text mark the beginnings of the lines of the different inscriptions. I. . . . . gahapatisa Maditisa duhutuya</p>
+<p>I. (Gift) of the householder Maditi’s daughters UvasikAya, Sagha-Rakhitaya, Sabhasakaya, Sab-</p>
+<p>Uredsika, Sangha-Rakshitd, Sabhdsakd, (and) hagirinaya, tina ka putana cha Dasa Ajunasa,</p>
+<p>Sabhdgirind, together with their sons, and the cha Dasa Ghasa, bbatiydna.</p>
+<p>slave Arjuna, and the slave (San)gha, . ..</p>
+<p>II. Pious gift of the Buddhist Ndgamuli, and of II. Bodhiya Nagamuliya cha Balinada Bodhiya Pusiliyayam deya dhama. Bhagineyd4nam, Jamathe Buddhist Balinanda, Pusiliyas (? descendants tukanam, cha natitam natukanam, cha savasa cha of Pusili). hidiswa, ghatha Bhagavata mahachetiye yagha</p>
+<p>Gift of their sisters, of their sons-in-law, and of pata sabada kosa dantisa danam.</p>
+<p>their (—?—), and of all friends, to the great</p>
+<p>Chaitya of Bhagavata of a slab.</p>
+<p>. enshrined tooth (?).</p>
+<p>III. Pious gift of a pillar (the remainder is III. . tara giha rega . nadera vathadi ‘parachitikaya (2) ghadhayaya halikaya unintelligible). napachitika . hodiyada . . (8) ndgiyatama dhamateri thapita (6 letters) ta deya (4) dhama d(—?—) thabho.</p>
+<p>IV. Be it auspicious! Pious gift of two slab- IV: Sidham! Tunulaurakasa Gahapatisa Pusipillars of Tunulauraka, the householder, son of lisa-putasa, Sethivadi-cha Sasivakasa, (2) gharaniya cha Munuriya, JamAtukasa-cha Vachitasa, jama-</p>
+<p>Pusili, and of Sasivaka, the chief Banker, and of his wife Munurvi, and of his son-in-law Vachitu, tukasa-cha Vichitasa, jAmatuka-(3)sa cha Mahaand of his son-in-law Vichita, and of his son-injevasa, B&amp;likaya Budhdya, Balikaya Chandalaw Mahajeva ; his daughter Budhd, his daughter pusaya, Balikaya Chamaya, deya-dhama (4)</p>
+<p>Chandrapusa, (and) his daughter Charmd. pataka ba.</p>
+<p>V. Pillar gift to the Chaitya of Hagha of V. Gadhikasa haghasa, (2) saputakasa, saduhu-</p>
+<p>Gadhika, together with his son and his daughter. (3)-tukasa chetiya thabho (4) danam.</p>
+<p>VI. Imperfect,—but enough remains to show VI. . (N4) réyana dhama . . . latiputasa that the inscription is of the usual form, and</p>
+<p>. gahapatisa Dhana Mi(trasa) . . (j)4matrika records the gift of the householder Dhana-mitra,</p>
+<p>. sa saduhu(trika)sa putana dhisa.</p>
+<p>and of his son-in-law, his daughter, &amp;c. prapuri . . putra.</p>
+<p>VII. At the end of the last line but one I read VII. Mostly illegible.</p>
+<p>the word Muhdchetiy«.</p>
+<p>VIIL This inscription is engraved on five small VIII. Kabu 5 ravatha vasa Budhisama ..</p>
+<p>pillars or stele, on one of the sculptured represenya putasa mulihiri Sagha-Mitrakasa Akhatisa tations of a Stupa. Many of the letters are quite Dhawa Siriya Ba- . . siriya Saghaya Ayabaniga clear and distinct; but no part can be read with Sava.</p>
+<p>certainty.</p>
+<p>1X. This is the most valuable of all the Amra- IX. Mundkala . . kumudaputa rakasa V&amp;hilasa</p>
+<p>. vati inscriptions; but unfortunately the slab has Kanhiya putasa ta . . ye . . Budhika sa Bhariya not come to England, and there is only a copy made .. sa... Kusuma dhudu Kanayatasa dasadati by a draughtsman to refer to. The title of Mahamita badavasa deya dhama. Maharaja Yadnya raja is distinct in the last line but one, and the Siri Sadakani vatha.</p>
+<p>name following it appears to be Yddnya, who was one of the last of the Andhra kings.</p>
+<p>X. Not read. X. radahapachepaya . . kasayanadha . .. kasapanoraya.</p>
+<p>XI. Pious gift to the Chaitya of a Vetika and XI... . patiputasa gahapatino Haghasabhaya a slab, of the householder patiputra, and of cha Savanaya Chetiya vetika cha pati deya</p>
+<p>Haghasabhd, and of Savand, dhama.</p>
+<p>XII. Not read. XII. Rakhadiya cha Datiya padaka pata patitatha,</p>
+<p>XIII. Gift of Lonavalavaka, and Sanghirak- XIII. Lonavalavakasa, Saghirakhitasa-cha, Ma shita, and Mariti, and of their wives Sanghd, and ritisa-cha, Bhariyayo Saghaya-cha, Sagha-dasiya-</p>
+<p>Sanghaddsi, and Kumddri. cha, Kumadaya-cha, danam.</p>
+<p>XIV. Gift of Akara’s mother of a slab-pillar. XIV. Akar&amp; Matriya dinam patika.</p>
+<p>XV. Pious gift of ——dakicha, the householder, XV. . . daki chasa gahayatisa rana aswas, putasa . . ha, saBhariyasa, sa-Putakasa son of Rana-Aswa, . . . together with his wife, and his son, and his (—?—). sakhatakasa deya dhama. XVI. Akhasavadi cha Samariti gahapatina</p>
+<p>XVI. Nineteen pious gifts of Akhasavddi and tuno Ajunasa deya dhama unisa.</p>
+<p>Samariti, householders. XVII. Valikachakasa gahapatino Papino bha-</p>
+<p>XVII. Gift of Pdpi, householder of Valikachaka, riya-cha Kanhaya paputikasa danam.</p>
+<p>and of his wife the grand-daughter of Kanha. XVIII. Therasa Chetiyavadakasa Bhayata Bud-</p>
+<p>XVIII. Pious gift of a Lion-pedestal of the hino, Bhaginiya Bhikhuniya Budhaya-cha dana</p>
+<p>Thera (Sthdvira or Elder) Bhayata Budhi, the deya dhama Siha-thana.</p>
+<p>enlarger of the Chaitya, and of his sister the Nun</p>
+<p>Budhd. XIX,</p>
+<p>. Virapurakana puma devaputana</p>
+<p>XIX. (first part not read.) dulena krita.</p>
+<p>Pious gift of Agheya Vachakita Vira, pupil of Agheya Vachakita Vira Budharakbitasa atevasi-</p>
+<p>Budha, Rakshita. naya deya danam. XX. Balikshi sahina tihisa nitya sanigama</p>
+<p>XX. Partsof this inscription are not intelligible; Khatana gena sahadama deya dhamana Dhankabut enough has been made out to show that it kata mahachetiya chetiya pati be 2, bataka 3, records the gift of two slabs and three slab-pillars datisa pupha gatiya patasa . . cha . . hd cha by certain persons of Réjagiri, the ancient capital nebatasa tha . . tha Rajagiriyanam nata vaddre of Bihar, paditha pita sanasa danam chahitasa pathati.</p>
+<p>A. QUNNINGHAM,</p>
+<p>Major-General R.E,</p>
+<p>NOTE.</p>
+<p>The principal points of interest in these inscripticns<sup id="fnref:p351-1"><a class="footnote-ref" href="#fn:p351-1">16</a></sup></p>
+<p>Tar two following tables contain the results of my lucubrations in the chronology of the principal Indian dynasties who are recorded to have reigned for seven centuries before and as many<sup id="fnref:p352-1"><a class="footnote-ref" href="#fn:p352-1">17</a></sup><sup id="fnref:p352-2"><a class="footnote-ref" href="#fn:p352-2">18</a></sup></p>
+<p>37 Descents in 600? YEARS 20 DESCENTS FROM</p>
+<p>FROM YUDHISHTIRA.</p>
+<p>KAiyuGa. Kritanjaya, Ist emigrant</p>
+<p>Sarsundca Dynasty. from Kosala.</p>
+<p>Siguniga- - - - 691 Rananjaya.</p>
+<p>Kakavarna, Sanjaya.</p>
+<p>Kshemadharman. Sakya.</p>
+<p>Buddha born, 623.</p>
+<p>Kshetraujas. Suddhodana.</p>
+<p>attained Buddhahood sixteenth year</p>
+<p>Bimbiséra - - - 603 of this king. Rahula, son of Sakya Muni.</p>
+<p>Kanwéyana, 9.</p>
+<p>Bhimiputra, 14.</p>
+<p>died eighth year of this reign 543: Prasenajit.</p>
+<p>Ajatasatru - - 551</p>
+<p>First Convocation held that year. Kshudraka.</p>
+<p>Udayaswa - - - 619</p>
+<p>Dagaka - - - - 503 Kundaka.</p>
+<p>Nagadigoka - - - 495 Suratha.</p>
+<p>Siguniga- - - - 47 Sumitra.</p>
+<p>Second Convoeation 100 years after Buddha’s</p>
+<p>Kalasoka - - - - 453 death.</p>
+<p>Mahé Nanda - - - 425</p>
+<p>Sumialya.</p>
+<p>7 Nandas.</p>
+<p>Alexander in India, 327.</p>
+<p>Interregnum, Kautilya.</p>
+<p>Maorya Dynasty, 137 years.</p>
+<p>Chandragupta - = - - 825</p>
+<p>Bimbisara - - - 301</p>
+<p>Third Convocation, 255 Bc. in 17th year</p>
+<p>Asoka - - - - 276 after his inauguration. Stipa at Sanchi.</p>
+<p>Suyagas - - - - 240</p>
+<p>DaSaratha - - - 230°?</p>
+<p>Caves at Behar.</p>
+<p>Sangata - - - - 220?</p>
+<p>Indrapilita - - - 212?</p>
+<p>Somasgarman - - - 210</p>
+<p>Sasadharman - - - 208</p>
+<p>Vrihadratha = - - - 195</p>
+<p>Sunca Dynasty, 112 years.</p>
+<p>Caves in Cuttack ?</p>
+<p>Pushpamitra - - - 188</p>
+<p>No. 2 Tope at Sanchi 2</p>
+<p>Agnimitra - - - 152</p>
+<p>Sujyeshtha - - - 144</p>
+<p>Vasumitra : - - 137</p>
+<p>Ardraka - - - - 199</p>
+<p>Pulindaka - = = 127</p>
+<p>Caves at Baja?</p>
+<p>Ghoshavasu- - - 124</p>
+<p>Vajramitra - - - JQ]</p>
+<p>Bhagavata - - - 112</p>
+<p>Devabhiti - - = 86</p>
+<p>Great Cave at Karlee.</p>
+<p>Kinwa Dynasty, 45 years,</p>
+<p>Vasudeva- - - - %6</p>
+<p>Bhimimitra - - - 67</p>
+<p>Narfyana- - - - 58</p>
+<p>Sugarman- - - - 4)</p>
+<p>” died - - Bc. 31 Anpura Dynasty. S4u Kines., Kines or Macapua.| Kings or CASHMERE. \: Nahapana - - + BOS Sipraka - B.C. 31 5 7 Hushka rartar Great Caves at Karlee.</p>
+<p>shavadata - - - di J i ee . . As 4 ag ushka tablished Krish A.D. 8 deeb Chastana - + A.D. 10 Sakrdditya, Kanishka) Buddhism Nagarjuna. Satakarni I. - 10 Abhimanya, a.p. 21 Gateways at Sanchi. Parnotsanga - 28 Jiva Dama - = «+ 88 Gonarpaya Dynasty, Srivaswami - 46 Rudra Daman. Gon ne a aga wor</p>
+<p>Rudra Sinha - . 45-47 Vibhishana. Satakarni IL - 64 Rudra Sah. Buddh _.</p>
+<p>° Sri Sah. uddhagupta. Indrajita. Salivdhana, a.p. 78. Lambodara - 120 Sangha Daman. A ™ Daman Sah. " Ravana. Early Caves at Ajuuta. Apitaka - - 138 Yaga Daman. Vibhishana,</p>
+<p>Damajata Sri - - + 9 XN Sangha - - 150 Vira Daman. . ara.</p>
+<p>Igvara Datta. Siddha. Satakarni HI. - 168 VijayaSah.- - - - 125 Tathigatagupta. was dhaswati 186 Damajata Sri. Utpalaksha. Skandhaswatt - Rudra Sth - - 181,141 aL</p>
+<p>\: . , Hiranyaksha, Mrigendra - 193 Visva Sinha - - - 148. 8 Atri Daman - + 158, 157 Hiranyakula, Kuntalaswati - 196 VisvaSabh - - - 160, 168 rhe }</p>
+<p>92, Rudra Sinha - —- 173 or 213 Vastkulo. Switikarnas - 204 Asi Daman. Baladitya. Mihirakula, 200 ?} Central building, Am-</p>
+<p>Svami Rudra Séh - 223, 235 ravati. Pulomavit - 205 Svami Rudra Sah II. Gorakshagwasri 241 Syami Rudra Sih - = - 223, 235 Vaka.</p>
+<p>Svami Rudra Sah. Hala - - 266 Kshitinanda. Mantalaka - 271 : Vasunanda. Purindra sena - 276 Vajra. Nara. Rajadaswati - 6 ms. Aksha.; Sivaswiti - 281 Gopaditya, 290?| Built Takhti Suleiman? Gautamiputra - 309 Gupta, or BALABEI Era - 318 Gokarna, Cave at Nassick. Vasithi putra 330 Narendraditya. Outer rail, Amravati. Pulomat - - 855 Gupta. Yudhishthira. Sivagrt - - 383 Ghatotkacha. Kings of Oveziw and} Avrrya Drvasry. Skandaswati - 390 : Canovce. Pratapaditya, 350 ? Yajnagri- - 39 lL - - 400,411 Vasudeva. Jalaukas. + canal - - 3 i Chandra gupta , Tunjina, Inner Rail, Amravati. Vijaya 406 *</p>
+<p>\~ Vijaya. Buddha ghosha. Vadagri - - 412 Samudra gupta - + - 420% Bakram-gour. dayendra, Great Cave at Kenheri. Pulomat- - 422 Arya Raja. » @icd - 429 Chandra gupta II. - + 4307?! Ramadeva.</p>
+<p>or 436 Goxarpara, LIne restored.</p>
+<p>Kumira gupta - - - 442 Harsha Meghavahana, 434? ; anna Buddha gupts - - - 463 Sreshtasena. jaydditya + 430? Vikramiditya - 490! Hiranya 498 Buildings at Eran. aya Sinha Vi- . Adttve - 5 _ Raja Sinha. Toramina - - - ~ 498 Toramaga Vijayaditya IT.. Pulakeéi I. - 489 Siliditya - - 580 Mitrigupta, 525 Kirtti Varman I. Pravara sens, 530 Zodiac Cave, Ajanta. Mangaliga. . tape</p>
+<p>Bavasal Kixes. Prabhakara. Yudhishthira II.</p>
+<p>Nine kings from Bhatarka Sendpat’ 37 Nandravat.</p>
+<p>493!</p>
+<p>Sridhara Sena. Raja varddhana 607? Ranaditya. Temple at Martand.</p>
+<p>Siladitya - 610 Vikram dily® 699</p>
+<p>. . 30th year, 62 Vishnu Vardhana Dhruva Sena II. - - - 628 ” died - 650 Baladitya, cotem Temple at Bhuvanesfounds Vengi 605 Dhruva Sena lll.- - - 640 Xeziger ane war. Polakesi II. Siliditya - - - &gt; 636 ouen Ansang: founds Kalyan 607 Siliditya - - - - 666</p>
+<p>BrratH oF SALIVAHANA. TE following two extracts from a paper by Colonel Wilford in the ninth volume of the<sup id="fnref:p355-1"><a class="footnote-ref" href="#fn:p355-1">19</a></sup><sup id="fnref:p355-2"><a class="footnote-ref" href="#fn:p355-2">20</a></sup><sup id="fnref:p355-3"><a class="footnote-ref" href="#fn:p355-3">21</a></sup><sup id="fnref:p355-4"><a class="footnote-ref" href="#fn:p355-4">22</a></sup><sup id="fnref:p355-5"><a class="footnote-ref" href="#fn:p355-5">23</a></sup><sup id="fnref:p355-6"><a class="footnote-ref" href="#fn:p355-6">24</a></sup><sup id="fnref:p355-7"><a class="footnote-ref" href="#fn:p355-7">25</a></sup><sup id="fnref:p355-8"><a class="footnote-ref" href="#fn:p355-8">26</a></sup><sup id="fnref:p355-9"><a class="footnote-ref" href="#fn:p355-9">27</a></sup><sup id="fnref:p355-10"><a class="footnote-ref" href="#fn:p355-10">28</a></sup><sup id="fnref:p355-11"><a class="footnote-ref" href="#fn:p355-11">29</a></sup><sup id="fnref:p355-12"><a class="footnote-ref" href="#fn:p355-12">30</a></sup><sup id="fnref:p355-13"><a class="footnote-ref" href="#fn:p355-13">31</a></sup><sup id="fnref:p355-14"><a class="footnote-ref" href="#fn:p355-14">32</a></sup><sup id="fnref:p355-15"><a class="footnote-ref" href="#fn:p355-15">33</a></sup><sup id="fnref:p355-16"><a class="footnote-ref" href="#fn:p355-16">34</a></sup><sup id="fnref:p355-17"><a class="footnote-ref" href="#fn:p355-17">35</a></sup></p>
+<p><em>Scan pages 337–355 of the <a href="https://www.indianculture.gov.in/rare-books/title=Tree_and_Serpent_Worship_or_Illustrations_of_My.../nid=2310452">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p337-1">
+<p>Gliicksblumen ” énne lilled — durchwundenen Farrenkraut-Kranz in des heil. Baumes Zweige. Am folgenden Morgen wurden die “Gliicksblumen” aus dem Kranze genommen und auf jegliches Hausgenossen Gliick ein Bliimchen zwischen Wandritzen gesteckt, um zu erfahren, wessen Gliick in diesem Jahre am schénsten sich entfalten werde. — Der Farrenkraut-Kranz blieb am Baum hingen bis er verwelkte, dann erst ward er abgenommen und bis zur Neujahrsnacht sorgfaltig aufgehoben, wo der Abends unter das Kopfkissen gesteckte welke Kranz die Traume dieser Nacht ominéds machte. Zu gleichem Zweck streute man in der Johannis-Nacht bliihende Blumen unter das ruhende Haupt, die hier, wie der welke Kranz am Sylvester-Abend, fiir den Schlafer weissagende Vorbedeutung gewinnen sollten. Die Auslegung der Traumorakel besorgten hier — wie's auch anderweitig geschieht — alte Weiber, denen selbst im Volksliede das Priidikat “targad ” (weise)</p>
+<p>FF 2 Fellinsehen Esten niedergeschrieben., ° ms * fem Mande eines t Das Wort Hie hingt mit it dem Finnischen Hiisi zusammen. Vol t Pelg bedeutet eigentlich . Neus, Ehstnische Volkslicder [Skt.] 208&#160;<a class="footnote-backref" href="#fnref:p337-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p338-1">
+<p>Furcht,” im Dorpater Dialekt.&#160;<a class="footnote-backref" href="#fnref:p338-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p339-1">
+<p>Similarly the Nandi-puréna mentioned in the Rajat. I. 123., can hardly be the work described by Professor Aufrecht, in his Catalogue of the Bodleian [Skt.] p. 81.&#160;<a class="footnote-backref" href="#fnref:p339-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p340-1">
+<p>the sea of sand” inhabited by Pis&amp;chas, Daityas, and Yakshas. Their king, Nikumbha, always sets out on the full moon of the month Chaitra, for an annual expedition of six months against his rebellious subjects; he passes the remaining six months in peace on the Himélaya. In future, he threatens, these six months will be passed with the snakes. Nila is in great distress, until at last Vishnu, pitying him, promises that the arrangement shall only last one set of four ages, and after that time the snakes shall be allowed to have only men as their neighbours. “In whatever place&#160;<a class="footnote-backref" href="#fnref:p340-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p340-2">
+<p>belonging to any snake men shall dwell, men shall honour him with flowers, incense, and unguents, “with various offerings of food and dances. And whatever people shall keep the good customs&#160;<a class="footnote-backref" href="#fnref:p340-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p340-3">
+<p>declared by thee, they shall dwell in this country, blessed with cattle, corn, and wealth.” The country is thenceforward inhabited for six months in every year by men who come in on the full moon of Chaitra, and sow and reap their corn, but clear off in Agwayuja, when the country is again given over to the Piséchas, The various deities become the different rivers ; thus Um4 becomes the Vitasté, Lakshmi the Visoki, &amp;c.</p>
+<p>This predicted occupation of Kashmir by the Piédchas continues for four ages. At the end of that time the human inhabitants had, as usual, reaped their grain and cleared off from the country before the full moon of Aéwayuja; but a certain Brahmin named Chandradeva remained with the Piéichas. One day he wanders disconsolate, till he comes to the place in the mountains where Nila holds his court. He propitiates the Snake-king by a hymn of praise, and Nila grants him a boon. He asks that Kashmir may thenceforth be inhabited by men without fear of perpetual emigrations. Nila grants it: “Thus be it, O best of Brahmins; let men always dwell&#160;<a class="footnote-backref" href="#fnref:p340-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p340-4">
+<p>here, but observing my words, revealed to me by Kegava.” The Brahmin dwells at his court until the month Chaitra comes round, and the human inhabitants flock in from all sid i. their king, Viryodaya. Chandradeva goes to him and declares what he has seen and h - Man the king and his people agree to observe the words of Nila, and thenceforth they dwell. a turbed in Kashmir (cf. Rajat. I. 182), which gives a somewhat different legend. . mes&#160;<a class="footnote-backref" href="#fnref:p340-4" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p340-5">
+<p>This is the Gonarda II. of the Rajat. I. 62-82,&#160;<a class="footnote-backref" href="#fnref:p340-5" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p343-1">
+<p>TABLET VIII.</p>
+<p>In past times Kings were addicted to travelling about, to companions, to going abroad, to hunting, and similar amusements; but Piyadasi, the beloved of the Gods, having been ten years inaugurated, by him easily awakened, that moral festival is adopted (which consists) in seeing and bestowing gifts on Brahminas and Sramanas, in seeing and giving gold to Elders, and overseeing the country and the people; the institution of moral laws and tie investigation of morals. Such are the devices for the removal of apprehension, and such are the different pursuits of the favourite of the Gods, King Piyadasi.</p>
+<p>TABLET IX,</p>
+<p>The beloved of the Gods, the Raja Piyadasi, thus says :—Every man that is, celebrates various occasions of festivity, as,—on the removal of incumbrances, on invitations, on marriages, on the birth of a son, or on setting forth on a journey,—on these and other occasions a man makes various rejoicings. Such festivals are fruitless—are vain ; but the festival that bears great fruit is the festival of duty (the dharma mangala), such as the respect of the servant to his master; reverence for holy teachers is good; liberality to Brahmins and Sramanas is good. These and other such acts constitute verily the festival of duty, and -this is to be cherished asa father by a son, or a dependant by his master; * * * for the establishment of this object virtuous donations are made, for there is no donation equal to the gift of duty ; * * * benevolence contracted between friends * * * is mere chaff; * * * by these means let a man seek Swarga.</p>
+<p>TABLET X.</p>
+<p>The beloved of the Gods, the Prince Piyadasi, does not esteem glory and fame as of great value; and besides, for a long time it has been my fame and that of my people that the observance of moral duty and the service of the virtuous should be practised, for this is to be done. This is the fame that the beloved of the Gods desires; and inasmuch as the beloved of the Gods excels (he holds) all such reputation as no real reputation, but such as may be that of the unrighteous,—pain and chaff; for it may be acquired by crafty and unworthy persons, and by whatever further effort it is acquired it is worthless and a source of pain.</p>
+<p>TABLET XI.</p>
+<p>Thus says the beloved of the Gods, King Piyadasi: There is no gift like the gift of virtue, whether it be the praise of virtue, the apportionment of virtue, or relationship of virtue. This (gift) is the cherishing of slaves and dependants, pious devotion to mother and father, generous gifts to friends and kinsmen, Brahminas and Sramanas.</p>
+<p>Respect for the life of creatures is good; this is what ought to be said by a father, by a son, by a brother, by a friend, by an acquaintance, by a relation, and even by mere neighbours: this is well; this is to be done. He who acts thus is honoured in this world, and in the other world infinite merit results from this gift of the Law.</p>
+<p>(4799.) [Skt.]&#160;<a class="footnote-backref" href="#fnref:p343-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p344-1">
+<p>There is not in either class of the heretics of men, a procedure marked by such grace * * * nor so glorious, or friendly, nor even so extremely liberal as Devénampiyo’s injunction for the non-injury and content of living creatures; * * * and the Greek king besides, by whom the kings of Egypt, PToLEMAIos and ANTIGONOs and Magas, * * * both here and in foreign countries, everywhere wherever they go, the religious ordinances of Dev4nampiyo effect conversion. Conquest is of every description, but the conquest which bringeth joy, springing from pleasant emotions, becometh joy itself. The victory of virtue is happiness * * * such victory is desired in things of this world and things of the next world. (J. R. A.S., XII. 233.)</p>
+<p>TRANSLATION OF THE Buapra Inscription, By Proressor WILSON.</p>
+<p>Piyadasi, the King, to the venerable Assembly of Magadha, commands the infliction of little pain and indulgence to animals.</p>
+<p>It is verily known, I proclaim, to what extent m i</p>
+<p>, , y respect and favour (are placed B and in the Law, and in the Assembly. ) in aaa,</p>
+<p>Whatsoever (words) have been spoken by the divine Buddha, they have all been well said and in them verily I declare that capability of proof is to be discerned ; So that the pure law (which they teach) will be of long duration, as far as I am worthy (of being obeyed)</p>
+<p>For these I declare are the precepts of the Law of the principal discipline (Vinaya), having overcome the oppressions of the Aryas and future perils, {and refuted) the songs of the Munis, the Satras of the Munis, (the practices) of inferior asceti '</p>
+<p>. ics, th &#36; Ji ld.; lll) faker doctrines, e censure of a light world, and</p>
+<p>These things, as declared by the divine Buddha</p>
+<p>I proclaim, and I desire them to be regarded as the precepts of the Law.</p>
+<p>And that as many as there may 1 i</p>
+<p>y be, male and female mendicants them, as well also as male and female followers (of the laity). mms; may Tear and observe</p>
+<p>These things I affirm, and have caused</p>
+<p>this to be written (to muke known to you) that such will be my intention.&#160;<a class="footnote-backref" href="#fnref:p344-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p345-1">
+<p>A sketch of the serpents in this attitude accompanied the letter, but not sufficiently perfect to enable a woodcut to be made from it.—J. F.</p>
+<p>G G2&#160;<a class="footnote-backref" href="#fnref:p345-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p346-1">
+<p>practise them in secret, under a strange&#160;<a class="footnote-backref" href="#fnref:p346-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p348-1">
+<p>medical qualities of the tribe, and their possession of nostrums which had been handed down om remote antiquity. This retention of the Esculapian character by the snake worshippers is one of tle most curious points connected with the subject, but it is one that, now that attention 1s directed to it, will I trust meet with full elucidation from some inhabitant of the valley.</p>
+<p>APPENDIX E.</p>
+<p>TuE Amravati inscriptions are similar to those on the Railings and Gateways of the Buddhist Stupas and Monasteries at Bhilsa and other places. They are all written in the Pali language; and, where not injured by weather or breakage, they are generally clear and legible. With two exceptions they have been all copied by myself from the sculptured slabs, and have since been compared with the photographs. The two exceptions are Nos. II. and XI, which have been taken from Colonel Mackenzie’s drawings. The former is a good copy, and is mostly legible ; but the latter is unfortunately a very corrupt transcript of the most important of all the Amravati records, as it certainly contains the name of a King, which, if it had been faithfully copied, would most probably have [Skt.] enabled us to fix the date of the inscription.</p>
+<p>The following translations are not offered as critical renderings of the inscriptions, but simply as free versions conveying their general meaning, which is usually confined to the specification of certain gifts made to the sacred edifice by various individuals, both priests and laymen, in which they were frequently joined by their wives and children. The same practice is still common in Burmah and in other Buddhist countries..</p>
+<p>Some of the words which are of unusual occurrence require explanation. In No. IV. 1 have rendered gharant, by “ wife,” that is, the mistress of the house. The present Hindi form is gharwdli. The word patd occurs three times in Nos. II, XI, and XX., and the word pataka three times in Nos. IV., XIV., and XX. As both words are combined with figures in No. XX., I take them to be the names of the particular gifts thus recorded, and consequently that they refer to the sculptured stones themselves. Pafd is most probably the same word as the present Hindi Pafao, which means a “broad stone slab,” and is specially applicable to the Amravati railing stones, in which the breadth is equal to three times the depth. Both names are derived from the Sanskrit pata, breadth, from the root pata, to spread or extend. The word pataka, or in No. XX. bataka, is spelt with the dental [Skt.] and is most probably therefore not connected with pata, which invariably has the cerebral [Skt.] I conclude that it must be the name for a railing pillar, because it is found in Nos. IV. and XIV recorded on the tops of two of them. The name used for a square or octagonal pillar is thabho (see No. II.) from the Sanskrit stambha. In No. XX. we have a record of two Patas and three Patakas, which I believe to refer to three broad slab pillars pf the railing, and the two architrave slabs that covered them. I cannot sugg&#160;<a class="footnote-backref" href="#fnref:p348-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p348-2">
+<p>est any explanation of the word vetika, which occurs ir?No. XI, but I conclude that it is the name of some one of the sculptured slabs, as it is coupled with pata.&#160;<a class="footnote-backref" href="#fnref:p348-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p349-1">
+<p>[Skt.] if faxenh ms eS) NOX.-PLXCV,FiG 3. [Skt.] cys</p>
+<p>es [BUrLOubes [Skt.] _——</p>
+<p>NO XI—PLLXXXII, FIG 6 NO XII — PL, [Skt.]</p>
+<p>gerynpns [Skt.] ARP! J tapoaydur Vat [Skt.] UR . Lr etbdg N° XIIT-PLLX!. FIG 1, [Skt.]— PL LVII, Fic2, NOXV_PLLIIl, Fig. [Skt.] 7 hUdEPRed PApesneuay [Skt.] FeenvuRe vysyaey \: [Skt.] OUWBeoLD I Kenda Pedosepyitan N° XVI-PLXCil, Fi, 1. N° XVII_PL,LVII, Fic, 1.</p>
+<p>YRS RonuAs [Skt.] EWE 12y daysqunteur [Skt.] WYO \: NO XVII. [Skt.] Figs “ N° XIX — PL, XCV, FiG,4 [Skt.] Ale qt [Skt.] Ay ypu daynegl a SN tes eaygenangaiad</p>
+<p>FOR [Skt.]</p>
+<p>N° XX PL, LXXX1], [Skt.] Et cuergeavecr act fiw [Skt.] txevaxig IT RAvER wars MEUsDATEERay [Skt.] ood uBITEARLAL [Skt.] </p>
+<p>ALGiin [Skt.]</p>
+<p>[Skt.]&#160;<a class="footnote-backref" href="#fnref:p349-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p351-1">
+<p>With reference to the preceding text, are the allusions to the Tooth relic in N</p>
+<p>o. II, to Yadnya Sri in No. IX., and to the Maha Chaitya of Dhanakakata in the last,</p>
+<p>If on further investigation their correctness should be established, the history of the monument</p>
+<p>can hardly be considered doubtful—J. F. after the Christian era. As mentioned in the body of the work (page 63), it is my intention to submit a paper embodying these facts, together with the data on which they are founded, to the Royal Asiatic Society, and perhaps it would have been prudent to have awaited the remarks and criticisms which might arise in discussing it before printing it in the naked form in which it is here given. It was absolutely necessary, however, in a work involving so much history as this, that some system of chronology should be adopted, and as my investigations have led me to results in many cases widely different from any published tables, the work must either have been left incomplete in this respect, or my views stated in some form or other. All I ask of the reader, at present, is to believe I have a reason to give for every date and every synchronism in these tables; whether it is a good reason or not must be determined hereafter. The whole, however, appears to me tohang so well together and to accord so well with what we learn from coins or inscriptions, or from the architectural remains, and historical traditions, that I feel confident that the scheme will be found correct within very narrow limits of error. All the dynasties here quoted will be readily recognized as those published by Prinsep,* Wilson,t Thomas,{ and others. No novelty in this respect has been attempted. It is only the arrangement that is, in some instances, somewhat different from that usually accepted. The newest list is that of the Sah kings, which is copied with its dates from one by Mr. Justice Newton, which appeared in the “ Bombay Times of India” in July last. There are several of the dates in these tables which I would like to adjust arbitrarily to the extent of four or five years, and when I can give my reasons I shall probably do so. For the present I prefer leaving them as I have found them. They are near enough the truth for the purposes of the present work.&#160;<a class="footnote-backref" href="#fnref:p351-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p352-1">
+<p>Useful Tables, Calcutta, 1834. + Vishnu Purina. London, 1840.&#160;<a class="footnote-backref" href="#fnref:p352-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p352-2">
+<p>Prinsep’s Indian Antiquities. London, 1858.</p>
+<p>(4799.) H&#160;<a class="footnote-backref" href="#fnref:p352-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p355-1">
+<p>Asiatic Researches” are of little value from any historical point of view, but being derived from Brahmanical sources, they are curious as an unconscious testimony to the prevalence of Naga traditions at the time the Sanchi Gateways were being erected.*</p>
+<p>“Towards the end of his reign, Vicramarca sent secret messengers through all the world to&#160;<a class="footnote-backref" href="#fnref:p355-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p355-2">
+<p>inquire whether a child were born of a virgin one and half year old. The messengers returned&#160;<a class="footnote-backref" href="#fnref:p355-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p355-3">
+<p>to Ujjayini with the news that a male child was born of a virgin, the daughter of a potmaker, “begot by the King of Snakes (called Tacshaca or the Carpenter in the original), while she was “in her cradle. They informed him also that the child named Salivéhana had attained the “age of five years, and that his grandfather had made numberless figures of soldiers to amuse&#160;<a class="footnote-backref" href="#fnref:p355-3" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p355-4">
+<p>him.&#160;<a class="footnote-backref" href="#fnref:p355-4" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p355-5">
+<p>Vieramarca marched at the head of an army, but the protecting Snake came to the&#160;<a class="footnote-backref" href="#fnref:p355-5" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p355-6">
+<p>assistance of the Child, and inspired the figures of clay with life, who started up as able&#160;<a class="footnote-backref" href="#fnref:p355-6" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p355-7">
+<p>warriors, attacked Vicramarca and his army, and defeated them” (p. 120).&#160;<a class="footnote-backref" href="#fnref:p355-7" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p355-8">
+<p>There were two Brahmans, who had a sister who lived with them in a state of widow-&#160;<a class="footnote-backref" href="#fnref:p355-8" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p355-9">
+<p>hood—her husband having died while she was yet very young. She conceived by a Naga&#160;<a class="footnote-backref" href="#fnref:p355-9" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p355-10">
+<p>Cumara (or Tacshaca), and the brothers, ashamed of this seemingly disorderly behaviour of their sister, left the country. The unfortunate young widow thus deserted found an asylum in the humble cottage of a pot maker, where she was delivered of a male child, whom she&#160;<a class="footnote-backref" href="#fnref:p355-10" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p355-11">
+<p>called Salivéhana.”</p>
+<p>After some irrelevant matter, the story reaches the battle, and goes on thus :—“ They fought on both sides with courage, but the Naga Cumdara, or son of the Great Serpent, stupefied Vicramarca’s army, who, finding his soldiers asleep, implored the assistance of the Serpent, Vasuki, who gave him some Amrit, with which he revived his troops, and SalivShana, hearing of this, sent two of his men for some of it, and Vicramarca complied with his request,&#160;<a class="footnote-backref" href="#fnref:p355-11" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p355-12">
+<p>and here ends the legend” (p. 130).&#160;<a class="footnote-backref" href="#fnref:p355-12" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p355-13">
+<p>Salivahana died a.p. 78. His capital was situated 300 miles south-west from Sanchi, but his kingdom extended to the eastward of Nagpore (vide supra, p. 154).</p>
+<p>If I am not very much mistaken, Nagarjuna, Kanishka, and Salivéhana are the three persons who had the</p>
+<p>greatest share in engrafting on Buddhism that Serpent Worship which gave rise to those forms which it has been the object of the preceding pages to develope.</p>
+<p>NOTE.</p>
+<p>The following footnote was inadvertently omitted on page 94:—</p>
+<p>Professor Wilson, quoting from the Maha Bharata, says,&#160;<a class="footnote-backref" href="#fnref:p355-13" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p355-14">
+<p>The King Sagara, in obedience to his Guru,&#160;<a class="footnote-backref" href="#fnref:p355-14" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p355-15">
+<p>Vasishta, deprived the Mléchch’has of their institutes, and</p>
+<p>Imposed on them these marks: the Sacas had&#160;<a class="footnote-backref" href="#fnref:p355-15" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p355-16">
+<p>half the head shaved, the Yavanas and Cambojas the whole</p>
+<p>of the hair taken off, the Paradas were ordered&#160;<a class="footnote-backref" href="#fnref:p355-16" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p355-17">
+<p>to wear beards.”—Asiatic Researches, XV. 49.&#160;<a class="footnote-backref" href="#fnref:p355-17" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="conclusion.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONCLUSION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONCLUSION
+</div>
+</div>
+</a>
+<a href="index-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: INDEX">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+INDEX
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

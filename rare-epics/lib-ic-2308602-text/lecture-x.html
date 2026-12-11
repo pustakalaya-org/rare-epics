@@ -1,0 +1,655 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-ic-2308602-text/lecture-x.html">
+<link rel="prev" href="lecture-ix.html">
+<link rel="next" href="lecture-xi.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a1322a3bfc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>9. LECTURE X - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#91-lecture-x" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+9. LECTURE X
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Buddhism (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhism-in-its-connexion-with-brahmanism.html" class="md-nav__link">
+<span class="md-ellipsis">
+BUDDHISM, IN ITS CONNEXION WITH BRAHMANISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-for-pronunciation.html" class="md-nav__link">
+<span class="md-ellipsis">
+RULES FOR PRONUNCIATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhism.html" class="md-nav__link">
+<span class="md-ellipsis">
+BUDDHISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LECTURE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LECTURE IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LECTURE V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LECTURE VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LECTURE VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. LECTURE VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. LECTURE IX
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+9. LECTURE X
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-x.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+9. LECTURE X
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-lecture-x" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 LECTURE X
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. LECTURE XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. LECTURE XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. LECTURE XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. LECTURE XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. LECTURE XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. LECTURE XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. LECTURE XVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. LECTURE XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-lecture-x" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 LECTURE X
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-9-lecture-x">Chapter 9: LECTURE X<a class="headerlink" href="#chapter-9-lecture-x" title="Permanent link">&para;</a></h1>
+<h2 id="91-lecture-x">9.1 LECTURE X<a class="headerlink" href="#91-lecture-x" title="Permanent link">&para;</a></h2>
+<p>Mystical Buddhism in its connexion with the Yoga philosophy.</p>
+<p>THE first idea implied by Buddhism is intellectual enlightenment. But Buddhism has its own theory of enlightenment—its own idea of true knowledge, _ which it calls Bodhi, not Veda. By true knowledge it means knowledge acquired by man through his own intellectual faculties and through his own inner consciousness, instincts, and intuitions, unaided by any external or supernatural revelation of any kind.</p>
+<p>But it is important to observe that Buddhism, in the carrying out of its own theory of entire self-dependence in the search after truth, was compelled to be somewhat inconsistent with itself. It enjoined self-conquest, self-restraint, self-concentration, and separation from the world for the attainment of true know- _ ledge and for the accomplishment of its own summum bonum—the bliss of Nirvana—the bliss of deliverance from the fires of passion and the flames of concupiscence. Yet it encouraged association and combination for mutual help. It established a universal brotherhood of celibate monks, open to persons of all castes and ranks, to rich and poor, learned and unlearned alike —a community of men which might, in theory, be co-extensive with the whole world—all bound together by the common aim of self-conquest, all animated by the wish to aid each other in the battle with carnal desires, all penetrated by a desire to follow the example of the Buddha, and be guided by the doctrine or law which he promulgated.</p>
+<p>Ceenobitic monasticism in fact, as we have already pointed out, became an essential part of true Buddhism and a necessary instrument for its propagation.</p>
+<p>In all this the Buddha showed himself to be eminently practical in his methods and profoundly wise in his generation, Evidently, too, he was wise in abstaining at first from all mystical teaching. Originally Buddhism set its face against all solitary asceticism and all secret efforts to attain sublime heights of knowledge. It had no occult, no esoteric system of doctrine which it withheld from ordinary men.</p>
+<p>Nor did true Buddhism at first concern itself with any form of philosophical or metaphysical teaching, which it did not consider helpful for the attainment of the only kind of true knowledge worth striving for—the knowledge of the origin of suffering and its remedy—the knowledge that suffering and pain arise from indulging lusts, and that life is inseparable from suffering, and is an evil to be got rid of by suppressing self and extinguishing desires,</p>
+<p>In the Maha-parinibbana-sutta (Rhys Davids, II. 32) is recorded one of the Buddha’s remarks shortly before his decease :—</p>
+<p>‘What, O Ananda, does the Order desire of me? I have taught the law (desito dhammo) without making any distinction between esoteric and exoteric doctrine (anantaram abahiram karitva). In the matter of the law, the Tathagata (i.e. the Buddha) has never had the closed fist of a teacher (Aéariya-mutthi)—of a teacher who withholds some doctrines and communicates others.’ In short, he was opposed to mysticism.</p>
+<p>Nevertheless, admitting, as we must, that early Buddhism had no mysteries reserved for a privileged circle, we must not shut our eyes to the fact that the great importance attached to abstract meditation in the Buddhist system could not fail in the end to encourage the growth of mystical ideas.</p>
+<p>Furthermore, it is undeniable that such ideas were, in some countries, carried to the most extravagant extremes. Efforts to induce a trance-like or hypnotic condition, by abstracting the thoughts from all bodily influences, by recitation of mystical sentences, and by superstitious devices for the acquisition of supernatural faculties, were placed above good works and all the duties of the moral code.</p>
+<p>We might point, too, to the strange doctrine which arose in Nepal and Tibet—the doctrine of the Dhyani- Buddhas (or ‘ Buddhas of. Meditation’)—certain abstract Essences existing in the formless worlds of thought, who were held to be ethereal and eternal representatives of the transitory earthly Buddhas. These have been adverted to in a previous Lecture (see p. 202).</p>
+<p>Our present concern is rather with the growth and development of mystical Buddhism in India itself, through its connexion with the system of F philosophy called Yoga and Yogaéara.</p>
+<p>The close relationship of Buddhism to that system is well known ; but the various practices included under the name Yoga did not owe their origin to Buddhism. They were prevalent in India before Gautama Buddha's time ; and one of the most generally accepted facts in his biography is that, after abandoning his home and worldly associations, he resorted to certain Brahman ascetics, who were practising Yoga,</p>
+<p>What then was the object which these ascetics had in view ?</p>
+<p>The word Yoga literally means ‘union’ (as derived from the Sanskrit root ‘yuj, to join; compare the English word ‘yoke’), and the proper aim of every man who practised Yoga was the mystic union (or rather re-union) of his own spirit with the one eternal Soul or Spirit of the Universe. A true Yogi, says the Bhagavad-gita (VI. 13, 25), should be indifferent to all earthly things. To him a clod, a stone, and gold should be all alike.</p>
+<p>Doubtless this was the Buddha's first aim when he addressed himself to Yoga in the fifth century B.c., and even to this hour, earnest men in India resort to this system with the same object.</p>
+<p>In the Indian Magazine for July, 1887 (as well as in my ‘Brahmanism and Hindiism,’ p. 529), is a short biography of a quite recent religious reformer named Svami Dayananda-Sarasvati, whose acquaintance I made at Bombay in 1876 and 1877, and who only died in 1883. The story of his life reads almost like a repetition of the life of Buddha, though his teaching aimed at restoring the supposed monotheistic doctrine of the Veda.</p>
+<p>It is recorded that his father, desiring to initiate him into the mysteries of Saivism, took him to a shrine dedicated to the god Siva; but the sight of some mice stealing the consecrated offerings, and of some rats playing on the heads of the idol, led him to disbelieve in Siva-worship as a means of union with the Supreme Being. Longing, however, for such union and for emancipation from the burden of repeated births, he resolved to renounce marriage and abandon the world. Accordingly, at the age of twenty-two, he clandestinely quitted his home, the darkness of evening covering his flight. Taking a secret, path, he travelled thirty miles during the night. Next day he was pursued. by his father, who tried to force him to return, but in vain. After travelling farther and farther from his native province, he took a vow to devote himself to the investigation of truth. Then he wandered for many years all over India, trying to gain knowledge from sages and philosophers, but without any satisfactory result, till finally he settled at Ahmedabad. There, having mastered the higher Yoga system, he became the leader of a new sect called the Arya-Samaj.</p>
+<p>And here we may observe that the expression ‘ higher Yoga’ implies that a lower form of that system had been introduced. In point of fact, the Yoga system grew, and became twofold—that is, it came in the end to have two objects.</p>
+<p>The earlier was the higher Yoga. It aimed only at union with the Spirit of the Universe. The more developed system aimed at something more. It sought to acquire miraculous powers by bringing the body under control of the will, and by completely abstracting the soul from body and mind, and isolating it in its own essence. This condition is called Kaivalya.</p>
+<p>In the fifth century B.c., when Gautama Buddha began his career, the later and lower form of Yoga seems to have been little known. Practically, in those days, earnest and devout men craved only for union with the Supreme Being, and absorption into his Essence. Many methods of effecting such union and absorption were contrived. And these may be classed under two chief heads—bodily mortification (tapas) and abstract. meditation (dhyana).</p>
+<p>By either one of these two chief means, the devotee was supposed to be able to get rid of all bodily fetters —to be able to bring his bodily organs into such subjection to the spiritual that he became unconscious of possessing any body at all. It was in this way that his spirit became fit for blending with the Universal Spirit, of which it was originally a part.</p>
+<p>We learn from the Lalita-vistara that various forms of bodily torture, self-maceration, and austerity were common in Gautama’s time.</p>
+<p>Some devotees, we read, seated themselves in one spot and kept perpetual silence, with their legs bent under them. Some ate only’once a day or once on alternate days, or at intervals ‘of four, six, or fourteen days. Some slept in wet clothes or on ashes, gravel, stones, boards, thorny grass, or spikes, or with the face downwards. Some went naked, making no distinction between fit or unfit places. Some smeared themselves with ashes, cinders, dust, or clay. Some inhaled: smoke and fire. Some gazed at the sun, or sat surrounded by five fires, or rested on one foot, or kept one arm perpetually uplifted, or moved about on their knees instead of on their feet, or baked themselves on hot stones, or submerged themselves in water, or suspended themselves in air.</p>
+<p>Then, again, a method of fasting called very painful (atikriééhra), described by Manu (XI. 213), was often practised. It consisted in eating only a single mouthful every day for nine days, and then abstaining from all food for the three following days.</p>
+<p>Another method, called the lunar fast (VI. 20, XI. 216), consisted in beginning with fifteen mouthfuls at full moon, and reducing the quantity by one mouthful till new moon, and then increasing it again in the same way til] full moon.</p>
+<p>Passages without number might be quoted from ancient literature to prove that similar practices were resorted to throughout India, with the object of bringing the body into subjection to the spirit. And these practices have continued up to the present day.</p>
+<p>A Muhammadan traveller, whose narrative is quoted by Mr. Mill (British India, i. 355), once saw a man standing motionless with his face towards the sun. —</p>
+<p>The same traveller, having occasion to revisit the same spot sixteen years afterwards, found the very same man in the very same attitude. He had gazed on the sun’s disk till all sense of external vision was extinguished.</p>
+<p>A Yogi was seen not very long ago (Mill's India, i. 353) seated between four fires on a quadrangular stage. He stood on one leg gazing at the sun, while these fires were lighted at the four corners. Then placing himself upright on his head, with his feet elevated in the air, he remained for three hours in that position. He then seated himself cross-legged, and continued bearing the raging heat of the sun above his head and the fires which surrounded him, till the end of the day, occasionally adding combustibles with his own hands to increase the flames.</p>
+<p>I, myself, in the course of my travels, encountered Yogis who had kept their arms uplifted for years, or had wandered about from one place of pilgrimage to another under a perpetual vow of silence, or had no place to lie upon but a bed of spikes.</p>
+<p>As to fasting, the idea that attenuation of the body by abstinence from food facilitates union of the human soul with the divine, or at any rate promotes a keener insight into spiritual things, is doubtless as common in Europe as in Asia; but the most austere observer of Lent in European countries would be hopelessly outdone by devotees whose extraordinary powers of abstinence may be witnessed in every part of India.</p>
+<p>If we now turn to the second method of attaining mystic union with the Divine Essence, namely, by profound abstract thought, we may observe that it, too, was everywhere prevalent in Buddha's time.</p>
+<p>Indeed, one of the names given by Indian philosophers to the One Universal Spirit is Cit, ‘Thought.’ By that name, of course, is meant pure abstract thought, or the faculty of thought separated from every concrete object. Hence, in its highest state the eternal infinite Spirit, by its very nature, thinks of nothing. It is the simple thought-faculty, wholly unconnected with any object about which it thinks. In point of fact, the moment it begins to exercise this faculty, it necessarily abandons for a time its condition of absolute oneness, abstraction, and isolation, to associate itself with something inferior, which is not itself.</p>
+<p>It follows, therefore, that intense concentration of the mind on the One Universal Spirit amounts to fixing the thought on a mere abstract Essence, which re-ciprocates no thought in return, and is not conscious of being thought about by its worshipper.</p>
+<p>In harmony with this theory, we find that the definition of Yoga, in the second aphorism of the Yogasiitra, is, ‘the suppression (nirodha) of the functions or modifications (vritti) of the thinking principle (é&lt;itta).’ So that, in reality, the union of the human mind with the infinite Principle of thought amounts to such complete mental absorption, that thought itself becomes lost in pure thought.</p>
+<p>In the Sakuntala (VII. 175) there is a description of an ascetic engaged in this form of Yoga, whose condition of fixed meditation and immovable impassiveness had lasted so long that ants had thrown up a mound as high as his waist, and birds had built their nests in the long clotted tresses of his tangled hair.</p>
+<p>Not many years ago, I, myself, saw at Allahabad near the fort a devotee who had maintained a sitting, contemplative posture, with his feet folded under his body, in one place for twenty years. During the Mutiny cannon thundered over his head, and bullets hissed around him, but nothing apparently disturbed his attitude of profound meditation. Even Muhammadans practise the same. The Russian correspondent of the Times states (Sept. 18, 1888) that he saw in 4 mosque at Samarkand men who voluntarily remained mute and motionless for forty days. On a curtain being pulled aside he beheld a motionless figure seated in profound meditation like a squatting mummy. The guide said that a cannon fired off in front of his face would have left him equally unmoved.</p>
+<p>It is clear, then, that, supposing Gautama to have made up his mind to devote himself to a religious life, his adoption of a course of profound meditation was a most usual proceeding.</p>
+<p>A large number of the images of Buddha represent him sitting on a raised seat or throne (called the Bodhi-manda), with his legs folded under his body, and his eyes half-closed, in a condition of abstraction (samadhi) —sometimes called Yoga-nidra ; that is, a trance-like state, resembling profound sleep. (Compare frontispiece.)</p>
+<p>He is said to have seated himself in this way under four trees in succession (see p. 39 of these Lectures), namely, under the Bodhi-tree or sacred fig-tree, under the Banyan-tree, under the Muéalinda-tree (protected by the serpent), and under the Rajayatana-tree.</p>
+<p>And those four successive seats probably symbolized _ the four recognized stages of meditation? (dhyana)<sup id="fnref:p273-1"><a class="footnote-ref" href="#fn:p273-1">1</a></sup> rising one above the other, till thought itself was converted into non-thought (see p. 209).</p>
+<p>We know, too, that the Buddha went through still higher progressive stages of meditation at the moment of his death or final decease (Pari-nirvana), thus described in the Maha-parinibbana-sutta (Davids, VI. 11):</p>
+<p>‘Then the Venerable One entered into the first stage of meditation (pathamajjhanam) ; and rising out of the first stage, he passed into the second; and rising out of the second, he passed into the third ; and rising out of the third, he passed into the fourth; and rising out of the fourth stage, he attained the conception of the infinity of space (akasdnafi¢ayatanam, see p. 214); and rising out of the conception of the infinity of space, he attained the conception of the infinity of intelligence (vifiianaiicayatanam); and rising out of the idea of the infinity of intelligence, he attained the conception of absolute nonentity (akiiiéafifidyatanam); and rising out of the idea of nonentity, he entered the region where there is neither consciousness nor unconsciousness ; and rising out of that region, he entered the state in which all sensation and perception of ideas had wholly ceased.’ (See p. 213 of these Lectures.)</p>
+<p>Clearly, even four progressive stages of abstraction did not satisfy the requirements of: later Buddhism in regard to the intense sublimation of the thinking faculty needed for the complete effacement of all sense of individuality. Higher and higher altitudes had to be reached, insomuch that the fourth stage of abstract meditation is sometimes divided and subdivided into what are called eight Vimokhas and eight Samapattis —all of them forms and stages of ecstatic meditation },</p>
+<p>A general name, however, for all the higher trance-like states is Samddhi, and by the practice of Samadhi the. six transcendent faculties (Abhififia) might ultimately be obtained, viz. the inner ear, or power of hearing words and sounds, however distant (clair-audience, as it might be called) ; the inner eye, or power of seeing all that happens in every part of the world (clair-voyance) ; knowledge of the thoughts of others; recollection of former existences ; the knowledge of the mode of destroying the corrupting influences of passion; and, finally, the supernatural powers called Iddhi, to be subsequently explained.</p>
+<p>But to return to the Buddha’s first course of meditation at the time when he first attained Buddhahood. This happened during one particular night, which was followed by the birthday of Buddhism.</p>
+<p>And what was the first grand outcome of that first profound mental abstraction? One legend relates that in the first watch of the night all his previous existences flashed across his mind; in the second he understood all present states of being ; in the third he traced out the chain of causes and effects, and at the dawn of day he knew all things.</p>
+<p>According to another legend, there was an actual outburst of the divine light before hidden within him.</p>
+<p>We read in the Lalita-vistara (chap. i) that at the supreme moment of his intellectual illumination brilliant flames of light issued from the crown of his head,<sup id="fnref:p275-1"><a class="footnote-ref" href="#fn:p275-1">2</a></sup> through the interstices of his cropped hair. These rays are sometimes represented in his images, emerging from his skull in a form resembling the five fingers of _ an extended hand (see the frontispiece).</p>
+<p>Mark, however, that Gautama’s meditation never led him to the highest result of the true Yoga of Indian philosophy—union with the Supreme Spirit. On the contrary, his self-enlightenment led to entire disbelief in the separate existence of any eternal, infinite Spirit at all—any Spirit, in fact, with which a spirit existing in his own body could blend, or into which it could be absorbed.</p>
+<p>If the Buddha was not a materialist, in the sense of believing in the eternal existence of material atoms, neither could he in any sense be called a ‘ spiritualist, or believer in the eternal existence of abstract spirit.</p>
+<p>With him Creation did not proceed from an Omnipotent Spirit or Mind evolving phenomena out of itself by the exercise of will, nor from an eternal self-existing, self-evolving germ of any kind. As to the existence in the Universe of any spiritual substance which was not matter and was imperceptible by the senses, it could not be proved.</p>
+<p>Nor did he believe in the eternal existence of an invisible Self or Ego, called Soul, distinct from a material body. The only eternity of true Buddhism was an eternity of ‘becoming, not of ‘being’ —an eternity of existences, all succeeding each other, and all Japsing imto nothingness. If there were any personal gods they were all inferior to the perfect man, and all liable to change and dissolution. In brief, the Buddha’s enlightenment consisted, first, in the discovery of the origin and remedy of suffering, and, next, in the knowledge of the existence of an eternal Force—a force generated by what in Sanskrit is called Karman, ‘ Act.’ The accumulated force of the acts of one Universe produced another.</p>
+<p>Every man, therefore, was created by the force of his own acts in former bodies, combined with a force generated by intense attachment to existence (upadana). Who or what started the first act, the Buddha never pretended to be able to explain. He confessed himself in regard to this point a downright Agnostic. The Buddha himself had been created by his own acts, and had been created and re-created through countless bodily forms; but he had no spirit or soul existing separately between the intervals of each creation. By his protracted meditation he attained to no higher knowledge than this, and although he himself rose to loftier heights of knowledge than any other man of his day, he never aspired to other faculties than were within the reach of any human being capable of rising to the same sublime abstraction of mind.</p>
+<p>He was even careful to lay down a precept that the acquisition of transcendent human faculties was restricted to the perfected saints called Arhats; and so important did he consider it to guard such faculties from being claimed by mere impostors, that one of the four prohibitions communicated to all monks on first admission to his monastic Order was that they were not to pretend to such powers (see p. 81).</p>
+<p>Nor is there any proof that even Arhats in Gautama’s time were allowed to claim superhuman faculties and the power of working physical miracles.</p>
+<p>By degrees, no doubt, powers of this kind were ascribed to them as well as to the Buddha. Even in the Vinaya, one of the oldest portions of the Tri-pitaka, we find it stated (Maha-vagga I. 20, 24) that Gautama Buddha gained adherents by performing three thousand five hundred supernatural wonders (Pali, patihariya ; see p. 46). These were thought to be evidences of his mission as a great teacher and saviour of mankind; but the part of the narrative recording these, although very ancient, is probably a legendary addition.</p>
+<p>It is interesting, however, to trace in portions of the early literature, the development of the doctrine that Buddhahood meant first transcendent knowledge, and then supernatural faculties and the power of working miracles.</p>
+<p>In the Akankheyya-sutta (said to have been composed in the fourth century B.c.) occurs a remarkable passage, translated by Prof. Rhys Davids (S. B. E., p. 214) :—</p>
+<p>‘If a monk should desire through the destruction of the corrupting influences (asavas), by himself, and even in this very world, to know and realise and attain to Arhatship, to emancipation of heart, and emancipation of mind, let him devote himself to that quietude of heart which springs from within, let him not drive back the ecstasy of contemplation, let him look through things, let him be much alone.</p>
+<p>‘If a monk should desire to hear with clear and heavenly ear, surpassing that of men, sounds both human and celestial, whether far or near; if he should desire to comprehend by his own heart the hearts of other beings and of other men; if he should desire to call to mind his various temporary states in the past, such as one, two, three, four, five, ten, twenty, a hundred, a thousand, a hundred thousand births, or his births in many an age and zon of destruction and renovation, let him devote himself to that quietude which springs from within,’ _ Then, in the Maha-parinibbana-sutta (I. 33, Rhys Davids) occurs the following :—</p>
+<p>‘At that time the blessed One—as instantaneously as a strong man would stretch forth his arm, or draw it back again when he had stretched it forth—vanished from this side of the river, and stood on the further bank with the company of the brethren,’</p>
+<p>And, again, the following :—</p>
+<p>‘I call to mind, Ananda, how when I used to enter into an assembly of many hundred nobles, before I had seated myself there, or talked to them, or started a conversation with them, I used to become in colour like unto their colour, and in voice like unto their voice. Then, with religious discourse, I used to instruct, incite, and quicken them, and fill them with gladness. But they knew me not when I spoke, and would say, “ Who may this be who thus speaks? a man ora god?” Then, having instructed, incited, quickened, and gladdened them with religious discourse, I would vanish away. But they knew me not even when I vanished away; and would say, “ Who may this be who has thus vanished away? a man, or a god?” ’—(Maha-parinibbana-sutta III, 22, Rhys Davids.)</p>
+<p>Such passages in the early literature afford an interesting exemplification of the growth of supernatural and mystical ideas, which led to the ultimate association of the Buddhistic system with Saivism, demonology, magic, and various so-called spiritual phenomena.</p>
+<p>I now proceed to show that the development of these ideas in Buddhism resulted from its connexion with the later Yoga, which developed similar ideas,</p>
+<p>In the aphorisms of this later Yoga, composed by Patafijali, eight chief requisites are enumerated (II. 29); namely, 1. abstaining from five evil acts (yama); 2. performing five positive duties (niyama) ; 3. settling the limbs in certain postures (Asana); 4. regulating and suppressing the breath (pranayama) ; 5. withdrawing the senses from their objects (pratyahara) ; 6. fixing the thinking faculty (dharana) ; 7. internal self-contemplation (dhyana) ; 8. trance-like self-concentration (samadhi).</p>
+<p>These eight are indispensable requisites for the gaining of Pataiijali’s summum bonum—the complete abstraction or isolation (kaivalya) of the soul or spirit in its own essence—and for the acquirement of supernatural faculties,,</p>
+<p>Taking now these eight requisites of Yoga in order, we may observe, with regard to the first, that the five evil acts to be avoided correspond to the five commandments in Buddhism, viz. ‘kill not,’ ‘ steal not,’ ‘commit no impurity, ‘lie not.’ The fifth alone—‘ abstain from all worldly enjoyments ’"—is different, the Buddhist fifth prohibition being ‘ drink no strong drink’ (p. 126).</p>
+<p>With regard to the second requisite, the five positive duties are—self-purification, both external and internal (both called sauéa) ; the practice of contentment (samtosha) ; bodily mortification (tapas); muttering of prayers, or repetition of mystical syllables (svadhyaya, or japa), and contemplation of the Supreme Being.</p>
+<p>The various processes of bodily mortification already described (see p. 228) were repudiated by Buddhism.</p>
+<p>As to the muttering of prayers, the repetition of mystic syllables such as Om (a symbol for the Triad of gods), or of any favourite deity’s name, is held among Hindis to be highly efficacious!. In a similar manner among Tibetan Buddhists the six-syllabled sentence: ‘Om mani padme Him’—‘Om! the jewel in the lotus! Him! ’—is used as a charm against the sixfold course of transmigration (see pp. 121, 371-373).</p>
+<p>Mystical syllables are very common. Sir A. Cunningham gives the following as current in Ladak :—Bhyo, Rakmo-bhyo! Rakmo-bhyo-bhyo! Ru-lu, Ru-lu, Him Bhyo Ham! (Ladak, 386.)</p>
+<p>Other mystical syllables (such as Sam, Yam, Ram, Lam, etc.) are supposed to contain some occult virtue.</p>
+<p>The third requisite—posture—would appear to us a somewhat trivial aid to the union of the human spirit with the divine; but with Hindi it is an important auxiliary, fraught with great benefit to the Yogi.</p>
+<p>The alleged reason is that certain sitting postures (asana) and cramping of the lower limbs are peculiarly efficacious in producing bodily quietude and preventing restlessness. Some of the postures have curious names, for example :—Padmiasana, ‘the lotus posture ;’ vird-<sup id="fnref:p281-1"><a class="footnote-ref" href="#fn:p281-1">3</a></sup></p>
+<p>«When a man thinks quickly his breath vibrates with rapid alternations ; when the tempest of anger shakes his mind his breath is tumultuous; when his soul is deep and tranquil, so is his respiration.’ And he adds: ‘It is strange that this correspondence between the states of the brain or mind and the lungs has not been admitted in science.’</p>
+<p>The Hindi belief certainly is that deep inspirations of breath assist in concentrating and abstracting the thoughts and preventing external impressions. But, more than this, five sorts of air are supposed to permeate the human body and play an important part in its vitality. They are called Prana, Vyana, Apana, Samana, Udana. In the Chandogya Upanishad (V. 19, etc.) they are described as if they were divine beings to be adored and to be honoured by offerings of food. The Hatha-dipika says: ‘As long as the air remains in the body, so long life remains. Death is the exit of the breath. Hence the air should be retained in the body.’</p>
+<p>In regulating the breath, the air must first be drawn up through one nostril (the other being closed with the finger), retained in the lungs, and then expelled through the other nostril. This exercise must be practised alternately with the right and left nostril. N ext, the breath must be drawn forcibly up through both nostrils, and the air imprisoned for as long a time as possible in the lungs. Thence it must be forced by an effort of will towards the internal organs of the body, or made to mount to the centre of the brain. The Hindi, however, do not identify the breath with the soul. They believe that a crevice or suture called the Brahma-randhram at the top of the skull serves as an outlet for the escape of the soul at death. A Hindi Yogi’s skull is sometimes split at death by striking it with a sacred shell. The idea is to facilitate the exit of the soul. It is said that in Tibet the hair is torn out of the top of the head, with the same object.’</p>
+<p>In the case of a wicked man the soul is supposed to escape through one of the lower openings of the body.</p>
+<p>The imprisonment of the breath in the body by taking in more air than is necessary for respiration, is the most important of the breath exercises. It is said that Hindi ascetics, by constant practice, are able by this means to sustain life under water, or to be buried alive for long periods of time. Many alleged feats of suspended animation are of course mere and sheer trickery. It seems, however, open to question, whether it may not be possible for human beings of particular constitutions to practise a kind of hibernation like that of animals, or acquire some power of suspending temporarily the organic functions. A certain Colonel Townsend is said to have succeeded in doing so.</p>
+<p>A well-known instance of suspended animation occurred in the Panjab in 1837. A Hindi Yogi was there, by his own request, buried alive in a vault for forty days in the presence of Runjit Singh and Sir Claude Wade ; his eyes, ears, and every orifice of his ' body having been first stopped with plugs of wax. Dr. McGregor, the then residency surgeon, also watched the case. Every precaution was taken to prevent deception. English officials saw the man buried, as well as exhumed, and a perpetual guard over the vault was kept night and day by order of Runjit Singh himself. At the end of forty days the disinterment took place. The body was dried up like a stick, and the tongue, which had been turned back into the throat, had become like a piece of horn. Those who exhumed him followed his previously-given directions for the restoration of animation, and the Yogi told them he had only been conscious of a kind of ecstatic bliss in the society of other Yogis and saints, and was quite ready to be buried over again.</p>
+<p>What amount of fraud there may be in these feats it is difficult to say. They may possibly be accounted for by the fact that Indian Yogis have studied the habits of hibernating animals; but in some cases — the secret introduction of food has been detected.</p>
+<p>I may add that it is commonly believed throughout India that a man whose body is sublimated by intense abstract meditation never dies, in the sense of undergoing corruption and dissolution. When his supposed death occurs he is held to be in a state of trance, which may last for centuries, and his body is, therefore, not burnt, but buried—generally in a sitting posture—and his tomb is called a Samadh.</p>
+<p>With regard to the fifth requisite—the act of withdrawing the senses from their object, as, for example, the eye from visible forms—this is well compared to the act of a tortoise withdrawing its limbs under its shell.</p>
+<p>The sixth requisite—fixing the principle of thought —comprises the act of directing the thinking faculty SELF-CONCENTRATION. EIGHT SUPERNATURAL POWERS. 245 (¢itta) towards various parts of the body, for example, towards the heart, or towards the crown of the head, or concentrating the will-force on the region between the two eyebrows, or even fixing the eyes intently on the tip of the nose. (Compare Bhagavad-gita VI. 13.)</p>
+<p>The seventh and eighth requisites—viz. internal self-contemplation and intense self-concentration—are held (when conjoined with the sixth) to be most important as leading to the acquisition of certain supernatural powers, of which the following are most commonly enumerated :—(1) Animan, ‘the faculty of reducing the body to the size of an atom;’ (2) Mahiman, or Gariman, ‘increasing the size or weight at will;’ (3) Laghiman, ‘making the body light at will ;’ (4) Prapti, ‘reaching or touching any object or spot, however apparently distant ;’ (5) Prakamya, ‘unlimited exercise of will;’ (6) Isitva, ‘gaining absolute power over one’s self and others ;’ (7) Vasita, ‘bringing the elements into subjection ; ’ (8) Kamavasayita, ‘ the power of suppressing al] desires.’</p>
+<p>A Yogi who has acquired these powers can rise aloft to the skies, fly through space, pass through the key-hole of a door, pierce the mysteries of planets and stars, cause storms and earthquakes, understand the language of animals, ascertain what occurs in any part of the world, or of the universe, recollect the events of his own previous lives, prolong his present life, see into the past and future, discern the thoughts of others, assume any form he likes, disappear, reappear, and even enter into another man’s body and make it his own. grew with the growth of the Yoga system, and were incorporated into the later developments of Buddhism.</p>
+<p>We learn from Mr. Sarat Chandra Dis that in the monastery of Galdan in Tibet there is at this moment a college specially devoted to the teaching of Esoteric and Mystical Buddhism; while magic and sorcery are taught in the monasteries founded by Padma-sambhava (see pp. 272, 274, 441).</p>
+<p>Of course it was only natural that, with the association of Buddhism with the later Yoga and Saivism, the Buddha himself should have become a centre for the growth of supernatural and mystical ideas,</p>
+<p>Hence the Buddha is fabled by his followers to have ascended to the Trayastringa heaven of Indra, walked on water, stepped from one mountain to an- — other, and left impressions of his feet on the solid ‘rock. Although in the Dhamma-pada it is twice declared (254, 255), ‘There is no path through the air.’</p>
+<p>Perhaps the climax was reached when the later doctrine made every Buddha possess a threefold existence or three bodies, much in the same way as in Hindtism three b odies are assigned to every being.</p>
+<p>The first of the Buddha’s bodies is the Dharma-kaya, ‘body of the Law,’ supposed to be a kind of ethereal essence of a highly sublimated nature and co-extensive with space. This essence was believed to be eternal, and after the Buddha’s death, was represented by the Law or Doctrine (Dharma) he taught. The idea seems to have been invented as an analogue to Brahman, or the Universal spiritual Essence of Brahmanism '.</p>
+<p>The second body is the Sambhoga-kaya, ‘body of conscious bliss, which is of a less ethereal and more material nature than the last. Its Brahmanical analogue appears to be the intermediate body (belonging to departed spirits) called Bhoga-deha, which is of an ethereal character, though composed of sufficiently gross (sthila) material particles to be capable of experiencing happiness or misery.</p>
+<p>For observe that it is an essential part of the Hinda doctrine of transmigration or metempsychosis, that a soul without a body is incapable of feeling either happiness in heaven or pain in hell.</p>
+<p>The third body is the Nirmana-kaya, ‘body of visible shapes and transformations,’ that is to say, those various concrete material forms in which every Buddha who exists as an invisible and eternal essence, is manifested on the earth or elsewhere for the propagation of the - true doctrine.</p>
+<p>The Brahmanical analogue of this third body appears to be the earthly gross body, called Sthila-sarira.</p>
+<p>It is evident that the extravagances of mystical Buddhism have their counterparts in Brabmanism.</p>
+<p>There is a Brahmanical legend which relates how the great Brahman sage Sankaradarya entranced his gross body, and then, having forced out his soul along with his subtle body, entered the dead body of a recently deceased king, which he occupied for several weeks.<sup id="fnref:p287-1"><a class="footnote-ref" href="#fn:p287-1">4</a></sup></p>
+<p>The Yoga of the Brahmans, in fact, held that adepts, skilled in occult science, might throw their gross bodies into a state of unconsciousness, and by a determined effort of will project or force out the ethereal body through the pores of the skin, and make this phantasmal form visible in distant places’.</p>
+<p>And now it is declared to be a fact that a community of Buddhist ‘ Brothers’ called Mahatmas, are living at this moment in the deserts of Tibet, who, having emancipated their interior selves from physical bondage by profound abstract meditation, have acquired ‘astral’ bodies (distinct from their gross bodies), with which they are able to rise in the air, or move through space, by the mere exercise of will.</p>
+<p>Sir Edwin Arnold on the other hand, in his ‘India Revisited’ (p. 273), states that he asked Sri Weligama of Ceylon whether there existed anywhere Mahatmas, who elevated in this way above humanity, possessed larger powers and more profound insight than any other living philosophers? Weligama answered, ‘No! such do not exist ; you would seek them vainly in this island, or in Tibet, or in Siam, or in China. It is true, O my friend, that if we had better interpretations of the Lord Buddha's teaching, we might reach to heights and depths of power and goodness now quite impossible, but we have fallen from the old wisdom, and none of us to-day are so advanced.’<sup id="fnref:p288-1"><a class="footnote-ref" href="#fn:p288-1">5</a></sup> delegates to India who inquired into this subject, and exposed the absurdity of some of the alleged phenomena.</p>
+<p>Curiously in agreement with these extravagant notions are the beliefs of various uncivilized races. Dr. Tylor, in his ‘ Primitive Culture’ (i. 440), relates how the North American Indians and others believe that their souls quit their bodies during sleep, and go about hunting, dancing, visiting, etc. It is stated by Mr. Finn, late H. M. Consul for North Persia, that he never could induce his Persian servants to awaken him in the morning. They gave as their reason that the soul during sleep wanders away from the body, and that a sleeper will die if awakened before the soul has time to rejoin the body. The Indian tribes in Central Brazil have the same belief, so says Dr. Karl von den Steinen (recently quoted in the Times newspaper).</p>
+<p>Furthermore it is clear that the possibility of acquiring supernatural faculties is not an idea confined to one country.</p>
+<p>Old legends relate how Simon Magus made statues walk ; how he flew in the air ; how he lept into the fire, made bread of stones, changed his shape, assumed two faces, made the vessels in a house move of themselves (Colonel Yule’s Marco Polo, i. 306).</p>
+<p>We are told that the phenomena of European spiritualism are to be kept distinct from those of Asiatic occultism. Modern spiritualism, it is said, requires the intervention of ‘mediums, who neither control nor understand the manifestations of which they are the passive instruments ; whereas the phenomena of occultism are the ‘achievements of a conscious living operator,’ produced on himself by an effort of his own will. According to Mr. Sinnett, the important point ‘ which occultism brings out is, that the soul of man, while something enormously subtler and more ethereal and more lasting than the body, is itself a material body. The ether that transmits light is held to be material by any one who holds it to exist at all; but there is a gulf of difference between it and the thinnest of gases.” In another place he advances an opinion that the spirit is distinct from the soul. It is the soul of the soul.</p>
+<p>And again: ‘The body is the prison of the soul for ordinary mortals. We can see merely what comes before its windows ; we can take cognisance only of what is brought within its bars, But the adept has found the key of his prison, and can emerge from it at pleasure. It is no longer a prison for him—merely a dwelling. He can project his soul out of his body to any place he pleases with the rapidity of thought 1,’</p>
+<p>It is perhaps worth noting that many believers in Asiatic occultism hold that a hitherto unsuspected force exists in nature called Odie force (is this to be connected with Psychic force 2), and that it is by this that the levitation of entranced persons is effected.</p>
+<p>Others, like the Yogis, maintain that any one may lighten his body by swallowing large draughts of air, and by an effort of will forcing this air to diffuse itself through every part of the frame. It is alleged that this phenomenon has been actually witnessed.</p>
+<p>The connexion, however, of similar phenomena with<sup id="fnref:p290-1"><a class="footnote-ref" href="#fn:p290-1">6</a></sup> feats of conjuring is undeniable. In the Asiatic Monthly Journal (March, 1829), an account is given of a Brahman who poised himself apparently in the air, about four feet from the ground, for forty minutes, in the presence of the Governor of Madras. Another juggler sat on three sticks put together to form a tripod. These were removed, one by one, and the man remained sitting in the air’.</p>
+<p>Long ago Friar Ricold related that ‘a man from India was said to fly. The truth was that he did walk close to the surface of the ground without touching it, and would seem to sit down without any substance to support him’ (Colonel Yule’s Marco Polo, i. 307).</p>
+<p>On the other hand, it is contended, that ‘since we have attained, in the last half-century, the theory of evolution, the antiquity of man, the far greater antiquity of the world itself, the correlation of physical forces, the conservation of energy, spectrum analysis, photography, the locomotive engine, electric telegraph, spectroscope, electric light, and the telephone (to which we may now add. the phonograph), who shall dare to fix a limit to the capacity of man??’ Few will deny altogether the truth of such a contention, however much they may dissent from Colonel Olcott’s theosophical views.</p>
+<p>There may be, of course, latent faculties in humanity which are at present quite unsuspected, and yet are capable of development in the future.<sup id="fnref:p291-1"><a class="footnote-ref" href="#fn:p291-1">7</a></sup><sup id="fnref:p291-2"><a class="footnote-ref" href="#fn:p291-2">8</a></sup> According to Sir James Paget, in his recent address on ‘Scientific Study,’ many things, now held to be inconceivable and past man’s imagination, are profoundly and assuredly true, and it will be in the power of Science to prove them to be so '.</p>
+<p>Most persons will assent to these propositions, and at the same time agree with me when I express my conviction that mystical Buddhism and Asiatic occultism are no more likely than modern European spiritualism, to bear the searching light of true scientific investigation.</p>
+<p>Nevertheless the subject of mystical Buddhism ought not to be brushed aside as unworthy of consideration. It furnishes, in my opinion, a highly interesting topic of inquiry, especially in its bearing on the ‘neo-Buddhism, and ‘Theosophy’ of the present day. At all events it is clear from what we have advanced in the present Lecture, that the practices connected with spiritualism, mesmerism, animal magnetism, telepathy, clairvoyance, thought-reading *, etc., have their counterparts in the Yoga system prevalent in India more than 2,000 years ago, and in the practices of mystical Buddhism prevalent in Tibet and the adjacent countries for many centuries.</p>
+<p>‘The thing that hath been, it is that which shall be; and that which is done is that which shall be done: and there is no new thing under the sun.’<sup id="fnref:p292-1"><a class="footnote-ref" href="#fn:p292-1">9</a></sup><sup id="fnref:p292-2"><a class="footnote-ref" href="#fn:p292-2">10</a></sup></p>
+<p><em>Scan pages 264–292 of the <a href="https://www.indianculture.gov.in/rare-books/title=Buddhism,_in_its_Connexion_with_Brahmanism_and_.../nid=2308602">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p273-1">
+<p>I give this as my own theory. I am no believer in the learned M. Senart’s sun theory, or in its applicability to this point.&#160;<a class="footnote-backref" href="#fnref:p273-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-1">
+<p>? These are described in Childers’s Pali Dictionary, s.v.&#160;<a class="footnote-backref" href="#fnref:p275-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p281-1">
+<p>See my ‘ Brahmaniem and Hindiism,.’ p. 105.&#160;<a class="footnote-backref" href="#fnref:p281-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p287-1">
+<p>See my ‘ Brahmanism and Hindiism,’ p. 35. I believe that the Psychical Research Society once sent&#160;<a class="footnote-backref" href="#fnref:p287-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-1">
+<p>Colonel Olcott and Mr. Sinnett mention this faculty as a peculiar characteristic of Asiatic occultism.&#160;<a class="footnote-backref" href="#fnref:p288-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p290-1">
+<p>**The Occult World,’ by A. P. Sinnett, Vice-President of the Theosophical Society, pp. 12, 15, 20.&#160;<a class="footnote-backref" href="#fnref:p290-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p291-1">
+<p>At a meeting of the Victoria Institute, where I repeated the substance of the present Lecture, Mr. W. S. Seton-Karr, who was for some time Foreign Secretary at Calcutta, stated that he also had witnessed the performance of this feat in India.&#160;<a class="footnote-backref" href="#fnref:p291-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p291-2">
+<p>Colonel Olcott's ‘ Lectures on Thecsophy and Archaic Religions,’ p. 109.&#160;<a class="footnote-backref" href="#fnref:p291-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p292-1">
+<p>Report in the Times newspaper.&#160;<a class="footnote-backref" href="#fnref:p292-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p292-2">
+<p>See Mr. Walter Besant’s recent interesting story, ‘Herr Paulus.’&#160;<a class="footnote-backref" href="#fnref:p292-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="lecture-ix.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 8. LECTURE IX">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+8. LECTURE IX
+</div>
+</div>
+</a>
+<a href="lecture-xi.html" class="md-footer__link md-footer__link--next" aria-label="Next: 10. LECTURE XI">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+10. LECTURE XI
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

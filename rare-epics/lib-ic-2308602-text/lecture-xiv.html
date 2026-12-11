@@ -1,0 +1,720 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-ic-2308602-text/lecture-xiv.html">
+<link rel="prev" href="lecture-xiii.html">
+<link rel="next" href="lecture-xv.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a1322a3bfc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>13. LECTURE XIV - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#131-lecture-xiv" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+13. LECTURE XIV
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Buddhism (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhism-in-its-connexion-with-brahmanism.html" class="md-nav__link">
+<span class="md-ellipsis">
+BUDDHISM, IN ITS CONNEXION WITH BRAHMANISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-for-pronunciation.html" class="md-nav__link">
+<span class="md-ellipsis">
+RULES FOR PRONUNCIATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhism.html" class="md-nav__link">
+<span class="md-ellipsis">
+BUDDHISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LECTURE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LECTURE IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LECTURE V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LECTURE VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LECTURE VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. LECTURE VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. LECTURE IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. LECTURE X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. LECTURE XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. LECTURE XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. LECTURE XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+13. LECTURE XIV
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-xiv.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+13. LECTURE XIV
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#131-lecture-xiv" class="md-nav__link">
+<span class="md-ellipsis">
+13.1 LECTURE XIV
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. LECTURE XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. LECTURE XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. LECTURE XVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. LECTURE XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#131-lecture-xiv" class="md-nav__link">
+<span class="md-ellipsis">
+13.1 LECTURE XIV
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-13-lecture-xiv">Chapter 13: LECTURE XIV<a class="headerlink" href="#chapter-13-lecture-xiv" title="Permanent link">&para;</a></h1>
+<h2 id="131-lecture-xiv">13.1 LECTURE XIV<a class="headerlink" href="#131-lecture-xiv" title="Permanent link">&para;</a></h2>
+<p>Ir was only to be expected, that Buddhism, closely connected as it was with Brahmanism and Hinduism, and yet in some respects opposed to those systems, should have certain sacred places and hallowed regions, some of which were identical with those of Brahmanism and Hindiism, and some peculiarly its own.</p>
+<p>In the Maha-parinibbana-sutta (V. 16-22, Rhys Davids), we have the following declaration :— ‘There are foor places which the believing man should visit as a pilgrim with feelings of reverence and awe. The place at which he can say, “ Here the Tathagata (one of the names of Buddha, see p. 2 3) was born.” The place at which he can say, “Here the Tathagata attained to perfect insight and enlightenment.” The place at which he can say, “Here the Law was first preached by the Tathagata.” The place at which he can say, “Here the Tathagata passed finally away in that utter passing away which leaves: nothing whatever behind ” (see p. 142, note, and p. 477). ‘And they who die, while with believing heart they journey on such pilgrimages, shall be reborn, in the happy realms of heaven.’</p>
+<p>The Chinese traveller, Fa-hien, names the same four sacred places (Chap. xxxi.), and says that the situation of the four great Stipas (see p. 504) has been fixed, namely, (1) where the Buddha was born, (2) where he attained wisdom, (3) where he began to turn the wheel of his Law, (4) where he attained Pari-nirvana (p. 142). Compare engraving of sculpture opposite p. 477.</p>
+<p>Elsewhere Fa-hien mentions two other sacred spotsthe place where the Buddha discomfited the advocates of erroneous doctrines!, and the place where he descended after ascending to the Trayastringa heaven (see p. 414 of this volume), to preach the Law to his mother (Legge’s Fa-hien, 68).</p>
+<p>These places are all situated within the area of the sacred land of Buddhism (see map opposite p. 21);— that is to say, the land which was the scene of the Buddha’s itineration for forty-five years—a region about 300 miles long, by nearly 200 broad, lying in Gangetic India, within the modern provinces of Oudh and Behar (Bihar for Vihara), or the ancient kingdoms of Kosala and Magadha, and having Sravasti and Buddha-Gaya for its limit towards the north and south respectively.</p>
+<p>It will be interesting to note a few particulars in regard to these and other sacred spots scattered throughout this region, in the following order :— Kapila-vastu, Buddha-Gaya, Sarnath near Benares, Raja-griha, Sravasti (often written Sravasti), Vaisali, Kaugambi, Nalanda, Sankaéya, Saketa (Ajidhya), Kanya-kubja (Kanauj), Patali-putra (Patna), Kesariya, Kusi-nagara. The map opposite p. 21 will make these clear.</p>
+<p>To begin with the Buddha’s birth-place (see p. 21).</p>
+<p>Kapila-vastu.</p>
+<p>Kapila-vastu (in Pali, Kapila-vatthu) was long searched for by archzologists in vain, but is now identified by<sup id="fnref:p428-1"><a class="footnote-ref" href="#fn:p428-1">1</a></sup> General Sir A. Cunningham and Mr. Carlleyle with Bhiila, a village surrounded by buried brickwork in the Basti district under the Nepal mountains, about twenty-five miles north-east from Faizabad, twelve north-west from Basti, and one hundred and twenty north of Benares. Both Fa-hien (Legge, 67) and Hiouen Thsang describe the neighbouring Lumbini (Lavani) garden, where the Buddha was born from the right side of his mother (see p. 23, and engraving opposite p. 477). They also mention the Arrow-fountain where Gautama contended with others of his tribe in a shooting-match. The legend is (p. 24) that he gained the victory by shooting an arrow which passed through the target, buried itself in the ground, and caused a clear spring of water to flow forth (Legge, 65-67 ; Beal, ii. 23, 24). This name Sara- Kapa, ‘arrow-fountain,’ has now been corrupted into Sar- Kuia (or Sar-Kuhiya), and the spot has been identified (Cunningham’s ‘ Reports of Survey,’ xii. 188).</p>
+<p>It might have been expected that so sacred a place as Kapila-vastu—the birth-place of Buddha and the scene of his education and youthful exploits—would have been a favourite place of pilgrimage for Buddhists through all time; but we learn from the two Chinese travellers, that even in their day (from the fourth to the seventh century) the whole neighbourhood’ was a desert and the town in ruins (Beal, i. 50 ; ii. 14). The reason probably is that Hindaism gained the ascendancy over Buddhism in certain localities, and that when this happened the Brahmans took pains to obliterate all traces of the rival creed. In later times Muhammadan invasions contributed to the same result.</p>
+<p>Buddha-Gaya.</p>
+<p>This was the place where the Buddha obtained perfect knowledge and enlightenment after his sexennial course of fasting and meditation (see p. 31 of this volume). It is situated six or seven miles from the town of Gaya, and about sixty miles from Patna and Bankipur. It is of all Buddhist sacred places the most sacred, and abounds in profoundly interesting memorials of early Buddhism.</p>
+<p>Of course it was only to be expected that memorial structures intended to mark important epochs in the life of the extinct Buddha, and calculated to foster feelings of reverence in the minds of his followers, should have been erected at this and various other holy spots of ground consecrated by the presence and acts of Gautama on great occasions. And of all such Buddhist Monuments the ancient pyramidal temple at Buddha- Gaya, which I visited in 1876 and 1884, is the most striking and full of interest, Probably a monument of some kind was erected there not very long after the Buddha’s death, and Hiouen Thsang (see p- 399) mentions the temple built there by Asoka. The temple which I saw on the occasion of my first visit was probably not built till the middle of the second century, but was erected on the foundation of Agoka’s temple, the ruins of which are traceable under the present one’. The materials consist of bluish bricks, plastered with lime. Hiouen Thsang states that in his<sup id="fnref:p430-1"><a class="footnote-ref" href="#fn:p430-1">2</a></sup> time it had eleven stories and an altitude of about 165 feet. It also had niches in each story, with a golden statue of Buddha in each niche. The whole was crowned with the representation of an Amalaka fruit (Emblic myrobalan) in gilt copper (Cunningham’s Report, i. 5). The Burmese probably restored the temple between 1035 and 1078 a.p. Though falling into decay in 1876, its appearance struck me as exceedingly imposing,— even more so than that of the grand pyramidal towers, built over the entrances to the great South Indian temples’. The annexed engraving of this ancient monument as it appeared in 1880, before its restoration, is from a photograph by Mr. Beglar, taken on the spot, and enlarged by Mr. Austen.</p>
+<p>The original object of its erection seems to have been simply and solely to serve as @ monument, and not as a Dagaba or receptacle for relics. Very soon, however, monuments of this kind were made to enshrine images, and were used as temples and places of worship. On inquiry I found that the ancient image or images of Buddha, which once occupied the shrine in the ancient Buddha-Gaya temple, had been destroyed or carried off at different times®, and that another stone image, believed to have been carved in the eighth century, had been recently substituted for it. It is remarkable that<sup id="fnref:p432-1"><a class="footnote-ref" href="#fn:p432-1">3</a></sup><sup id="fnref:p432-2"><a class="footnote-ref" href="#fn:p432-2">4</a></sup> during the process of restoring the so-called ‘diamond throne,’ on which the statues were placed, a mass of fragments of coral, sapphire, cornelian, crystal, ruby, pearl, ivory, and gold, but no diamond, was found compacted or cemented together in front of it',</p>
+<p>At the back of the raised terrace which surrounded the ancient temple was a Pipal or sacred fig-tree, fabled to be the very tree under which Gautama sat during his course of profound meditation ending in Buddhahood (see p. 31). Its vitality was on the wane, for its decaying branches drooped over the parapet as if they sought, like those of a neighbouring Banyan tree, to gain new life by rooting themselves in the ground beneath. Some Buddhist pilgrims happened, at the moment of my visit, to be worshipping at the temple, deputed by the King of Burma to present offerings. T observed that they had brought packets of gold-leaf, and had gilded the stone steps that surrounded the tree. Having performed this act of homage, they sat near muttering their prayer-formularies, No doubt they believed it to be the very Bodhi-tree of Gautama’s time, the stem of which had been iniraculously preserved, though, had it been really so, the stem would have been about twenty-three centuries old. Considering the well-known properties of the Pipal tree, it is possible that the worshippers were, after all, paying honour to the descendant of the original tree, the fact, no doubt, being that as each tree began to decay a new one was produced, by the dropping of seeds into the old roots and the springing up of fresh ‘Mr. Beglar gave me specimens of the fragments, which I have still.<sup id="fnref:p434-1"><a class="footnote-ref" href="#fn:p434-1">5</a></sup> scions. Probably most of the sacred trees in the neighbourhood of Buddhist temples throughout India, Ceylon, and Burma were originally raised from seeds brought from the ancient Buddha-Gaya tree.</p>
+<p>It is a received tradition that a shoot from this tree was taken by the Missionary Mahendra, son of Asoka, in the third century B.c. to Ceylon, and planted at Anuradha-pura, where its descendant still flourishes.</p>
+<p>When I again visited Buddha-Gaya in 1884, I found that the old pyramidal temple had been restored according (as is conjectured) to Hiouen Thsang’s description of the Vihara of his day. “It is said that the late Burmese government, not very long ago, spent about thirty thousand rupees in building a wall round the temple and making excavations with a view to its restoration. Then our government, about 1881 or 1882, undertook the work, and I believe at least a lakh of rupees has been spent in completing it. I give a representation of the restored temple (as it appeared in 1884), from a photograph taken by Mr. Beglar, and enlarged by Mr. Austen, Its present height is 176 feet, as it has several tiers of the usual umbrella-like ornament, tapering to a point at the summit.</p>
+<p>The reconstruction of the temple led of course to the removal of the sacred Bodhi-tree, but an effort was made to preserve the tree by transplanting it to a neighbouring garden. No sooner was this done than parties of pilgrims from Burma and Ceylon, in their pious desire to maintain the vitality of the venerated tree, covered the stem with gold-leaf, and, bringing<sup id="fnref:p435-1"><a class="footnote-ref" href="#fn:p435-1">6</a></sup> Eau de Cologne and other scents, poured them over the roots, at the same time manuring them with the contents of boxes of sardines steeped in oil, choice biscuits, and other delicacies. Of course, the result was the speedy destruction of the tree, root and branch. To compensate for its loss, a new Pipal tree was planted behind the restored temple by Sir A. Cunningham in 1885. Another near the temple appeared to be in a flourishing condition in 1884, and I observed that both Hindi and Buddhist pilgrims met together there as worshippers of the same sacred object.</p>
+<p>The idol-shrine, under the principal tower of the restored temple, consists of a small vaulted stone-chamber lighted only by the door. My first act, on arriving at Buddha-Gaya in 1884, was to descend to this interesting spot. At the further end is the principal statue of Buddha, seated, in the ‘ witness-attitude’ (see p. 480)— on an altar-like throne having five pilasters, and supposed to represent the original Bodhi-manda. The pedestal of the statue is ornamented with diamond-shaped carvings, and sculptures of two elephants and two lions!.</p>
+<p>Inside the shrine, at the moment of my visit, were five Burmese pilgrims from Mandelay. They were apparently monks, as all were habited in yellow dresses. Each man bowed down before the image, with hands joined in reverence, occasionally touching the ground with his forehead, and going through a course of prayerrepetition by help of a rosary, After worshipping for some time, they deposited a quantity of offerings, of a somewhat miscellaneous description, in front of the image. I noticed among other things, rice, fruit, vegetables, flowers of the Bel-tree, tin boxes filled with sardines, Huntley and Palmer's biscuits, bottles of the genuine Maria Farina’s Eau de Cologne for watering the sacred-trees, and a large number of packets of gold-leaf. I left the shrine for two or three hours, and on returning found that the pilgrims had crowned their act of worship by gilding the image with the contents of these packets, reserving a supply for covering the other images in the vicinity of the temple. The cost of the whole process must have been considerable.</p>
+<p>At the back of the great Buddha-Gaya temple, I found a stone tablet for offerings, recently brought and fixed horizontally in the ground by another pilgrim who was from Colombo in Ceylon. It bore an inscription indicating that the slab had been placed there as a votive offering by a person calling himself Guna-ratna Muddali Raja of Kolamba-pur. The date carved on it (Buddhavasse 2427) shows that the Buddhists of Ceylon are no believers in the researches of modern scholars. They still reckon from B.C. 543 for the supposed Nirvana of Buddha.</p>
+<p>At a little distance in front of the great Temple, but on the right side, are the two smaller temples called Tara-devi and Vagisvari. In the latter is a circular stone with nine circles of complicated ornaments. This is called a Vajrasana, from the thunderbolt ornament in the second circle, but it is not the true Bodhi-manda.</p>
+<p>I may mention here that a portion of the original Asoka stone-railing, with an inscription, lotus-ornaments and carvings, was discovered in a fair state to be seen in situ. The Buddha’s walking place was unearthed by Mr. Beglar. The massive new brick railing which now encloses the temple has been well constructed after an ancient pattern, and ornamented with numerous carvings representing scenes in the lives of the Buddha (p. 111). The paved quadrangle sets the whole off to great advantage. Indeed, the present appearance of the square and the sacred area of ground adjoining—strewn with ruins of the Stiipas erected by Asoka and others—and according to the legend by the gods Indra and Brahmi—is one of the most striking sights in all India, and must be seen to be appreciated.</p>
+<p>In truth, Buddha-Gaya is a kind of Buddhist Jerusalem, abounding in associations of thrilling interest, not only to the followers of Buddha, but to all who see in that spot the central focus whence radiated a system which for centuries has permeated the religious thought of the most populous regions of Eastern Asia, and influenced the creed of a majority of the human race.</p>
+<p>Another remarkable characteristic of this spot is that it was converted into a kind of Buddhist Necropolis, teeming with the remains of generations of the Buddha's adherents contained in relic-receptacles called Stipas (pp. 503-506), some of which have been brought to light, while countless others still remain to be unearthed.</p>
+<p>The fact was that immense numbers of pilgrims from all parts of India and the outlying countries once thronged in crowds to Buddha-Gaya, and nearly every pilgrim brought with him a Stipa or relic-shrine of some kind, according to his means, and deposited it as a votive offering in this hallowed region, either with the object of acquiring religious merit for himself, or of promoting the welfare of the deceased in other states of being. Often it was inscribed with the usual Buddhist formula, Ye Dharma, etc. (see p. 104), and sometimes bore a date and the name of the reigning king. Generally the votive Stipa contained the relics of deceased relatives—perhaps the ashes of a father or mother, or pieces of bone, or a small fragment of a single bone placed in an earthen vessel or casket of some other material, and buried in the interior of the Stipa.</p>
+<p>Relics, however, were not always forthcoming, and so the votive Stipas were frequently mere cenotaphs or models in clay or stone of actual Stipas erected in other places. Often they were beautifully carved and ornamented with rows on rows of images of the Buddha. I obtained some beautiful specimens for the Indian Institute at Oxford, a drawing of one of which will be given (see p. 505)... Layers on layers of these have been exhumed during the process of the excavations. They are of every variety of size, from three inches to several feet high, and of every variety of material, from terra cotta and clay turned on a potter's wheel to elaborately sculptured brick and stone. All the upper layers are now gone (those made of clay and pottery having naturally crumbled to pieces), but the lowest are still in situ, and furnish specimens of all ages from the second century to the tenth or twelfth. I noticed hundreds lying about on the ground in 1884.</p>
+<p>A sacred tank, mentioned by Hiouen Thsang, is situated three or four hundred yards to the left of the Buddha-Gaya temple. I found, on visiting it, that this hallowed pool is quite as much venerated by Hindis as by pilgrims from Buddhist countries,</p>
+<p>Indeed, I was much struck by the evidence which Buddha-Gaya affords of the inter-relationship between Buddhism and Hindiiism—especially that form of the latter called Vaishnavism. For instance, on one side of the temple I noticed the tombs of the Mahants, or Heads of the neighbouring Hindi monastery, who are buried there in a sitting posture. Near these again are shrines of the five Pindava heroes (who take the place of the five Buddhas), and a shrine containing the supposed impression of the two feet of Vishnu. The upper portion of a small Buddhist Stipa has been sawn off and inverted}, and Vishnu’s footsteps carved on the smooth surface. This certainly symbolizes in a remarkable manner the merging of Buddhism in Vaishnavism, and bears out Dr. Sachau’s assertion that in Alberini’s time Vishnu-worship was dominant in India.</p>
+<p>Then, again, on the right of the entrance to the principal temple is a raised platform of earth, on which are images of Vishnu, Siva, Parvati, and Ganega. Here I saw a Sraddha ceremony *, in the act of being performed by some Hindiis—just arrived from the neighbouring town of Gaya. They were repeating their mantras,<sup id="fnref:p440-1"><a class="footnote-ref" href="#fn:p440-1">7</a></sup><sup id="fnref:p440-2"><a class="footnote-ref" href="#fn:p440-2">8</a></sup> offering their Pindas, and putting the finishing stroke to the funeral services (previously performed by them at the Vishnu-pad temple at Gaya), under the shadow of a Pipal tree, held as sacred by them as by Buddhists.</p>
+<p>To give an exhaustive account of the objects crowded together at this fountain-head of Buddhism would be impossible, The following abbreviated version of the Rev. S. Beal’s translation (ii. 115) of Hiouen Thsang’s description, throws great light on the state of Buddhism in the seventh century:— Brahman, who became a convert to Buddhism, reconstructed it on a larger scale.</p>
+<p>To the north of the Bodhi-tree is the place where Buddha walked up and down, about 7o paces or so long. When he had obtained enlightenment, he remained perfectly quiet for seven days. Then ‘rising, he walked up and down during seven days to the north of</p>
+<p>To the south of Muéalinda’s tank is a Stipa, which indicates the spot where Kasyapa, having embarked in a boat to save Buddha during an inundation, saw the Lord of the World walking on the water as on land.</p>
+<p>Sdrnath near Benares.</p>
+<p>The city of Benares (Banaras, properly Varinasi) is the most sacred place of Brahmanism!, and is certainly the second most holy place of Buddhism. For it was from this centre that the stream of Buddhist teaching first flowed, and in the days of Asoka and of his immediate successors, Buddhism must have vied with Brahmanism in the number of its shrines and sacred objects collected there.</p>
+<p>We have already seen that memorial Stipas and temples, not intended to contain relics, were reared at various holy spots of ground, consecrated by the presence of Gautama on special occasions. The immense ruined Stipa—once a tower-like monument—at a spot now called Sarnath (Saranga-nath*), three or four miles from the modern city of Benares, is a memorial of this kind.<sup id="fnref:p443-1"><a class="footnote-ref" href="#fn:p443-1">9</a></sup> at the spot in the Mriga-dava or deer-park, once called Isj-patana (for Sanskrit Rishi-patana), where Gautama first turned the wheel of the Law (Dharma-¢akra)—that is, where he preached his first sermon (p. 42). It was to this place that Buddhist pilgrims once flocked, and here vast numbers of votive relic-shrines and Stiipas were deposited, as at Buddha-Gaya.</p>
+<p>I visited this ancient ruin, in company with the late Mr, Sherring, in 1876, and enjoyed the advantage of his guidance in inspecting it, as well as all that remains of the monastic buildings and other adjacent ruins, including the octagonal tower called Chaukandi, about half a mile distant, In his book on Benares, Mr. Sherring has followed General Sir A. Cunningham, who describes the principal monument—now. of a bee-hive shape, and called Dhamek'—as 93 feet..in-diameter at the base, 292 feet in circumference, and 128 feet above the general level] of the soil. The lower part—to a height of 43 feet—is built of.stone, and all the upper part of bricks. There are eight projecting faces with empty niches, which once held statues,</p>
+<p>An old man who was in charge of the ruins when We examined them, lighted a candle, and took us into the horizontal tunnel-like gallery which the General had excavated some years before, in the hope that relies or memorials Of some kind might be found buried in the interior, A shaft or well had been previously sunk from the summit, and at the depth of 10} feet a slab<sup id="fnref:p444-1"><a class="footnote-ref" href="#fn:p444-1">10</a></sup> was discovered, inscribed with the well-known Buddhist formula ‘Ye dharma,’ etc. (p. 104); but the search for relics proved unsuccessful. The Stipa, in fact, turned out to be merely memorial, like that at Buddha-Gaya.</p>
+<p>Probably some monumental Stipa existed here from the earliest times, and certainly from Asoka’s time. The present Stipa was seen by Hiouen Thsang, who has described it in rather a confused manner (Beal, ii. 45). Hence it must be as old as about the ninth century. Fa-hien saw a Stipa of some kind there in the fifth century (p. 387).</p>
+<p>About fifty yards from the Stipa, Sir A. Cunningham found the interesting sculpture given at p. 477.</p>
+<p>Rdja-griha.</p>
+<p>Raja-griha (Pali, Raja-gaha) is the modern Raj-gir. The old city had the epithet Giri-vraja, ‘surrounded by hills’ It was the first metropolis or mother-city of Buddhism, and the original capital of the powerful kingdom of Magadha, when under the rule of the Kings Bimbi-sara (p. 48) and bis son Ajata-satru, who were contemporaries and friends of Gautama, and converted<sup id="fnref:p445-1"><a class="footnote-ref" href="#fn:p445-1">11</a></sup> by him to Buddhism}. The sacred character of the place is attested by the ruins of vast numbers of Buddhist Stapas and Viharas which once existed here. Unhappily Brahmans and Musalmins have used the materials for their temples, tombs, and mosques.</p>
+<p>It was here that Gautama first studied under the Brahmans Alara and Uddaka (p. 29), and here he first imbibed the philosophical ideas which afterwards coloured his teaching. It is not surprising, therefore, that at a later period of his career he was fond of returning to Raja-griha for retirement during Vassa ; his two favourite resorts? being the Bambu grove (Velu-vana, p. 48) and the hill called Vulture-peak (Gridhra-kita, Legge’s Fa-hien, 81, 8 3), both in the neighbourhood of the city.</p>
+<p>It was here, too, that several interesting incidents in the life of Buddha occurred. For example, it was here in a cavern that the Buddha often meditated. It was here that he often preached and taught ; and it was here, or in the neighbourhood of the city, that the god Sakra (Indra) once appeared to Buddha, bringing a musician from heaven to entertain him, and afterwards testing his knowledge by forty-two questions, These the god traced with his finger on the rock, and the impression of them, according to Fa-hien, was to be seen<sup id="fnref:p446-1"><a class="footnote-ref" href="#fn:p446-1">12</a></sup><sup id="fnref:p446-2"><a class="footnote-ref" href="#fn:p446-2">13</a></sup> there in his time, and a monastery was built on the spot. With reference to this legend we may note that the answers to the forty-two questions are supposed to be contained in a celebrated Tibetan work called the ‘Forty-two points on which the Buddha gave instruction?’, the importance of which is proved by its being translated into several languages.</p>
+<p>It was in this neighbourhood, too, that Buddha’s two chief disciples—Sariputra and Maudgalyayana (Pali, Moggallana, p.47)—had their noted meeting with Aévajit (Pali, Assaji), already mentioned (p. 104). Here, also, a Jaina ascetic made a pit of fire and poisoned the rice, and then invited Buddha to eat. Lastly, it was here that many of Deva-datta’s plots against the Buddha’s life (see p. 52) were carried on. The story of these is so interesting that I abridge it from the Sacred Books of the East (vol. xx. p. 238):— Now at that time the Venerable One was seated preaching the Law and surrounded by a great multitude, including the king and his retinue. And Deva-datta rose from his seat, and said, ‘The Venerable One is now aged, he has accomplished a long journey, and his term of life is nearly run. Jet the Venerable One now dwell at ease and give up the Sangha to me, I will be its leader.’ Then said the Buddha, ‘I would not give over the Sangha, even to Siriputta and Moggallana ; how much less then to so evil-living a person as you.’ Then Deva-datta thought: ‘The Venerable One denies me before the king, and calls me “evil-living,” and exalts Sariputta and Moggallana.’ With these thoughts in his mind he departed, angry and displeased, and went to Ajata-sattu and said, ‘Do you, prince,<sup id="fnref:p447-1"><a class="footnote-ref" href="#fn:p447-1">14</a></sup> kill your father, and become Raji; and I will kill the Venerable One and become the Buddha.” And prince Ajata-sattu, taking a dagger, entered his royal father’s chamber. And the Raja Bimbi-sara said, ‘Why do you want to kill me, O prince? if you want the kingdom, let it be thine’ And he handed it over to Ajata-sattu. Then Devadatta said, ‘Give orders, O king, to your men, that I may deprive the Samana Gotama of life.’ And Ajata-sattu did so. Then sixteen men were sent to kill Gotama. They went, and returned and said, ‘We cannot kill him. Great is the power of the Venerable One.’ Next Deva-datta climbed up the Vulture’s Peak, and hurled down a mighty rock on the Venerable One. But two mountain peaks came together and stopped that rock. [Fa-hien says that it hurt one of his toes. Legge, p. 83.] Now at that time there was at Raja-griha an elephant named Nalagiri, fierce and a man-slayer. And Deva-datta caused the elephant to be let loose against Gotama. But the Venerable One infused a sense of love into the elephant. And the elephant extended his trunk and took up the dust from off the feet of the Venerable One and sprinkled it over his own head, and retired bowing backwards, gazing upon the Venerable One. It may be noted here that the hell to which Deva-datta was condemned for his attempts upon the Buddha's life, is thus described by Burmese authorities :— The impious Deva-datta, a cousin and brother-in-law of the Buddha, suffers terrible punishment in Hell. His feet are sunk ankle-deep in burning marl. His head is incased with a red hot metal cap down to the lobe of the ears. Two large red-hot bars transfix him from back to front, two horizontally from right to left, and one impales him from head to foot. (Shway Yoe’s ‘Burman,’ i. 121.)</p>
+<p>It should be mentioned in connexion with Raja-griha that Ajata-satru built a grand Stipa there, over a portion of the Buddha’s ashes, soon after his cremation.</p>
+<p>Another fact which enhances the interest of this place is the propinquity of the celebrated Satta-panni cave (p. 55), where the Buddhist brotherhood first assembled after their leader’s death,</p>
+<p>Srdvasti.</p>
+<p>Sravasti (Pali, Savatthi), sometimes spelt Sravasti, has been identified by General Cunningham with a place now called Sahet-Mahet, about fifty-eight miles north of Ajidhya in Oudh. The town is said to derive its name from the fact that it was built by a certain King Sravasta. Other native authorities derive it from a Rishi named Savattha, who is said to have resided there. It was certainly the ancient capital of Kosala (Oudh), and was ruled over by King Prasena-jit (Pali, Pasenadi), who was Gautama’s contemporary. Moreover, it was the Buddha's favourite place of retreat! during the rainy seasons (p. 48 of this volume), about half of his Vassas having been spent there? in the Jeta-vana monastery built for him by the wealthy merchant Anatha-pindika (Anepidu), sometimes called Su-datta.</p>
+<p>Doubtless on this account Sravasti was once much resorted to by the Buddha’s followers, and ultimately became an important seat of Buddhist learning.</p>
+<p>The celebrated monastery, the ruins of which still exist, was erected in the garden (vana) of Prince Jeta, who parted with the land to Su-datta on condition that he would cover it with gold coins. This was done, till eighteen krores of coins had been spread out like a<sup id="fnref:p449-1"><a class="footnote-ref" href="#fn:p449-1">15</a></sup> Thsang mention this incident, and the former states that the monastery was seven stories high?, The pavement of coins is represented in one of the sculptures belonging to the Stipa of Bharhut (Cunningham, pp. 84-87), as well as on one of the pillars of Asoka’s railing at Buddha-Gaya.</p>
+<p>Sravasti was the place where, according to Fa-hien, the first sandal-wood image of Buddha was set up in monastery by King Prasenajit (see p. 471)2. A colossal erect figure of the Buddha was found here in a temple excavated by Sir A: Cunningham, but this was of stone.</p>
+<p>With regard to the celebrated sandal-wood image, Fa-hien (p. 57) relates a strange legend of its preservation by a miracle :—</p>
+<p>‘The kings and people of the countries around vied with one another in their offerings (to the image). Hanging up about it silken canopies, scattering flowers, burning incense, and lighting lamps. It happened that a rat, carrying in its mouth the wick of a lamp, set one of the canopies on fire, which caught the Vihara, and the seven stories were all consumed. The kings and people were all very sad, supposing that the sandal-wood image had been burned; but lo! when a small Vihara to the east was opened, there was seen the original image!’</p>
+<p>Fa-bien goes on to describe another miracle -—</p>
+<p>‘To the north-west of the Vibara there is a grove called “The getting of Eyes.” Formerly there were five hundred blind men, who lived here; Buddha preached his Law to them, and they all got back their eyesight. Full of joy they stuck their staves in the earth, and<sup id="fnref:p450-1"><a class="footnote-ref" href="#fn:p450-1">16</a></sup><sup id="fnref:p450-2"><a class="footnote-ref" href="#fn:p450-2">17</a></sup> did reverence. The staves immediately began to grow, and formed a grove’ (Legge, pp. 58, 59).,</p>
+<p>Hiouen Thsang states that in his time the towns and monasteries about Sravasti were mostly in'ruins. He, too, gives an interesting account of a miraculous incident which occurred there :— To the north-east of the Jeta-vana garden is the place where the Buddha washed a sick Monk, who lived apart by himself in a solitary place. The Lord of the World seeing him inquired, ‘What is your affliction?’ He answered, ‘In former days, my disposition being a careless one, I never looked on any sick man with pity, and now when I am sick, no one looks on me.’ Thereupon the Buddha said to him, ‘My son! I will look on you,’ and touching him with his hand, he healed the sickness. Then leading him forth, he washed his body, and gave him new clothes, and said, ‘From this time forward be diligent and exert yourself. Hearing this, the penitent monk, moved by gratitude and filled with joy, followed the Buddha and became his disciple. (Founded on Beal, ii. 5, abridged.)</p>
+<p>Vaisali.</p>
+<p>Vaisali (in Pali Vesali, now Besarh) lies twenty miles north of Haji-pur, on the left bank of the Ganges, and twenty-seven north-east of Patna. This town (the city of the Lié¢havis) is celebrated as the scene of the second Council (p. 57). Near it, at a place called Bakhra, is a celebrated ancient pillar surmounted by a lion (see Cunningham, i. 59). Vaisali, however, is chiefly noted as one of the places where Gautama often preached and taught, and where he stopped on his way to Kusinara, the place of his death. His usual residence was in a Vibara, described by Fa-hien as double-galleried, and in a garden presented to him by the courtesan Amba-pali, whom he converted and induced to live a virtuous life. He also resided for the fifth year of his teaching in a building called the Kitagara' hall.</p>
+<p>Hiouen Thsang speaks of the town and of the objects of interest round it thus (Beal, ii. 66-75) :— Both heretics and believers are found here living together. There are several hundred monasteries (Saighdérimas) which are mostly dilapidated. There are also several Deva temples, occupied by sectaries of different kinds. The followers of the Nirgranthas (i.e. of the Jains) are very numerous.</p>
+<p>To the north is a Stipa which indicates the place where Tathagata stopped and took leave of the Lidéhavis, on his way to Kusi-nagara to die. Wishing him to quit the world, Mara (compare p. 41) came to Buddha and said, ‘You have now dwelt sufficiently long in the world. Those whom you have saved from the circling streams of transmigration are as numerous as the sand.’ The Buddha replied, ‘No, those who are saved are as the grains of dust on my nail; those who are not saved are like the grains of dust on the whole earth. Nevertheless, after three months I shall die.’ Mara hearing this was rejoiced, and departed.</p>
+<p>Both within and without the city of Vaigali and all round it, the sacred vestiges are so numerous, that it would be difficult to recount them all. To the north-west is a Stipa at the spot where Buddha dwelt when he recited the history of his former birth (Jataka) as a Cakra-vartin or Universal Monarch (compare p. 423) possessed of the seven treasures. To the south-east is a great Stipa, marking the place where the convocation of the seven hundred sages and saints was held, one hundred and ten years after the Nirvana of Buddha, to compel the monks who had broken the laws of Buddha to obey them.</p>
+<p>It appears that the Liéchavis of Vaisali obtained a large quantity of the relics of the Buddha’s body, and built a Stupa over them.</p>
+<p>According to Fa-hien they also erected a Stipa over<sup id="fnref:p452-1"><a class="footnote-ref" href="#fn:p452-1">18</a></sup> half the relics of the burnt body of Ananda (see p. 47 of this volume), the other being deposited near Raja-griha. His narrative runs as follows :— When Ananda was going from Magadha to Vaiiali, wishing his Pari-nirvana to take place there, king Ajata-satru heard of his intention, and set out with his retinue to follow him. The Licchavis, too, when they heard that Ananda was coming to their city, went out to meet him. In this way both parties arrived together at the river, and Ananda, thinking to himself that he ought to please both, burnt his own body in the middle of the river, and thus attained Pari-nirvana in a fiery ecstasy of Samadhi. Then his body was divided into two, so that each got one half as a sacred relic (Legge, pp. 75-77).</p>
+<p>Kauédémbi. . Kausambi (in Pali Kosambi), now Kosam/1, on the river Jumnéa, about thirty miles from Allahabad, was once a place hallowed by many Brahmanical associations, and is mentioned in the Ramayana. It was the capital of the Kausimba country, and is said to have been founded by Kusamba, tenth in descent from Purtravas. Without doubt it was one of the most ancient cities of India. It was also the city of King Udayana, whose story is alluded to by the greatest of all Sanskrit poets, Kalidasa, in his ‘Cloud-Messenger®.’ Furthermore, Kausimbi is the city in which the scene of the Sanskrit drama Ratnavali was laid’.</p>
+<p>The Buddha resided there in the sixth and ninth<sup id="fnref:p453-1"><a class="footnote-ref" href="#fn:p453-1">19</a></sup><sup id="fnref:p453-2"><a class="footnote-ref" href="#fn:p453-2">20</a></sup><sup id="fnref:p453-3"><a class="footnote-ref" href="#fn:p453-3">21</a></sup> years of his Buddhahood, and probably visited the place at other times. This was the chief cause of its reputation in connexion with Buddhism. But it also derived its sacred character from the fact that it contained the celebrated sandal-wood image! of the Buddha, believed to have been carved during his life-time, by a sculptor sent by Moggallana (see last line, p. 414) at King Udayana’s request, to the Trayastrinsa heaven, when the Buddha was there preaching the Law to his mother (see p. 207).</p>
+<p>In a village near at hand Sir A. Cunningham (i. 308) _ found two sculptured pillars, and the pedestal of a statue inscribed with the ‘ Ye dharma’ formula (see p. 104). A great monolith was also discovered there. In Fa-hien’s time a Vihara existed at the spot where the Buddha had explained the Law (Legge, p.96). Hiouen Thsang mentions that a lofty Stipa, 200 feet high, was erected by Asoka near at hand.</p>
+<p>There was also a cavern in which the Buddha had left his shadow impressed on the rock. He also speaks of ten monasteries all in ruins.</p>
+<p>Ndlanda.</p>
+<p>Nalanda? was the greatest seat of Buddhist learning in India. It has been identified by Sir A. Cunningham with the village of Baragaon, about seven miles north of<sup id="fnref:p454-1"><a class="footnote-ref" href="#fn:p454-1">22</a></sup><sup id="fnref:p454-2"><a class="footnote-ref" href="#fn:p454-2">23</a></sup> Raja-griha, about thirty miles south-east of the modern Patna, and about forty miles from Buddha-Gaya. Sir Alexander states that Baragaon possesses immense ruins and more numerous specimens of sculpture than any other place visited by him. According to Hiouen Thsang, the Buddha preached the Law there for three months. The vast extent and importance of the monastery (Sangharama) or monasteries at Nalanda have been already alluded to (p. 169). Fa-hien, however, does not mention them, which seems to indicate that they were built subsequently to a.D. 425. Hiouen Thsang, who travelled in the seventh century, is said to have resided there for five years as a student. Ten thousand monks, renowned for their learning, lived and studied in six magnificent buildings. The following is an extract hard discussion ; those who fail compared with those who succeed are as seven or eight to ten.</p>
+<p>Sankdsya. «</p>
+<p>Sankasya, now called Sankisa, about fifty miles north-west of Kanouj, was identified by Sir A. Cunningham in 1842. It was evidently once a large town with many remarkable monuments, and ought to be reckoned among the most sacred places of Buddhism. Hiouen Thsang describes it under the name Kie-pi-tha (Kapitha).</p>
+<p>It is said that the Buddha’s mother died seven days after his birth (see p. 24 of this volume), and was thus deprived of the advantage of hearing the Law from her son’s lips. To compensate her for this loss, the Buddha ascended by his own supernatural power in three steps to the Trayastringa heaven of Indra (p. 207), to which his mother had been transported, and there recited the Law for three months for her benefit. His return to earth seems to have been a more difficult matter; for his descent was not effected without the help of a ladder with three parallel flights of steps, made for him by the god Indra.</p>
+<p>Fa-hien describes this miraculous incident in the following manner (Legge, 48, abridged) :— ation that in seven days the Buddha would return. Then the kings of eight countries with their people, not having seen Buddha for a long time, were all eagerly looking up for him to return. But the female mendicant Utpala' thought in her heart, ‘To-day, the kings, with their ministers and people, are all going to meet Buddha. Iam but a woman; how shall I succeed in being the first to see him?’ Then Buddha, by his supernatural power, changed her into the appearance of a Universal Emperor, so that she was the foremost of all to meet and to do reverence to him.</p>
+<p>At his descent three flights of steps were created. Buddha descended on the middle flight, composed of the seven precious substances; Maha-Brahmi, king of the Brahma heavens (see p. 211 of this volume), came down by a flight of silver steps on the right side, and Sakra (Indra), lord of the thirty-three divinities (p. 207), descended by steps of gold on the left side, holding a canopy made of the seven precious substances. An innumerable multitude of gods followed. No sooner had the Buddha come down than all three flights disappeared in the ground, except seven steps, which con- .tinued to be visible. Afterwards King Asoka, being eager to ascertain where their ends rested, sent men to find out by digging. They dug down till they reached a yellow spring, but could not discover the bottom of the steps. Hence the king felt an increase of devotion, and built a Vihara over the steps, with a standing image of Buddha sixteen cubits high. Behind the Vihara he erected a stone pillar, about fifty cubits high, with a lion on the top of it. A dispute arose between some heretics and the Buddhist monks about the ownership of the place, and the former agreed to give up their claim if any supernatural sign occurred; upon which the lion on the column gave &amp; great roar.</p>
+<p>Fa-hien adds that a Stipa was erected on the spot where Buddha descended; another where the female mendicant caught the first sight of Buddha at his descent.</p>
+<p>The basement of King Aéoka’s pillar was found by General Cunningham in 1876. On a previous occasion<sup id="fnref:p457-1"><a class="footnote-ref" href="#fn:p457-1">24</a></sup> he discovered the capital of the ancient pillar surmounted by an elephant, which may have been mistaken by Fa-hien for a lion (see Cunningham, i. 274).</p>
+<p>Hiouen Thsang, in his account of the three ladders (Beal, i. 202), says that they were arranged side by side from north to south, so that those who descended might have their faces to the east, and that the flight by which Indra descended was of crystal (not of gold), while that used by Brahma, was of silver, and the Buddha's steps were of gold (or of the seven precious substances, of which gold was one). This indicated the superiority of Buddha over the two gods who accompanied him.</p>
+<p>In harmony with these ideas Indra and Brahma are sometimes represented in Buddhistic sculptures standing one on each side of the Buddha, and protecting him. They were also present at his birth (see p. 483 and engraving opposite p. 477).</p>
+<p>Hiouen Thsang adds that some centuries before his time the ladders still existed in their original position; but, when he visited the spot, they had sunk into the earth, and disappeared. Sankasya, however, was still much frequented. A magnificent image of the Buddha was preserved in a large monastery there, and 1000 priests were studying the doctrines of the Sammatiya, a school of the Hina-yana, in four monasteries. Furthermore, many ‘myriads’ of pious laymen lived in the neighbourhood.</p>
+<p>The story of Buddha's descent from heaven by help of golden steps is commonly believed both in Ceylon and Burma to the present day. The legend, as current in Ceylon, is given by Spence Hardy (Manual, p. 31 1).</p>
+<p>It appears that when Buddha wag about to return to earth from the god Indra’s heaven, the god reflected that, although Buddha had ascended in three steps, his descent ought to be celebrated ‘ with special honours.’ He therefore caused a ladder of gold to extend from the Mountain Meru (see p. 206 of the present Lectures) to Sankasya, 80,000 Yojanas in length. The steps were alternately of gold, silver, coral, ruby, emerald and other gems. At the right side of the ladder he created another, also of gold, by which Indra, blowing the conch, descended, accompanied by his own gods; and on the left another ladder of silver, by which Brahma and the Brahma gods (p. 210) descended, holding umbrellas over the Buddha. The three flights of steps appeared to the people of the earth like three rainbows. When Buddha commenced his descent all the worlds were illuminated by the light from his body.</p>
+<p>With this extravagant myth—believed in as a historical fact by most Buddhists—we may contrast the simple narrative of Jacob’s dream in Genesis xxviii.</p>
+<p>Nevertheless the legend is curious, and I was greatly pleased by discovering in the Indian Section of the South Kensington Museum, a small bronze model of the triple ladder, lately dug up at Moulmein. Mr. Purdon Clarke, C.L.E., the present Keeper, kindly had the model photographed, and presented me with a drawing of it. This I have had engraved, and here give.<sup id="fnref:p459-1"><a class="footnote-ref" href="#fn:p459-1">25</a></sup></p>
+<p>It will be observed that an image of the Buddha is represented above the ladder, as if seated in Indra’s heaven, and as if engaged in the act of teaching there; while the earth is typically represented below in the shape of a square platform, with four small Buddhist temples, one at each of the four quarters of the compass (compare p. 85).</p>
+<p>A ruder representation of the ladder occurs in the sculptures of the Bharhut Stipa (Cunningham, p. 92). The General found an imperfect representation of it carved in soap-stone at Sankisa in 1876 (Report, xi. 26).</p>
+<p>Saketa.</p>
+<p>Saketa is a name of the ancient city Ayodhya (now Ajadhya) described in Valmiki’s great epic the Ramayana, and believed to have been founded by Manu, the progenitor of the human race. This renowned city, which was a great centre of Brahmanism, was also, no doubt, at one time a considerable centre of Buddhism. At all events, the identification of certain Buddhist sites there has been made clear by Sir A. Cunningham, who considers Saketa to be the same as the Pi-so-kia (Visakha) of Hiouen Thsang and the Sha-che or Sha-khe of Fa-hien. The former found twenty monasteries there, and 3000 priests studying the Little Vehicle according to the Sammatiya school; also fifty Deva temples and very many heretics.</p>
+<p>In one of the monasteries resided the Arhat Deva-sarma, who wrote a treatise called the Vijiiana-kaya- Sastra in defence of the doctrine of the non-existence of any Ego or personal self. A Stipa, 200 feet high, was built by Asoka in the place where Buddha is supposed to have preached and taught during six years.</p>
+<p>Both Fa-hien and Hiouen Thsang mention the legend that he one day threw on the ground a twig he had used to clean his teeth (danta-kashtha), which sprouted and grew into a miraculous tree seven cubits high, at which height it always remained. The Brahmans became jealous of the miracle and sometimes cut the tree down, sometimes uprooted it, but it always grew again</p>
+<p>Ee2 place where the four Buddhas (p. 400) walked and sat (Legge, pp. 54, 55; Beal, i 240).</p>
+<p>Kanyd-kubja (Kanou).</p>
+<p>Kanya-kubja! is the Sanskrit name for the ancient city of Kanouj (often spelt Kanoj), once the capital of Northern India, and said to be the oldest city in India, next to Ayodhya.</p>
+<p>When Hiouen Thsang visited this place it was the capital of the celebrated monarch Harsha-vardhana, also called Siladitya (see p. 167 of this volume), whose kingdom extended from Kashmir to Assam and from the river Narbada to Nepal. When he carried off a tooth-relic of the Buddha from Kashmir, his procession back to his capital was attended by a large number of tributary kings. Hiouen Thsang, in describing the piety of this great monarch, says of him, that ‘he sought to plant the tree of religious merit to such an extent that he forgot to sleep and to eat.’ He goes on to state as follows :—<sup id="fnref:p462-1"><a class="footnote-ref" href="#fn:p462-1">26</a></sup><sup id="fnref:p462-2"><a class="footnote-ref" href="#fn:p462-2">27</a></sup> every year he assembled the monks, and bestowed on them the four kinds of alms (food, drink, medicine, clothing). He ordered them to carry on discussions, and himself judged of their arguments. He rewarded the good and punished the wicked. He promoted the men of talent, and degraded evil men. Wherever-he moved he dwelt in a travellingpalace, and provided choice meats for men of all sorts of religion. Of these the Buddhist priests would be perhaps a thousand; the Brahmans five hundred’, He divided each day into three portions. During the first he occupied himself on matters of government; during the second he practised himself in religious devotion (Beal, i. 214).</p>
+<p>Notwithstanding Hiouen Thsang’s description of various Stipas, monasteries and monuments seen by him, General Sir A. Cunningham was not able to identify any of the existing ruins in the neighbourhood of Kanouj, ‘so completely has almost every trace of Hindi occupation been obliterated by the Musalmans’ (Report, i. 284).</p>
+<p>Fa-hien mentions a Stipa near the town, built on the spot where the Buddha preached a discourse on ‘the bitterness and vanity of life” comparing it to ‘a bubble or foam on water’ (Legge, 54).</p>
+<p>Patali-putra.</p>
+<p>Patali-putra (now Patna) seems to have existed as a village at a very early period. Its ancient name was Kusuma-pura. It was enlarged and practically founded about the time of the Buddha’s death by Ajata-satru ’,<sup id="fnref:p463-1"><a class="footnote-ref" href="#fn:p463-1">28</a></sup><sup id="fnref:p463-2"><a class="footnote-ref" href="#fn:p463-2">29</a></sup> who did not, however, remove there from his own capital city Raja-griha. One of his successors, the great King Asoka, the well-known patron of Buddhism (p. 66), converted Patali-putra into the metropolis of the kingdom of Magadha, and it thenceforward became an important centre of Buddhism. Sir A. Cunningham states that it continued flourishing as the capital of the great Gupta kingdom during the fourth and fifth centuries of the Christian era.</p>
+<p>Fi-hien relates a tradition that King Agoka’s palace in the city was built by genii (spirits), who brought great rocks and constructed chambers by heaping them together. He describes a monastery belonging to the Great Vehicle, and a temple belonging to the Little Vehicle, in the neighbourhood of the city, and gives an account of a Buddhist procession of four-wheeled cars and images which took place once a year. Each car was twenty-two feet or more high, and had five stories, with niches on four sides, in which were placed images of the Buddha and the Bodhi-sattvas, along with images of the gods (dévas). They were made to look like moving pagodas (or Dagabas). The Hindis, as we know, have similar car-processions to this day, when the images of Krishna are dragged through the streets of towns and villages.</p>
+<p>Fa-hien mentions the interesting fact that the nobles of the country had founded hospitals in the city to which destitute, crippled, and diseased persons might repair, and receive advice, food, and medicines suited to their cases, gratuitously. He adds that Aoka, wishing to build 84,000 Stiipas! in place of the eight originally constructed over the Buddha’s ashes, built the first Stipa and a pillar near Patali-putra.</p>
+<p>Near it he says was an impression of the Buddha's foot, over which a temple with a door towards the north had been erected (Legge, pp. 77-80; Beal, i. lv—lviii). The position of the Stipa and column has been discovered by Sir A. Cunningham (xi. 157, 158).</p>
+<p>Kesariya.</p>
+<p>Kesariya is a large village about thirty miles distant from Vaisali (Besarh). It is chiefly remarkable for a mound of ruined brick-work, 62 feet in height, supporting a solid brick Stipa (nearly 683 feet in diameter), which is also partly in ruins. The people call it the Stapa of the Cakravarti (Universal Monarch) Vena, father of King Prithu. In Manu, VII. 41; IX. 66, 67, King Vena is described as an arrogant monarch who resisted the authority of the Brahmans. Probably he favoured the Buddhists. At any rate the Buddhists assert that the remarkable Stipa at this place was built to mark the spot where Gautama Buddha preached a discourse, in which he described one of his previous . births as a Cakravarti king.</p>
+<p>Not far from the Stipa a small mound has been excavated, and the head and shoulders of a colossal statue of Buddha brought to light (Cunningham, i. 67).<sup id="fnref:p465-1"><a class="footnote-ref" href="#fn:p465-1">30</a></sup></p>
+<p>Kusi-nagara.</p>
+<p>Kuéi-nagara (in Pali Kusi-nara) was the place where the Buddha died, or—to speak more correctly—passed away in Pari-nirvana (see pp. 48, 49,140). It was long searched for in vain, but has recently been identified by Sir A. Cunningham with the modern Kasia, eighty miles east of Kapila-vastu, and 120 miles N.N.E. of Benares.</p>
+<p>Neither Fa-hien nor Hiouen Thsang say much about Kusi-nagara, except that it was deserted and had few inhabitants; but the latter’s allusion to the Buddha’s passing away out of the world at this place, and his account of the subsequent assembling of the first council at Raja-griha by order of the great Kasyapa (pp. 47, 55), is so interesting and curious that I here give an abstract of his narrative, based on Mr. Beal’s translation (ii.</p>
+<p>Once when the great Kasyapa was seated in meditation, suddenly a bright light burst forth, and the earth shook. Then, exerting his faculty of supernatural vision, he saw the Lord Buddha passing away into Pari-nirvana between two trees. Forthwith he ordered his followers to accompany him to the city of Kuéi-nagara. On the way there they met a Brahman, who, on being asked whence he came, replied, ‘From Kusi-nagara, where I saw your master entering into Nirvana. A vast multitude of heavenly beings were around him’</p>
+<p>Kasyapa having heard these words said, ‘The san of wisdom has extinguished his rays. The world is now in darkness. The illustrious guide—the King of the Law—has left us; the whole world is empty and afflicted. Men and gods are left without a guide.’ Accordingly, he proceeded to the two trees, and ooking on Buddha, offered worship. But certain careless monks said one to another, with satisfaction, ‘Tathagata has gone to rest. This is good for us; for now, if we transgress, who is there to reprove us?’ Then Kaiyapa was deeply moved, and resolved to secure obedience to the teaching of Buddha.</p>
+<p>Addressing the assembled multitude, he said, ‘We ought to collect the Law. Those who have kept it without failure, whose powers of discrimination are clear, such persons may form the assembly. Those who are only learners must depart to their homes.’</p>
+<p>On this they went away, and only 999 men were left, including Ananda. But the great Kasyapa excluded Ananda as being yet a learner. Addressing him, he said, ‘You are not yet free from defect; you, too, must leave the assembly. You were a personal attendant on Buddha, you loved him much, and are, therefore, not free from the ties of affection.’</p>
+<p>So Ananda retired to a desert place. Wearied out, he desired to lie down. Scarcely had his head reached the pillow, when lo! he obtained the condition of an Arhat. Then he returned to the door of the assembly. But Kasyapa said to him, ‘Have you got rid of all ties? If so, prove it; exercise your spiritual power and enter without the door being opened.’ Then Ananda entered through the key-hole, and having paid reverence to the assembled monks, sat down,</p>
+<p>This power of reducing the body to the size of an atom, so as to be able to pass through so minute an aperture as a key-hole, was one of the supernatural faculties supposed to belong to perfected saints or Arhats (compare pp. 133, 245 of these Lectures).,</p>
+<p>The consideration of Buddhist Sacred Places might lead us on to various hallowed spots in other Buddhist countries, for example, Anuradha-pura, Adam’s Peak and Kelani in Ceylon; the site of the great pagoda at Rangoon, and of that near Mandalay in Burma; the site of the Buddha’s foot-print (Phra Bat) in Siam; the snows of Kinchinjunga in Sikkim ; the city of Lhissa and its monasteries in Tibet ; Kuren in Mongolia ; but all these, and other places, have either been incidentally mentioned in previous Lectures or will be more fully noticed hereafter.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0434.jpg" alt="Page 434 of the scan: a picture, a plate or a page with little text." loading="lazy" width="484" height="773">
+<figcaption><strong>Scan page 434.</strong> Page 434 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 427–467 of the <a href="https://www.indianculture.gov.in/rare-books/title=Buddhism,_in_its_Connexion_with_Brahmanism_and_.../nid=2308602">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p428-1">
+<p>Hiouen Thsang says that this place is near Prayaga (the modern Allahabad), and that Asoka built a Stipa there. (Beal, i. 231.)&#160;<a class="footnote-backref" href="#fnref:p428-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p430-1">
+<p>General Sir A. Cunningham puts the date at about a.p. 180. ANCIENT BUDDHIST TEMPLE AT BUDDHA-GAYA, AS IT [Skt.] IN 1880. Erected about the middle of the second century over the ruins of Asoka’s temple, at the spot where Gantama attained Buddhahood, (To face page [Skt.]&#160;<a class="footnote-backref" href="#fnref:p430-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p432-1">
+<p>See the account given in ‘ Brahmanism and Hindiism,’ p. 442.&#160;<a class="footnote-backref" href="#fnref:p432-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p432-2">
+<p>Many images and sculptures were abstracted by the Burmese, but many never reached Burma, for they accidentally fell into the Ganges in the process of being transported there. The colossal image found outside the temple is now in the Calcutta Museum (see the engraving opposite to p. 466).&#160;<a class="footnote-backref" href="#fnref:p432-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p434-1">
+<p>ANCIENT BUDDHIST TEMPLE AT BUDDHA-GAYA, AS [Skt.] IN 1934.</p>
+<p>[To fuce page 393-&#160;<a class="footnote-backref" href="#fnref:p434-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p435-1">
+<p>The umbrella is symbolical of supremacy. See p. 523. ? The lion is often associated with Buddha, who is called Sakya-sinha (see p. 23), and whose throne is therefore called a Sinhdsan.&#160;<a class="footnote-backref" href="#fnref:p435-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p440-1">
+<p>? This will be evident to any one who examines it attentively. The socket-hole of the umbrella-ornament may be easily detected.&#160;<a class="footnote-backref" href="#fnref:p440-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p440-2">
+<p>The form of ritual observed was like that I witnessed at Gaya, and described in my ‘ Brahmanism and Hindiism,’ p. 310. Going south-west from Mount Pragbodhi, we came to the Bodhi-tree. It is surrounded by a brick wall, and is about 500 paces round. Within the wall the sacred traces touch one another in all directions. In one place there are Stipas, in another place Viharas. In the middle of the enclosure is the Bodhi-tree, under which is the diamond throne called Bodhi-manda. On this the Buddha sat and attained the holy path of perfect wisdom. When the earth is shaken, this spot alone is unmoved. In old days, when Buddha was alive, the Bodhi-tree—which is a Pippala or sacred fig-tree—was several hundred feet high. Although it has often been injured by cutting, it is still forty or fifty feet high. The leaves never wither either in winter or summer, but always remain shining and glistening, except on every successive Nirvana-day, when the leaves fade, and then in a moment revive as before. On this day thousands and ten thousands assemble from different quarters, and bathe the roots with scented water and perfumed milk. King Asoka, before he was converted, tried to destroy the tree by force, and after him king Sasanka tried again, but the roots sprang up as full of life as ever. To the east of the Bodhi-tree, there is a Vihara about 160 or 170 feet high, built of blue tiles covered with chunam; all the niches in the different stories holding golden figures. The four sides of the building are covered with ornamental work. The whole is surmounted by a gilded copper Amalaka fruit. To the right and left of the gate are niches; ‘in the left is a figure of Avalokitesvara Bodhi-sattva and in the right a figure of Maitreya. On the site of the present Vihara, Asoka at first built a small Vihara. Afterwards a the tree. Not far to the south of the tree is a Stipa about roo feet high, built by King Asoka. To the east of the tree is the place (marked by two Stipas) where Mara tempted Gautama to become a Universal Monarch. To the north-west is a Vihara in which is an image of Kagyapa Buddha, noted for its miraculous qualities. Occasionally it emits a glorious light, and the old records say, that if &amp; man, actuated by sincere faith, walks round it seven times, he obtains the power of knowing the place and condition of his previous births. Outside the south gate is a large tank, about 700 paces round, the water of which is clear and pure as a mirror. To the east of this is the lake of the Snake-king, Muéalinda. On the west bank is a small Vihara, Formerly, when Tathagata acquired complete enlightenment, he sat here for seven days in perfect composure, and ecstatic contemplation, while Muéalinda protected him with his folds wound seven times round his body. (Compare the frontispiece.) By the side of the river, not far off, is the place where Buddha received the rice-milk, and where two merchants offered some wheatflour and honey from their travelling-store (p. 40 of this volume). Near this a Stipa marks the spot where the four Kings presented Buddha with four golden dishes. The Lord declined such costly offerings. Then the four Kings, casting away the golden vessels, offered silver ones; and afterwards vessels of crystal, lapis-lazuli, cornelian, amber, ruby, and so on in succession ; but the Lord of the World would accept none of them. Lastly, the four Kings offered stone vessels. Near this spot the Buddha worked Various wonders to convert those who were capable of conversion. For example, it was here that the Buddha overcame the fiery snake-demon (see p. 46 of this volume). In the middle of the night the Naga vomited forth fire and smoke, and the chamber seemed to be filled with fiery flames; bet the Buddha having forced the fiery dragon into his alms-bowl, came forth next day holding it in his hand, and showed it to the unbelievers, It is all that remains of the celebrated structure erected&#160;<a class="footnote-backref" href="#fnref:p440-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p443-1">
+<p>See my ‘Brahmanism and Hindiism, P- 434-</p>
+<p>? That is, ‘the lord of deer. Saranga is a kind of deer, and the Buddha was probably called so because he is fabled to have wandered about as a deer in this very place in one of his former births (see p. 111 of this volume). The legend is that he was born eleven times as a deer, and on this account a deer is one of the sacred symbols of Buddhism. We learn from General Sir A. Cunningham (i. 105) that the name Sarnath properly belongs to a temple dedicated to Siva near the Buddhist monument, and the epithet ‘Lord of deer,’ is equally applicable to the god Siva, who is often represented in the act of holding up a deer in his hand.&#160;<a class="footnote-backref" href="#fnref:p443-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p444-1">
+<p>The name Dhamek may possibly be &amp; corruption of Dbamma- éakka [Skt.] 4&#160;<a class="footnote-backref" href="#fnref:p444-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p445-1">
+<p>Wa-bien says that the old city was girdled by five hills. These hills are now called Baibhar (on which are five Jain temples), Vipula, Ratna, Udaya, and Sona-giri. A long account of the place will be found in Cunningham’s ‘ Ancient Geography of India,’ pp. 462-468, and in his ‘ Archeological Report,’ i. 20. Bimbi-sara seems to have built the town, which was afterwards improved by Ajata-tatru, and the site of the new portion being not quite identical, the new town was called ‘new Raja-griha’ Legge’s ‘Fa-hien, p. 81. There are several hot springs in this locality.</p>
+<p>Dd2&#160;<a class="footnote-backref" href="#fnref:p445-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p446-1">
+<p>Ajata-satru seems first to have sided with Buddha’s enemy Devadatta.&#160;<a class="footnote-backref" href="#fnref:p446-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p446-2">
+<p>It may be mentioned here that any place or house in which the Buddha resided for a time was afterwards called Gandha-kuti (probably from the fragrance of the perfumed offerings always to be found in it). Hence the Bambu grove at Raja-griha, and the Jeta-vana at Srivasti (p. 407), were both Gandha-kutis,&#160;<a class="footnote-backref" href="#fnref:p446-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p447-1">
+<p>A magnificent edition of this work in Tibetan, Mongol, Manchu, and Chinese came into the possession of the French Missionaries (Hue, ii. 74).&#160;<a class="footnote-backref" href="#fnref:p447-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p449-1">
+<p>Here, therefore, there was a Gandha-kuti (see note, p. 404).</p>
+<p>? Fa-hien says, ‘ Here lived Buddha for a longer time than at any other place,’ and on that account, perhaps, was called Dharma-pattana (Beal’s ‘ Records,’ ii. 1). It was at this place that the Brahmacarins killed a courtesan, and accused Buddha of adultery and murder (see Legge, p. 59; Beal, ii. 8).&#160;<a class="footnote-backref" href="#fnref:p449-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p450-1">
+<p>Legge, pp. 57, 593 Beal, ii. 5.&#160;<a class="footnote-backref" href="#fnref:p450-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p450-2">
+<p>Another statue, claiming to be the genuine sandal-wood image, was at Kausambi (see p. 412).&#160;<a class="footnote-backref" href="#fnref:p450-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p452-1">
+<p>A kitagara is properly any building with a peaked roof (kita) or pinnacle.&#160;<a class="footnote-backref" href="#fnref:p452-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p453-1">
+<p>Cunningham (i. 301) gives a full account of the place.&#160;<a class="footnote-backref" href="#fnref:p453-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p453-2">
+<p>The story is fully narrated in the second and third books of the Katha-sarit-sigara of Soma Deva. See my ‘Indian Wisdom,’ p. 511. King Udayana is said to have been a contemporary of the Buddha.&#160;<a class="footnote-backref" href="#fnref:p453-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p453-3">
+<p>See my ‘Indian Wisdom,’ p. 486.&#160;<a class="footnote-backref" href="#fnref:p453-3" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p454-1">
+<p>See Hiouen Thsang’s account of it, p. 471. Another similar image belonged to King Prasenajit at Sravasti, see pp. 408, 471.&#160;<a class="footnote-backref" href="#fnref:p454-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p454-2">
+<p>The name is said to have been derived from that of a Naga, who lived in a neighbouring tank. See the description in two Chinese Buddhist inscriptions found at Buddha-Gaya. R.A.S. Journal, vol. from the later Chinese traveller's description of it (Beal, The monks of Nalanda, to the number, of several thousands, are men of the highest ability. Their conduct is pure and unblamable, although the rules of the monastery are severe. The day is not sufficient for asking and answering profound questions. From morning till night the monks engage in discussion ; the old and the young mutually helping one another. Those who cannot discuss questions out of the Tripitaka are little esteemed, and are obliged to hide themselves for shame. Hence learned men from different cities come here in multitudes to settle their doubts; and thence the streams of their wisdom spread far and wide. For this reason some persons usurp the name of Nalanda students, and in going to and fro receive honour in consequence. If men from other quarters desire to enter and take part in the discussions, the keeper of the gate proposes some hard questions; those who are unable to answer have to retire. One must have studied deeply both old and new books, before gaining admission. Those students who come as strangers, have to show their ability by _ Sankasya is the place where Buddha came down after ascending to the Trayastrinsa heaven, and there preaching his Law for three months for his mother’s benefit. Buddha had ascended there by his supernatural power, without the knowledge of his disciples; but seven days before his return, Anuruddha, by his own supernatural vision, saw him in heaven, and requested Moggallana (see p. 47 of this volume) to ascend to Indra’s heaven to inquire after ‘the World-honoured one” Moggallina did so, and returned with the inform-&#160;<a class="footnote-backref" href="#fnref:p454-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p457-1">
+<p>This Utpal&amp; must be the same as Utpala-varna (see p. 48 of this volume).&#160;<a class="footnote-backref" href="#fnref:p457-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p459-1">
+<p>? A Yojana is variously estimated at 4 or 5 or 9 English miles.&#160;<a class="footnote-backref" href="#fnref:p459-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p462-1">
+<p>King Siladitya forbade the slaughter of any living thing as food on pain of death. He built several thousand Stiipas, each about 100 feet high. Then in all the highways of the towns and villages throughout India he erected hospices, and stationed physicians there with medicines for travellers and the poor persons round about. On all spots where there were holy traces of Buddha, he built monasteries. Once in five years he held the great assembly called Moksha. Then&#160;<a class="footnote-backref" href="#fnref:p462-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p462-2">
+<p>Hioven Thsang states that this name, which means a ‘ hump-backed virgin,’ is derived from the fact that an old sage (Rishi), who Possessed supernatural powers, cursed ninety-nine daughters of king Brahma-datta for refusing to marry him, and made them deformed (Beal, i. 209), A different legend is given in my Sanskrit-English Dictionary.&#160;<a class="footnote-backref" href="#fnref:p462-2" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p463-1">
+<p>This is very instructive in regard to the numerical proportion between Brahmans and Buddhists at this place.&#160;<a class="footnote-backref" href="#fnref:p463-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p463-2">
+<p>According to Cunningham, about B.C. 450.&#160;<a class="footnote-backref" href="#fnref:p463-2" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-1">
+<p>? One for each of the 84,000 elements of the body (p. 499). The real number of Stiipas was 84, but, as usual, three ciphers have been added..&#160;<a class="footnote-backref" href="#fnref:p465-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="lecture-xiii.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 12. LECTURE XIII">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+12. LECTURE XIII
+</div>
+</div>
+</a>
+<a href="lecture-xv.html" class="md-footer__link md-footer__link--next" aria-label="Next: 14. LECTURE XV">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+14. LECTURE XV
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

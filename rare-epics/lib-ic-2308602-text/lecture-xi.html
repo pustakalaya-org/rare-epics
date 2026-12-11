@@ -1,0 +1,751 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-ic-2308602-text/lecture-xi.html">
+<link rel="prev" href="lecture-x.html">
+<link rel="next" href="lecture-xii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a1322a3bfc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>10. LECTURE XI - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#101-lecture-xi" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+10. LECTURE XI
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Buddhism (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhism-in-its-connexion-with-brahmanism.html" class="md-nav__link">
+<span class="md-ellipsis">
+BUDDHISM, IN ITS CONNEXION WITH BRAHMANISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-for-pronunciation.html" class="md-nav__link">
+<span class="md-ellipsis">
+RULES FOR PRONUNCIATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhism.html" class="md-nav__link">
+<span class="md-ellipsis">
+BUDDHISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LECTURE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LECTURE IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LECTURE V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LECTURE VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LECTURE VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. LECTURE VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. LECTURE IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. LECTURE X
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+10. LECTURE XI
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-xi.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+10. LECTURE XI
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-lecture-xi" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 LECTURE XI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. LECTURE XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. LECTURE XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. LECTURE XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. LECTURE XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. LECTURE XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. LECTURE XVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. LECTURE XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-lecture-xi" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 LECTURE XI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-10-lecture-xi">Chapter 10: LECTURE XI<a class="headerlink" href="#chapter-10-lecture-xi" title="Permanent link">&para;</a></h1>
+<h2 id="101-lecture-xi">10.1 LECTURE XI<a class="headerlink" href="#101-lecture-xi" title="Permanent link">&para;</a></h2>
+<p>Merarchical Buddhism, especially as developed in</p>
+<p>Tibet and Mongolia.</p>
+<p>Earty Buddhism was, as we have seen, opposed to all ecclesiastical organization. It had no hierarchy in the proper sense of that term—no church, no priests, no true form of prayer, no religious rites, no ceremonial observances. It was simply a Brotherhood consisting of men who had renounced all family ties, all worldly desires—even all desire for life—and were pledged to devote themselves to meditation, recitation of the Law, self-restraint, and the accumulation of merit, not for the sake of saving others, but for their own deliverance.</p>
+<p>It was on this account that when the Buddha died he abstained from appointing a successor, and gave no directions to his followers as to any particular form of government. All that he said was, ‘ Hold fast to the Law ; look not to any one but yourselves as a refuge.’ In short, the Society (Sangha) he left behind was a simple brotherhood of monks which claimed some kind of corporate authority for the enforcement of discipline, but had no Head except the Law. Nor did Buddhism for a long time think of contravening the last injunctions of its Founder. Nor has it ever attempted to establish a universal hierarchy under one Head and under one central authority, and although the great sometimes held to have been the first successor of Buddha, and Ananda the second (p. 56), these men never claimed any supremacy like that of Popes. In point of fact Buddhism simply organized itself in separate monastic institutions according to local ideas and necessities. And indeed the exigencies of healthy growth, and even the simple instinct of self-preservation compelled the scattered members of the Buddhist Brotherhood to attempt some such organization very soon after the death of their Founder. In ancient times communication was carried on with difficulty, and the Buddhist Brotherhood could only hold together by combining for mutual support in various centres, and adopting some sort of monastic government.</p>
+<p>It was thus that every collection of monks naturally tended to crystallize into a distinct organized society with certain definite rules.</p>
+<p>Naturally, the earliest constitution of each was moulded according to the family pattern. The living Head of every monastery was a kind of spiritual father, while its inmates were his children, and these, again, resolved themselves into two classes: the first consisting of the more youthful members of the society; the second, of those whose more mature experience entitled them to greater respect and reverence. Then, again, some kind of pre-eminence was assigned to individuals who were remarkable for greater knowledge, or sanctity of character.</p>
+<p>It is easy to understand, therefore, how it happened that the Sangha or collective community of monks was compelled in the end to establish several gradations of rank and position among its members.</p>
+<p>The following were soon recognized :—1. The Sramanera or ‘novice’ (who began by being a Chela or ‘pupil’ under education) ; 2. The Sramana (also called Bhikshu) or full monk; 3. The Sthavira or ‘elder,’ who was merely superior to others in virtue of his age; 4. The Maha-sthavira or ‘ great elder’ (sometimes called Sthavirah Sthaviranam); 5. The Upadhyaya and Aéarya. These last were teachers of different kinds, who received honour in virtue of their knowledge; the two positions of elder and teacher being frequently united in the President of particular monasteries.</p>
+<p>No doubt gradations of this kind existed in very early times in India, Ceylon, and Burma. But in India the whole Buddhistic Order of monks passed away.</p>
+<p>In Ceylon and Burma, on the contrary, Buddhism has held its own. It may even now be found in a purer form in those countries and in Siam than in any other region of Eastern Asia, although it must be borne in mind that, when it was introduced there, it was grafted on serpent-worship, Naga-worship?, demonworship, and Nath-worship *, with all of which, as well as with the worship of numerous Hindi gods, it continues to be adulterated in the present day.</p>
+<p>The Sinhalese (Koeppen, i. 207, 386) give a list of the first five successive enforcers of discipline (viz.<sup id="fnref:p295-1"><a class="footnote-ref" href="#fn:p295-1">1</a></sup> and another list of ten successive Sthaviras or elders, beginning with Sari-putta. These lists are untrustworthy, especially as omitting the great Kasyapa.</p>
+<p>And I may here state that the condition of Buddhism in Ceylon is a subject which I have had an opportunity of investigating personally. I visited Ceylon in 1877, and had many interesting conversations with intelligent monks, heads of monasteries, and a few really learned men, including a leading monk named Sumangala, who described himself to me as ‘ High Priest of Adam’s Peak }.’</p>
+<p>I found, too, that a lofty idea. prevails in Ceylon in regard to the status of the monkhood. Theoretically, a true monk is regarded as a kind of inferior Buddha, and revered accordingly. There are boy-pupils, novices, and full monks, as in Burma (see p. 259). The admission-ceremonies resemble those before described (p. 77.) Admission confers no priestly powers. Those monks who are Anglicized by contact with our civilization call themselves ‘ priests, but they are not real priests, and have no sacerdotal functions except teaching, intoning the Law, and preaching. They live as celibates and ccenobites in Pan-salas (‘houses made of leaves,’ p- 430), or monastic buildings of the simplest structure.</p>
+<p>The number of such monks is said to be about 8,000, and their chief duties are supposed to be to meditate a great deal, to perform Bana, that is, to recite the<sup id="fnref:p296-1"><a class="footnote-ref" href="#fn:p296-1">2</a></sup> Tri-pitaka with its commentary the Attha-katha in a sing-song voice, to repeat constantly the three-refuge formula (p. 78)', to teach and to preach, to fast and to make confession to each other on at least four days in every month, at the four changes of the moon called Uposatha (or commonly Poya) days (see p. 84); these days being generally in modern times made to coincide with the Christian Sunday.</p>
+<p>True Buddhism does not require monks to perform public religious services in temples. Nor is it the daily practice of monks to set the people an example of worshipping and presenting offerings there. So far as I was able to observe, the duty of visiting temples belongs rather to the laity. The monks receive offerings, rather than present them. As to their dress, it resembles that represented in the Buddha's images, and ought to consist of three pieces of cloth stained yellow or of a dull yellowish colour. The principal garment is in one piece, but torn and sewn together again, the object being to reduce its value and assimilate it to a dress made of rags. The end of the dress is brought over the left shoulder, and generally so as to leave the right shoulder bare. In some cases both shoulders are covered, or the right partially so.</p>
+<p>A good deal of care seems to be taken in Ceylon to instruct the youthful members of the Order in Pali;<sup id="fnref:p297-1"><a class="footnote-ref" href="#fn:p297-1">3</a></sup> that is, in the language of their sacred books (p. 60), and to make them conversant with the sacred texts.</p>
+<p>I visited two principal colleges for monks at Kandy, which enjoy a reputation rather like that of Oxford and Cambridge in our own country. One is called Malwatte, and the other Asgiriya. In the former I noticed a large central hall, in which the ceremony of admission to the monkhood takes place.</p>
+<p>At Colombo there has been recently a revival of learning, and a modern Oriental College (called Vidyodaya), for the cultivation of Sanskrit, Pali, and Sinhalese, has been established under the superintendence of the learned Sumangala, ‘the High Priest of Adam’s Peak,’ mentioned before.</p>
+<p>Each monastery in Ceylon has a presiding Head, and generally a temple and library attached, with considerable property in land, but there is clearly no organized hierarchy in the proper sense of the term, and no supreme authority like that of an Archbishop; though it is said that the Heads of the two Kandy Colleges exercise a kind of control over the after-career of the monks they have trained. I found that a certain amount of intelligence and learning exists among the monks both at Colombo and Kandy, but it must be evident to every impartial observer that the habit of living in houses apart from the laity, of repeating the Law by rote, and of engaging in a kind of meditation which generally amounts to thinking about nothing in particular, must tend, in the majority of instances, to contract the mind, induce laziness, and give a vacant and listless expression to the countenance. It may be safely affirmed that the chief religious aim of the Buddhists of Ceylon is to acquire merit with a view to ‘better’ themselves in future states of existence, and that their highest aspiration is to attain to the heaven of Indra (Sakra, p. 207). They have no real desire for Nirvana (p. 141), and still less for Pari-nirvana (p. 142).</p>
+<p>Passing on to Burma we may remark that although in Burma, as in Ceylon, a pure form of Buddhism has prevailed ever since its introduction by Buddha-ghosha (p. 65), and is still existent, yet we find that the purer system is mixed up, as in Ceylon, with the worship of Nagas, demons, spirit-gods called Naths (commonly spelt Nats, p. 217), and with a kind of Shamanism ' derived from the surrounding hill-tribes.</p>
+<p>In regard to the gradations of the monkhood a more complete organization exists in Burma than in Ceylon.</p>
+<p>To begin with the boy-pupils:—In Burma nearly all boys become inmates of monastic houses (called Kyoung) with the one object of learning to read and write. They are simply school-boys and nothing more. Indeed, until our advent, the monasteries monopolized the education of the country, and to a great extent do so still. The real gradations are as follow :—</p>
+<p>1. The Shen or Shia, that is Sramaneras or novices. These are properly youths of at least fifteen years of age (but see p. 307); their hair is cut off and yellow garments are put on for a time.</p>
+<p>It should be noted that every male throughout Burma is required to enter a monastery and become a novice for a portion of his life, if only for a single Vassa. This is because the Buddha taught that every true Buddhist ought to conform to his example and become a monk, although he wisely abstained from imposing any irrevocable vows. The whole process is often merely formal, and sometimes only lasts for seven days.</p>
+<p>2. The Pyit-sen or Pyit-sin (sometimes pronounced Patzin) or full monks, who have the title Pungi or Phungi (sometimes spelt Phungee or Phongie), ‘full of great glory, when they have been at least ten years members of the order. They correspond to the Sramanas, and are by Europeans called Talapoins (from their carrying fans of palm leaves). Their dress usually consists of three pieces of yellow cotton cloth.</p>
+<p>3. The Hsaya (always a Phungi) or Head of a separate monastery, who corresponds to the Abbot of European countries.</p>
+<p>4. The Gain-ok or provincial Head, who has a kind of episcopal jurisdiction over all the monasteries of a district.</p>
+<p>5. The Thathana-paing (Thathana = Sanskrit Sasana) or supreme rulers, who correspond to Archbishops. They superintend all religious affairs, According to Mr. Scott, there are now eight of them.</p>
+<p>Occasionally instances occur of hermit-monks who lead solitary lives, and sit motionless in meditation for years.</p>
+<p>In Siam the gradations of monkhood are nearly similar to those in Burma, and we learn from Mr. Alabaster that the monastic vow is not binding for life, but can be cancelled at any time. This rule leads to every Siamese man spending at least three months of his life in a monastery,</p>
+<p>We have now to pass from Ceylon, Burma, and Siam to Tibet (properly called Bod or Bot or Bhot, Sanskrit Bhota). And here we leave the simpler forms of Buddhism and are brought face to face with that highly developed system which, though nominally resulting from an expansion of the Hina-yana, ‘ Little Method,’ into the Maha-yana, ‘ Great. Method’ (p. 158), was really the product of astill further expansion of the ‘Great Method’ and its combination with other creeds.</p>
+<p>In truth, Tibetan Buddhism is so different from every other Buddhistic system that it ought to be treated of separately in a separate volume, as Koeppen has done. In his elaborate and excellent work on this subject he has remarked that for the development of a hierarchy no circumstance is more favourable than isolation, and that this advantage was offered in the highest degree by Tibet. Up to the moment of its conversion to Buddhism a profound darkness had rested on it. The inhabitants were ignorant and uncultivated, and their indigenous religion, sometimes called Bon, consisted chiefly of magic based on a kind of Shamanism.</p>
+<p>To describe exactly what Shamanism is would be no easy task. The word is said to be of Tungusic origin’, and to be used as a name for the earliest religion of Mongolia, Siberia, and other Northern countries.</p>
+<p>Perhaps we shall not be far wrong in asserting that the two principal constitutents of Shamanism are the worship of nature and the dread of spirits.<sup id="fnref:p301-1"><a class="footnote-ref" href="#fn:p301-1">4</a></sup></p>
+<p>The inhabitants of Tibet and Mongolia and indeed of other Northern countries believed that spirits, good and bad, influenced the whole course of nature. They held that such spirits were able either to cause or to avert diseases and disasters, to control the destinies of men, and even to decide the fate of the lower animals. Hence it is easy to understand that the chief function of the Shamans, or wizard-priests, was to exorcise evil demons, or to propitiate them by sacrifices and various magical practices. In this way they pretended to prevent storms, pestilences, and other calamities. They were supposed, too, to understand omens and to predict the future by watching the flights of birds, by examining the shoulder-blades of sheep, and by similar devices, Shamanism, in fact, with its Tibetan offshoot, Bon, had much in common with the lowest types of Saivism, Saktism, and Tantrism, with which the Buddhism of Northern India, Nepal, and the countries bordering on Tibet, had already become adulterated.</p>
+<p>When, therefore, this mixed form of Buddhism advanced from those countries into Tibet, its approach was not resisted as an intrusion. On the contrary, Tibetan Shamanism, although it had possession of the field, was quite ready to meet the new religion half-way. The result was an alliance, or rather perhaps an amalgamation ; and this led to the establishment of a complex religious system which I have ventured to call Lamism '.<sup id="fnref:p302-1"><a class="footnote-ref" href="#fn:p302-1">5</a></sup></p>
+<p>Lamism, then, is a form of Buddhism which, although based on the Hina-yana and Maha-yana of India, is combined with Shamanism, Siva-worship, and magic, and has a marked individuality and a peculiar hierarchical organization of its own. This organization has been compared to that of the Roman Catholic Church. Doubtless in its great receptivity Buddhism may have borrowed from Christianity, but Lamism possesses certain unique features which distinguish it from every other system in the world.</p>
+<p>Unfortunately few Europeans have, as yet, penetrated into Tibet, and its sacred literature has been little studied. It follows therefore that the various gradations of the Tibetan hierarchy are not easily described, and only a general idea of them can be given.</p>
+<p>We ought first to note the boy-pupil called Genyen, sometimes spoken of as Bandi or Bante (= Bandya}, a term more properly applicable to monks). Boy-pupils are inmates of every Tibetan monastery; but under exceptional circumstances a pupil may live with his parents. He may be received after seven years of age, and until fifteen, as in Burma (p. 259). He is placed under a full monk, who teaches him and makes him promise to keep the five chief commandments (p. 126). Though sometimes called a novice he is merely under<sup id="fnref:p303-1"><a class="footnote-ref" href="#fn:p303-1">6</a></sup> education, and not necessarily a candidate for the monkhood. The real degrees of the Lamistic hierarchy, as explained by Koeppen and others, are as follow :—</p>
+<p>1. First and lowest in rank comes the novice or junior monk, called Gethsul (Getzul), who has been admitted after fifteen years of age to the first stage of monkhood by a Khanpo Lama or his representative. His hair is cut off and he wears the monkish garments, and has 112 rules to observe. He waits on the full monk, and assists in all functions except blessing and consecrating. He has been compared to the deacon of the European ecclesiastical system, but the comparison is misleading, as shown at p. 76.</p>
+<p>2. Secondly and higher in rank we have the full monk, called Gelong (or Gelon). He corresponds to the Bhikshu, who has received complete consecration, and is often called by courtesy a Lama (see note, p. 262), though he has no real right to that title. He is not properly a priest, yet it is certain that in Tibet he often discharges sacerdotal functions, The ceremony of admission to the full monkhood can only be performed after the twentieth year, and binds the recipient to 253 rules of discipline '.</p>
+<p>3- Thirdly we have the superior Gelong or Khanpo (strictly mKhan po), who has a real right to the further title Lama, and from his higher knowledge and sanctity sometimes becomes a kind of head-teacher (Sanskrit Upadhyaya or Aéarya). As the chief monk in a monas-<sup id="fnref:p304-1"><a class="footnote-ref" href="#fn:p304-1">7</a></sup> tery he may be compared to the European Abbot; but in respect of consecration he is only a Gelong. Nor are any of the higher grades of monks—so far as the forms of consecration are concerned—higher than Gelongs and Khanpos.</p>
+<p>At this point, however, we have to note the special peculiarity of the Lamistic system, namely, that some of the higher Khanpo Lamas are supposed to be living re-incarnations or re-embodiments of certain canonized saints and Bodhi-sattvas who differ in rank. These are called Avatara Lamas (see p. 190), and of such there are three degrees, which we may denote by the letters A. B. C. as follow :—</p>
+<p>A. The lowest degree of Avatara Lama. He may be called an ordinary Khubilghan (from a Mongolian word—written by Huc, Hubilghan). He represents the continuous re-embodiment of an ordinary canonized saint (p. 188), or founder of some great monastery. He is higher by one degree than the Khanpo Abbot, as presiding over a more important monastery.</p>
+<p>B. A higher grade of Avatara Lama called Khutuktu. He exercises a kind of episcopal jurisdiction over a still more important monastery than that presided over by the ordinary incarnated Lama. He represents the incarnation of a higher Bodhi-sattva or deified saint, but he sometimes claims to be an incarnated Buddha.</p>
+<p>C. The highest Avatara Lama commonly called a Supreme or Grand Lama. He is not an incarnation of a mere ordinary Bodhi-sattva (p. 188), but a continuous re-embodiment of either a supreme Buddha or of his Bodhi-sattva. The two notable examples of this highest devree are the Dalai and Panchen Lamas, who claim an authority, like that of a Pope or Archbishop, over extensive regions outside their own monasteries. They will be more fully described in the sequel (see p. 284).</p>
+<p>It may be stated generally, therefore, that the Lamistic hierarchy consists of three lower and three higher grades. We have, besides, to reckon certain other distinctions of rank, such as those of the Rabjampa, ‘doctor of theology or philosophy, the Chorje (strictly Chos-rje), ‘lord of the faith.’ These are sometimes associated with the Khanpo or Abbot, though slightly inferior in rank to that dignitary. It is said that the Chorje often acts as a kind of coadjutor Abbot. Practically‘they rank below the incarnated or Avatara Lamas. Moreover, in every monastery there are numerous other subordinate officials ; for example, schoolmasters, teachers who explain the Law and guide the studies of the brotherhood, precentors or choirmasters, secretaries, collectors of revenue, treasurers, stewards, overseers, physicians, painters, sculptors, manufacturers of relics, of amulets, of rosaries, of images, and in some monasteries—especially those of the Red sect—astrologers, fortune-tellers, magicians (Ghos-kyong or Ghos-kyon), and exorcists. The Lama is not only the priest ; he is the educator, schoolmaster, physician, astrologer, architect, sculptor, painter ; he is ‘the head, the heart, the oracle of the laity.’</p>
+<p>There is also a whole class of mendicant Lamas, who have vowed to live a vagabond life for a certain number of years. They are better known than some others, for they often find their way into British territory.</p>
+<p>When I was staying at Darjiling, I encountered two specimens of the vagabond. class who came from some distant part of Tibet. They called themselves Lamas, though, of course, they had no real right to that title. They were clothed in ragged garments made up of thirty-two patches of different cloths, and wore thick buskins to protect them from the snows. Then they carried a kind of knapsack or wallet of goat-skin behind their backs, and in their hands a sort of sacred drum or tabour called Damaru (see p- 384).</p>
+<p>According to M. Hue, these vagabond Lamas travel for the sake of travelling. They wander through China, Manchuria, Southern Mongolia, Kuku Nir, Tibet, Northern India, and even Turkestan.</p>
+<p>There is scarcely a river which they have not crossed; a mountain which they have not ascended; a Grand Lama before whom they have not prostrated themselves; a people among whom they have not lived, and of whom they do not know the manners and language.</p>
+<p>It should be noted that when an incarnated Lama is the spiritual Head of a monastery there is generally a temporal Head to manage its affairs.</p>
+<p>Then we must not forget that Tibetan Buddhism has also its organized female hierarchy, on the highest steps of which are female Khutuktus and incarnated Abbesses, as well as lower gradations of nuns and novices, living together in their own convents.</p>
+<p>The rules of discipline for the whole Lamistic hierarchy fill at least thirteen out of the 108 volumes of the Tibetan Canon (see p. 272). They do not differ materially from those of other Buddhist countries. The 253 rules of the Pratimoksha-siitra (see p. 62) are said to contain commands and prohibitions relating to five sides of the monastic life—conduct, dress, food, habitation, and occupation.</p>
+<p>}t must be borne in mind that early Lamism, like true Buddhism, had properly no secular ' priesthood and encouraged no intercourse with the outer world, except for the reception of alms and food from the Jaity. All grades of the hierarchy were supposed to live together as one celibate fraternity in monastic seclusion, apart from mundane associations. Their only duties were to meditate, recite the Law, and obey certain strict rules of discipline. This strictness of discipline, however, was not long borne with equal patience by the whole fraternity. It soon became irksome to a large section, and the same state of things which arose in early Buddhism and generally arises in all religious communities, occurred in Lamism. The fraternity of Lamas became split up into two chief parties or sects—the strict and the lax. We shall see in the end that these two sects were distinguished from each other by the colour of their garments, and especially of their caps, the former adopting yellow and calling themselves Gelug pa or Galdan pa, the latter adopting red (Shamir). Of course the Jax or Red-cap sect soon infringed the rule in regard to celibacy, and allowed the marriage of monks under certain conditions, though such marriages seem at first to have been exceptional.</p>
+<p>It is said, indeed, that in Nepal, under modern Gorkha rule, the celibate occupies a lower position than the married monk, to whom the services in the temples are committed. It is said, too, that the Lamas of Sikkim and other northern countries constantly have children living with them, though they do not admit them to be their own (p. 152). Yet, for all that, celibacy is the rule, and nominally, at any rate, the great majority of Lamistic monks in Eastern Asia are unmarried coenobites, who live together in monasteries,</p>
+<p>Certainly in no other country in the world are monasteries so numerous or on so vast a scale as in Tibet and Mongolia (see p- 426).</p>
+<p>And, indeed, in all probability it was the difficulty of enforcing discipline and order in these immense establishments, without some method of securing obedience to a presiding Head acceptable to all the inmates, that led to that strange re-incarnation or ‘ Avatara’ theory which is one chief distinguishing feature of Lamism.</p>
+<p>The process by which this remarkable theory was developed is so interesting and so important in relation to the subject of the present Lecture that it deserves careful investigation, and to clear the ground we must here make a brief digression and advert to some cir- ‘ cumstances in the early history of Tibet and Mongolia, as given in Koeppen’s laborious work.</p>
+<p>We learn from him that Nya Khri Tsanpo, who lived in the Yarlung valley, was the first king of Tibet. After several successors came Srong Tsan Gampo. This king was born in 617, and, according to a legend, exhibited at his birth certain marks of perfection is worshipped as a great Conqueror and Reformer.</p>
+<p>In the year 632, or about the time when Muhammad died in Arabia, he began the work of civilizing his subjects. To this end he directed his minister Thumi (or Thonmi) Sambhota to proceed to India, and make himself acquainted with Buddhist writings. This great man was the first to design the Tibetan alphabet on the model of the Indian letters then in use (called Lafi¢ha), but rejecting certain consonants and certain vowels as unsuitable for the representation of Tibetan sounds, and adding six new letters. Hence he was the first to introduce the art of writing along with Buddhism into Tibet.</p>
+<p>It may be noted here that Buddhism, to its great credit, has generally given some sort of literary education to the barbarous nations to which it has imparted. its own doctrines. It has also made the vernacular of the people its medium of instruction, though it has" not always translated its sacred literature or ritualistic formularies into that vernacular.</p>
+<p>The first Tibetan author was Thumi Sambhota himself, who is said to have composed a grammar and other books during his sojourn in India. An important work translated by him into the vernacular was the Mani Kambum—a Tantra work, alleged to have been revealed \~ by Amitabha and his son Avalokitesva ) This book describes the introduction of Buddhism into Tibet as well as the origin of the well-known six-syllabled prayer-formula of Tibet-—Om mani padme Him (see pp. 371-374). It contains 100,000 precepts.</p>
+<p>The teaching of Thumi Sambhota seems to have been of an orthodox character. He may perhaps be regarded as the founder of the strict school of Tibetan Buddhism (already mentioned), which was afterwards called Kadampa, and finally developed into the ' Yellow-robed sect, as distinguished from the Red. After Thumi Sambhota the propagation of Buddhism in Tibet was chiefly carried on by the two princesses, wives of King Srong Tsan Gampo, called Dolkar and Doljang. They were worshipped under the name Dolma, as forms of the wife of Siva or of the goddess Tara; one being called the white mother, and the other, the dark ; representing the mild and fierce forms of Siva’s consort’.</p>
+<p>The first two Lama monasteries in Tibet (called La brang and Ra mo che, founded about a.D. 650; Edgar, p- 38) were erected at Lhassa* by them or in their honour, and each monastery contained a renowned wonder-working image, which each princess had brought with her (see pp. 440, 441, 492).</p>
+<p>After King Srong Tsan Gampo, Buddhism declined in Tibet. One of his successors, named Khri Srong De Tsan, who was born in 728 A.D. and reigned from 740 to 786, tried to restore it. For this purpose, he sent for religious teachers in great numbers from India. These seem to have brought with them a very corrupt.<sup id="fnref:p311-1"><a class="footnote-ref" href="#fn:p311-1">8</a></sup><sup id="fnref:p311-2"><a class="footnote-ref" href="#fn:p311-2">9</a></sup> form of Buddhism, which aimed chiefly at counteracting the evil influences of demons by magical spells.</p>
+<p>First came Santa Rakshita, with twelve companions from Bengal.</p>
+<p>Then the celebrated Padma-sambhava was sent for out of the land of Udyana (= Dardistan)—west of the Indus, north of Peshawar—where the people were addicted to Saivism and witchcraft. It was under him that the great monastery at Samye (strictly Samyas) was built (see p. 448). He was celebrated for his skill in magic, sorcery, and alchemy, and became the real founder of the Red sect, after instructing several young Tibetans in his own lore. At the same time he was remarkable for his knowledge of Indian languages, and was active in promoting a taste for literature in Tibet. It redounds much to his credit that he was the first to further the translation of the whole Buddhist Canon (almost entirely from Sanskrit books) into Tibetan,</p>
+<p>But the sacred books had by that time greatly increased, so that the Tibetan Canon commonly called Kanjur (or more strictly Kangyur and Ka-gyur, pp. 70, 267) consisted of at least 108 volumes.</p>
+<p>Then we have the Tanjur (Tangyur) consisting of 225 folio volumes of translations, commentaries, and treatises, corresponding to the Attha-katha of Ceylon (p. 65), and embracing works on all subjects (often mere translations from the Sanskrit), such as grammar, logic, rhetoric, poetry, medicine, astrology, alchemy, magic, and the use of spells.</p>
+<p>A sect called Urgyanpa (or Urgyenpa), another called Brugpa (or Dugpa or Dukpa), another called Sakyapaall belonging to the Red-clothed (in Tibetan, Shamar) Lamas who are numerous in Nepal, Bhutan, Sikkim, Ladak, and in portions of Southern Tibet—follow the rules of Padma-sambhava.</p>
+<p>After Khri Srong De Tsan came a number of kings who caused Buddhism to decline; but in the second half of the eleventh century it began to recover, and learned men were sent for from Kashmir and India, one of whom was Atisha (strictly Atisa), who might be called the re-founder of Lamism.</p>
+<p>He had an eminent Tibetan pupil named Brom Ton (Brom-sTon or Brom Bakshi’). All violent opposition to Buddhism then ceased. Monastery after monastery was founded in the eleventh and twelfth centuries.</p>
+<p>Three of the most important were (1) Raseng (or Radeng, strictly Ra sGreng), north-east of Lhassa, founded by Brom Ton in 1058 ; (2) Sakya (see p. 448), situated in the district of Tsang, south-west of Shigatse, and founded by Koncho Yalpo, whose son was the first Grand Lama of this monastery ; (3) Brikhung (also written Brikun or Brigun or Brigung), four days’ journey north of Lhassa, founded by Koncho Yalpo’s son.</p>
+<p>Atisha belonged to a school which did not favour Saivism and sorcery in the way that Padma-sambhava had done, and his pupil, Brom Ton of the Raseng monastery, was the founder of the sect called Kadampa?,<sup id="fnref:p313-1"><a class="footnote-ref" href="#fn:p313-1">10</a></sup><sup id="fnref:p313-2"><a class="footnote-ref" href="#fn:p313-2">11</a></sup> which enforced great strictness of monastic life—a sect which, as we have already mentioned, had its earliest origin in the teaching of Thumi Sambhota, and whose tenets were adopted by the celebrated reformer Tsong Khapa (p. 277), the real founder of the Yellow sect.</p>
+<p>On the other hand, the monks of the Sakya monastery belonged to the more lax school, and were therefore followers of Padma-sambhava. No doubt these two chief monasteries of Raseng and Sakya maintained at first their own separate independence, the presiding Lama of each claiming equal authority with the other.. Then in process of time, a rivalry sprang up between them. Moreover the Brikhung monastery strove with the Sakya, each trying to acquire predominance. Ultimately they appealed to the Chinese authorities, who decided that the highest position belonged to the monastery of Sakya and to the Red sect.</p>
+<p>And here we have to turn for a short time to Mongolia. That country received its Buddhism, or rather Lamism, from Tibet. It is well known that the great Mongol conqueror, Jenghiz Khan, conquered Tibet about a.D. 1206". Before that period the Mongolians had come in contact with various religious cults; for example, with Zoroastrianism, Buddhism, and Islam.</p>
+<p>They had even had some experience of Christianity; for Nestorian Missions existed in Central Asia in the fifth and sixth centuries of our era, and penetrated to China in the seventh century. All these religions strove<sup id="fnref:p314-1"><a class="footnote-ref" href="#fn:p314-1">12</a></sup> to convert the Mongolians, who soon became an important nation through the conquests of Jenghiz Khan. That conqueror, however, had very simple religion of his own. He believed in one God in heaven, and one king on earth ; that is, he believed that God had given him the dominion of the whole world, and he set himself to conquer the world. Yet he tolerated all religions. ‘As the hand,’ he said, ‘has many fingers, so there are many ways to show men how they may reach heaven.’</p>
+<p>Khubilai (1259-1294), the greatest of all the descendants of Jenghiz and Sovereign of a vast empire, was the first to elevate his people above a meré life of rapine and plunder ; and it struck him that the best method of civilizing them would be by adopting and promoting Buddhism, which the greater number of the races subject to him already professed.</p>
+<p>Between the indigenous Shamanism of Northern countries and the doctrines of Confucius, or of Islam, or of Christianity, there were no points of contact; whereas Shamanism, as we have seen, had much common ground with Northern Buddhism, which had become mixed up with Saivism and magic.</p>
+<p>It was this that led Khubilai to adopt the Lamistic or Tibetan form of Buddhism. He also thought it wise to conciliate the spiritual potentates of Tibet, who had for many centuries taken all real power out of the hands of their temporal chiefs.</p>
+<p>And among Lamistic prelates, the Head of the Monastery of Sakya and of the Red school in Southern Tibet had, as we have seen, acquired a kind of sovereignty. Many monks of this Red sect married, according to the practice of the Brahmans, and remained householders till a son and heir was born to them. At that time they had a presiding monk, called Sakya Pandita, and the Emperor Khubilai appointed Mati-dhvaja, the Pandita’s nephew, to succeed him as Head of the monastery, conferring on him a certain amount of temporal power and making him a kind of tributary ruler of Tibet. He was known as the Phaspa (strictly Phags pa), ‘ excellent Lama,’ and in return for the supremacy granted to him, was required to consecrate or crown the emperors of Mongolia.</p>
+<p>Koeppen observes that Khubilai was thus the creator of the first Lamistic Pope ; just as Pepin and Charlemagne were of the first Christian Pope.</p>
+<p>The Mongolians also owe their written character and literature to Buddhism. It was Phaspa Lama who invented the Mongolian alphabet. Taking the Tibetan alphabet as his model, he invented a square character with a thousand syllables, He then undertook a new revision of the Buddhist sacred writings, causing the Tibetan sacred texts (Kanjur) to be compared with the ‘Chinese. It is said that this lasted from the year 1285 to 1306.</p>
+<p>Twenty-nine learned men, versed in the Tibetan, ‘Ugrian, Chinese, and Sanskrit languages, were occupied on the task of collation, and a few years later, the first Mongolian translation of the sacred texts was begun by the Sakya Lama Choskyi Odser.</p>
+<p>Khubilai, no doubt, was a great promoter of Buddhism, and founded many monasteries in Mongolia, and a celebrated one at Peking.</p>
+<p>After the elevation of the Phaspa Lama to quasi-temporal as well as spiritual sovereignty very little is known about the state of Buddhism in Tibet, except that the successive Heads of the Sakya monastery maintained their position under Khubilai’s successors, and of course perpetuated and extended the doctrines of the Red school of Buddhism. Probably they resided at Lhassa, and possibly at the Mongolo-Chinese Court.</p>
+<p>In 1368, the last Mongol emperor was expelled by the founder of the Ming dynasty, after Jenghiz’s family had occupied the throne of China for about a century.</p>
+<p>The emperors of this dynasty did their best to bring Tibet under the Chinese Government, and to conciliate the Tibetan Lamas by gifts, titles, and other favours. But they thought it politic to prevent the predominance of any one monastery. Hence they made three other Heads of monasteries equal in rank to the Sakya Lama, and encouraged antagonism between them. This facilitated the great Reform which Lamism underwent in the time of the Emperor Jong lo—a reform brought about by the celebrated Tsong Khapa, sometimes called the Luther of Lamistic Buddhism.</p>
+<p>Tsong Khapa, whose name is as much celebrated in Mongolia and Tibet and among the Kalmuk Tartars as that of the founder of Buddhism, is said to have been born in the year 1355 or 1357 of our era, in the land of Amdo, where the celebrated monastery of Kunbum or Kumbum—situated North of Tibet on the borders of China—now stands. All sorts of legends, but none worth repeating, are related about him. We may note, however, a probable tradition that a learned Lama, ‘with a long nose and bright eyes,’ who had settled in the land of Amdo, and may possibly have been a Roman Catholic priest, became his teacher.</p>
+<p>In process of time, Tsong Khapa set out on a journey from Amdo to Tibet, his object being to acquire a knowledge of the doctrine from original sources. He is said to have studied the Law of Buddha at Sakya, Brikhung, and Lhassa. It was in this way that he became impressed with the necessity of purifying and reforming the discipline of Tibetan Buddhism, which the Red sect "had corrupted by allowing the marriage of monks and by laxity in other matters. Innumerable pupils gathered round him, all of whom adopted, as their distinguishing mark, the orthodox yellow garments of primitive Buddhism, and especially the yellow cap (p. 268) ; while the followers of Padma-sambhava and the more corrupt school wore red garments and a red cap.</p>
+<p>Tsong Khapa soon acquired vast influence, and in the year 1409 was able to build on a hill about thirty miles from Lhassa, the afterwards celebrated monastery called Galdan (or Gahdan) of the Yellow school. Of this Tsong Khapa was the first Abbot, His followers, however, rapidly became too humerous to be .comprehended within so limited an area, Hence there arose in the immediate neighbourhood of Lhissa, two other great monasteries, Brepung (also written Dapung, etc., see p. 442), founded by Jam-yang Chos-rje, and Sera ‘the Golden, founded by Byam Chen Chos-rje.</p>
+<p>These three monasteries once held 30,000 monks of the Yellow sect, but now have only 16, 500.</p>
+<p>Tsong Khapa wrote many works, which enjoy a quasi-canonical authority among the adherents of the reformed sect. Many of them exist in Mongolian translations, but they have not yet been fully examined.</p>
+<p>Undeniably, Tsong Khapa’s chief merit was that he caused his followers to revert to the purer monastic discipline, especially to the rule of celibacy. He also purified the forms of worship, and greatly restricted without altogether prohibiting the use of magical rites. Tsong Khapa, too, is said to have re-established the original practice of retirement for religious meditation at certain seasons, although as there was no rainy season in Tibet, another period had to be chosen.</p>
+<p>Travellers in Tibet have often described the many points of resemblance between the Roman Catholic and Lamistic systems, such as the Popedom, the celibacy of the priesthood, the worship of saints, confession, fasting, processions, holy water, bells, rosaries, mitres, croziers, etc. These resemblances and coincidences will be more fully noted in a subsequent Lecture (see pp. 338, 339).</p>
+<p>It is possible that Tsong Khapa may have imbibed some of his notions from his instructor at Amdo already named (p. 277), who was either a Roman Catholic missionary, or was familiar with the constitution of the Romish hierarchy. On the other hand, it is certain that celibacy, confession, and fasting existed in Buddhism before the teaching of Christ, and long before that of Tsong Khapa.</p>
+<p>In fact, Tsong Khapa’s reformation had been to a certain extent anticipated, as we have seen, by the school of Kadampa, founded in the eleventh century, by Atisha’s disciple, Brom Ton (p. 273).</p>
+<p>Very little more is known about Tsong Khapa. He died in the year 1419, or, as his disciples believe, ascended to heaven, and that ascension is still celebrated during the festival of Lamps by all orthodox Buddhists of the Lamistic Church (see pp. 345, 346).</p>
+<p>When some time after his death, he was canonized, he was regarded by some as an incarnation of Amitabha, or by others of Mafiju-sri, or by others of Vajra-pani (see p. 195), or even of the Maha-kala form of Siva, and his image is generally found in the temples of the Yellow sect, and often between the two images of the Dalai Lama and the Panchen Lama, on the right and left respectively.</p>
+<p>His followers of the Yellow school called themselves Gelugpa (or Gelukpa), ‘adherents of virtue’ (or, Galdanpa from their monastery); their principal characteristic being that they adhered to the purer discipline.</p>
+<p>The chief point of interest in connexion with Tsong Khapa is the bearing of his reformation on the development of the Avatara theory already mentioned (see pp. 190, 265).</p>
+<p>It is said that Tsong Khapa himself, like Gautama Buddha, had two chief pupils, and that he appointed these two to succeed him with equal authority as Heads of the orthodox sect. He is also credited with having been the first to promulgate the doctrine that no election of successors to his two pupils would at any time be needed, as each of them on dying would be constantly re-born in a supernatural manner.</p>
+<p>There is, however, no historical foundation for such a statement. Indeed, according to the opinion of some, the two Grand Lamas were merely the lineal successors of the two eminent Lamas, Atisha and his pupil Brom Ton (see p. 273).</p>
+<p>After all, it seems most likely that the whole Avatara theory was an invention of some shrewd Head Lama, who, perceiving that the strict enforcement of celibacy would prevent any hereditary succession, like that possible in monasteries of the Red school, and foreseeing that it would be necessary to prevent the suicidal divisions to which the intrigues of an election to the Headship of monasteries—especially of Grand Lama monasteries—would be likely to give rise, bethought himself of a compromise between hereditary succession and election. After more than one trial, the system was found to work so well that it was eventually adopted with little modification by all Northern Buddhists, and even by those of the Red sect.</p>
+<p>The date of its invention is as uncertain as the name of the inventor. All that can be said is, that it cannot be traced back to an earlier period than the fifteenth century.</p>
+<p>And here we must again guard against the confusion of thought likely to arise from the usual practice of translating Avatara by ‘incarnation.’</p>
+<p>We have seen that the doctrine of transmigration (gati) through various embodiments, as applicable to all beings, is a fundamental dogma both of Brahmanism and of Buddhism, though in Buddhism transmigration properly means a mere continuous transformation and reconstruction of the elements (Skandhas) of being (p. 109).</p>
+<p>The idea is very dimly, if at all, adumbrated in the Mantra portion of the Veda.</p>
+<p>It is more clearly traceable in one of the Brahmanas, and distinctly enunciated in the Chandogya Upanishad (V. x. 7) thus :—‘He whose conduct has been good, quickly attains to some good embodiment as a Brahman, Kshatriya, or Vaisya. He whose conduct has been bad, assumes an inferior embodiment, as a dog, a hog, or a Candala.’ In Manu the theory is fully developed.</p>
+<p>Now it is true that in Buddhism this kind of transmigration may be described as a continuous series of incarnations, although genuine Buddhism denies the separate existence of a soul between each incarnation (see p. E10).</p>
+<p>But the doctrine of repeated incarnations of one individual in six forms of life is quite distinct from the Tibetan Avatara theory. This theory not only recognizes the separate existence of an immaterial essence or soul, but also teaches that the Head Lama of certain monasteries is the living, visible embodiment, for the time being, of the continuous descent (avatara) on earth of a portion of the essence of the canonized Founder of @ monastery or of a celestial Bodhi-sattva or Buddha, who will perpetually continue to descend from heaven and re-appear in human forms for the welfare of the world (see p. 109) 1.</p>
+<p>A similar idea, we know, prevails in India, where the doctrine of the descent (avatara) of portions of the essence of Vishnu and other gods is common. There is, however, a noteworthy distinction in the Hindi<sup id="fnref:p322-1"><a class="footnote-ref" href="#fn:p322-1">13</a></sup> doctrine, because the descents of Vishnu are not continuous and uninterrupted (see ‘Brahmanism and Hindtism,’ pp. 47, 107-116); and although every great Hindi teacher is supposed to be the embodiment of a portion of the essence of a deity, each such embodiment is isolated and single.</p>
+<p>And here note that one theory is that the continuous descents of Bodhi-sattvas and Buddhas into human forms were effected by means of their third changeable body (Nirmana-kaya, p. 247), which belonged to Bodhi-sattvas as well as to Buddhas; or, according to another theory, through rays of light proceeding from the essences of the Bodhi-sattvas, just as the Bodhi-sattvas themselves were held by some to have been generated by rays of light proceeding from the Dhyani-Buddhas.</p>
+<p>Or again, the Dhyani-Buddhas might incarnate themselves not only intermediately through their Dhyani- Bodhi-sattvas, but by the transmission of rays of light directly from their own essences into a continuous succession of human beings of pre-eminent sanctity.</p>
+<p>Hence it is clear that the Avatara Lama is no example of the working of either Hindi metempsychosis or of Buddhist metamorphosis, And indeed, re-birth, through transmigration and transformation, according to the ordinary Hindi and Buddhist theories, is regarded as a kind of natural act, whereas continuous incarnation through the descent of a portion of a celestial essence into human bodies is a supernatural act.</p>
+<p>Of course, as we have stated, there were lower and higher Avataras, corresponding to the difference in rank of Saints and Bodhi-sattvas (see pp. 190, 265).</p>
+<p>Examples of the highest Avataras are the two quasi- Popes, or spiritual Kings, who are supreme Lamas of the Yellow sect—the one residing at Lhassa, and the other at Tashi Lunpo (Krashi Lunpo), about 100 miles distant, in a south-westerly direction, not far from the town of Shigatse (or Shigatze, capital of the province of Tsang), and not very far from our Indian frontier.</p>
+<p>The Grand Lama at Lhissa is the Dalai Lama, that is, ‘the Ocean-Lama, or one whose power and learning are as great as the ocean ;’ a half Mongolian half ‘Tibetan title—Dalai (or Tale) meaning in Mongolian ‘Ocean,’ and Lama meaning in Tibetan ‘a superior Teacher’ (see note, p. 262). He has also the Tibetan title of rGyamthso Rinpoche (Rin-po-de), ‘Ocean-Jewel’ (the Tibetan equivalent for Dalai being rGyamthso).</p>
+<p>The other Grand Lama who resides in the monastery of Tashi Lunpo, is known in Europe under the names of the Tashi Lama (sometimes written Teshu Lama) or Panchen Lama (called in Mongolian Bogdo Lama). He has the Tibetan title of Panchen Rinpoche (Pafi-en Rin-po-e), ‘the great Pandit Jewel’ (Pan being equivalent to Pandita, and chen meaning great).</p>
+<p>Hence Tashi Lunpo is the second metropolis of Lamism (see p. 443). It is said to have been built by Gedun grub pa, the chief pupil of the Reformer Tsong Khapa, in 1445 (see p. 291).</p>
+<p>Neither of these Grand Lamas are Popes in the European sense, for neither are elected by a conclave of chief Lamas, The belief is that when they quit their bodies at death, they re-appear after nine months, or occasionally after the second or third year, in children whose bodies they have occupied from conception.</p>
+<p>The Dalai Lamas are held to be continuous re-incarnations of the Dhyani-Bodhisattva Avalokitesvara (p. 197), while the Panchen Lamas are continuous re-incarnations of his father the Dhyani-Buddha Amitabha (p. 203).</p>
+<p>Hence, as the father is superior to the son, and the master to the pupil, the Panchen Lama at Tashi Lunpo might reasonably have ranked above the Dalai Lama at Lhassa. But, as Avalokitesvara is the special patron of the Lamistic Church in Tibet, his incarnation at Lhassa is practically a more important personage than the incarnated Dhyani-Buddha at Tashi Lunpo. Some hold that the Panchen Lama is only a re-incarnation of Tsong Khapa, who was identified with Majiju-éri.</p>
+<p>It is said that the Dalai Lama exercises secular authority over about four millions of people, including monks; although in the present day political power has to a great extent been taken from him by the Chinese Government, which has two permanent Com-. missioners or Residents (called Ampas) at Lhassa, and sometimes sends a special Envoy (Kin-Tche) *.</p>
+<p>The real fact is, that since mere children, who are too young to have received any education, are elevated to the Grand Lamaship, and most of them either die<sup id="fnref:p325-1"><a class="footnote-ref" href="#fn:p325-1">14</a></sup> naturally or are made to die before they have gained any knowledge, the re-incarnated Lamas are generally unfit to govern, and in monasteries which have an Avatara Grand Lama, an elected chief Lama acts as regent or administrator of affairs, while the incarnated Buddha is supposed to lose himself in sublime heights of meditation and receive divine homage. This elected Regent also governs during the intervals of the incarnations, and at Lhassa he is the real Head and most powerful Tibetan official. He is called Nomun-khan or Nominkhan (or No min han).,</p>
+<p>The manner in which the Avatara doctrine is carried into practice has varied at different times.</p>
+<p>It is alleged that formerly the departing Lama, before he transferred himself to another body, was in the habit of revealing where and in what family he would be re-incarnated. Or occasionally it happened that children of two or three years of age called out. suddenly, as if impelled by some spiritual influence,. ‘I am a living Buddha, I am the chief Lama of such and such a monastery.’</p>
+<p>Or more commonly the sacred books were consulted; or the official soothsayers gave their opinion.</p>
+<p>But the usual rule was that at the death of the Dalai Lama the interpretation of the traditions and oracles about his re-birth and the duty of discovering. the family in which he was to appear were committed to the Panchen Lama. When the Panchen Lama him-<sup id="fnref:p326-1"><a class="footnote-ref" href="#fn:p326-1">15</a></sup> self died, the Dalai Grand Lama did the same service for him.</p>
+<p>It was only natural that the holy land of Tibet, and especially the holy city of Lhassa, should have been most fruitful in re-incarnations, and should even have supplied foreign countries with them.</p>
+<p>When Messrs. Huc and Gabet were travelling in Mongolia they were about to pass a certain Lamistic convent without stopping, when a Lama came out and invited them to enter, that they might have an opportunity of paying adoration to the saint enthroned within. ‘Our saint,’ he said, ‘is not a mere man. In our small convent we have the happiness to possess a living Buddha! Two years ago he deigned to descend from the holy mountains of Tibet, and he is now seven years old. These living Buddhas, according to M. Hue, are very numerous. Sometimes a clever Lama builds a small temple and attracts a few disciples. Then by degrees his reputation increases. Other Lamas build their cells near the temple, and bring it into fashion, and proclaim him to be a living Buddha.</p>
+<p>It is said, indeed, that some spiritual Heads of the Hierarchy in Lhassa have contrived to instal their illegitimate children in the Headship of distant Lamaseries, so that occasionally the supposed living Buddha is really the son of some Tibetan Grand Lama.</p>
+<p>In the present day the Emperor of China exercises so great an influence in the nomination of both the Dalai and Panchen Lamas, that the co-operation of the Lamistic priesthood has become little more than a form. Still the form is gone through, and the following ‘description (chiefly resting on the authority of Koeppen and Huc) may give some idea of the whole process.</p>
+<p>When the Dalai Lama dies, or rather when his soul —which consists of a portion of the essence of Avalokitesvara—has cast off one body with the object of entering another, the names of all the male children born at the time of his death in Tibet have to be sent in to the great monastery of La brang at Lhassa, and those parents who have reason to suspect that their children are re-incarnations, are obliged to notify the fact.</p>
+<p>A .true decision cannot be arrived at until three children have been found, or rather (as is practically the case) until three candidates have been set up for election who are accepted by the Chinese Government or its representatives.</p>
+<p>The first stage in the process of election is to write the names of these three children on lots, and place them in a golden urn. Then the Khutuktus assemble together in solemn conclave. For six days they remain in retirement. During all that period they are supposed to fast and to be engaged in repeating prayers. On the seventh day, the leading Khutuktu draws a lot, and the infant or child whose name comes out is proclaimed Dalai Lama. The Panchen Lama and the representatives of China must be present at the time}.<sup id="fnref:p328-1"><a class="footnote-ref" href="#fn:p328-1">16</a></sup><sup id="fnref:p328-2"><a class="footnote-ref" href="#fn:p328-2">17</a></sup></p>
+<p>In a similar manner, the Panchen Lamas, Khutuktus, and ordinary Avatara Lamas are elected.</p>
+<p>The Mongolian mode of election is thus described by M. Hue. (The quotation is not literal, and is abridged.) such a place—in such 8 family;’ and when the poor Mongols have heard the oracle, they return full of joy to their convent, to announce the happy news. Sometimes the living Buddha announces himself, at an age when other infants cannot articulate a word; but whether his place of abode be found by means of the rainbow, or by this spontaneous revelation, it is always at a considerable distance, and in a country difficult of access, A grand procession is then made, headed by the king, or the greatest man in the country, to fetch the young living Buddha. The Mongols often go through incredible fatigue and hardships, traverse frightful deserts, and sometimes, after being plundered by robbers, stripped of everything, and compelled to return, set out again with undiminished courage. When the living Buddha is found, however, he is not saluted Grand Lama without a previous examination. Doubtless, the simple Mongols are in this matter often the dupes of those who have an interest in making a Grand Lama of the baby. The title of the living Buddha having been confirmed, he is conducted in triumph to the monastery of which he is to become Grand Lima; and as he passes along, the Tartars come in great troops and prostrate themselves before him, and bring him offerings. As soon as he arrives at the convent, he is placed on the altar, and every Tartar, from the highest to the lowest in the land, bows down before this child. There is no Tartar kingdom which does not possess one of these living Buddhas; but there is always another Grand Lima, chosen among the members of the royal family, with whom the real government of the convent rests, The famous maxim ‘ Le roi régne et ne gouverne pas’ has been of old application among the Tartars. (See note p. 306 of these Lectures. ]</p>
+<p>It should be noted that the Lamistic community like to keep up the fiction of these re-incarnations; and therefore they pretend to ascertain the genuineness of every re-birth by clear signs. Hence before a re-born saint is installed, his identity is established by his passing a kind of examination before a solemn assembly, thousands of witnesses being present, Some of the books, clothes, and sacred or secular utensils which the dead Lama was in the habit of. using, are brought and mixed with others. The child is then asked to pick out the true ones, or he has to answer questions as to the events in his previous state of existence. Ifthe replies are satisfactory, he is installed as the re-born Lama amid great rejoicings.</p>
+<p>Koeppen asserts that no positive information as to the relationship between the Dalai and Panchen Lamas is forthcoming. Some maintain that both hierarchical systems developed simultaneously. Some say that the Panchen Lama of Tashi Lunpo was the first Grand Avatira Lama, while others hold that the elevation of the Panchen Lamas took place later, and only resulted from the increase in importance of the Tashi Lunpo monastery in which they reside (p. 284).</p>
+<p>The Dalai Lamas may be enumerated as follow :—</p>
+<p>The first is said to have been Gedun grub pa (otherwise pronounced Gedun dubpa). Probably he was the nephew and chief pupil of the Reformer Tsong Khapa. t was he who founded the monastery of Tashi Lunpo in 1445, and he is by some therefore called the first Lama of that monastery. His birth is supposed to have occurred in 1391 or 1419, and his death in 1473 or 1476. Then he was born again after ten months as Gedun GyamThso (or Gedun Yamtso), the second Grand Lama, who is held by some to have been the real founder of the Avatara system of perpetual succession by re-incarnations. He filled the Dalai Lama Chair from ~ 1474 or 1476 to 1540 or 1542..</p>
+<p>The third embodiment took place in 1543, and bore the name Sod nam GyamThso (or Sod nam Yamtso), ‘sea of virtue.’ He was the first who really took the half Mongolian title of Dalai Lama. Moreover, he laboured hard to spread Buddhism among the Mongolians, and founded the’ first Great Lama’s Chair in Mongolia.</p>
+<p>In his fourth re-birth, the Dalai Lama took the name of Yon Jan Yam Thso, ‘ ocean of merit,’ and lived up to his 14th year (until 1602) in Mongolia, when he moved to Lhassa.</p>
+<p>The fifth Dalai Lama was the great Navang Lobsang (strictly Ngag dBang bLo bSang), ‘wise speaker or eloquent sage, who is the most celebrated of all. According to some he was the first real Dalai Lama, those who preceded him being merely supreme Limas of the Yellow school. His career lasted from 1617 to 1682. He was a kind of Lamistic Innocent. But his long minority led to political disturbances. In the end, Navang Lobsang overcame all difficulties, and as a sign that the power of a king of Tibet had been made over to him, built on one summit of the triple hill Potala, where once the royal castle had stood, that palatial monastery —that wonderful Lamistic Vatican—in which he still resides in his continual re-incarnations (see P. 330).</p>
+<p>Indeed the successors of Tsong Khapa had good reason to be satisfied wit! their position at that time. They had overshadowed the Red sect, or reduced it to comparative unimportance. They had won over Mongolia, which greatly aided them in their struggle for dominion. Monastery after monastery arose there. The sacred books had been translated into the Mongolian language, and thousands of Mongolians came every year with rich presents to worship the re-born Lamas at Lhassa, or sent their sons there for education.</p>
+<p>When Navang Lobsang died, his death was concealed by the Regent, and great intriguing followed. In the interregnum two Dalai Lamas were successively set up and deposed. These are not reckoned in the list of legitimate Dalai Lamas.</p>
+<p>Then a child was chosen, who had all the signs of being called to the Lamaship. This was Lobsang Kalsang Yamthso; he is reckoned the sixth Dalai Lama. He died in 1758, after gaining some repute as a writer.</p>
+<p>The seventh Dalai Lama was Lobsang Jampal (or Champal) Yamthso, who is believed to have died in either 1805 or 1808.</p>
+<p>The next was Lungtog YamThso, who died a mere infant in 1815 or 1816. He had three child-successors, who were all killed as minors by the acting Regent. The last child was made away with in 1837.</p>
+<p>If these three children are reckoned, Ge Mure YamThso must be regarded as the eleventh Dalai Lama. He died in 1855. The twelfth was born in 1856, and seems to have lived till 1874.</p>
+<p>The discovery of the present Dalai Lama is thus related by Sarat Chandra Das.<sup id="fnref:p333-1"><a class="footnote-ref" href="#fn:p333-1">18</a></sup> known for his virtuous character and his profound knowledge of the sacred books, proceeded to Chhoikhor Gya, where he sat in profound meditation for full seven days. On the night of the last day he saw ' a vision, in which a voice from heaven directed him to go and see a miraculous sight in the Ya-tsho lake of Chhoikhor Gya. Awaking from his sleep, the Khanpo went to the lake, where in the crystal-like water he saw the incarnate Grand Lama sitting in the lap of his mother and caressed by his father. The house with its furniture was also visible. All on asudden this mirage-like appearance disappeared, and he heard the neighing of a horse. So much of his dream being fulfilled, he proceeded on the horse to the province of Kong-po, and, on the way, he happened to call at the house of a rich and respectable family of the district of Tag-po. Here he recognized the house, the family, and the child he had seen in the lake, and at once declared that the real end of his journey was obtained. On his report the Government officials and the College of Cardinals, headed by the Regent, visited Tag-po and escorted the infant with its parents in great pomp to the palace of Rigyal near Lhassa. The princely child was only one year old when he was discovered. He is now ten, and bears the name of Nag-wang Lo-ssang Thub-dan Gya-tsho, ‘the lord of speech, and powerful ocean of wisdom’? (This extract is abbreviated.)</p>
+<p>A similar list of the Panchen Lamas who have reigned at Tashi Lunpo has not been given. When Mr. Sarat Chandra Das was there in August, 1882, the then Panchen Lima died from grief (so it was said) because he had not been allowed to consecrate the young Dalai Lama, according to previous éustom.</p>
+<p>The next important Lama in great Tibet (after the Dalai and Panchen Lamas) is the Head Lama or Khanpo of the monastery of Galdan (Gahdan)—the oldest monastery of the Yellow sect, founded in the year 1409 by the reformer Tsong Khapa (see p. 278), who was the first Abbot. It once had 8,000 inhabitants. The body of Tsong Khapa is said to be there visible, preserved from corruption and miraculously poised in the air. Prints of his hands and feet and his bed are also shown to pilgrims (see p. 441).</p>
+<p>But the Grand Lama of the Yellow school who comes next'in rank to the Dalai and Panchen Lamas is the Head of the monastery of Kurun (also written Kuren) or Urga, in the land of the Khalkhas in Mongolia. His perpetual re-incarnation began in the sixteenth century. He is generally called by the Mongolians Maidari or Gegen Khutuktu, but his proper title is Je Tsun Dampa (or Tampa) Taranatha. A Taranatha Lama (born in 1575) completed a work on Buddhism in the Tibetan language in 1608 (Markham’s Tibet, xlviii).</p>
+<p>There is also a celebrated Avatara Lama at Kuku khotun in Tartary who is a perpetual re-incarnation of Maiiju-sri Khutuktu.</p>
+<p>Indeed Mongolia is a kind of paradise in which the monks of Lamism enjoy perennial bliss, for the Mongolians are simpler and more full of faith than the Tibetans.</p>
+<p>Another Grand Lama is the Dharma-raja of Bhutan (p. 297), and another Great Lama is at Peking in China (see p. 299).. _ As to Ladak (the capital of which is Le or Leh), this is the most western part of Tibet that has adopted Lamism. Asoka’s mission penetrated to Ladak, so that the whole land in king Kanishka’s time (that is, in the first century) was Buddhistic. Moreover, the Buddhist religion (both Red sect and Yellow) has maintained itself there until now, while in the neighbouring countries of Kashmir, Kafirstan, the Panjab, etc., it has been displaced by. Brahmanism, Islam, and Saktism, etc. We have little knowledge of the ancient history of Ladak. It has a large and ancient monastery at Lama Yurru, near the Indus—in which is an enormous image of the cloven-headed Avalokitesvara—another at Hemis, and another at Hanle. (See Cunningham’s ‘Ladak,’ Mrs, Bridges’ ‘Travels, and p. 433 of this volume.)</p>
+<p>In Tangut, all round the blue lake (Kuku Nar), Lamistic Buddhism has been the established religion since the end of the ninth century. It seems to have taken a great start upwards in the succeeding four centuries, for it was in the province of Amdo, as before mentioned (p. 277), that the great Reformer commenced his career. In the North-eastern corner close to China is the Lamasery of Kunbum (Kumbum), where Tsong Khapa was born, When his reputation increased, Lamas from all parts made pilgrimages there. Sarat Chandra Das states that it is inhabited by 9,000 Lamas of the Yellow sect. Koeppen says that it has a University with four Faculties, and an important printing-press, and that at the head of it is an incarnated living Buddha, The Lamas from Amdo are said by Koeppen to be more highly-gifted, intelligent, Jearned, and religious than the monks of other monasteries. They are intrusted in Lhassa with the most important offices, and are employed in the education of the infant representatives of Buddha, Amdo is still almost a terra incognita,</p>
+<p>Passing on to Nepal—this country probably adopted Buddhism before the beginning of the Christian era. It is said that Asoka’s missionaries found their way -there; but there is no proof that Buddhism really flourished in Nepal till the seventh century, and even then it never existed except in conjunction with Brahmanism. It is probable that Buddhist monasteries and Brahmanical temples always adjoined each other. Indeed since the immigration of the Hindiis into Nepal, and especially since the invasion of the Gorkhas, there have always been two nationalities, two languages, two literatures, two religions in contact with each other.</p>
+<p>In recent times Brahmanism has gained the predominance as the State-religion, and Buddhism has degenerated, though it is everywhere tolerated.</p>
+<p>It is a question whether the spiritual supremacy of the Tibetan Grand Lama has ever been acknowledged in Nepal proper. But, according to some, the Dalai Lama formerly had a legate or representative in the largest and oldest Buddhistic temple of Khatmanduthe temple of Svayambhu-nath, who is here at once Adi-Buddha and Siva. The Dalai Lama also claimed the ownership of this temple, which, he maintained, had been dependent on him from the earliest times. But it is certain that, even if the Tibetan Legate ever possessed the authority arrogated by him, he was compelled by the Gorkhas to abandon his claims. Nevertheless the Tibetan tribes now in Nepal still adhere to Buddhism. The same may be said of the Newars, who are the original possessors of the great valley of Nepal. They profess a kind of Buddhism, though they reject the Lamas, and have priests of their own, whom they call Bandya (see note p. 263).</p>
+<p>With regard to Bhutan (capital town Punakha) it is said to have become Buddhist about 350 years ago. Its spiritual ruler and incarnated saint is called Dharma-raja (or Lama Rinpoche). He belongs to the Red-cap school, and calls himself Chief of all the monks of the Dugpa sect. His subordination to the Dalai Lama is little more than nominal. The temporal Governor is called Depa-raja (Deb-raja).</p>
+<p>The following titles engraved on the Dharma-raja's seal of office will give some idea of his pretensions :—</p>
+<p>‘I am the Chief of the realm. Defender of the Faith. Equal to Sarasvati in learning. Chief of all the Buddhas. Head-expounder of the Sastras. Caster out of devils. Most learned in the holy Laws. An Avatar of God. Absolver of sins. Head of the best of all religions. (See Dr. Wright's Nepal.)</p>
+<p>It is said that there are about 10,000 monks, and about 50,000 Buddhist lay families in Bhutan. Many of the monks do not live in monasteries, but hold offices under the Government.</p>
+<p>Next, as to Sikkim—of which Darjiling, now the Sanitarium of the Bengal Government, once formed a part. This is a small boundary country between Bhutan and Nepal. It seems to have adopted Buddhism about the same time as Bhutan, or perhaps a century earlier. The Lamas there belong to the Dugpa Red sect (p. 268). The aborigines, called Lepchas, though they venerate the Lamas, are really only half Buddhists; and their priests, called Bijna (Bhikshu ?) beggars, are half devil-exorcists. The oldest temple is that of Pemyangchi (see p. 432). Next come the important monasteries of Tassiding, Changachelling, Raklang, and Tamlung (one residence of the Raja, the other being at Chumbi in Tibetan territory). There is also one near Darjiling.</p>
+<p>We ought finally to advert briefly to China and Japan. It is noteworthy that next in rank to the Mongolian Grand Lama comes the Head Lama of the great monastery of Peking, who represents Lamism in that country. Koeppen informs us that in China, for at least six centuries, there have been two classes of Buddhist monks side by side, viz. first, the Ho-shang (p. 92) or Chinese monks, who had become naturalized in the year 65 after Christ ; and, secondly, the Lamas. These two schools are not distinguished so much by difference of doctrine and discipline, as by the position they hold in the empire. The Ho-shang are little more than separate fraternities of monks, tolerated by the State. They have no hierarchical organization, and no bishops, but each monastery stands independently, and has no superior except its own Abbot.</p>
+<p>On the other hand, the Lamas constitute in China a public organized society, acknowledged to a great extent and supported by the State, and possessing certain spiritual and temporal rights over particular districts. It is said, however, that the Lamistic hierarchy in China is subordinated to the Government Committee for foreign affairs.</p>
+<p>It is further stated that three great monasteries situated in or near Peking are exclusively reserved for the Tibetan and Mongolian Lamas, and that of the three Lamas who preside over these the chief is the before-mentioned representative of Lamism at the Government Court (p. 295).</p>
+<p>In China proper, within the eighteen Provinces, the number of the Lama monasteries is said to be small, and these are generally to be found in the Provinces. nearest to Tibet and Mongolia.</p>
+<p>As to Japan, it does not appear that the Lamistic form of Buddhism has penetrated into that country. In all probability Buddhist writings were introduced there from Corea about a.D. 552, but it is certain that Buddhism did not gain much ascendency in Japan till the ninth century, and even then was not able to displace - either Shintoism or Confucianism and the worship of deceased ancestors. In fact, Buddhism commended itself to the Japanese, as it did to the people of every country to which it spread by its receptivity ; and just as in Tibet, it adapted itself to the Shamanism which previously existed there, so in Japan it adopted Shintoism, and turned some of the Shinto deities into Bodhi-sattvas. Then followed the inevitable splitting up of Japanese Buddhism, as of all other religious systems, through disagreements and divisions ; and in the thirteenth century various sects were developed. As to these, we need only note that while some sects adopt the early Atheistic and Agnostic form of Buddhism with its doctrine of Nirvana, the principal sect called Shin is decidedly Theistic.</p>
+<p>Sir Edward Reed, in his work on Japan (i. 84), informs us that he met a learned priest named Akamatz in company with the Archbishop of the Western sect. This priest’s account of the Shin sect coincides with the information which I myself received from a learned Japanese priest at Oxford.<sup id="fnref:p340-1"><a class="footnote-ref" href="#fn:p340-1">19</a></sup></p>
+<p>It appears that the members of this sect believe in Amitibha Buddha as a Being of infinite light and goodness, their chief prayer-formula being Namo Amida (for Amita) Butsu, ‘ Reverence to the Infinite Buddha,’ that is to Amitibha'. They place faith in the love and mercy of Amita Buddha, or rather in his readiness to receive them into his paradise called Sukhavati (see pp. 183, 204). At the same time they are required to lead moral lives, and salvation is practically only obtainable through their own works. The monks are allowed to marry and to eat flesh and fish.</p>
+<p>Their doctrines have many points of contact with Christianity. The late Mr. Kasawara of Japan, who belonged to this sect and was highly esteemed by all who knew him in England, said to a Christian friend that ‘it gave him great pleasure to meet in the Gospels many coincidences with the aspirations of his own Buddhist faith, and that he greatly admired the idea of the Christ as the concrete expression of the Inscrutable Essence in its twofold form of infinite Light and infinite Love.’</p>
+<p>Another well known sect called Nichiren was founded by a celebrated student and teacher named Nichiren. The Nichirens have been called the Methodists or Revivalists of Japan, They are very strict, and esteem the book of the Law as the highest object of veneration. Their prayer is to the following effect :—‘ Glory be to the salvation-bringing book of the Law!’<sup id="fnref:p341-1"><a class="footnote-ref" href="#fn:p341-1">20</a></sup> Doubtless Japan once had a peculiar hierarchical organization of its own, which crumbled away not long ago, and need not now be described. Even in the present day each sect may have its leader or Head, who exercises a kind of episcopal superintendence lke that of a Bishop or Archbishop.</p>
+<p>We have already mentioned (p. 200) that a female form of Avalokitesvara is worshipped in Japan and China as the goddess of mercy. Her name in China is Kwan-yin, and in Japan Kwan-non; and she is represented as possessing any number of eyes and arms up to a thousand, and sometimes three faces.</p>
+<p>In concluding this Lecture we may note that Russia is the only European country to which Lamistic Buddhism has hitherto penetrated. There are adherents of the Dalai Lama among the Burat (Buryad) tribes on the Baikal Lake, and among the Kalmuks on the Volga. Koeppen informs us that the chief temple and monastery of the former is on a lake thirty versts to the North-west of Selenginsk, and that the presiding monk is called the Khanpo Pandita and claims to be an Avatara Lama. The Chief Lama of the latter is said to be appointed by the Russian Government.</p>
+<p>Hierarchical Buddhism naturally leads us on to the subject of ceremonial Buddhism, which must be reserved for the next Lecture.</p>
+<p>LECTURE XII.</p>
+<p>Havine in the last Lecture described the manner in which hierarchical systems were established in various Buddhist countries, we are naturally led on to consider in the present Lecture the development of what may</p>
+<p><em>Scan pages 293–342 of the <a href="https://www.indianculture.gov.in/rare-books/title=Buddhism,_in_its_Connexion_with_Brahmanism_and_.../nid=2308602">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p295-1">
+<p>Naga-worship is not always identical with serpent-worship. See p. 220.</p>
+<p>? The Naths are certain demons or spirits of the air more worshipped in Burma than in Ceylon. See p. 259.&#160;<a class="footnote-backref" href="#fnref:p295-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p296-1">
+<p>His proper title is Sripida Sumangala Unnanse. The title Unnanse is used by all the superior monks of Ceylon for ‘venerable’ (Sanskrit vandya).&#160;<a class="footnote-backref" href="#fnref:p296-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p297-1">
+<p>Sumangala informed me that this was the only prayer used in Ceylon. It is no real prayer, but only an expression of reverence. Often, however, wishes for good luck are expressed like prayers. They are called Mangala or Jaya-mangala. For example: ‘ May I for this particular act-of merit obtain some particular piece of good fortune!’&#160;<a class="footnote-backref" href="#fnref:p297-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p301-1">
+<p>Some connect the wizard-priest Shaman with the Buddhist Sramana.&#160;<a class="footnote-backref" href="#fnref:p301-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p302-1">
+<p>Lams (written in Tibetan bLama) is the Tibetan name for a superior teacher (Sanskrit Guru), and from this word the hierarchical system of Tibet is usually called Lamaism. It seems, however, as legitimate to form a word Lamism from Lama, as Buddhism from Buddha. At any rate my adjective Lamistic is less awkward than Lamaistic. As to 4 in Lama, see Rules for pronunciation at p. xxxi.&#160;<a class="footnote-backref" href="#fnref:p302-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p303-1">
+<p>This is the Sanskrit vandya, ‘to be saluted.’ I cannot help thinking that Bante and Bandya may be the origin of the term Bonze, applied to monks or priests in China, though I believe Professor Legge connects Bonze with Munshi.&#160;<a class="footnote-backref" href="#fnref:p303-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p304-1">
+<p>According to Dr. Schlagintweit the number of rules is 250, and they are detailed in the first or Dulva portion of the Kanjur.&#160;<a class="footnote-backref" href="#fnref:p304-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p311-1">
+<p>? One was a Nepalese princess (called Bribsun) and the other a Chinese princess (called Wenching). According to Koeppen, they were worshipped under the general name Dara Eke—Dara standing for the Sanskrit Tara and Eke meaning Mother.&#160;<a class="footnote-backref" href="#fnref:p311-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p311-2">
+<p>Some write Lhasa (strictly Lhasa). I prefer Lhassa as best representing the pronunciation. It means ‘the city of the gods’ (ha or !ha).&#160;<a class="footnote-backref" href="#fnref:p311-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p313-1">
+<p>Bakshi is probably a corruption of Bhikshu. Koeppen says it is Mongolian for Ton. Mr, Edgar (Report, p. 39) pronounces Brom Ton Dowmton.&#160;<a class="footnote-backref" href="#fnref:p313-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p313-2">
+<p>Dr. Schlagintweit (p. 73) identifies this with the sect which wear ved dresses, but this must surely be an error for yellow.&#160;<a class="footnote-backref" href="#fnref:p313-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p314-1">
+<p>Through the Mongols Tibet gradually came under the power of China from 1255 to 1720. The dynasty in China is now Manchu.&#160;<a class="footnote-backref" href="#fnref:p314-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p322-1">
+<p>It is remarkable that the expression 6 kavafds is said of Christ in the New Testament.&#160;<a class="footnote-backref" href="#fnref:p322-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p325-1">
+<p>According to the Times Correspondent Lhassa stands in no closer relation to China than the least dependent of Indian States to the British Empire ; history, however, proves that China can, when her: interests demand it, assume a very different position. The military power of China is not great, but that of the Lama Government is nearly nil, The expulsion of the missionaries Huc and Gabet proves this.&#160;<a class="footnote-backref" href="#fnref:p325-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p326-1">
+<p>It is said by. some that even his excreta are held sacred. They are dried, ground to powder, and either swallowed or made use of as charms, Others deny this..&#160;<a class="footnote-backref" href="#fnref:p326-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p328-1">
+<p>In the Times newspaper for June 15, 1888, is the following&#160;<a class="footnote-backref" href="#fnref:p328-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p328-2">
+<p>How the Grand Lama of Tibet is appointed —A recent number of the Peking Gazette contains a memorial to the Emperor from the Chinese Resident at Lhassa, stating that a certain Tibetan official called the Nominhan (see p. 286 of this volume) had reported to him that he had found three young boys of remarkable intelligence and acute- The election and enthronization of the living Buddhas is extremely curious. When a Grand Lama is ‘ gone away,’ that is to say, is dead, the event is by no means made a matter of mourning in the convent. There are no tears or regrets, for every one knows that the living Buddha will soon re-appear. The apparent death is only the commencement of a new existence, a new link added to a boundless and uninterrupted chain of successive lives—a simple palingenesia. While the saint is in the chrysalis state, his disciples are in the greatest anxiety, and the grand point is to discover the place where their master has returned to life. If a rainbow appears, they consider it as a sign sent to them from their Grand Lama, to assist them in their researches. Every one then goes to prayers, and especially the convent which has been widowed of its Buddha is incessant in its fastings and orisons, and a troop of chosen Lamas set out to consult the Churchun or diviner of hidden things, They relate to him the time, place, and circumstances under which the rainbow has appeared: and he then, after reciting some prayers, opens his books of divination, and at length pronounces his oracle; while the Tartars who have come to consult him, listen on their knees with the most profound devotion. ‘Your Grand Lama, they say, ‘has returned to life in Tibet—at ness, into one of whom beyond a doubt the spirit of the late Lama of Tashi Lunpo (one of the two supreme pontiffs) had passed. Thereupon the Chinese Resident sent a report to Peking, asking that the ceremony of selecting one of these three children might be permitted. By the time the authority arrived, the Nominhan with the children had reached Lh&amp;ssa, and a lucky day was chosen for the ceremony. The golden vase in which the lots are cast was brought and placed before the image of the Emperor. . Prayers were chanted before the assembled Lamas, and the children were conducted into the presence of the Resident and Tibetan authorities in order that their intelligence and difference from other persons might be tested.’&#160;<a class="footnote-backref" href="#fnref:p328-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p333-1">
+<p>After the death of an incarnate Lama, his soul is said ordinarily to remain in the spiritual world for a space (called Bardo) of at least forty-nine days. In 1875, one year after the demise of the late Dalai Lama, Thinle Gya-tsho, the Regency and the College of Cardinals at Lhassa consulted the celebrated oracle of Nachung Chhoskyong about the re-appearance of the Dalai. The oracle declared that the Grand Lama could only be discovered by a monk of the purest morals. Accordingly the Shar-tse Khanpo of the Galdan monastery, who was well&#160;<a class="footnote-backref" href="#fnref:p333-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p340-1">
+<p>Article on Japan in the last edition of the Encyclopedia Britannica.&#160;<a class="footnote-backref" href="#fnref:p340-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p341-1">
+<p>According to one of my Japanese informants Butsu should be Bhutsu, and the formula should be translated, ‘Reverence to the Infinite Being.’&#160;<a class="footnote-backref" href="#fnref:p341-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="lecture-x.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 9. LECTURE X">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+9. LECTURE X
+</div>
+</div>
+</a>
+<a href="lecture-xii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 11. LECTURE XII">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+11. LECTURE XII
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,740 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-ic-2308602-text/lecture-xiii.html">
+<link rel="prev" href="lecture-xii.html">
+<link rel="next" href="lecture-xiv.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a1322a3bfc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>12. LECTURE XIII - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#121-lecture-xiii" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+12. LECTURE XIII
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Buddhism (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhism-in-its-connexion-with-brahmanism.html" class="md-nav__link">
+<span class="md-ellipsis">
+BUDDHISM, IN ITS CONNEXION WITH BRAHMANISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-for-pronunciation.html" class="md-nav__link">
+<span class="md-ellipsis">
+RULES FOR PRONUNCIATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhism.html" class="md-nav__link">
+<span class="md-ellipsis">
+BUDDHISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LECTURE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LECTURE IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LECTURE V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LECTURE VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LECTURE VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. LECTURE VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. LECTURE IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. LECTURE X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. LECTURE XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. LECTURE XII
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+12. LECTURE XIII
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-xiii.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+12. LECTURE XIII
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#121-lecture-xiii" class="md-nav__link">
+<span class="md-ellipsis">
+12.1 LECTURE XIII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. LECTURE XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. LECTURE XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. LECTURE XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. LECTURE XVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. LECTURE XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#121-lecture-xiii" class="md-nav__link">
+<span class="md-ellipsis">
+12.1 LECTURE XIII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-12-lecture-xiii">Chapter 12: LECTURE XIII<a class="headerlink" href="#chapter-12-lecture-xiii" title="Permanent link">&para;</a></h1>
+<h2 id="121-lecture-xiii">12.1 LECTURE XIII<a class="headerlink" href="#121-lecture-xiii" title="Permanent link">&para;</a></h2>
+<p>It is well known that the Hindis have certain festivals and holy days, celebrated at the junction of the seasons which in India are properly six in numbernamely, spring, summer, the rains (Varsha), autumn, winter, and the season of dew and mist (see ‘ Indian Wisdom, p. 450; ‘Brahmanism and Hindiism,’ p. 428).</p>
+<p>Buddhism has adopted the old Hindi ideas on this subject, and has added others of its own, but generally only reckons three seasons—summer, the rains (Vassa = Varsha) and winter.</p>
+<p>The festival of the New Year is, of course, universal, It is supposed to celebrate the victory of light over darkness, and, in Buddhist countries, of Buddhism over ignorance. The corresponding Hindi festival is called Makara-sankranti. In India this marks the termination of the inauspicious month Pausha and the beginning of the sun’s northern course (uttarayana) in the heavens. It is a season of general rejoicing.</p>
+<p>In Burma, where a good type of Southern Buddhism is still to be found, the New Year's festival might suitably be called a ‘ water-festival.’ It has there so little connexion with the increase of the New Year’s light, that it often takes place as late as the early half of April (see Mr. Scott’s ‘Burman,’ ii. 48). It is, however, a movable feast, the date of which is regularly fixed by the astrologers of Mandalay, ‘who make intricate calculations based on the position of various constellations.’ The object is to determine on what precise day the king of the Naths (see p. 217 of this volume) will descend upon the earth and inaugurate the new year. When the day arrives all are on the watch, and just at the right moment—which invariably occurs at midnight—a cannon is fired off, announcing the descent of the Nath-king upon earth. Forthwith (according to Mr. Scott) men and women sally out of their houses, carrying pots full of water consecrated by fresh leaves and twigs of a sacred tree (p. 514 of this volume), repeat a formal prayer, and pour out the water on the ground. At the same time all who have guns of any kind discharge them, so as to greet the new year with as much noise as possible.</p>
+<p>Then, ‘ with the first glimmer of light,’ all take jars full of fresh water and carry them off to the nearest monastery. First they present them to the monks, and then proceed to bathe the images. This work is usually done by the women of the party, ‘ who reverently clamber up’ and empty their goblets of water over the placid features of the Buddhas and Bodbisattvas. Then begin the Saturnalia, All along the road are urchins with squirts and syringes, with which they have been furtively practising for the last few days. The skill thus acquired is exhibited by the accuracy of their aim. Cold streams of water catch the ears of the passers by. Young men and girls salute one another with the contents of jars and goblets. Shouts of merriment are heard in every quarter. Before breakfast every one is soaked, but no one thinks of changing his garments, for the weather is warm, and ‘water is everywhere.’ The girls are the most enthusiastic, and as they generally go in bands and carry copious reservoirs along with them, ‘ unprotected males’ are soon routed. Then a number of ‘ zealous people’ go down to the river, wade into the water knee-deep, splash about and drench one another till they are tired. No one escapes. For three days no one likes to be seen with dry clothes. The wetting is a compliment. A clerk comes up to his master, bows, and ‘ gravely pours the contents of a silver cup down the back of his neck,’ saying, ‘let me do homage to you with water.’</p>
+<p>It appears from Mr. Scott’s amusing narrative that, when there was a king in Burma, an important feature of the festival was the formal washing of his Majesty's head.</p>
+<p>The New Year's rejoici ngs in Ceylon require no special notice.</p>
+<p>In Tibet the New Year's festival properly begins at new moon, and may be delayed till some time in February. The festival lasts fifteen days, and, as usual, is a season of general festivity, gifts, congratulations, mummery, dancing, and acting. It is the Lamistic carnival,</p>
+<p>According to M. Huc (ii. 216) the rejoicings commence (as in Burma) at midnight. At Lhassa all the inhabitants sit up, awaiting the solemn moment which is to close the old year and open the new. The usages differ so curiously from those customary in Southern Buddhist countries, that I here give an abbreviated version of the two French travellers’ experiences.<sup id="fnref:p383-1"><a class="footnote-ref" href="#fn:p383-1">1</a></sup> each other almost without interruption, and we had perforce to munch Tibetan sweetmeats till daybreak.</p>
+<p>It is said that other peculiar customs follow, one of which the Tibetans call the Lhassa-Moru. This takes place on the third day, and leads to the invasion of the town and its environs by innumerable bands of Lamas. Immense numbers of Lamas, some on foot, some on horseback, some on asses or oxen, and all carrying cooking-utensils and prayer-books, crowd into Lhassa from all points. The town is completely overrun. Those who cannot get lodgings encamp in the streets and squares, or pitch their tents in the suburbs. The tribunals are closed, and the course of justice is suspended. The Lamas parade the streets in disorderly bands, uttering discordant cries, pushing ofe another about, quarreling, fighting, and yet, in the midst of all, chanting their prayers (Hue, ii. 218).</p>
+<p>In Tibet there is a ‘water-festival’ in the seventh or eighth month (about our August and September). At this festival the Lamas go in procession to rivers and lakes, and consecrate the waters by benediction or by throwing in offerings. Huts and tents are erected on the banks, and people bathe and drink to wash away their sins. It concludes with dancing, buffoonery, and masquerading.</p>
+<p>The festival of Gautama Buddha’s conception, or of the Buddha’s last birth—for it must be borne in mind that, before Buddhahood, he went through innumerable previous births—is a most important anniversary in all Buddhist countries, but the right date has been the occasion of much controversy. The event is generally celebrated at the end of April, or beginning of May, or on a day corresponding to the 15th day of the Hindt month Vaisakha, which is also sometimes given as the date of the Buddha's attainment of Buddhahood, and of his death. Everywhere throughout the modern Buddhist world the Buddha's birthday is kept by the worship of his images, followed by processions.</p>
+<p>As to the day of his death, Sarat Chandra Das was at Lhassa on June 1, 1882, and wrote thus :—‘ To-day being the holiest day of the year—the anniversary of Buddha’s Nirvana—the burning of incense in every shrine, chapel, monastery, and house, darkened the atmosphere with smoke. Men hastened to the great temple to do homage to the Buddha and to obtain his blessing.’</p>
+<p>The ‘festival of lamps’ is an important anniversary with all Buddhists, The Hindis have their Divali or feast of illuminations (see ‘ Brahmanism and Hindiism,. p- 432) when the cold season begins. The early Buddhists marked the end of the rainy season (Vassa= Varsha), which terminated their period of retirement, by a day of rejoicing (see p. 84). In process of time they connected the celebration of Gautama’s descent from heaven (p. 417) with the termination of Vassa.</p>
+<p>In Tibet the orthodox followers of the Dalai Lama have a festival of their own, with illuminations, on the asth day of the 10th month (Nov.—Dec.), to celebrate the ascension of Tsong Khapa to heaven (p. 280). Sarat Chandra Das was at Tashi Lunpo on this day in 1881, when ‘hundreds of lamp-burners were tastefully placed in rows on the roof of every building.’ The illuminations of the temples, tombs, and grand monastery ‘ presented a magnificent appearance.’</p>
+<p>With regard to the season called Vassa, it should be noted here that since there is no rainy period of the year in Tibet which corresponds to the Indian ‘ Rains,’ certain seasons of abstinence from food are observed either before, or at the same timewith the great Festivals. These periods of fasting are distributed equally throughout the year—one in February, one in May, one in July, one in November or December.</p>
+<p>The festivals and holy days thus briefly described, are by no means the only festivals of Buddhism. There are numerous other special and local ones. For example, in Ceylon, the Sinhalese celebrate the coming of the Buddha to their island and his victory over the Rakshasas and evil demons by a festival in March or April, when the greater number of pilgrims flock to his supposed foot-print on Adam’s Peak, or to the sacred Bodhi-tree at Anuradha-pura (see p.519). Other Southern countries have festivals connected with the worship of special foot-prints and relics of their own.</p>
+<p>Then the Lamas in Lhassa keep the day of the worship of the Dorje (see p. 322) on the 27th day of the first month, while those in Sikkim celebrate as a festival the day on which the Lepchas make offerings to the spirit of the mountain Kinchinjunga.</p>
+<p>Then, again, at the beginning of the third month an exhibition of sacred vessels and pictures takes place at Lhissa, accompanied by processions in masks, the Lamas appearing as good genii, and the laity as tigers, leopards, elephants, &amp;c.</p>
+<p>In other places, too, there are special festivals. For example, a singular festival, called ‘ Chase of the spirit-kings,’ is kept by Northern Buddhists on the 30th of the second month, when there is a vast amount of religious dancing (with tediously slow movements), masquerading, mummery, and buffoonery, not unlike the devil-dancing which goes on in Ceylon, and closely connected with the universal belief in demons and evil spirits.</p>
+<p>The most hideous masks are used on these occasions. In 1884 I had an opportunity of inspecting in a Buddhist monastery near Darjiling a most singular assortment of religious masks, which for distortion of feature and horrible unsightliness, could scarcely be matched anywhere; for indeed mask-making is an art which Buddhism has brought to the greatest perfection. I also witnessed a religious dance performed by a party of masqueraders which struck me as a remarkable example of the utter debasement of Buddhism in Northern countries.</p>
+<p>Mrs. Bridges describes a similar religious dance in Ladak thus :— © A group of grinning masks—lions’ heads and harlequins’ bodiescame down the steps, and whirling slowly round, retreated again into the gloom and came out dragon-headed. Then a band of skeletons, the skulls (masks) admirably painted, gnashing their hideous jaws and shaking their lanky limbs, rushed out into the sunshine and executed a real “Dance of Death” before us.’ (‘ Travels,’ p. 101.)</p>
+<p>Yet all true Buddhists are prohibited from dancing and masquerading (p. 126 of this volume); just as Manu (II. 178, IV. 15, 212) prohibited Brahmans from engaging in similar frivolities.</p>
+<p>Then the religious dramas performed on some of the Buddhist festive days are not the least interesting examples of the present prevalent superstitions.</p>
+<p>I witnessed part of a dramatic performance at a Burmese Theatre in Calcutta (during the Exhibition year), when the story of the Hindi Epic, called Ramayana, and especially that portion of it which relates to the carrying off of Sita by demons (see ‘Brahmanism and Hindiism,’ p. 42, and ‘Indian Wisdom,’ p. 337), was dramatically represented. The theatre was a rude wooden enclosure open to the sky, with the exception of a portion roofed over for a band of musicians, whose noisy performances appeared to constitute an important element in the proceedings. The chief musician sat on the ground in the middle of a circular frame-workabout two or three feet high—hung round with drums of different sizes, which he struck with his hands, and occasionally tuned by the application of moist clay in larger or smaller lumps. In the centre of the open area of flat dusty soil which served for the stage, a big branch of a tree was stuck upright, possibly to represent the forest in which Rama lived with his wife. Then the hero and heroine of the drama—Rama and Sita—kept up a tedious colloquy, ‘interspersed with jokes, for hours. The former—who, be it remembered, was supposed to be a god—smoked a cigar all the while, and occasionally ejected saliva with perfect indifference to all appearances and to all laws of congruity, while every now and again Sita, in spite of a tight dress, varied the monotony of the dialogue by executing a slow dance, characterized by strange contortions, twistings, and wrigglings of the limbs. Hideous masks were at intervals assumed by the actors, and, of course, by the demons who intervened at odd moments with much ludicrous gesticulation. The action of the play went on continuously for about ten days, during which period people came and went as they liked, and the last comers entered into the progress of the plot with as much interest as if they had witnessed the whole. There is never much originality of invention in these religious plays. The Indian heroic poems and the five hundred and fifty birth-stories (see p.63) of the Buddha furnish the basis of all.</p>
+<p>The religious dramas of Tibet are of a somewhat different character. The following description is founded on Dr. Schlagintweit’s account (p. 233), and on that of Mrs. Bridges in her interesting ‘Travels’ (John Murray, 1883, p. 130).<sup id="fnref:p389-1"><a class="footnote-ref" href="#fn:p389-1">2</a></sup><sup id="fnref:p389-2"><a class="footnote-ref" href="#fn:p389-2">3</a></sup> noisy music. The Dragsheds occupy the centre, the men are on their right and the demons on their left. At short intervals the men and the demons execute slow dances, each group by itself. At last, an evil spirit and a man step forth. The evil spirit then tries, in a plausible speech, to tempt the man to violate some precept of morality, while other evil spirits approach and chime in. The man at first stands firm, but gradually gives way and is about to yield, when other men come forward and entreat him not to be seduced by the artful suggestions of the demons. He is then closely pressed by the two opposite parties, but in the end takes the advice of his human counsellors. Upon this all the men break out into praise of the Dragsheds, to whose presence and assistance they ascribe the victory. The Dragsheds now proceed to punish the evil demons. The leading Dragshed, who is distinguished by an unusually large yellow mask, advances against them surrounded by about a dozen followers. Other Dragsheds next rush out from the back-ground, shoot arrows, throw stones, and even fire with muskets upon the demons, while the men belabour them with their sticks, hitherto concealed under their clothes. The demons are routed, and run in every direction pursued by the good genii. The drama concludes by all the actors (men and demons included) singing hymns in honour of the victorious tutelary genii.</p>
+<p>Among the spectators (at the performance witnessed by Mrs. Bridges at Leh) were six deities, represented - by six Lamas seated on a bench with umbrellas over their heads. They had incense swung before them by attendant priests,</p>
+<p>This curious dramatic performance is paralleled in India by the Hindi drama called Prabodha-¢androdaya, ‘Rise of the moon of true knowledge,’ in which we have Faith, Volition, Opinion, Imagination, Contemplation, Devotion, Quietude, Friendship, &amp;e., on one side; Error, Self-conceit, Hypocrisy, Love, Passion, Anger, Avarice, on the other. The two sets of characters are, of course, opposed to each other, the object of the play being to show how the orthodox faith of the Hindiis became victorious over the erroneous doctrine of the Buddha—the Buddhists and other heretical sects being represented as adherents of the losing side.</p>
+<p>Then—to take a parallel nearer home—we find similar religious dramas acted in England not so very long ago (about the time of Henry VIII). For example, in the old English morality play, called ‘ Every-man,’ some of the dramatis persone on the one side are—God, Death, Every-man, Fellowship, Kindred, Good-deeds, Knowledge, Confession, Beauty, Strength, Discretion ; while on the other are personifications of the opposite qualities. Then, again, in ‘ Lusty Juventus,’ we have a medley of Good Counsel, Knowledge, Satan, Hypocrisy, Fellowship, Abominable Living, God’s Merciful Promises.</p>
+<p>And here with reference to the supposed contest continually going on between good and evil, and the participation of human beings in this terrible struggle, we may note that the mystical thunderbolt called Dorje (p. 322) is not the only implement of spiritual warfare employed by the Lamas against the demons’. Another important weapon is the Phurbu or ‘nail,’ described as triangular and wedge-shaped, with the thin end very sharp-pointed, and with the head of Tamdin (a particular Dragshed = Haya-griva, noted for his power) emerging from the broad end and surmounted by a half-thunderbolt for a handle.</p>
+<p>According to Schlagintweit, this weapon is often made of cardboard, on which mystical sentences (Dharanis) in<sup id="fnref:p391-1"><a class="footnote-ref" href="#fn:p391-1">4</a></sup> Sanskrit are inscribed, some against the demons of the South, some against those of the East, and some against those of the South-east. In case of illness a Lama gues round the house turning the point of the Phurbu in all directions and uttering magical spells.</p>
+<p>Most of the Dharanis end with the syllables Ham phat, the potency of which in scaring evil demons is irresistible, Many charms begin with Ah Tamdin.</p>
+<p>Those Phurbus are considered most efficacious which are inscribed with mystical syllables and words composed by either the Dalai Lama or Panchen Lama. These are sold for large sums. It is said (Schlagintweit, 260) that such Phurbus form an important article of trade for the Mongolian pilgrims returning from Tibet.</p>
+<p>I was fortunate enough to meet with a remarkable specimen of a magical weapon of this kind (called Phur-pa by Jiischke) made of metal, and shaped like a dagger with three edges, one for each of the three classes of demons inhabiting the three quarters, The handle is composed of a Dorje (p. 322), and is surmounted by carvings of the heads of the three most powerful Dragsheds, I here give a representation of it},<sup id="fnref:p392-1"><a class="footnote-ref" href="#fn:p392-1">5</a></sup> steeped in superstition, a man armed with such a weapon as this—composed of the heads of three potent genii, a divine thunderbolt and a triple-edged daggerwould be regarded as a match for the whole demon-host.</p>
+<p>In Burma the tattooing of mystical squares, triangles and cabalistic diagrams and figures on various parts of the body, seems to be regarded as asufficient substitute for the use of magical weapons, and is held to be highly efficacious.</p>
+<p>Obviously we may contrast the Christian armoury described by S. Paul (Ephes. vi. 11), ‘the shield of faith and the sword of the Spirit.’ We might also contrast the words of Christ, ‘ Rejoice not, that the spirits are subject unto you; but rather rejoice, because your names are written in heaven’ (S. Luke x. 20).</p>
+<p>Domestic Rites and Usages.</p>
+<p>I now pass on to domestic rites and usages, which are as numerous and important in Buddhist countries as in India. It is said, indeed, that in Tibet and Mongolia no one is so poor as not to possess an altar in his dwelling on which he daily lays his offerings, and before which he performs devotions.</p>
+<p>In Ceylon and Burma certain ceremonies take place soon after the birth of a child. Mr. Scott, describing those in Burma, says that a fortnight after birth a fortunate day and hour is fixed by an astrologer for the naming of the infant. A feast is prepared, and all the friends and relations of the family are invited. ‘The child’s head is usually washed for the first time on this day, and some one suggests a name.</p>
+<p>The name actually given appears to be a matter of choice, but this is not so. The consonants of the language are divided into groups, which are assigned to the days of the week, Sunday having all the vowels to itself. ‘It is an invariable rule in all respectable families that the child’s name must begin with one of the letters belonging to the day on which it was born, but within these limits any name may be chosen. A common belief is that, according to the day of the week (or rather the constellation representing that day) on which a child is born, so will its character be.</p>
+<p>In this way every person’s probable characteristics may be inferred. For example, a man born on a Monday is likely to be Jealous; on Tuesday, honest; on Wednesday, hot-tempered—but soon appeased—this characteristic being intensified under the influence of Rabu’,</p>
+<p>Then, again, if born on a Thursday, a man will probably be mild; on Friday, talkative; on Saturday, ill-tempered and quarrelsome; on Sunday, parsimonious. Saturday is a bad day for everything. Not only has every day its special character and its fixed letters, but there is also (according to Mr. Scott) a particular animal assigned to symbolize it—for example, a guinea-pig stands for Friday; a dragon for Saturday; a tiger for Monday—and red or yellow wax candles are made in<sup id="fnref:p394-1"><a class="footnote-ref" href="#fn:p394-1">6</a></sup> the forms of these animals to be offered at the Pagoda by the pious. Each worshipper offers the creaturecandle representing his birth-day.</p>
+<p>Then a careful note is made of the exact hour of birth, with the important object of drawing up the child’s horoscope. This may be delayed till the fifth or sixth year, and a Brahman astrologer may be called in for the purpose. He records the year, the month, the day and hour at which the child was born; the name given to it and the planet in the ascendant at the moment. All this is scratched neatly on a palmleaf with a metal style. On the other side are a number of cabalistic squares and numbers from which future calculations may be made.</p>
+<p>A person born on Monday remains under the influence of the moon for fifteen years. Then he passes under Mars for eight years. At the age of twenty-three Mercury presides over him, and so on through all the planets to the end of his life, which may be protracted to 108 years.</p>
+<p>Rabu, and especially Saturn, have a particularly sinister influence. A man does most of the stupid and wicked things in his life while he is in Saturn's house. Other details will be found in ‘Shway Yoe.’</p>
+<p>The horoscope is carefully kept by the parents until the child is old enough to take care of it himself, and thenceforward it is guarded as a valuable possession.</p>
+<p>All these Buddhist customs have their counterpart in the ceremonies of Brahmanism and Hindiism.</p>
+<p>For example, the Hindi have their birth-ceremonies (Jata-karman), and their name-giving ceremony (Nama-</p>
+<p>Aa2 karana'), and the latter is a solemn religious act fraught with momentous consequences in its bearing ona child’s future. Hence Hindi boys are generally called after some god, or the name indicates that the child is the god’s servant. Horoscopes, too, are as important in India as in Buddhist countries*.</p>
+<p>In India, too, all Brahman boys go through the ceremony of tonsure and cutting off the hair.</p>
+<p>Among the Buddhists of Burma a boy is sent to the monastery school at about the age of eight. Before he can become a novice he has to undergo the hairabscission ceremony, followed by shaving every fortnight (as before described). But those who afterwards elect to lead a secular life wear long hair, to wash which is regarded as a kind of religious ceremonial, and only to be performed about once a month, partly, says Mr. Scott, because the washing of a Burman’s luxuriant hair takes a long time, and partly because too frequent ablutions ‘would disturb and irritate the good genius who dwells in the head and protects the man.’</p>
+<p>It is considered unlucky to wash the head on a Monday, Friday, or Saturday; and ‘parents sending their boy to a monastery must remember not to cut his hair off on a Monday, or on a Friday, or on his birth-day.’</p>
+<p>It is noticeable that a kind of baptism is practised in Tibet and Mongolia. It is usual to sprinkle<sup id="fnref:p396-1"><a class="footnote-ref" href="#fn:p396-1">7</a></sup><sup id="fnref:p396-2"><a class="footnote-ref" href="#fn:p396-2">8</a></sup> children with consecrated water, or even to immerse them entirely on the third or tenth day after birth. This is called Khrus-sol (according to Jaschke).</p>
+<p>The priest consecrates the water by reciting some formula, while candles and incense are burning. He then dips the child three times, blesses it, and gives it aname. After performing the ceremony, he draws up the infant’s horoscope.</p>
+<p>Then, so soon as the child can walk and talk, a second ceremony takes place, when prayers are said for its happy life, and an amulet or little bag is hung round its neck, filled with spells and charms against evil spirits and diseases.</p>
+<p>The use of amulets (Sanskrit kavaéa), charms and spells in Northern Buddhist countries is universal.</p>
+<p>At Darjiling I noticed that among the crowds of persons who frequented the bazaar—many of whom were travellers from Tibet, Nepal, Bhutan, and Sikkim —almost every one wore an amulet, or a string of amulets round the neck. Most of these amulets are simply ornamental boxes or receptacles for supposed relics of saints, or for little images, or pictures, or for prayer-formularies, worn like breast-plates or phylacteries, They are composed of wood, bone, and not infrequently of beautifully-worked filigree silver, embossed and ornamented with turquoise. The shape is sometimes square, sometimes circular or curved, and brought round to a point’. I purchased several specimens, but the vendor of any amulet in actual use in-<sup id="fnref:p397-1"><a class="footnote-ref" href="#fn:p397-1">9</a></sup> variably removed the contents before consenting to part with it. Here is a specimen of one of exceptionally beautiful design which was given to me by Mr. Sarat Chandra Das. It was taken from the neck of a woman in the bazaar, but not purchased without much difficulty.</p>
+<p>We pass on next to the Buddhist marriage-ceremony. This in Ceylon, Burma, Tibet, Mongolia, and indeed in all Buddhist countries, is properly a purely civil contract witnessed only by parents and guardians. We have already pointed out, that true Buddhism considers celibacy to be the only sure means of attaining real sanctity of character. Consistently with this idea, it has not prescribed any religious ceremony to be performed by monks or priests, as a condition of the validity of marriage’.</p>
+<p>Hence among Buddhists the ceremony of marriage is very simple, and has no religious character, or at any rate no complicated religious observances connected with it, as among the Hindis*. In fact the celibate monks of true Buddhism would be much scandalized if they were asked to take part in the celebration of a wedding, or even to ratify it by their presence.</p>
+<p>The principal ceremony consists in a feast given by the bridegroom or his parents, to which all the relations, friends, and neighbours are invited. Nevertheless, in most Buddhist countries in the present day the monks manage to have some remunerative work to do in connexion with weddings; for their business is to fix the most auspicious days for the performance of the ceremony, in return for which they receive offerings of various kinds. We know that in India astrology is a chief factor in all marriage-arrangements. Similarly in most Buddhist countries no wedding can take place till the astrologer, who is usually a monk-priest, has been<sup id="fnref:p399-1"><a class="footnote-ref" href="#fn:p399-1">10</a></sup> consulted as to lucky and unlucky combinations, and the benign or baleful aspects of planets and stars. For example, in Burma, Saturdays and Thursdays are pronounced unlucky days, and it would be the height of imprudence to marry in certain months of the year. Then, again, a woman born on a Friday would be guilty of utter folly if she married a man born on a Monday, seeing that one or other would soon die!; and so on through a long list of auspicious and inauspicious potentialities,</p>
+<p>It should, however, be set down to the credit of Buddhism that wives and daughters are not imprisoned in Zananas, as among Hindis and Muhammadans. I was present at an evening-party given by a rich native of Ceylon, when the ladies of the family were introduced to the European guests, and conversed freely with the rest of the company. Nor is the marriage of mere boys ' and girls insisted on in Buddhist countries as in India. The bridegroom is seldom of a less age than eighteen or nineteen,</p>
+<p>Then, again, not only births and marriages, but illnesses and death are in the present day a source of revenue to the Buddhist monkhood.</p>
+<p>First, as to sickness,</p>
+<p>In Ceylon, when any one is dangerously ill, the monk-priest is summoned from the neighbouring Vihara, after first sending offerings of flowers, oil, and food. Then a temporary preaching-place is erected near the house, and all the relatives and friends, and if possible<sup id="fnref:p400-1"><a class="footnote-ref" href="#fn:p400-1">11</a></sup> the sick man himself, listen to the reading of the Law (Bana) for about six hours. The part especially read ‘and intoned is the Ratna-valiya section of the Pirit (see p. 317). After the Bana a number of offerings are given to the reciting priest, including a piece of calico, one end of which is held by the priest, and the other by the sick man. Then the priest pronounces a benediction, and says words to the following effect :—‘ By ‘ reverence do the wise secure health, by almsgiving do they lay up treasures for themselves?,’</p>
+<p>When the sick man is likely to die the priest repeats the Three-refuge formula (p. 78), the five commandments (p. 126), and the Sati-patthana Sutta</p>
+<p>In Burma, if an epidemic happens to. break out in any village, the people begin by painting the supposed figure of an evil spirit on a common earthenware waterpot, and then solemnly smashing it to pieces at sunset with a heavy stick. Then as soon as it gets dark all the villagers shout, yell, shriek, and make every kind of deafening din, with the hope of frightening away the evil spirit who has caused the disease. This process is continued for three nights, and if no good result follows the monk-priests are called in from the monastery. They recite the ten precepts, chant the Law up and down the road, and intone a particular sermon of the Buddha, by the preaching of which he once drove<sup id="fnref:p401-1"><a class="footnote-ref" href="#fn:p401-1">12</a></sup><sup id="fnref:p401-2"><a class="footnote-ref" href="#fn:p401-2">13</a></sup><sup id="fnref:p401-3"><a class="footnote-ref" href="#fn:p401-3">14</a></sup> away a pestilence. These means are, of course, not effective unless abundant alms and gifts are bestowed upon the monastery.</p>
+<p>According to Koeppen and Huc the art of medicine in Northern Buddhist countries is practised exclusively by the Lamas. The theory is that there are 140 different maladies, and that most of these are caused by devils. The monk-priests are the sole doctors, and a sick person can only be cured by them. One process is simple. It begins by the Lama doctor writing the name of a remedy upon a morsel of paper, moistening it with saliva, and rolling it into a pill. The patient takes the paper pellet with as much faith as if he were swallowing the veritable drug. Many Mongols believe that ‘it is precisely the same, whether you swallow a drug or its written appellation.’ Then, ‘if the patient be poor, the devil is a little one, and may be dislodged by a few prayers ; but, if he be rich, the case is different; fine clothes, handsome boots, or even a good horse must be presented, or he will not consent to turn out.’</p>
+<p>A very effective medicine may be composed of the bones of some pious Lama ground into a powder. This may be given alone or in combination with other substances.</p>
+<p>It appears to be essential that the prayers recited on these occasions should be accompanied by terrific noises. M. Hue relates a story of an old woman—the aunt of a certain chief—who was one day attacked by intermittent fever. The Lama, of course, announced that a devil had possession of her body ; and so in the evening he and eight other Lamas began operations for its expulsion. First they made a little figure or manikin of dried herbs, which they called the devil of intermittent fevers. This they stuck upright in the tent of the sick woman. Then at eleven o'clock at night the Lamas ranged themselves at the back of the tent, armed with bells, tambourines, conch-shells, and other noisy instruments. Nine members of the family closed the circle in front, crouching on the ground, while the old woman remained seated on her heels in front of the manikin, Next, ‘at a given signal, the orchestra performed an overture capable of scaring away the most imperturbable and obstinate devil, while all the secular assistants beat time with their hands to the hubbub of the instruments and the howling of the prayers. When this demoniacal music was over, the chief Lama began his exorcisms, scattering millet seeds around as he proceeded ; sometimes speaking low, sometimes in stentorian tones. Then, appearing to throw himself into a passion, he addressed animated appeals, with violent gesticulation, to the manikin.’ Finally, after further incantations, he gave a signal; the Lamas thundered out a noisy chorus, the instruments added to the din, and the members of the family rushing out in file, made the circuit of the tent, striking it frantically with stakes, and uttering terrific cries. Finally, the chief Lama, and his assistants, after joining in the yells, set fire to the manikin. This ended the ceremony; the demon being compelled to beat a retreat.</p>
+<p>Mr. Sarat Chandra Das has given an account of a somewhat similar ceremony in Tibet performed by some Lamas to cure him of a sickness. An image representing the patient, and supposed to resemble him, was constructed, and a suit of his clothes placed in front of it, together with portions of his usual food and drink. Two Lamas then muttered mystic sentences, Tinging a bell, waving a Dorje (see p. 323 of these Lectures), and twisting their fingers and hands into the mysterious shapes called Mudra (p. 241). Next they broke out into alternate exhortations and threats, and at the conclusion of the ceremony the officiating priests supplicated the lord of death (Yama) to accept the image in place of the moribund man.</p>
+<p>On another occasion, when Mr. Sarat Chandra Das was seriously ill in Tibet, an effective method of curing his disease was proposed to him, and, with his consent, actually carried out. This mainly consisted in the ransoming of fish-life. A certain Lama started off for a fisherman’s village, and in a short time returned in a high state of satisfaction. He had saved the lives of five hundred fishes for the benefit of the sick man. The merit of this deed was credited to the patient on his repeating the following prayer :—</p>
+<p>‘ By virtue of my having ransomed the lives of these animals, let health, longevity, prosperity, and happiness perpetually accrue to me.’</p>
+<p>In the same way in Burma, in times of great heat and drought, when the ponds and tanks appear to be on the point of drying up, it is held to be a work of enormous merit to rescue fish, put them in Jars, and transport them alive to the rivers. (See Scott’s ‘Burman,’ ii. 43.)</p>
+<p>Similarly a bird-catcher will sell live birds to pious persons, that they may gain merit by releasing them.</p>
+<p>We pass on, in the next place, to the usages and ceremonies common at death.</p>
+<p>If a man’s soul is to be separated from his body properly and peacefully, so as not to hurt the survivors, and in a manner likely to cause a happy re-birth for himself, alms must be bestowed on the monk-priests, and their presence must be invited for the repetition of prayers. In Ceylon and Burma monks go to the houses of mourners and repeat portions of the Pirit (see p. 317).</p>
+<p>In Tibet the priest not only recites prayers but compresses the skull till it appears to crack, or else the hair is torn off and a little incision is made, to enable the dying man’s soul to escape. The priest then settles what method of burial is to be followed, and’ the place, day and hour, all of which depend on astrological combinations, known only to him.</p>
+<p>The method of disposing of a dead body differs in all Buddhist countries according to station, condition, rank, and wealth,</p>
+<p>In Ceylon the bodies of monks are all burnt, and the cremation ceremonies are carried out under decorated arches or canopies, which are never removed, but left to crumble away.</p>
+<p>In Burma the cremation of a monk distinguished for sanctity is an affair of great state and ceremonial. The body (see Mr. Scott’s ‘Burman,’ ii. 331) is first embalmed, and next tightly wrapped in white cloth, which is varnished and afterwards covered with gold-leaf. The corpse thus gilded is placed in an unclosed inner coffin, and left exposed to view for a considerable time. When fastened down, the inner coffin is covered with gold-leaf, like the body. An outer sarcophagus is then prepared, and painted to represent scenes from the lives of the Buddha. This is placed in a building erected for the purpose, and there the body lies in state for several months, while a constant line of pilgrimworshippers pass in and out. In process of time, when enough money for the expenses has been collected, a grand cremation takes place under a lofty canopy, which on special occasions may be fifty or sixty feet high. The calcined bones are then reverentially collected, and either buried near the temple or pounded and made up into a paste, with which an image of the Buddha is constructed for worship in the monastery.</p>
+<p>In Tibet the bodies of the Grand Lamas are generally embalmed and preserved in monuments or Stiipas. Other Lamas and monks distinguished for sanctity are burnt, and their ashes are either distributed as relics, or preserved in idols or in small Dagabas. Kings, princes, and great men are also burnt, and of course with much ceremony and repetition of prayers. Then fora long time afterwards prayers continue to be recited by the priests, the object being to propitiate Yama, god of Death, and to deliver the deceased from the possible purgatorial torments of one of the hells. It is said that this repetition of prayers is prolonged, in the case of the rich, for seven weeks, and in the case of princes, for a whole year.</p>
+<p>Mr. J. Ware Edgar, C. 8. 1., in his interesting Report of his visit to Sikkim in 1873, gives a description of the remarkable funeral ceremonies performed on the occasion of the death of the Raja of Sikkim’s sister (see p. 62), which I here abbreviate :-—</p>
+<p>The Raja's sister had died a few days after his return to Choombi. The body had been buried at Choombi, but her clothes had been sent to Toomlong, and her soul was supposed to accompany them. There a lay-figure meant to represent her, dressed in her costume as a nun, and wearing a gilt mitre and a long white veil, was placed on a kind of throne to the right of the great altar in the principal chapel. Before the figure was a table, on which were different kinds of food. On another table were various things which had belonged to her, while on a third, 108 little brass lamps were arranged in rows. Some days afterwards the lay-figure of the nun was taken to Pemyangchi. There, for three days the figure was seated before the altar, and the monks chanted the litanies for her soul, which had accompanied her clothes from Choombi. On the third day towards evening the teacup of the nun was freshly filled with tea, and all the monks solemnly drank tea with her. The monks chanted the litanies, and the Head Lama went through some elaborate ceremonies. At about nine o'clock the chanting ceaséd, and the Lama made a long speech to the soul of the nun, in which he told her that all that could be done to make her journey to another world easy, had been done, and that now she would have to go alone and unassisted to appear before the King and Judge of the dead. ‘You will have to leave your robes, your mitre, and your veil,’ said he, ‘and clad in the black garment of your sins, or in the shining garment of your good deeds, you will be shown the mirror of the just King. Your gold and silver, your rank, your good name will not help you, when your good deeds are weighed against your evil deeds, in the scales of the King. If you have done ill, you will be punished; but if your sins are found to be lighter than your good works, your reward will be great indeed.’ When the Lama had finished his address, some of the monks took down the lay-figure and undressed it, while others formed a procession and conducted the soul of the nun into the darkness outside the monastery, with a discordant noise of conch-shells, thigh-bone trumpets, Tibetan flates, gongs, cymbals, tambourines, and drums.</p>
+<p>In Japan small portions of the calcined remains (often not larger than peas) are preserved in globular glass shrines, and then duly honoured and worshipped.</p>
+<p>The method of disposing of the dead bodies of the laity and of the common people is generally much more simple. In most Buddhist countries laymen are buried, and the priests lead the processions to the grave. In Ceylon, the laity are certainly, as a rule, buried and not burnt.</p>
+<p>In Burma rich laymen are also generally buried, and, according to Mr. Scott, the funeral is a grand affair.</p>
+<p>The body is swathed in new white cotton cloth, leaving the face uncovered. &lt;A piece of gold or silver is placed between the teeth to serve as ferry-money over the Buddhist Styx—the terrible river of death which all deceased persons are compelled to pass. This river is clearly the counterpart of the Vaitarani of the Hindis (see ‘ Brahmanism and Hindiism,’ p. 297).</p>
+<p>If the dead man’s family is poor, a copper coin or even a betel nut will suffice. Next the monks are sent for, their immediate presence being necessary to keep off the evil spirits who always swarm near a corpse. After an interval the body is placed in a coffin, which is sometimes gilded and placed on a bier under a canopy. _ When the right day arrives for the funeral, a long procession is formed, with a number of priests in proportion to the amount of alms bestowed, and a crowd of relations, friends, and neighbours. Occasionally those who carry the bier stop and go through a sort of solemn dance, while mournful tunes are played by the musicians and funeral dirges are sung. The body is finally buried in a cemetery to the west of the town or village. A funeral must never go to the north or to the east. The ceremony concludes by alms to the priests, who in return intone the commandments and other portions of the Law in Pali. After the funeral, great festivities go on in the family-abode for the benefit of the crowds who come to offer condolence. Then the presence of the priests is again needed, and has to be paid for by alms to the monastery, or the evil spirits, who are sure to hang about, cannot be got rid of. In some parts of Burma the cremation of rich laymen is not uncommon, and the ashes are either deposited in Dagabas—that is, in small Stipas or Pagodas 1—or are pounded into paste and made into miniature Stipas (p. 506) or into small images of the Buddha for worship at the domestic altar.</p>
+<p>In Tibet and Mongolia the corpses of the laity, especially of the poor, are often exposed in the fields, in deserts, or on mountain tops, or rocks, or in lonely ravines, or sometimes in open places enclosed for the purpose. Occasionally they are covered with a thin layer of earth or loose stones. Usually they are devoured by vultures, dogs, and other animals.</p>
+<p>It seems that in Lhassa certain dogs are kept for that purpose*. A class of professional men exist there, whose business it is to cut up dead bodies, and throw the flesh piecemeal to dogs and vultures. Even the bones are sometimes pounded, and the dust, being mixed with flour, is given to be devoured. The strange thing is, _that this kind of burial is thought desirable, and even honourable. To be eaten up by sacred dogs after death<sup id="fnref:p409-1"><a class="footnote-ref" href="#fn:p409-1">15</a></sup><sup id="fnref:p409-2"><a class="footnote-ref" href="#fn:p409-2">16</a></sup> is productive of great merit, and leads to re-birth in higher forms. Dogs are the mausoleums of Lhissa.</p>
+<p>According to M. Huc, a common funeral ceremony among the Mongols consists in carrying the corpse to the summit of a mountain, or to the bottom of a ravine. The body is walled up in a sort of kiln of a pyramidal form, with a small door at the bottom, and an opening at the top to maintain a current of air, and allow the smoke to escape. During the combustion the Lamas recite prayers. When the corpse is consumed, the kiln is demolished. Then the bones are collected and carried to the Grand Lama, who reduces them to a powder, and, after adding an equal quantity of wheaten flour, kneads the whole carefully, and, with his own hands, fashions a number of cakes of various sizes. These are afterwards placed in a pyramidal Stiipa, which has been built beforehand in some auspicious place.</p>
+<p>The soil of the famous monastery of the Five Towers in the province of Shan Si, is said to be so holy that those interred there are sure to effect a good transmigration. In the deserts of Tartary, Mongols are frequently seen carrying on their shoulders the bones of their kindred, and journeying to the Five Towersthere to purchase, almost at its weight in gold, a, little surface of ground whereon to erect a small Stipa. Some of them undertake a toilsome journey of a whole year’s duration, to reach this holy spot (see p. 435).</p>
+<p>Burial in rivers, which is highly prized by the Hindis, is not in favour among Buddhists. Only very poor people allow their dead to be thrown into rivers, though this is the only kind of Buddhist burial menthe first, repudiated the Hindt funeral ceremonies called Sraddhas, which are still a great incubus on the people. The poorest man in India, if he be of high caste, cannot perform a Sraddha for a relation for a less sum than forty rupees, given in fees to the priests. Buddhism did good service in delivering the people from this burden, but in Northern countries it established something similar in the Bardo ceremony (p. 334).</p>
+<p>Formularies of Prayer.</p>
+<p>With regard to prayer-formularies, there is in modern times a good deal of difference between Southern and Northern Buddhist countries. We have seen that the three-refuge formulary was the sole prayer of early Buddhists. Certain orthodox men whom I met in Ceylon, maintained to me that this is the only legitimate form of prayer that ought to be used even in the present day. It is certainly a form which is accepted and employed by all Buddhists of whatever nationality.</p>
+<p>Tsong Khapa, it is said, established at Lhissa an annual prayer-congregation called Monlam Ghenpo (see p. 386). But the most common prayer used in Tibet is a mere formulary, the constant repetition of which is one of the most amazing instances of the tyranny of superstition to be found in any part of the world.</p>
+<p>It consists of the six-syllabled sentence, Om mani padme Him, ‘Om! the Jewel in the Lotus! Ham!’</p>
+<p>This prayer, or rather mystical sentence, is supposed</p>
+<p>Bb2 to have been composed by Padma-pani (A valokitesvara), and to have reference to his own manifestation as the Patron-Saint of Tibet. It is sometimes called the Mani or ‘ Jewel’ prayer, and, if brevity is a valuable quality, its excellence is undeniable, since it consists of merely two Sanskrit words, between two mystical, untranslatable auspicious ejaculations, Om and Ham?.</p>
+<p>Doubtless the prayer really owes its origin to the close connexion which sprang up between Northern Buddhism and Saivism. The worshippers of Siva have always used (compare p. 240) similar mystical sentences and syllables called Dharanis, to which a kind of miraculous efficacy is attributed. In all probability an occult meaning underlies the ‘ Jewel-lotus’ formula, and my own belief is that the. majority of those who repeat it are ignorantly doing homage to the self-generative power supposed to inhere in the universe a power pointed at by the popular Saakhya theory of the union of Prakriti and Purusha, and by the universal worship of the Lihga and Yoni throughout India*. No thoughtful person can have travelled much in India without being impressed with this.<sup id="fnref:p412-1"><a class="footnote-ref" href="#fn:p412-1">17</a></sup><sup id="fnref:p412-2"><a class="footnote-ref" href="#fn:p412-2">18</a></sup><sup id="fnref:p412-3"><a class="footnote-ref" href="#fn:p412-3">19</a></sup></p>
+<p>At all events, whatever be its origin and meaning, no other prayer used by human beings in any quarter of the globe is repeated so often. Every Tibetan believes it to be a panacea for all evil, a compendium of all knowledge, a treasury of all wisdom, a summary of all religion, But if you ask Northern Buddhists to give you the reason for this belief, very few are able to give an intelligible reply. According to the most learned doctors of philosophy who are to be found in Tibetan monasteries, it is certainly addressed to their patron deity Avalokitesvara, and the real secret of its efficacy lies in the fact, that each one of its six syllables has a potent influence on some one of the six Gatis or courses of being—that is to say, on some one of the six kinds of transmigration or transformation through which every living individual has to pass (see p. 121).</p>
+<p>The oftener, therefore, this mystical formula is repeated the shorter will be an individual’s course (gati) through some of these six forms of existence, every one of which involves misery or evil. Or it may be that by repeating it he will be able to escape some of the six existences altogether.</p>
+<p>Strange indeed as it may appear to us, it is impossible to shake the faith of a Lamistic Buddhist in the p- 33). It is certainly remarkable that the name Mani is applied to the male organ, and the female is compared to a lotus-blossom in the Kama-sastras. I fully believe the formula to have a phallic meaning, because Tibetan Buddhism is undoubtedly connected with Saivism.<sup id="fnref:p413-1"><a class="footnote-ref" href="#fn:p413-1">20</a></sup> absolutely infallible efficacy of his six favourite mystic syllables. He repeats them, not at all as if he were praying in a Christian sense, but as if he were a farmer intent on planting the very best seed in the most productive soil, and watering it incessantly according to the most scientific principles of irrigation. A bountiful harvest is absolutely certain to reward his efforts.</p>
+<p>It need not, therefore, surprise us if these six syllables are murmured morning, noon, and night, by every man, woman, and child, wherever the Lamistic Hierarchy has extended. And, if not repeated by the voice, an incessant stream of repetition—an incessant scattering of the six mystic seeds—is kept going by the hand.</p>
+<p>The words are written or printed on roll within roll of paper and inscribed in cylinders, which, when made to revolve either by educated monks or by illiterate laymen, have the same efficacy as if they were actually said or repeated. The revolutions are credited as so much prayer-merit, or, to speak more scientifically, as so much prayer-force, accumulated and stored up for the benefit of the person who revolves them.</p>
+<p>The cylinder is generally made of metal, the prayer being engraved on the outside, as well as written on paper and inserted inside. It is held in the right hand and whirled round, like a child’s toy, by means of a handle in a particular direction (with the sun). If made to revolve the other way, its rotations will be set down to the debtor rather than the creditor side of the owner's account. Here is a drawing of one of several hand-cylinders (commonly called prayer-wheels or prayer-mills; Tibetan, Ghos-kor or Ghos-kyi or Khor-lo), obtained by me at Daryjiling :—</p>
+<p>Then, again, the words of the prayer are written or printed millions and millions of times on rolls or strips of paper, and enclosed in much larger barrel-like cylinders, which are set up in temples, chapels, monasteries, corridors, passages, houses, villages, by the road side, and in every possible corner, for the convenience of the mass of the people who are too ignorant to read, and too indolent to engage in continuous oral repetition '.</p>
+<p>It sometimes happens that quarrels arise from rival claims in regard to the use of such prayer-cylinders. In illustration of this an amusing story is told by the French missionaries :—<sup id="fnref:p415-1"><a class="footnote-ref" href="#fn:p415-1">21</a></sup> ing-machine, set up near a monastery, they saw two Lamas engaged in a violent quarrel; and, as it appeared, all on account of their zeal for their prayers. The fact was that one Lama had come, and, having set the barrel in motion for his own benefit, was retiring modestly and complacently to his own abode, when happening to turn his head to enjoy the spectacle of the wheel’s pious revolutions, he saw the other Lama -stop it, and set it whirling again for himself. Indignant, of course, at this unwarrantable interference with his own devotions, he ran back, and in his turn put a stop to his rival’s piety, and both of them continued this kind of demonstration for some time, till at last losing patience they proceeded to menaces, and then to blows, when an old Lama came out of a neighbouring cell, and brought the difficulty to a peaceful termination by himself twirling the prayer-barrel for the benefit of both parties,</p>
+<p>On the occasion of my visiting Darjiling in 1884, I was desirous of judging for myself of the method of using these remarkable instruments of religion. I therefore, soon after my arrival, walked to a Buddhist temple near the town. There I found several large barrel-like cylinders set up close together in a row at the entrance, so that no one might pass in without giving them at least one twirl, or by a rapid sweep of his hand might set them all twirling at once. Inside the entrance-portico a shrivelled and exceptionally hideous old woman was seated on the ground. In her left hand she held a small portable prayer-cylinder, which she kept in perpetual revolution. In her right hand was a cord connected with a huge barrel-like cylinder, which with some exertion she made to rotate on its axis by help of a crank, while she kept muttering Om mani pamme Him (so she pronounced it) with amazing rapidity. In this way she completed at least sixty oral repetitions every minute, without reckoning the infinite number of rotatory repetitions accomplished simultaneously by her two hands. And all this was done with an appearance of apathy and mental vacuity in her withered face, which was so distressing and melancholy to behold, that the spectacle will never be effaced from my memory. In truth the venerable dame seemed to be sublimely. unconscious that any effort of thought or concentration of either mind or heart was needed to make prayer of any value at all.</p>
+<p>And the men of Tibet are quite as much slaves to this superstition as the women. A friend of mine when staying at Darjiling had some conversation on serious subjects with an apparently sensible native, and observed with surprise that all the while he was engaged in talking with the Buddhist, the latter continued diligently whirling a prayer-cylinder with great velocity. My friend, being unacquainted with Tibetan customs, came away from his colloquy under the impression that Buddhists regard Christians as dangerous lunatics possessed with evil spirits, which require specially active measures in the way of exorcism. It did not occur to him that the Buddhist was merely intent on re-deeming every instant of time for the purpose of storing up merit by prayer.</p>
+<p>And the hold which this extraordinary superstition has upon the population is still more forcibly impressed on the traveller who penetrates into the regions beyond Darjiling. He may there see immense prayer-cylinders set up like mills, and kept in incessant revolution, not by the will or hand of man, but by the blind, unconscious force of wind and water.</p>
+<p>It is even said that great mechanical ingenuity is displayed by the monks in some parts of Tibet, their inventive powers being stimulated by a burning desire to economize time and labour in the production of prayer-merit by machinery.</p>
+<p>An intricate arrangement of huge wheels and other wheels within wheels, like the works of a clock, is connected with rows of cylinders and made to revolve rapidly by means of heavy weights. An infinite number of prayers are repeated in this manner by a single monk, who takes a minute or two to wind up the complicated spiritual machinery, and then hastens to help his brothers in industrial occupations—the whole fraternity feeling that the ingenious contrivance of praying by clock-work enables them to promote the common weal by making the most of both worlds. The story goes that, in times of special need and emergency, additional weights are attached to the machinery, and, of course, increased cogency given to the rotatory prayers. It is to be hoped that when European inventions find their way across the Himalayas, steam-power may not be pressed into the service of these gross superstitions.</p>
+<p>The use of prayer-wheels of various kinds is also common in Japan, as described in Sir Edward Reed’s work.</p>
+<p>But praying by machinery is not all. Beneficial results are believed to accrue through the carving of the all-powerful six syllables on every conceivable object.</p>
+<p>The traveller, as he walks along, sees the mystic words impressed on the stones at his feet, on rocks, doors, monuments, and trees, Indeed, rich and zealous Buddhists maintain at their own expense, companies of Lamas for the sole object of propagating the Mani-padme formula. These strange missionaries may occasionally be encountered, chisel and hammer in hand, traversing field; hill, dale, and desert, their only mission being to engrave the sacred six syllables on every rock in their path (Hue, ii. 194).</p>
+<p>Absolutely incalculable is the grand total of Manipadmes thus placed to the credit of the world of living beings during the short space of twenty-four hours. Yet, at the end of the New Year’s festival in Tibet, the chief Lama will sometimes pretend to proclaim the exact sum of mystic syllables supposed to have been repeated during its continuance, amounting perhaps to billions upon billions, for the consolation of all those faithful Buddhists who, oppressed by the evils of life, are seeking for some antidote.</p>
+<p>But the ‘jewel-lotus’ is not the only antidote. There are other short prayer-formularies, such as Om Vajra-pani-Hiim (addressed to the Bodhi-sattva Vajra-pani, p. 201), and other still more mystica] ejaculations (such as Om ah Him); and magical sentences, called Dharani, and profoundly significant monosyllables, such as Ram, Phat, Hrim, Hrim, Rim, Rim, Hris.</p>
+<p>And here in connexion with the ubiquity of prayer-formularies, we must not omit to notice the Praying-walls, that is, the long stone walls or banks called (from the ‘jewel-lotus’ prayer inscribed upon them) Mazz', or in the provincial dialect Man Dang (variously Mandong, Mendong).</p>
+<p>These remarkable stone-structures, peculiar to Lamism, are erected by the side of high-roads, and im frequented thoroughfares, with the simple object of aiding in the accumulation of prayer-merit. Some are only a few feet long, six feet high, and from six to twelve feet broad; others have been met with nearly 1000 yards long, with pyramidal Stipas? or Gaityas (in Tibetan Chortens) at each end. Inserted in these walls are slabs on which the six-syllabled, and other prayer-formulas, and sometimes images of saints, are carved and dedicated as votive offerings. Passing travellers acquire merit by keeping them on their left side®, so that they may follow the letters of the inscription without necessarily repeating the words ‘+.</p>
+<p>In the same connexion we may advert to Praying-flags and Praying-staffs. And I may mention that, while staying at Darjiling, I visited a village to which a monastery is’ attached, and, on approaching the spot, was surprised to see the whole neighbourhood studded with poles from which long flags were flying. On the tops<sup id="fnref:p420-1"><a class="footnote-ref" href="#fn:p420-1">22</a></sup><sup id="fnref:p420-2"><a class="footnote-ref" href="#fn:p420-2">23</a></sup> of the poles were curious ornaments like caps, made of coloured cloth with flounces. I naturally supposed that I had arrived on a gala day, and that at least a great Lama or other high functionary was expected, “perhaps to lay the first stone of some new building connected with the monastery. On inquiry, however, I ascertained that there was nothing unusual about the appearance of the village, which was merely praying, according to custom, by means of its flag-staffs. Every time the wind, which happened to be blowing fresh, extended the long flags, a vast number of prayers were credited to the inhabitants who were themselves all absent, and probably hard at work either in the fields or at Darjiling.</p>
+<p>I managed to obtain facsimiles of some of the flags. On them are inscribed various versions of the inevitable Mani-padme formulary, together with figures of the ‘flying-horse’ (Lungta, strictly rLua-rta, ‘ windhorse’)! and other symbols, such as those of the Norbu gem?’ and of the Phurbu—which are held to be peculiarly efficacious in warding off evil spirits or neutralizing the diseases inflicted by them. Indeed in most cases these flags are regarded by the peasantry as talismans or charms to protect the village from the malice of mischievous ghosts and demons, believed to haunt the atmosphere and swarm everywhere around.</p>
+<p>Here are some of the mystic formularies inscribed on<sup id="fnref:p421-1"><a class="footnote-ref" href="#fn:p421-1">24</a></sup><sup id="fnref:p421-2"><a class="footnote-ref" href="#fn:p421-2">25</a></sup> my flags. They resemble Saiva Mantras and Dharanis —that is, mystical words or sentences used as spells:—</p>
+<p>Om mani padme Him Hring, Om Vajra-pani Hum, Om a Him, Om Vag-isvari Mim, Sarva-siddhi-phala Him, Om muni muni maha-muni, Sakya-muni svaha, Om vajra-sattva Him, Hulu hulu, Rulu rulu, Him Phat, etc. (Compare my ‘ Brahmanism,’ etc. p. 197).</p>
+<p>One flag in my possession has representations of four animals at the four corners, viz. a Tiger, Lion, Eagle, and Dragon '—supposed to act as guards against evil spirits. It also has an inscription in Tibetan which was translated for me by Mr. Sarat Chandra Das, thus :—</p>
+<p>‘Reverence be to the Buddhas and Bodhi-sattvas! Thus’ hath it been heard by me—once on a time when the adorable Sakya-Buddha was seated on a marble throne amid the gods of the Trayastringa heaven, Indra, thePrince of Gods, arrived there, after being completely defeated by the demons (Asuras). Seeing the Buddha, and throwing himself at his feet, he thus reverentially addressed him :—“Oh, my Lord, we the gods of the Trayastringa (heaven) have suffered a complete defeat at the hands of’ the demons; instruct us, what are we to do? how are we to triumph over our enemies?” To this the adorable one replied:—“QO lord of gods, take this mystical formula called Gyatshar gyi teemoi Punggyan, which, when repeated, will make you unconquerable. I, too, in my former existence of a Bodhi-sattva found it efficacious in securing victory.” ’</p>
+<p>It is of course a work of great merit to erect prayer-flags. They form a conspicuous feature in every landscape throughout Tibet, fluttering on hills and in valleys, by the roadside, and on the river bank, on walls and on the tops of houses, in streets, squares, and gardens.<sup id="fnref:p422-1"><a class="footnote-ref" href="#fn:p422-1">26</a></sup></p>
+<p>Then, again, the duty of a constant repetition of prayer-formulz and mystical sentences has led Northern Buddhists to employ Rosaries, which were used both by Hindis and Buddhists long before they came into vogue in Europe. Without these necessary aids to devotion the long rounds of repetition could not be accurately completed. In Northern Buddhist countries rosaries ought to consist of 108 beads, which in Tibet are said to represent the 108" volumes of the Kanjur. The same number of beads is used by the worshippers of Vishnu, who use the rosary to aid them in repeating any one of the names of Vishnu 800 times, the eight additional beads marking each century of repetitions.</p>
+<p>The commonest Buddhist rosaries are made of wood, or pebbles, or berries, or bone ?; the more costly, of turquoise, coral, amber, or silver, or even of pearls and gems. Ifa rosary made of the bones of some holy Lama can be procured, it is of course prized above all others. Sometimes a Dorje is appended. Northern Buddhist worshippers hold their rosaries (like Roman Catholics) in the right hand, and move on the beads with the left, and they will do this while talking together or even quarrelling. In China and Japan Buddhist rosaries are often arranged in two rings. They sometimes consist of enormous beads with relics in the central bead.</p>
+<p>Be it observed, however, that the prayer-formularies<sup id="fnref:p423-1"><a class="footnote-ref" href="#fn:p423-1">27</a></sup><sup id="fnref:p423-2"><a class="footnote-ref" href="#fn:p423-2">28</a></sup><sup id="fnref:p423-3"><a class="footnote-ref" href="#fn:p423-3">29</a></sup> of Buddhists are not alwaysa mere unintelligible string of words and syllables, muttered, iterated, and reiterated with the aid of rosaries. Their prayers sometimes contain lofty sentiments. For instance, the two vagabond mendicant monks seen by me at Darjiling (described at p. 267) went about chanting the following :—</p>
+<p>Reverence to all the noble Father-Lamas! I address this to the feet of Duang our patron saint. I, Milaraspa', sing it. If the soul be white (enlightened), it must be white inside and outside. I am born in consequence of the works of this world. My earthly father is a sower of the seed of sin. My mother is the soil which receives the seed of sin. The child is myself tied to the father by the cord of sin. When you think of your earthly father, think also of your Lama (spiritual father). Your earthly father is the source of your sin. Your Lama frees you from sin ?,</p>
+<p>But this song, which was repeated over and over again, invariably concluded by a repetition of the inevitable six-syllabled formula, This they repeated very rapidly, pronouncing it as usual, ‘Om mani-pamme Hum,’ and adding the mystical syllable Hris. Their chanting was accompanied by an incessant agitation of their Damaru or sacred drum, which I was able to purchase. It is shaped like two hemispheres, joined on their convex sides, and is encircled by sacred shells. It is sounded by means of buttons attached to two pendulous strips of leather. The sound made by these drums is out of all proportion to their size. It may be heard at a great distance, and is thought to be highly efficacious in frightening away evil spirits, who dislike loud noises<sup id="fnref:p424-1"><a class="footnote-ref" href="#fn:p424-1">30</a></sup><sup id="fnref:p424-2"><a class="footnote-ref" href="#fn:p424-2">31</a></sup> of all kinds, Here is an exact representation of the sacred drum now in my possession :—</p>
+<p>Again, Dr. Eitel (Lectures, iii.) mentions a manual of daily prayer used by Northern Buddhists, which shows that striking words are sometimes chanted, though they may be in Sanskrit, and therefore unintelligible to those who repeat them. For instance, the following :—</p>
+<p>‘May all the Buddhas abide in me, instruct and enlighten me with knowledge and perfection, free me, deliver me, cleanse me, purify me; and may the whole universe be set free (Sarva-tathigaté mim samavasantu buddhya siddhya bodhaya-vibodhaya mo¢aya vimo¢aya sodhaya visodhaya samantam mo¢aya) !’ Before, therefore, concluding this Lecture we must acknowledge, in fairness to the inhabitants of Tibet, that much of the spirit of religion may be mingled with their superstitions. The words of their prayers are not merely repeated by machinery, written on paper, and inscribed on rocks and stones. The voices of men and women, if not their thoughts, often go heartily with uttered prayers. The note of prayer is raised at all times and seasons—in the morning, mid-day, and evening, in private and in public, at home or abroad, in the midst of labour and idleness, in lying down and nising up, in moving about and keeping still, on the march and on the battle-field, on mournful occasions, and in the midst of joy and laughter. Nor is any one ashamed of praying aloud or praying together in the open streets and squares of crowded towns.</p>
+<p>‘There exists,’ says the French Missionary (ii. 194), ‘a very touching custom at Lhassa. In the evening, just as the day is verging on its decline, all the Tibetans stop business and meet together, men, women, and children, according to their sex and age, in the principal parts of the town and in the public squares. As soon as groups are formed, every one kneels down, and they begin slowly and in undertones to chant prayers.</p>
+<p>‘The religious concerts produced by these numerous assemblages create throughout the town a solemn harmony, which operates forcibly on the soul. The first time we witnessed this spectacle, we could not help drawing a painful comparison between this pagan town, where all prayed together, and the cities of Europe, where people would blush to make the sign of the cross in public.’</p>
+<p><em>Scan pages 380–426 of the <a href="https://www.indianculture.gov.in/rare-books/title=Buddhism,_in_its_Connexion_with_Brahmanism_and_.../nid=2308602">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p383-1">
+<p>Not being at all eager to watch for the moment of separation between the two Tibetan years, we went to bed at our usual hour, and were wrapped in profound slumber, when we were suddenly awakened by cries of joy issuing from all quarters of the town. Bells, cymbals, conchs, tambourines, and all the instruments of Tibetan music, were set to work together and produced the most frightful uproar imaginable. We had a good mind to get up to witness the happiness of the inhabitants of Lhiassa, but the cold was so cutting that, after reflection, we decided to remain under our woollen coverlets, and to unite ourselves in heart only with the public felicity. Unhappily for our comfort, violent knocks on our door, threatening to smash it into splinters, warned us that we must renounce our project. We therefore donned our clothes, and the door being opened, some friendly Tibetans rushed into our room, inviting us to the New Year’s banquet. They all bore in their hands a small vessel made of baked earth, in which balls of honey and flour floated on boiling water. One visitor offered us a long silver needle, terminating in a hook, and invited us to fish in his basin. At first we sought to excuse ourselves, objecting that we were not in the habit of taking food during the night, but they entreated us so warmly, and put out their tongues at us with so friendly a grace, that we were obliged to comply, and resign ourselves to a participation in the New Year’s festivities. Each of us, therefore, hooked a ball, which we then crushed between our teeth to ascertain its flavour. For politeness sake we had to swallow the dose, but not without making some grimaces. Nor could we get off with this first act of devotion. The New Year was inexorable. Our numerous friends at Lhissa succeeded&#160;<a class="footnote-backref" href="#fnref:p383-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p389-1">
+<p>The dramatis persone consist of three classes—1. Tutelary deities or good genii, called Dragshed (Dragsed), who ward off the assaults of evil demons; 2. Evil demons; 3. Men. The actors of each class are distinguished by their masks. The first class—that is the Dragsheds or good genii—wear masks of enormous size and terrific aspect’. The second class—that is the Evil demons—wear larger masks of a dark colour, and their garments are well padded to deaden the force of the blows showered upon them. The third class—that is the Men—wear the usual dress of human beings, and masks of a natural size and colour, while under their clothes they carry heavy wooden sticks, with which at times, during the progress of the drama, they belabour the demons. The gods also get well knocked about by the demons, much to the amusement of the spectators.</p>
+<p>The drama is preceded by the recital of hymns and prayers and by&#160;<a class="footnote-backref" href="#fnref:p389-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p389-2">
+<p>These good deities, according to Schlagintweit, are represented with formidable countenances and dark complexions, and a third eye in the forehead—probably the eye of wisdom, as in the Dhyani-Buddhas (see p. 203 of these Lectures).&#160;<a class="footnote-backref" href="#fnref:p389-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p391-1">
+<p>See the account of the female demons called Tanma at p. 457 of these Lectures.&#160;<a class="footnote-backref" href="#fnref:p391-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p392-1">
+<p>The shape is not quite the same as that of the Phurbu, but there can be no doubt of its being a kindred weapon. I purchased my specimen at Darjiling, and was assured that it came from Tibet, and was used by the Tibetans in the same way as the Phurbu.&#160;<a class="footnote-backref" href="#fnref:p392-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p394-1">
+<p>See ‘Brahmanism and Hindiism,’ p. 345.&#160;<a class="footnote-backref" href="#fnref:p394-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p396-1">
+<p>See my work on ‘Brahmanism and Hindiism, pp. 357, 353, 370, etc.&#160;<a class="footnote-backref" href="#fnref:p396-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p396-2">
+<p>See the translation of a horoscope given in ‘Brahmanism and Hindiism,’ p. 373.&#160;<a class="footnote-backref" href="#fnref:p396-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p397-1">
+<p>According to Schlagintweit, those amulets which are curved round to a point are intended to represent the leaf of the sacred fig-tree,&#160;<a class="footnote-backref" href="#fnref:p397-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p399-1">
+<p>In this it did good service, at least for a time; for the cost of marriage-ceremonies among the Hindi often cripples the resources of a family for years. The marriage of the poorest persons sometimes entails expenses in gifts to the Brahmans, etc., to the amount of 300 rupees.</p>
+<p>? Mr. Scott points out in his ‘Burman’ that this is especially the case in Burma,&#160;<a class="footnote-backref" href="#fnref:p399-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p400-1">
+<p>Scott’s ‘ Burman,’ p. 125.&#160;<a class="footnote-backref" href="#fnref:p400-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p401-1">
+<p>My authority for this is Mr. J. F. Dickson’s pamphlet called&#160;<a class="footnote-backref" href="#fnref:p401-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p401-2">
+<p>Notes and illustrations of Buddhism,’ etc.&#160;<a class="footnote-backref" href="#fnref:p401-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p401-3">
+<p>Scott’s ‘ Burman,’ i. 282.&#160;<a class="footnote-backref" href="#fnref:p401-3" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p409-1">
+<p>The Dagabas of laymen have no umbrellas at the top (see p. 505). This privilege is only accorded to the monkhood (Scott’s ‘ Burman’).&#160;<a class="footnote-backref" href="#fnref:p409-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p409-2">
+<p>This is mentioned by Huc as well as by Koeppen.&#160;<a class="footnote-backref" href="#fnref:p409-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p412-1">
+<p>He is sometimes represented seated on a Lotus, or born from &amp; Lotus.&#160;<a class="footnote-backref" href="#fnref:p412-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p412-2">
+<p>Om is borrowed from the Hindis, It is their most sacred syllable, symbolical of their triad of gods, Brahma, Vishnu, and Siva, denoted by the three mystical letter A, U, M (see my ‘ Brahmanism,’ p. 402). When imported into Buddhism it may possibly symbolize the Buddhist triad. Om is sometimes translated by Hail! Him, as a particle of solemn assent, is sometimes translated by Amen! I prefer to treat both Om and Him as untranslatable ejaculations.&#160;<a class="footnote-backref" href="#fnref:p412-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p412-3">
+<p>I had formed this opinion long before I saw the same view hinted at in one of Koeppen’s notes (see my ‘Brahmanism and Hinddism,’&#160;<a class="footnote-backref" href="#fnref:p412-3" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p413-1">
+<p>Some think, however, that the six syllables owe their efficacy to their symbolizing the six Paramitas or transcendent virtues.&#160;<a class="footnote-backref" href="#fnref:p413-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p415-1">
+<p>Dr. Schlagintweit mentions (p. 121) that when Baron Schilling visited a certain convent he found the Lamas occupied in preparing 100 million copies of Om mani padme Him to be inserted in a prayer-cylinder. He also states that the inscription relating to the foundation of the monastery-of Hemis in Ladak (see p. 433 of these Lectures) records the setting up of 300,000 prayer-cylinders along the walls and passages of the monastery.&#160;<a class="footnote-backref" href="#fnref:p415-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p420-1">
+<p>The Mant-padme prayer is itself for shortness often called Mani. ? Stiipas and Caityas are explained at p- 54.</p>
+<p>[Skt.] So says Schlagintweit, but he adds that in some places passers ay keep them to the right. Mr. Sarat Chandra Das also mentions this.&#160;<a class="footnote-backref" href="#fnref:p420-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p420-2">
+<p>According to Sir Richard Temple (Journal, p. 198) travellers walk first on one side and then on the other.&#160;<a class="footnote-backref" href="#fnref:p420-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p421-1">
+<p>Schlagintweit (p. 253) says this is the horse which constitutes one of the seven treasures (see p. 528 of these Lectures). It brings good fortune to the man who keeps it flying on a flag.&#160;<a class="footnote-backref" href="#fnref:p421-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p421-2">
+<p>The gem called Norbu is another of the seven treasures.&#160;<a class="footnote-backref" href="#fnref:p421-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p422-1">
+<p>Dr. Schlagintweit says that a Dharani to the following effect is often written on the flag: ‘ Tiger, Lion, Eagle, and Dragon, may they co-operate Sarva-du-du-hom! (‘ Tibetan Buddhism,’ p. [Skt.]&#160;<a class="footnote-backref" href="#fnref:p422-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p423-1">
+<p>The number 108 seems sacred, as the sole of Buddha’s foot is said to have that number of marks upon it.&#160;<a class="footnote-backref" href="#fnref:p423-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p423-2">
+<p>Common people i in Buddhist countries are satisfied with 30 or&#160;<a class="footnote-backref" href="#fnref:p423-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p423-3">
+<p>beads.&#160;<a class="footnote-backref" href="#fnref:p423-3" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p424-1">
+<p>This is a great Tibetan saint, author of a hundred thousand songs.&#160;<a class="footnote-backref" href="#fnref:p424-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p424-2">
+<p>Translated for me by Mr. Sarat Chandra Das, who was wy. companion during part of my sojourn at Darjiling.&#160;<a class="footnote-backref" href="#fnref:p424-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="lecture-xii.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 11. LECTURE XII">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+11. LECTURE XII
+</div>
+</div>
+</a>
+<a href="lecture-xiv.html" class="md-footer__link md-footer__link--next" aria-label="Next: 13. LECTURE XIV">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+13. LECTURE XIV
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

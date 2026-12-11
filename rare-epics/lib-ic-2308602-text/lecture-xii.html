@@ -1,0 +1,680 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-ic-2308602-text/lecture-xii.html">
+<link rel="prev" href="lecture-xi.html">
+<link rel="next" href="lecture-xiii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a1322a3bfc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>11. LECTURE XII - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#111-lecture-xii" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+11. LECTURE XII
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Buddhism (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhism-in-its-connexion-with-brahmanism.html" class="md-nav__link">
+<span class="md-ellipsis">
+BUDDHISM, IN ITS CONNEXION WITH BRAHMANISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-for-pronunciation.html" class="md-nav__link">
+<span class="md-ellipsis">
+RULES FOR PRONUNCIATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhism.html" class="md-nav__link">
+<span class="md-ellipsis">
+BUDDHISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LECTURE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LECTURE IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LECTURE V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LECTURE VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LECTURE VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. LECTURE VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. LECTURE IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. LECTURE X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. LECTURE XI
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+11. LECTURE XII
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-xii.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+11. LECTURE XII
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-lecture-xii" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 LECTURE XII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. LECTURE XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. LECTURE XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. LECTURE XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. LECTURE XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. LECTURE XVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. LECTURE XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-lecture-xii" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 LECTURE XII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-11-lecture-xii">Chapter 11: LECTURE XII<a class="headerlink" href="#chapter-11-lecture-xii" title="Permanent link">&para;</a></h1>
+<h2 id="111-lecture-xii">11.1 LECTURE XII<a class="headerlink" href="#111-lecture-xii" title="Permanent link">&para;</a></h2>
+<p>be called ‘Ceremonial and Ritualistic Buddhism’; for no hierarchy can maintain its hold over the masses anywhere without the aid of outward manifestations, rites, ceremonies, and appeals to the senses.</p>
+<p>Early Buddhism was, as we have already shown, vehemently opposed, not only to all sacerdotalism, but to all merely external ritualistic and ceremonial observances. It swept away the whole Vedic ritual—the whole sacrificial system of the Brahmans ; it rejected all penitential austerities and painful bodily mortifications; it denounced every form of superstition, idolatry, and priestcraft ; it maintained that to lead a life of purity and high morality was better than all the forms and ceremonies of religion.</p>
+<p>But the very vehemence of its opposition tended to bring about a reaction. Indeed, the history of all religious movements proves that the teaching of extreme doctrines of any kind is almost invariably followed by a Nemesis, though the teacher of them may himself not live to see it.</p>
+<p>At the outset a reformer of the ultra type is sure to gain adherents by his enthusiasm and earnestness, as well as by his ardour in condemning abuses, but a time is almost certain to come when his followers will themselves lapse into the identical practices which it was his great object to denounce.</p>
+<p>At all events, it is well known that in the present day the Buddha’s followers have invented a mass of complicated forms and ceremonies wholly out of keeping and incompatible with the purer and simpler system which he himself sought to establish.</p>
+<p>In point of fact the Buddha in promulgating his creed did not take into account the impossibility of eradicating certain deep-seated cravings inherent in human nature, which every religion aiming at general’ acceptance must reckon with and satisfy :—for example, the craving for the visible, for the audible, and for the tangible; the craving for some concrete impersonation of infinite goodness and power ; the craving for freedom from personal responsibility and for its transference to a priesthood; the craving for deliverance from the pains and penalties of sin; the craving for an infallible guide in all matters of faith and doctrine.</p>
+<p>Later Buddhism, on the other hand, set itself to satisfy these longings—these ineradicable yearnings of the human heart. It felt that it could not establish itself on a firm foundation without hierarchical organizations, and it could not maintain these without external forms, ceremonies, and ritual observances. It therefore turned the simple monastic brotherhood into a caste of priests, and it attracted and gratified the senses of unthinking multitudes by a great variety of religious rites, usages, and symbols, many of which are quite unique, while nearly all are accompanied with superstitious practices implying an amount of ignorance and credulity on the part of the people, quite unparalleled.</p>
+<p>This corrupt phase of Buddhism is especially dominant in Tibet, Mongolia, and Northern countries. In real truth it might be affirmed of every Buddhist in Tibet that religious superstition colours all his thoughts, words, and deeds. It is interwoven with the tissue of his daily life, and is part and parcel of his worldly occupations, It is equally part and parcel of the national life, and enters into every Government transaction. Furthermore, it is fostered by art and science, and ministered to by painting and sculpture. Nay, it is stamped on Nature itself. It is impressed on rocks, stones, and trees. It finds its way to the summit of snowclad mountains, to the recesses of inaccessible ravines, and to the extremities of remote deserts.</p>
+<p>To crown all, it might be affirmed that in Tibet religious superstition goes on by machinery, quite independently of the human will. It is kept in continual activity, night and day, by the flapping of flags, and by the revolution of innumerable wheels and cylinders, which are acted on by the forces of wind and water.</p>
+<p>It may easily, therefore, be imagined that to give an exhaustive account of all the ceremonies and superstitious practices of Tibetan, or, as it may be called, Lamistic Buddhism, would require the command of unlimited time. They have been treated of by Koeppen in his second volume, and by Schlagintweit in his ‘Buddhism in Tibet,’ and have been illustrated by descriptions in Huc’s travels’, in Markham’s account of the travels of Bogle, Turner, and Manning, and in the recent narrative of Mr. Sarat Chandra Das’ Journey. All I can attempt is to give a concise account of some of the chief Laimistic observances, taking the books just named as my authorities, and adding whatever information I have been able to collect myself from other sources, while travelling in Buddhist countries.</p>
+<p>We must, however, guard against the notion that ceremonial observances are confined to Tibet and Northern regions. They are now more or less prevalent in Burma and Ceylon, which have adopted much of the Maha-yana system, and to these countries we must give our first attention. Even the ceremonies now observed at the reception of novices and monks in Burma and Ceylon are less simple than the early admission-forms already described (pp. 77, 78, 256).</p>
+<p>Of course every novice has to cut off his hair. He does this to prove that he is ready to give up the most beautiful and highly-prized of all his personal ornaments for the sake of a religious life.</p>
+<p>But other forms have to be gone through in the present day, and I now give an account of the admission-ceremony of a novice—as performed in Burma—based<sup id="fnref:p346-1"><a class="footnote-ref" href="#fn:p346-1">1</a></sup> on the description in the third chapter of Shway Yoe's interesting volume called ‘the Burman,’</p>
+<p>It is well understood that, according to the strict letter of the law (p. 77 of the present Lectures), a boy ought not to be admitted to the novitiate until he is fifteen, but in modern times, the admission often takes place at twelve or even eleven years of age, the belief being that until a boy is so admitted he cannot claim to be more than an animal</p>
+<p>The first point to be noted is that his admission involves the dropping of his secular name, and the receiving of another title to mark that it is then possible for him to escape the suffering of life. As he is sure to have been a scholar or pupil in a monastery (Kyoung) before applying to be admitted as a novice, he has learnt beforehand all the forms of worship and much that will be required of him during his monastic life; for instance, that he is to address senior monks in a particular manner and to wait upon them respectfully; that he is to walk through the streets keeping his eyes fixed on the ground, without gazing about, even if he have to pass a pageant or attractive spectacle of any kind ; that he is to wear his garments in the prescribed fashion ; that he is to eat with moderation and dignity.</p>
+<p>On the day appointed for the induction-ceremony, the young neophyte dresses in his gayest clothes, and mounted on a pony, passes at a foot’s pace through the town or village. A band of music goes before him, and all his friends dressed in their best garments,<sup id="fnref:p347-1"><a class="footnote-ref" href="#fn:p347-1">2</a></sup> follow in a crowd, the young men dancing and singing, the girls smiling and laughing. Thus he proceeds in procession to the houses of his relations, to bid them farewell. Of course the introductory observance is intended as a kind of dramatic imitation of Gautama Buddha's celebrated abandonment of his own family and worldly associates, called the Mahabhinishkramana, ‘the great going forth from home’ (see p. 28 of this volume). When the round of visits is finished, the would-be novice turns back with all his companions to his parents’ house. There he finds a large number of persons assembled, and among them the Head of the monastery, with several of his brother monks. These are seated on a raised dais in front of which are the offerings intended for presentation to them, consisting of fruit, cooked food, yellow cloth, etc.</p>
+<p>The monks (‘Talapoins’) seated in a row, carefully hold up their large fan-like screens to shut out the female portion of the assemblage from their view. Portions of the Vinaya (p. 62 of this volume) are then recited, after which the would-be novice is made to throw off all his fine clothes and bind a piece of white cloth round his loins. Then his hair is cut off close, and his head is carefully shaved and washed. Next he is taken to a bath, and after immersion in pure water, is brought once more, partially clothed, before the assembled monks. Prostrating himself three times before them, he raises his hands in reverence, and, using the regular Pali form of words, asks to be admitted to the holy brotherhood. Upon that the Head of the monastery presents him with the yellow monastic garments, These are duly put on, and the mendicant’s bowl is hung round his neck. The ceremony concludes by the formal announcement of his having become a member of the monastery.</p>
+<p>The present admission-ceremony in Ceylon appears to be of a simpler character. In fact it differs little from the ancient form. Those boys who are destined for the novitiate usually begin their connexion with the monastery to which they intend to belong by first becoming pupils in the monastery-school. The devotion of the monkhood to the education of mere boys was perhaps one of the best results of the progress and development of Buddhism. In monasteries, all boys may learn to read and write’. There also they - gain some experience of monastic duties and requirements, so that when the time comes for any pupil to enter the novitiate, his preparedness is taken for granted. He merely makes known his intention to a superior or senior monk. Then having shaved his head, and undergone the ceremony of bathing, the applicant, who has furnished himself with the proper yellow robes, presents them to the superior monk, and requests to be allowed to receive them again that he may become a novice. Next, on his reciting the three-refuge formulary, and the ten prohibitions, he is permitted to take back the monkish garments and to put them on. He is then formally admitted, and his admission announced to the other members of the monastery<sup id="fnref:p349-1"><a class="footnote-ref" href="#fn:p349-1">3</a></sup> (Hardy’s Eastern Monachism, p. 23). It may be noted that the monkish garments do not include a headcovering as in Northern countries.</p>
+<p>As to the ceremony of admission to the full monkhood, it differs so little from the ancient rite (described at p. 79), that no further description need here be given.</p>
+<p>With regard to the religious services performed in the monastic institutions of modern times, they are, of course, a great advance on the simple formularies used in early days, before the establishment and organization of large monasteries.</p>
+<p>The earlier and purer Buddhism, as we have seen, had only one religious formula, and that was a simple expression of veneration for the three jewels—the Buddha, his Law, and his Order of Monks (p. 78).</p>
+<p>Any form of worship was altogether out of place, if not a mere mockery, when there was no supreme Being to worship; when the Buddha himself, who never claimed to be more than a perfected man, had passed away into non-existence, and when all that he left behind was the great ideal of his own memory, to be venerated and imitated.</p>
+<p>When, however, monastic establishments were organized and the doctrine became developed, a great development of worship took place.</p>
+<p>To illustrate this I submit a description of daily life in a Burmese monastery, based on the information given by Shway Yoe (p. 307), and often using his words.</p>
+<p>It appears that every monastic community in Burma is roused a little before daylight by the sound of a big bell, beaten with a wooden mallet. Each monk has then to rise, rinse out his mouth, wash his hands and face, arrange his dress (the same in which he has slept all night) and recite a few formularies, among which is one to the following effect :—‘ How great a favour has the Lord Buddha bestowed upon me in manifesting to me his law, through the observance of which I may escape the purgatorial penalties of hell and secure salvation!’ All the members of the fraternity then station themselves before the image of the Buddha, with the Abbot at their head, and the rest of the brotherhood, full monks, novices and scholars, according to their order. This done, they proceed to intone the morning service. At its conclusion each stands before the Head of the monastery, and pledges himself to observe during the day all the rules and precepts incumbent upon him. They then separate—the pupils and novices to sweep the floor of the monastery, bring drinking water, filter it, etc., the more advanced novices and full monks to tend the sacred trees; the elders to meditate in solitude on the miseries of life, such meditation being beyond all other actions meritorious. Some gather flowers and offer them before the relic-shrine (Dagaba).</p>
+<p>Then comes a repast, preceded by a grace to the effect that the food is eaten to satisfy bodily wants, not to please the appetite; that garments are used to cover nakedness, not for vanity; that health is desired to give strength for the performance of religious worship and meditation. After the meal, all devote themselves to study or to teaching. Then arranging themselves in file, they set out with the Abbot at their head to receive their food (not beg). Silently they move on through the streets, fixing their eyes steadily on the ground six feet before them, meditating on the vanity and mutability of all things, and only halting when a layman emerges from some door to pour his contribution of rice or fruit or vegetables into their alms-bowls. The gift received, not a word or a syllable of thanks is uttered; for is it not the receivers who confer the favour and not the givers? In this way they circle back to the monastery.</p>
+<p>On their return from their perambulation a portion of the food is offered to the Buddha, and then all proceed to eat the remainder, consisting perhaps of cooked rice, boiled peas, fish, cocoa-nut cakes, cucumbers, or even curried flesh and fowl, usually wrapped separately in plantain-leaves. Next the bowls are washed, and a few hymns are chanted before the Buddha’s image. During the succeeding hour the boy-scholars are allowed to play about, while the monks pass their time in conversation, and the Abbot receives people who come to pay their respects. All visitors prostrate themselves before him three times, once for the Buddha, once for the Law, and once for the Monkhood, The Abbot in return says: ‘May the supporter’ (so he calls all laymen ; compare p. 89), ‘as a reward for merit, be freed from the three calamities (of war, pestilence, and famine)!’ At about half-past eleven the last regular meal of the day is eaten. Monks are forbidden to eat after noon. When the mid-day meal is over, all return to work. Some undertake the teaching of the boy-scholars. Others read the texts of the Tri-pitaka with their commentaries, or superintend the writers who are copying manuscripts. Some of the older members of the monastery talk with the idlers, who are to be found lounging about the precincts, and some sink into deep meditation, which probably ends in deep sleep.</p>
+<p>Yet this profound meditation is believed to be all important, for is it not the path to Arhatship, to Nirvana, and to the acquisition of supernatural faculties (see p. 245)? Other monks tell the beads of their rosaries and repeat the prescribed formularies, such as: ‘ All is changeful, all is sorrowful, all is unreal,’ followed by invocations to the three holies (see p. 175). Between three and four o’clock the lessons are finished, and the scholars perform any domestic duties required in the monastery. This is the chief return for the teaching they receive. Then most of the pupils go to their own homes for dinner. As to the youthful novices or junior monks, these are all obliged to fast like the full monks. Many of them go out with some of the senior monks for a solemn walk. Then at sunset the far-reaching notes of the bell summon the walkers back to the monastery. All must be within the walls before the sun goes down. The day’s duties now draw to a close. The boy-pupils are made to repeat all they have learned during the day, and some of the Pali rituals are chanted ‘with spasmodic energy. At half-past eight or nine there are further recitations before the image of the Buddha. All assemble, as in the morning, and together intone the hymns. When the last sound of the chant has died away, one of the novices stands up and proclaims the hour, day of the week, day of the month, and number of the year. Then all bow before the Buddha’s image, and thrice before the Head of the monastery, and retire to rest (see Shway Yoe’s ‘Burman’).</p>
+<p>It is noteworthy that severe asceticism and painful austerities—as practised among the Hindits from the earliest times up to the present day (described at pp. 228-230 of this volume)—form no part of the duties of Buddhist monks; for Buddhism has never sanctioned bodily torture, as Brahmanism has done.</p>
+<p>We now pass on to a description of the observances usual during the period of Vassa (see pp. 82-84).</p>
+<p>Mr. Dickson has given us some valuable notes on the method of keeping this season in Ceylon, and T venture to found a short narrative on the information he has communicated 1.</p>
+<p>It seems that the villagers of Ceylon esteem it a privilege and a work of great merit to send for one or two monk-priests from a monastery and to minister to their wants, as well as listen to their preaching and recitations during Vassa.</p>
+<p>The season begins on the fifteenth day of the eighth month ; that is, on the day of full moon in the month Ashadha (June, July). Sometimes two or three villages join in inviting a monk-priest to live with them for the whole three months. They prepare a chamber for his sleeping accommodation, a room for his meals, a temporary chapel for the reception of the Buddha's image, of the relic-casket and of the sacred books, and a place in which he can recite the law and explain it.<sup id="fnref:p354-1"><a class="footnote-ref" href="#fn:p354-1">4</a></sup></p>
+<p>On the first day of Vassa the villagers put on their holiday dresses, and set off with music, dancers, singers, and flags for the monastery, where the priest, whom they desire to invite, resides. Thence they conduct him in procession to their homes. His first act, after his arrival, is to set up the image and arrange the relic-casket and books. An altar is placed in front of the image, and on this the people proceed to make their offerings of flowers and perfumes. Next every villager contributes something for the priest’s food, such as tea, sugar, honeycomb, orange-juice, and the like. ‘The priest, in return, pronounces a benediction, and says :— ‘ By virtue of this first offering made for the sake of the Buddha, who is like unto the sun of gods and men, and by virtue of this second offering made to the monkhood, which is like a field of merit, may you Henceforth be delivered from the evils of birth in the place of torment, in the world of beasts, in the world of ghosts, and in the world of demons, and inherit the bliss of those who ascend and descend through the worlds of gods till you are born again in the world of men (see p. 21)!’</p>
+<p>Then the monk-priest proceeds to the preachingchamber, in the middle of which is a chair with a cushion. He takes his seat, and, holding a screen before his face to prevent his attention being distracted, commences his recitations. The people sit on the floorthe men on one side, the women and children on the other. First he repeats the three-refuge formula (p. 78) and the five prohibitions (p. 126), the people repeating after him. Next he recites some favourite passage from the discourses of Buddha, the one generally selected being the Nidhi-kanda Sutta (see p. 129). Tf any listener interposes a remark, or hints that he does not understand, the priest explains the meaning. The people then make obeisance and depart.</p>
+<p>The monk-priest next repeats to himself the appointed Pirit for the first day of Vassa—namely, the Mangala-sutta, Ratna-sutta, and Karaniya-metta-sutta (see p. 318), after which he retires to rest for a few hours. Rising before daybreak, he meditates on the virtues of Buddha, on goodwill towards all living beings, on the impurities of the body, and on death, walking up and down in his own chamber, or in any place suitable for perambulation. Next he goes to the temporary chapel, and prostrating himself before the shrine, says, ‘I worship continually all the relic-shrines, the sacred Bodhi-tree, and the images of Buddha. I reverence the three Jewels’ (see p. 175). He then arranges his offering of flowers, and places these with a small portion of his morning meal on the altar. His meal being concluded, he teaches the children of the villagers, or he prepares for the mid-day and evening preaching (bana).</p>
+<p>These preachings are generally well attended, especially on the four Poya days (p. 257). On the new-moon and full-moon days, the priest must go to the nearest monastery and join in the Patimokkha (see p. 84); and on the full-moon day, which terminates the three months of Vassa, he must go there again as before, but on that occasion, addressing the assembled monks, he must say :—‘ Venerable Sirs, I have duly finished the Vassa; if you have any doubt about it, speak, and tell me in what I have erred.’ If no one speaks he is held to have fulfilled his duties faultlessly. Then returning and taking with him a second priest, the two together perform the Ratri-bana or mid-night service, which concludes the ceremonies of Vassa. Two pulpits, made of four upright posts, supporting small platforms, are erected, and the people from the neighbouring villages, dressed in their holiday attire, attend in large numbers. These nocturnal recitations are commonly continued for about five hours.</p>
+<p>Some account should next be given of the ceremony called Pirit, which is performed in Ceylon and Burma during Vassa, and also at other times. The name Pirit is corrupted from the Pali paritta, which again is supposed to be connected with Sanskrit paritra or paritrana, ‘protection'.’ We must premise that this ceremony had its origin in the fear of evil spirits and demons everywhere prevalent in the East (see p. 218); but it must be borne in mind that Buddhism recognizes no order of beings, called demons, created by God, and eternally separate in nature from men.</p>
+<p>Demons are beings who are regarded as created by men, rather than by God; for they may have been men in their last state of existence and may become men again (see p. 122). They are, however, represented as cherishing spiteful and malevolent feelings against the superior race to which they once belonged; and all kinds of safeguards and counteracting influences<sup id="fnref:p357-1"><a class="footnote-ref" href="#fn:p357-1">5</a></sup> are thought to be needed to protect human beings from their malignity.</p>
+<p>This is quite in keeping with the Hindi theory, which holds that when a man addicted to any particular vice dies, his evil nature never dies, but assumes another personality and lives after him as a demon. And this applies equally to women, so that the re sulting demons may be of either sex, and the female is held to be more spiteful than the male.</p>
+<p>The most effective of all safeguards against the machinations of such malignant beings, is believed to be the recitation or intoning of the Buddha’s Law, and especially of the Sutta (Sttra) division of it already described (p. 62). And of this division there are choice portions—twenty-nine in number !—supposed to possess greater prophylactic potency than other portions. Collectively, they constitute what is called the Pirit, and of these, three are most commonly recited :—the Mangala-sutta, the Ratna-sutta, and the Karaniya-metta-sutta. Part of the first of these has been already given (at p. 129 of this volume).</p>
+<p>Part of the second or ‘Jewel’ Sutta (translated by Childers) runs thus :—<sup id="fnref:p358-1"><a class="footnote-ref" href="#fn:p358-1">6</a></sup></p>
+<p>‘Whatsoever treasure exists here or in other worlds, whatsoever glorious jewels in the heavens, there is none like Buddha.</p>
+<p>‘Buddha is this glorious jewel. May this truth bring prosperity! There is nought like this doctrine. The Law is this glorious jewel. May this trath bring prosperity! ‘ The disciples of Buddha, worthy to receive gifts, the priesthood is this glorious jewel. May this truth bring prosperity ! ‘ Their old karma is destroyed, no new karma is produced. Their hearts no longer cleaving to future life, their seed of existence destroyed, their desires quenched, the righteous are extinguished like this lamp. The priesthood is this glorious jewel. May this truth bring prosperity! Ye spirits here assembled—those of earth and those of air—let us bow before Buddha—let us bow before the Law—let us bow before the Monkhood.’</p>
+<p>Part of the third or Karaniya-metta-sutta runs as follows :— This is what should be done by him who is wise in seeking his own good, Contented and cheerful, not oppressed with the cares of this world, not burdened with riches, tranquil, discreet, not arrogant, not greedy for gifts, let him not do any mean action for which others who are wise might reprove him. Let all creatures be happy and prosperous; let them be of joyful mind. Let no man in any place deceive another, nor let him be harsh towards any one; let him not, out of anger or resentment, wish ill to his neighbour. As a mother, so long as she lives, watches over her child, her only child, so among all beings let boundless goodwill prevail. Let goodwill without measure, impartial, unmixed with enmity, prevail throughout the world, above, below, around.</p>
+<p>The Rev. D. J. Gogerley witnessed the performance of a great Pirit ceremony in Ceylon (Hardy's Monachism, p. 240). Taking his account and that of Mr. Dickson, I have compiled the following brief description of the Maha-bana Pirit, &lt; great Pirit recitation’ :—</p>
+<p>So soon as the sun has set crowds of people arrive at the Recitation-Hall, bringing oil-lamps made out of cocoanut-shells. The Hall is decorated, and a canopy, shaped like a pagoda, is erected over the pulpits, which are placed on a raised platform. When darkness supervenes a blaze of light illuminates the Hall. A relic of the Buddha is deposited on the platform, and a sacred thread is fastened round the Hall, one extremity of it being brought close to the relic and to the Reciters. On the morning of the next day, the recitations begin. One of the Reciters repeats the three-refuge formula, and the five commandments (see pp. 78, 126). Then incense is burnt round the platform, and the musicians outside the Hall strike up a lively air. Next, the formula of ‘the twelve successive causes of existence’ (see p. 102) is intoned, and a hymn of victory chanted.</p>
+<p>The recitation of the Pirit continues uninterruptedly, day and night, for seven days. Twenty-four priests are employed, two of whom are constantly seated on the platform and engaged in reciting. Moreover three times in each day—at sunrise, mid-day, and sunsetthey all assemble together and chant in chorus. Of course, when the recitation of the Suttas constituting the Pirit is concluded, it is recommenced, and in this way all the Suttas are recited again and again. On the morning of the seventh day a messenger is sent to a neighbouring temple to invite the attendance of the gods. Then by a stretch of the imagination certain of the gods and spirits are believed to answer the summons, and on their supposed arrival, the protective Suttas are chanted more energetically than ever till the morning of the eighth day, when a benediction concludes the ceremony, and offerings of robes are made to the priest-reciters.</p>
+<p>We now pass on to Tibet and Mongolia.</p>
+<p>The ceremonies of admission to the monkhood in those countries do not deviate sufficiently from the practices just described to require special notice.</p>
+<p>With regard, however, to the dress of Lamistic monks after their admission to the Order, the ancient rule, as we have seen, obliged them to wear only three garments of a dirty yellowish colour, made out of rags, or picked up in cemeteries or on dust heaps. But the necessities of a colder climate have compelled the Lamas to increase their official vestments, and the higher Lamas sometimes wear bright silken robes enriched with ornament. The law is sufficiently obeyed by putting a patch or two at one corner.</p>
+<p>A full equipment is supposed to consist of an under vestment, a sort of tunic worn over it, a mantle, a kind of scarf worn over the left shoulder, a loose robe brought round over the same shoulder, and a cap'. The right shoulder is rarely bare, as it generally is in Southern Buddhist countries.</p>
+<p>The colour of these six articles of clothing, especially of the cap, is yellow or red, according to the sect to which a monk belongs.</p>
+<p>The cap is an important mark of sectarian difference, and is of various forms, and when it has five points, has been compared to a bishop’s mitre, but the five points really denote the five Dhyani-Buddhas and their Bodhi-sattvas.<sup id="fnref:p361-1"><a class="footnote-ref" href="#fn:p361-1">7</a></sup></p>
+<p>Part of every full monk’s equipment in Tibet is a peculiar instrument, made of bronze or other metal, and called a Dorje (Sanskrit Vajra, ‘a thunderbolt’), the employment of which for religious objects is peculiar to Northern Buddhism. It is shaped like the imaginary thunderbolt of the gods Indra and Siva—that is, it consists of a short bar, about four inches long, the two extremities of which swell out in globular form, or like small oval’ cages formed of hoops of metal. The original Dorje is supposed to have fallen direct from Indra’s heaven, and to have been preserved in a monastery near Lhissa, called Sera (pp. 278, 442). According to another legend, the original instrument belonged to Gautama Buddha himself, and on his passing away into non-existence, transported itself through the air from India into Tibet. The consecrated imitations of it are innumerable. Their primary use is for exorcising and driving away evil spirits, especially in the performance of ceremonies and repetition of prayers—the instrument being then held between the fingers and thumb and waved backwards and forwards, or from side to side.</p>
+<p>The efficacy of the Dorje in securing good fortune and warding off evil influences of all kinds is supposed to be of wide application. The idea was really borrowed from Saivism or from the Tantra system, introduced through Nepal by the Red sect. It is easy to understand the enormous’ power supposed to belong to a priesthood which claimed to be the wielders of a formidable thunderbolt, sent to them directly from heaven.</p>
+<p>No wonder that the original Dorje preserved at the Sera monastery has become an object of actual worship. According to M. Hue, countless pilgrims prostrate themselves before it; and at the New Year's festival, on the 27th day of the first month, it is carried in procession with great pomp to Lhassa,—to the two centres of Lamism—Potala and La brang. On its way there, the mystical implement is adored by the whole population, male and female (ii. 221).</p>
+<p>Below is an engraving of a Dorje which I brought from Darjiling.</p>
+<p>It should be mentioned that the fierce Bodhi-sattva Vajra-pani (see p. 201 of this volume) is represented holding a similar Dorje in his right hand in his character of -subduer of evil spirits. In some representations the evil demons are denoted by serpents.</p>
+<p>Another important part of a full monk’s equipment in Tibet is the Prayer-bell (called Drilbu) employed at the performance of daily religious ceremonies, and rung to accompany the repetition and chanting of prayers, or to fill up the intervals of worship. It often has half a Dorje as a handle, or the handle is ornamented with various mystical symbols carved on it. The object of ringing bells during worship is to call the attention of</p>
+<p>T Y2. the beings who are worshipped, or to keep off evil spirits by combining noise with the waving of the Dorje in the handle.</p>
+<p>The bell here represented was brought by me from Daryjiling.</p>
+<p>The bells used in Burma are described at p. 526.</p>
+<p>Other religious implements used by novices and lay-brethren, as well as by full monks, are prayer-wheels, prayer-cylinders, rosaries, amulets (see p. 358), drums (see p. 385), and the Phurbu or Phur-pa (pp. 351, 352)-</p>
+<p>As to the daily religious services and ceremonies performed by Monks in Tibet and Mongolia, these, of course, are far more ritualistic than in southern Buddhist countries. It has already been explained (at Pp. 202, 225) that certain abstract essences or mystical forms of the Buddha, called Dhyani-Buddhas, were imagined to exist, and these had their concrete energizing vice-gerents called Bodhi-sattvas—beings who received adoration as if they were actually gods. In Tibet the Bodhi-sattva Avalokitesvara, and the canonized reformer Tsong Khapa, and other supposed saints, became prominent objects of religious worship. Then, in process of time, a complicated ceremonial was developed, which, as we shall see (p. 338), has much in common with the ritual of Roman Catholic Christianity.</p>
+<p>The language employed in the religious services of the Lamistic Hierarchy, whether in Tibet, Mongolia, or in the Lama monasteries of China and Manchuria, is Tibetan. In fact, Tibetan is to the Lamistic Church what Latin is to the Romish. It is the sole orthodox language of religion and religious ceremonial.</p>
+<p>According to Koeppen, only one Mongolian Lamamonastery (and that established at Peking) has the right to perform religious services in Mongolian instead of in Tibetan?.</p>
+<p>Dr. Edkins, however, states that there is a temple (called Fa-hai-si) near the hunting-park, in which the Manchu language is employed instead of Tibetan. (Chinese Buddhism, p. 406.)</p>
+<p>Without doubt the acquisition of some knowledge of the Tibetan language is incumbent on every Lama.<sup id="fnref:p365-1"><a class="footnote-ref" href="#fn:p365-1">8</a></sup> Nevertheless, few, except in Tibet, really understand it. They simply repeat the usual prayers and formularies. mechanically’.<sup id="fnref:p366-1"><a class="footnote-ref" href="#fn:p366-1">9</a></sup></p>
+<p>It appears that the Lamistic priests assemble three times a day to go through the prescribed ritual—at sunrise, at mid-day, and at sunset. We read that, before commencing the service, they enter the temple or hall of worship in procession and seat themselves on low seats in long rows. These are placed the whole length of the hall, from the entrance-door to the altar, being divided in the middle by a passage. At the further extremity, close to the altar, are two raised thrones for the Head Lamas—a five-cushioned one on the right for the Abbot and a three-cushioned one for the Vice-Abbot.</p>
+<p>When all have seated themselves, the choir-master or precentor gives a signal with a bell, Then the prayer-formularies are recited or chanted, certain passages out of the Law are intoned and certain litanies sung, sometimes in loud tones, accompanied by noisy music or by clapping of hands, and generally in unison, though occasionally verses are sung alternately with responses.</p>
+<p>Then at other times a sentence of the Law is repeated by each monk in turn; or a chant is set up consisting of such words as: Praise be to the Buddha! or praise be to some Bodhi-sattva! followed by a recital of all his names, titles, and epithets; or mystical sentences and syllables are ejaculated. The result is said to be a chaos of voices and a deafening confusion of sounds.</p>
+<p>The chief instruments used in the services are a spiral shell, a long trumpet of copper or brass (sometimes more than ten feet long), a large drum, flutes, cymbals, and horns—the last being sometimes made of the thigh-bones of human beings},</p>
+<p>The ritual is imposing, and still more so when a living Buddha is present. It has been described by M. Hue, and I here give the substance of his account 2.<sup id="fnref:p368-1"><a class="footnote-ref" href="#fn:p368-1">10</a></sup><sup id="fnref:p368-2"><a class="footnote-ref" href="#fn:p368-2">11</a></sup> in little accord with the gravity of the psalmody. The result is a stunning noise of bells, cymbals, drams, tambourines, conch-shells, trumpets, and pipes. Each musician sounds his instrument with a sort of fury, and each strives to outdo his neighbour in the noise he can produce. (Huc’s Travels, i. 88, abridged.)</p>
+<p>One important element in some Tibetan religious services is the consecration and distribution of holy water and grain by the chief Lamas.</p>
+<p>Perfumes, too, are burnt, and censers containing incense are swung backwards ahd forwards during the ceremonies.</p>
+<p>Then, again, some Lamistic ceremonials include the drinking of tea poured into little cups, kept in the breast-pockets of the monks’ robes, and replenished two or three times during the service.</p>
+<p>Sir Richard Temple (Journal, ii. 208) thus describes a tea-drinking ceremonial at which he was present, at the monastery of Pemyangchi in Sikkim (see p. 298 of these Lectures).</p>
+<p>The priests and monks, some thirty-five in all, were drawn up in full robes to receive us. Then the officials of the monastery were introduced —the steward, the rod-bearer, the deputy master, and lastly, the master. A procession was quickly formed, which we followed into the chapel, where they all took their accustomed seats, while we sat on places prepared for us. The interior of the chapel seemed an odd place for this, but we were told that it was the correct ceremonial. A chant was begun, which lasted some ten minutes, as a sort of grace, and then tea was handed round—first to us, next to the priests, and lastly to the monks. A short chant followed, and then the procession preceded us out of the chapel.</p>
+<p>In the picture which accompanies Sir Richard's description, all the monks have head-coverings, some of which are like caps or hats of a high sugar-loaf shape, while others have several points like episcopal mitres (see p. 321). -</p>
+<p>The monks of Sikkim are generally of the Dugpa sect ', and wear red caps (see pp. 273, 298).</p>
+<p>When Dr. Watt was in Ladak, he was present at a service performed by a number of monks belonging to both sects, who seemed to fraternize very amicably. All the monks of the red sect took up a position on one side of the chapel, while those of the yellow sect ranged themselves on the opposite side. The two sects entered together, as usual, in procession, and part of the ceremonial—as in that witnessed by Sir Richard Temple—consisted in drinking tea from little cups taken from the folds of their robes, arid put back again, to be again taken out and replenished ; and this, too, without interrupting the continuous repetition of prayers, chants, and formularies 2,</p>
+<p>M. Hue also describes a ‘ Tea-general’ ceremony after morning service in a temple. Each monk drinks in silence, carefully placing his scarf before his cup, as if to prevent the sight of the apparent incongruity of drinking tea in such a sacred spot (ii. 57).</p>
+<p>Another instance of tea-drinking as an element in Lamistic ceremonial, occurs in Mr. Sarat Chandra Das’ highly interesting account of the ceremony of his presentation to the Dalai Lama at the palace-monastery of Potala, in Lhassa, on June To, 1882. I<sup id="fnref:p370-1"><a class="footnote-ref" href="#fn:p370-1">12</a></sup><sup id="fnref:p370-2"><a class="footnote-ref" href="#fn:p370-2">13</a></sup> venture to give the substance of it in an abbreviated form and not quite literally '.</p>
+<p>An account of other presentations both to the Dalai Lama and Tashi Lama will be given in a future Lecture (see pp. 439, 444, 447).<sup id="fnref:p371-1"><a class="footnote-ref" href="#fn:p371-1">14</a></sup> line one after another. Walking very gently, we proceeded to the middle of the audience hall—a spacious apartment supported by three rows of four wooden pillars. The walls had paintings of the exploits of Buddha, of Chanrassig!, Tsong Khapa, and other celebrated saints, besides images of the successive incarnations of the Dalai Lama. As soon as we had entered the official scarf-collectors received the<sup id="fnref:p372-1"><a class="footnote-ref" href="#fn:p372-1">15</a></sup><sup id="fnref:p372-2"><a class="footnote-ref" href="#fn:p372-2">16</a></sup> princely child possessed a really bright and fair complexion, with rosy cheeks, His eyes were large and penetrating. The contour of his face was remarkably Aryan, though somewhat marred by the obliquity of his eyes. The thinness of his person was probably owing to the fatigues of the court-ceremonies, religious duties, and ascetic observances, to which he had been subjected since taking the vows of monkhood. Remembering the stories about the freaks of fortune, which had lately brought him to this proud position, and had compelled his predecessors to undergo untimely transmigrations, I pitied his exalted rank : for who knows whether he will not be forced to undergo another transmigration before reaching his twentieth year }</p>
+<p>When all were again seated after receiving the Dalai Lama’s benediction, the Sol-pon Chhenpo poured tea in his Holiness’ golden cup from a golden tea-pot, while four assistant Sol-pons poured tea in the cups of the audience, consisting of the head Lamas of Mern monastery and ourselves, Before the Grand Lama lifted his cup to his lips, a grace was solemnly said, beginning with ‘Om ah Him’ thrice chanted, and followed by a prayer to the following effect :—‘ Never even for a moment losing sight of the three Holies, always offer reverence to the Tri-ratnas ; let the blessings of the three be upon us.’ Without even stirring the air by the movements of our limbs, we slowly lifted our cups to our lips, and drank the tea—which was delicious—taking care to make no sound with our lips. Three times was tea served, and three times we emptied our cups, after which we put them back in our breast-pockets. Then the Sol-pon placed a golden dish full of consecrated rice in front of his Holiness, which he only touched. The remainder was distributed among those present. I obtained a handful, which I carefully tied in one corner of my handkerchief. The following grace was then uttered by the assembled monks, with much gravity :—‘ The most precious Buddha is the most perfect and matchless teacher ; the most unerring guide is the Saigha ; the most infallible protection is in the sacred Dharma. We offer these offerings to these three objects of refuge. Reverence be to each of them!’</p>
+<p>Mr. Sarat Chandra Das also witnessed at the same time the performance of a remarkable ceremony for the translation of the soul of a chief Lama or Khanpo to one of the heavenly mansions,</p>
+<p>It appears that a certain well-known Khanpo had died of small-pox. He was one of the most distinguished scholars of Tibet, and held the highest position in the Court of Potala. The day on which the ceremony was performed was the twenty-seventh day of this chief Lama’s Bardo (p. 371) ; that is, of the interval of forty-nine days between his death and his translation to another world. (According to Jischke the interval of the intermediate state only lasts for forty days.)</p>
+<p>The Dalai Lama, seated on his throne, chanted a - hymn in a low indistinct voice. Afterwards the assembled monks in grave tones repeated what the Grand Lama had uttered. Then a venerable personage rose from the middle of the first row of seats, and addressing the Grand Lama as the incarnate Lord Chenressig (Avalokitesvara), recited all the many acts of mercy performed by him, as the patron-saint of Tibet, for the benefit of its people. Next, he made offerings of certain precious things (including an imaginary presentation of the seven mythical treasures!) for the benefit of the soul of the late Khanpo, saying :—‘I pray that you may graciously accept these presents for the good of all living beings,’</p>
+<p>Finally, he prostrated himself three times before the Grand Lama’s throne. A solemn pause followed ; after which the audience rose, and the Grand Lama retired. Mr. Sarat Chandra Das goes on to relate that at the end of the ceremony one of the assistant Lamas gave him two packets of pills, and another tied a scrap of red<sup id="fnref:p374-1"><a class="footnote-ref" href="#fn:p374-1">17</a></sup> .silk round his neck. The pills, he was told, were chinlab or blessings, consecrated by the Buddha and other saints; and the consecrated scrap of silk, called sungdi, ‘knot of blessing, was the Grand Lima’s usual return for presents made to him by pilgrims and devotees,</p>
+<p>We may note here that in 1866 the Indian explorer Nain Singh saw the then Dalai Lama. He was a handsome boy about thirteen years old, and was seated on a throne six feet high. He had the Regent on his right hand. He was said to be in his thirteenth transmigration }.</p>
+<p>Dr, Schlagintweit (p. 239) describes a ceremony in which consecrated water (thui) is poured from a teapotlike vessel over a metallic mirror (pp. 458, 463 of these Lectures), which is held so as to reflect the image of Gautama Buddha seated on the altar. This water falls down into a flat vessel containing a bag filled with rice, and is then suitable for ceremonial ablutions.</p>
+<p>Another ceremony (called Nyungne? by Schlagintweit), involving long abstinence, lasts for four days.</p>
+<p>The first and second days are passed in preparations. Those who are to take part in the ceremony rise at sunrise, bathe and prostrate themselves several times before the image of Avalokitesvara. The head Lama then bids them confess their faults, and meditate on the evils resulting from demerit. He next, with his attendants, recites extracts from certain books of confession. This goes on til} ten o'clock, when tea is taken. After this the recitations and prayer-recitals<sup id="fnref:p375-1"><a class="footnote-ref" href="#fn:p375-1">18</a></sup> continue till two o'clock, when a meal of vegetables is eaten. Then comes a pause, but the prayers and readings are afterwards carried on till late at night, tea being handed round at intervals. Before retiring to rest, the head Lama specifies the various duties to be performed by the devotees on the following day, and orders them, as a penance, to sleep in ‘ the lion-posture,’ viz. to hie on the right side, to stretch out the feet and to support the head with the right hand}.</p>
+<p>The third day is the most important, and is passed in rigorous abstinence from all food. No one is even allowed to swallow his saliva, which must be ejected into a vessel placed before him. Not a word must be spoken. Each man prays and confesses his sins, but does so in absolute silence. This continues till sunrise on the fourth day.</p>
+<p>It was at first the rule that repetitions of the Law, confessions of sin (especially the Patimokkha), and some of the chief religious ceremonies (including fasting) should take place, more particularly on the days of new and full moon (called Uposatha, p. 84).</p>
+<p>Thus we read that ‘on the day of full moon Ananda purified himself, and went up to the upper story of his house to keep the sacred day’ (Mahasudassana-sutra, 1-10). This was in conformity with the ancient Brahmanical rule that every new-moon day (Darsa) and every full-moon day (Paurnamisa) should be set<sup id="fnref:p376-1"><a class="footnote-ref" href="#fn:p376-1">19</a></sup><sup id="fnref:p376-2"><a class="footnote-ref" href="#fn:p376-2">20</a></sup> In later times the intermediate quarter-moon days were also held sacred, and so the number of Uposatha days (see p. 84) was increased to four in every month, or once a week. Very strict Buddhists in Tibet eat nothing on these days between sunrise and sunset except farinaceous food with tea (p. 346).</p>
+<p>The laity are invited to join in keeping the Uposatha days, but take no real part in the detail of the services. The same rule applies to all religious ceremonies. Laymen may be present at any rite, but without co-operating in carrying out the ritual. Still, laymen have their own part to perform. They look on—listen, tell their rosaries, and repeat short prayers—such as the ‘ three-refuge’ and ‘jewel-lotus’ formula (pp. 78, 370)—and make declarations to avoid the five great sins (p. 126). Or they walk up to the imagealtar and place offerings on it, or bow before it and receive the Lama's benediction. Theoretically, the laity only exist to honour and support the monkhood, and to be blessed by them in return. At all events a layman’s religion is usually restricted to a very limited range of duty.</p>
+<p>One common way of showing piety ig by walking round temples, monasteries, Stipas, and sacred walls (see pp. 380, 505), from east to west, keeping the right shoulder towards them, and even occasionally measuring the ground with the extended body.</p>
+<p>This last task is by no means a light or easy one. According to M. Hue (i. 202), a whole day scarcely suffices to perform the circumambulation when the monastic buildings and temples occupy an extensive area. People begin at daybreak, and the feat must be accomplished all at one time, without any break, or even a few moments’ pause for taking nourishment. Moreover, the measuring-process must be perfect; ‘the body must be extended to its whole length, and the forehead must touch the earth while the arms are stretched out in front and the hands joined.’ At each prostration a circle must be drawn on the ground with ‘two rams’ horns held in the hands. ‘ It is a sorrowful spectacle, and the unfortunate people often have their ' faces and clothes covered with dust and mud. The utmost severity of the weather does not present any, obstacle to their courageous devotion. They continue their prostrations through rain, snow, and cold. Sometimes they go through the additional penance of carry- _ ing an enormous weight of books on their backs. You meet with men, women, and even children sinking under these excessive burdens. When they have finished their cireumambulation, they are considered to have acquired the same merit as if they had recited all the prayers contained in the books they have carried.’ In point of fact they are generally far too ignorant to be able to read the books, and the carrying of them on their backs is taken as an adequate equivalent.</p>
+<p>The acquisition of merit by circumambulation is not an exclusively Hindi or Buddhist idea. The Holy House at Loretto near Ancona—believed to have been transported there from Bethlehem by angels—is circumambulated by pilgrims on their knees, but keeping the sacred object to the left. Indeed, we may fitly conclude the present Lecture by a comparison between the ritual of Tibetan Buddhism and that of Roman Catholicisma comparison, too, drawn by the Roman Catholic Missionaries themselves:</p>
+<p>‘The cross, the mitre, the dalmatica, the cope, which Grand Lamas wear on their journeys, or when they are performing some ceremony out of the temple; the service with double choirs, the psalmody, the exorcisms, the censer for incense, suspended from five chains, and opened or closed at pleasure; the benedictions pronounced by the Lamas by extending the right hand over the heads of the faithful; the chaplet, ecclesiastical celibacy, spiritual retirement, the worship of the saints, the fasts, the processions, the litanies, the holy water, all these are analogies between the Buddhists and ourselves’ (Hue, ii. 50). To these may be added sacred images, sacred pictures, sacred symbols, relics, lamps, and illuminations ?.</p>
+<p>This is doubtless a true comparison. But it does not follow that the opinion which the missionaries express— ‘ that these analogies are of Christian origin ’—is equally deserving of our assent. No doubt one chief feature of Buddhism, as of Hindiism *, is its receptivity, but may it not be the case that human nature and human tendencies will be found to assert themselves independently in every part of the world, wherever surrounding circumstances are favourable to their development ?<sup id="fnref:p379-1"><a class="footnote-ref" href="#fn:p379-1">21</a></sup><sup id="fnref:p379-2"><a class="footnote-ref" href="#fn:p379-2">22</a></sup></p>
+<p>LECTURE XIII. Festivals, Domestic Rites, and Formularies of Prayer.</p>
+<p>WE must now turn to the consideration of some of the chief festivals, domestic rites, and prayer-formularies of Buddhism—a subject which follows as a natural sequel to the last Lecture.</p>
+<p><em>Scan pages 343–379 of the <a href="https://www.indianculture.gov.in/rare-books/title=Buddhism,_in_its_Connexion_with_Brahmanism_and_.../nid=2308602">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p346-1">
+<p>My quotations from the travels of Huc and Gabet have been made from excellent translations by Mrs. Perey Sinnet and W. Hazlitt, but I have been compelled to abbreviate the extracts.&#160;<a class="footnote-backref" href="#fnref:p346-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p347-1">
+<p>Published by Messrs. Macmillan &amp; Co. Shway Yoe is an assumed name. The author’s real name is Scott.&#160;<a class="footnote-backref" href="#fnref:p347-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p349-1">
+<p>I was told when in Ceylon, that many monasteries in the Kandyan provinces had misappropriated their endowments and dropped the schools, which they were bound to keep up.&#160;<a class="footnote-backref" href="#fnref:p349-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p354-1">
+<p>Notes illustrative of Buddhism as the daily religion of the Buddhists of Ceylon, by J. F. Dickson, M.A. Oxon.&#160;<a class="footnote-backref" href="#fnref:p354-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p357-1">
+<p>This is the derivation given by Childers; one might otherwise have been inclined to suspect some connexion with Preta, a ghost (pp. 121, 219 of this volume). “All spirits here assembled,—those of earth and those of air,—let all such be joyful; let them listen attentively to my words. ‘Therefore hear me, O ye spirits; be friendly to the race of men; for day and night they bring you their offerings, therefore keep diligent watch over them.&#160;<a class="footnote-backref" href="#fnref:p357-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p358-1">
+<p>The texts and commentaries of some of these were collected by M. Grimblot, and translated with notes by M. Leon Feer, in the Journal Asiatique. The Tibetan Pirit is said to consist of only thirteen Suttas.&#160;<a class="footnote-backref" href="#fnref:p358-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p361-1">
+<p>A cold climate necessitates the addition of trousers, and boots and occasionally shoes are worn.&#160;<a class="footnote-backref" href="#fnref:p361-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p365-1">
+<p>This is probably permitted with a view to prevent the study of Mongolian from entirely dying out. It is certain that, although the Buddhist sacred books have long been translated into Mongolian, Chinese, and Tungusic, only the Tibetan texts are esteemed as canonical.&#160;<a class="footnote-backref" href="#fnref:p365-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p366-1">
+<p>The indomitable persevering Hungarian traveller, Alexander Csoma de Karis, already mentioned (at p. 70), was the first European to throw light on the Tibetan language. He had been impelled to acquire it by the task he had imposed on himself of searching out the progenitors of his race. More than eighty years ago he set out on his travels, and his search ultimately brought him to Tibet. There he devoted himself to the study of the Tibetan language and its sacred literature, taking up his abode in the monastery of Pugdal, in defiance of intense cold and other hardships. But his heroic energy did not end there. In 1831 he travelled from Tibet to Calcutta, and in that city, about the year 1834, published his Grammar and Dictionary of the Tibetan language, besides his table of contents of the Kanjur and the extra-canonical treatises. At length fancying himself qualified for the accomplishment of his self-inflicted task, he started off again, and died in Sikkim in April 1842. He is buried at Darjiling. We Englishmen, who ought to have taken the greatest share in these linguistic conquests—so important in their bearing on the interests of our Indian frontier—have hitherto, to our great discredit, almost entirely neglected them. Meanwhile, St. Petersburg and Paris have founded chairs of the Tibetan language, and nearly all that has been effected for promoting the study of Tibetan has been due to Russian and French scholars, and to German and Moravian missionaries, especially to Jéschke and Hyde.</p>
+<p>I am glad, however, to see from the annual address delivered by the President of the Asiatic Society of Bengal, and published in the Report for February, 1888, that this reproach is now being wiped out by our fellow-subjects in India. Babu Pratapa Chandra Ghosha is bringing out in the Bibliotheca Indica the Tibetan translation of the Buddhistie work Prajia-paramita, forming the second division of the Kanjur, while Mr. Sarat Chandra Das, C.LE., is editing the Tibetan version of the Avadana-Kalpalata (a store-house of legends of Buddha’s life and acts), and compiling a Tibetan-Sanskrit-English Dictionary. Great credit is due to our Indian Government for the publication of Jaschke’s Tibetan-English Dictionary.&#160;<a class="footnote-backref" href="#fnref:p366-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p368-1">
+<p>In front of the chief idol, and on a level with the altar, is a gilded seat for the living Buddha or Grand Laima of the Monastery. The whole space of the temple, from one end to the other, is occupied by long low seats almost level with the ground, stretching right and left of the Grand Lima’s throne. These are covered with carpets, a vacant space being left between each row for the Lamas to pass and repass. When the hour of prayer is come, a Lama, whose office it is to ‘summon the choir, places himself in front of the grand entrance of the temple and blows with all the force of his lungs into a conch-shell trumpet, the sound of which is audible for a league round. This effectually rouses the Lamas and calls them together. Each then takes his mantle and official hat of ceremony, and repairs to the interior court. The trumpet sounds again, and when its note is heard for the third time, the great door is suddenly thrown open ; the living Buddha enters, and takes his seat in front of the image on the altar. Then the Lamas, after depositing their red boots in the vestibule, advance towards him barefoot, and adore him by three prostrations. This done, they seat themselves on the long seats according to their dignity, cross-legged and face to face. As soon as the director of the ceremonies has given the signal by tinkling a little bell, everyone murmurs the prescribed prayers, unrolling the formularies on his knees. After this recitation, there is profound silence for a minute. Then the bell is again rung, and a hymn or chant in two choruses begins. The Tibetan prayers, ordinarily arranged in verses, and written in metrical style, are well adapted to harmony ; but sometimes at certain pauses indicated by the rubric, the Lama musicians execute a strain ? As corpses are exposed to be devoured by animals in Tibet human bones are easily obtained for this purpose,&#160;<a class="footnote-backref" href="#fnref:p368-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p368-2">
+<p>As before stated (p. 306, note) I have been compelled to abbreviate the translator’s version and occasionally to vary the expressions, and have therefore felt it right to omit inverted commas.&#160;<a class="footnote-backref" href="#fnref:p368-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p370-1">
+<p>According to Schlagintweit this sect (also called Brugpa, p. 272) are especially worshippers of the Dorje (see P- 322), and are therefore Tantrikas.,&#160;<a class="footnote-backref" href="#fnref:p370-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p370-2">
+<p>This I heard from his own lips, Early in the morning I was informed of the arrival of Chola Kusho, who was ready to take me to Potala for presentation to the Dalai Lama We sallied forth on horseback, with three bundles of incense-sticks in our hands, and a roll of scarves in our breast-pockets, chanting as we went along certain hymns, and particularly the mystic ‘Om mani padme Him.’ In the street we saw o calf sucking milk, and several women fetching water in our direction. My companions were delighted at these auspicious omens. Arrived at the eastern gateway of Potala, we dismounted, and walked up a long hall, on two sides of which were two rows of prayer-wheels, put there to be twirled, on going in and coming out. A young monk now came down to conduct us, and we ascended slowly, looking only on the ground before us. The several ladders which conducted us from one story to another were steep, and placed in dark halls. I counted five, which took us as far as the ground-floor of the Red palace. Half-a-dozen ladders still remained to be scaled. At about eight we reached the top, and there found a number of monks anxiously awaiting an interview with his Holiness, A seat was pointed out to me. A monk sat near me, and smilingly observed that it must have been on account of the sins of my former life that I was born in India, where there is no living Buddha. From the top of the Red palace we enjoyed a grand panorama of Lhassa and its suburbs. Shortly afterwards some Lamas of high rank, dressed in loose yellow mantles, arrived. They entered the hall of reception one after another in solemn array. We remained outside in anxious suspense, fixing our eyes on the entrance door, and expecting to be summoned to his Holiness’ presence. At last, three Limas came towards us and asked us to enter ina&#160;<a class="footnote-backref" href="#fnref:p370-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p371-1">
+<p>The abstract has been made by me from a copy of Sarat Chandra Das’ Report kindly lent to me by Sir Edwin Arnold. But I learnt much from Mr. 8. C. D. in personal conversations. In my numerous quotations I have ventured to make a few alterations in the English. presentation-scarves from our hands. We seated ourselves on rugs, spread in about eight rows, my seat being in the third row, at a distance of about ten feet from the Grand Lama’s throne, and a little to his left. When all were seated, perfect silence reigned in the grand hall The state officials walked from left to right with serene gravity, as became their exalted rank, in the presence of the Supreme Vice-Regent of Buddha on earth. At their head walked the Kuchar Khanpo, who carried in his hand the bowl of benediction, containing the sacred Thui (that is, consecrated water stained yellow with saffron) for sprinkling over the audience. The bearer of the incense-pot, suspended by three golden chains, the carrier of the royal golden tea-pot, and other domestic officials, now came up, and stood motionless as pictures, without looking on either side, but fixing their eyes and their attention, as it were, on the tips of their respective noses, Two large golden lamp-burners, resembling flower-vases, flickered on two sides of the throne. The great altar—resembling an oriental throne, and supported by lions? carved in wood—on which sat his Holiness, a child of eight, was covered with silk scarves of great value. It was about four feet high, six long, and four broad. A yellow mitre-hat * covered the Grand Lama’s head, the pendant portions veiling his ears, and a yellow mantle enveloped his person. He sut cross-legged, with the palms of his hands Joined together to bless us. When it came to my turn I received his Holiness’ benediction, and was able to look upon his divine face. Other Lamas approached him with downcast looks, and resumed their respective seats, not presuming to look up. I longed to linger a few seconds, but other candidates for benediction displaced me by pushing me gently forward. I noticed that the ? This is the Tibetan name of Avalokiteavara or Padma-pani. It - is often spelt Chenresi, or Chenresig, or Chenressig.&#160;<a class="footnote-backref" href="#fnref:p371-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p372-1">
+<p>The Lion is an emblem of the Buddha, and he is called Sakya-sinha, ‘the Lion of the Sakya tribe’ (see PP. 23, 394).&#160;<a class="footnote-backref" href="#fnref:p372-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p372-2">
+<p>See p. 321.&#160;<a class="footnote-backref" href="#fnref:p372-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p374-1">
+<p>See these enumerated at p. 528.&#160;<a class="footnote-backref" href="#fnref:p374-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p375-1">
+<p>See Mr. Clements Markham’s Tibet, p. exiii, apart for special religious observances 2.&#160;<a class="footnote-backref" href="#fnref:p375-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p376-1">
+<p>This was the Buddha’s attitude when he died (see pp. 59, 241). He is called ‘a Lion.’ (See note 2, P- 332.)&#160;<a class="footnote-backref" href="#fnref:p376-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p376-2">
+<p>See my ‘ Brahbmanism and Hindiism,’ P. 367.&#160;<a class="footnote-backref" href="#fnref:p376-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p379-1">
+<p>T found, when in the South of India, that an image of Bhav&amp;ni in a Hindi temple was very like that of the Virgin Mary in an adjacent Roman Catholic Charch. I was told that the same Hindi carver carved both.&#160;<a class="footnote-backref" href="#fnref:p379-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p379-2">
+<p>We know that Hindiiism, in the end, adopted Buddha himeelf, and converted him into one of the incarnations of Vishnu (see ‘ Br&amp;hmanism and Hindiism,’ p. 114).&#160;<a class="footnote-backref" href="#fnref:p379-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="lecture-xi.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 10. LECTURE XI">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+10. LECTURE XI
+</div>
+</div>
+</a>
+<a href="lecture-xiii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 12. LECTURE XIII">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+12. LECTURE XIII
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

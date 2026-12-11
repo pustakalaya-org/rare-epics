@@ -1,0 +1,676 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-ic-2308602-text/lecture-v.html">
+<link rel="prev" href="lecture-iv.html">
+<link rel="next" href="lecture-vi.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a1322a3bfc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. LECTURE V - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-lecture-v" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. LECTURE V
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Buddhism (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhism-in-its-connexion-with-brahmanism.html" class="md-nav__link">
+<span class="md-ellipsis">
+BUDDHISM, IN ITS CONNEXION WITH BRAHMANISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-for-pronunciation.html" class="md-nav__link">
+<span class="md-ellipsis">
+RULES FOR PRONUNCIATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhism.html" class="md-nav__link">
+<span class="md-ellipsis">
+BUDDHISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LECTURE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LECTURE IV
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. LECTURE V
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-v.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. LECTURE V
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-lecture-v" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 LECTURE V
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LECTURE VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LECTURE VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. LECTURE VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. LECTURE IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. LECTURE X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. LECTURE XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. LECTURE XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. LECTURE XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. LECTURE XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. LECTURE XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. LECTURE XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. LECTURE XVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. LECTURE XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-lecture-v" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 LECTURE V
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-lecture-v">Chapter 4: LECTURE V<a class="headerlink" href="#chapter-4-lecture-v" title="Permanent link">&para;</a></h1>
+<h2 id="41-lecture-v">4.1 LECTURE V<a class="headerlink" href="#41-lecture-v" title="Permanent link">&para;</a></h2>
+<p>One of the most noteworthy points in the early history of Buddhistic thought is that while Gautama Buddha denied the existence of Brahma as a personal Creator, and repudiated the Veda and all Vedic sacrifices and ceremonial observances, he at the same time made the philosophical teaching of the Brahmans the point of departure for his own peculiar philosophical teaching.</p>
+<p>Another noteworthy point is that while Buddhism was undoubtedly a modification of philosophical Brahmanism, the latter was also modified by an interchange with Buddhistic ideas.</p>
+<p>It may certainly be questioned whether Gautama himself, in the early stages of his career, ever caused much offence to the most orthodox Brahmans by the free expression of his opinions. He did not spare either his criticism or sarcasm, but it is well known that the Brahmans were not only tolerant of criticism; they were equally critical themselves, and delighted in controversial discussions, as they do to this day.</p>
+<p>In the TevijjaSutta an account is given of a discussion in which, though Gautama expressed himself strongly, he does not seem to have excited any wrath in his opponent—a Brahman named Vasettha. markable that a portion of it may be given here :—</p>
+<p>‘Then you say, Vasettha, that not one of the Brahmans, or of their teachers, or of their pupils, even up to the seventh generation, has ever seen Brahman (the God of the Brahmans) face to face. And that even the Rishis of old, the utterers of the ancient verses, which the Brahmans of to-day so carefully intone and recite precisely as they have been handed down—even they did not pretend to know or to have seen where or whence or whither Brahman is. So that the Brahmans versed in the three Vedas have forsooth said thus: “To a state of union with that which we know not and have not seen, we can show the way and can say: ‘This is the straight path, this is the direct way which leads him who acts according to it, into a state of union with Brahman!.’”</p>
+<p>‘Now what think you, Vasettha? Does it not follow, this being so, that the talk of the Brahmans, versed though they be in the three Vedas, is foolish talk ?</p>
+<p>‘Verily, Vasettha, that Brahmans versed in the three Vedas should be able to show the way to a state of union with that which they do not know, neither have seen—such a condition of things has no existence.</p>
+<p>‘As when a string of blind men are clinging one to the other, neither can the foremost see, nor can the middle one see, nor can the hindmost see, just so is the talk of the Brahmans versed in the three Vedas’.’</p>
+<p>These no doubt were trenchant words, but it might easily be shown that the Brahmans themselves did not<sup id="fnref:p135-1"><a class="footnote-ref" href="#fn:p135-1">1</a></sup> scruple to use almost as strong language against their own revelation. For instance, the Chandogya Upanishad (p. 473) speaks of the Veda as ‘mere name’ (nama eva). The Brihadaranyaka Upanishad declares that when a man is in a condition of knowledge, ‘ the gods are no gods to him, and the Veda no Veda;’ and the Mundaka describes the sacrificial Veda as inferior to Brahma-vidya.</p>
+<p>And in truth every Hindi was allowed to choose one of three ways of securing his own salvation.</p>
+<p>The first was ‘the way of works’ (Karma-marga), that is to say, of sacrifices (Yajiia), of ceremonial rites, of lustral washings, penances and pilgrimages, as enjoined in the Mantra and Brahmana portion of the Veda, in Manu, the Law-books and parts of the Puranas.</p>
+<p>The second was ‘the way of faith’ (bhakti), meaning by that term devotion to one or other of certain commonly worshipped personal deities,—a way leading in later times to the worship of Siva and Vishnu (unfolded in the Puranas), and involving merely heartdevotion, without sacrificial or ceremonial acts.</p>
+<p>The third was ‘the way of knowledge’ (Jiiana), as set forth in the Upanishads.</p>
+<p>The medieval Brahman Kumarila—a really historical teacher—advocated the first way; another teacher of less note, Sandilya, advocated the second ; another celebrated historical teacher, Sankara, advocated the third.</p>
+<p>Even in Gautama’s time any one of these ways or all three together might be chosen, so long as the authority of the Brahmans was not impugned. This, at least, is the general teaching of the Bhagavad-gita—an eclectic work which is the most popular exponent of the Hindi creed!.</p>
+<p>Yet even the Author of the Bhagavad-gita had a preference for the way of knowledge. In one passage (II. 42) he describes the Veda as ‘mere flowery doctrine’ (pushpita vaé), and is careful to point out that works must be performed as acts of devotion leading to absorption into the Supreme (Brahma-nirvanam).</p>
+<p>Indeed there can be no doubt that it was generally held by the Brahmans of Buddha’s time that the way of knowledge was the highest way. But this way was not open to all. It was reserved for the privileged few—for the more intellectual and philosophicallyminded Brahmans. The generality of men had to content themselves with the first and second ways.</p>
+<p>What the Buddha then did was this:—First he stretched out the right hand of brotherhood to all mankind by inviting all without exception to join his fraternity of celibate monks, which he wished to be co-extensive with the world itself. Then he abolished the first and second ways of salvation (p. 95), that is, Yajfia, ‘sacrifices, and Bhakti, ‘devotion to personal gods,’ and substituted for these meditation and moral conduct as the only road to true knowledge and emancipation. And then, lastly, he threw open this highest way<sup id="fnref:p137-1"><a class="footnote-ref" href="#fn:p137-1">2</a></sup> of true knowledge to all who wished to enter it, of whatever rank or caste or mental calibre they might be, not excepting the most degraded.</p>
+<p>Without doubt the distinguishing feature in the Buddha’s gospel was that no living being, not even the lowest, was to be shut out from true enlightenment.</p>
+<p>And here it will be necessary to inquire more closely into the nature of that knowledge which the Buddha thus made accessible to every creature in the universe.</p>
+<p>Was it some deep mystery? Some occult doctrine of physical or metaphysical science? Some startling revelation of a law of nature never before imparted to the world? Was the Buddha’s open way very different from the old, well fenced-off Brahmanical way ?</p>
+<p>Of one point we may be certain. He was too sensible to cast aside all ancient traditions. Nor was he a mere enthusiast claiming to be the sole possessor of a new secret for regenerating society.</p>
+<p>Unhappily, however, we are here met by a difficulty. The Buddha never, like Muhammad, wrote a book, or, so far as we know, a line. He was the Socrates of India, and we are obliged to trust to the record of his sayings (see p. 38). Still we have no reason to doubt the genuineness of what was for some time handed down orally in regard to the doctrines he ‘taught, and we are struck with the fact that Gautama called his own knowledge Bodhi (from budh, ‘to understand’), and not Veda (from vid, ‘to know’). Probably by doing so he wished to imply that his own knowledge was attainable by all through their own intuitions, inner consciousness, and self-enlightening intellect, and was to be distinguished from Veda or knowledge obtainable through the Brahmans alone, and by them through supernatural revelation only. Hence, too, every being destined to become a Buddha received the title Bodhi-sattva (Bodhi-satta), ‘one having knowledge derived from self-enlightening intellect for his essence.’</p>
+<p>But it should be noted, that even in the choice of a name derived from the Sanskrit root budh, the Buddha only adopted the phraseology of the Sankhya philo sophy and of the Brahmanas. The Sankhya system made Buddhi, ‘ intellect,’ its great principle (Mahat), and the Satapatha-brahmana called a man who had attained to perfect knowledge of Self prati-buddha?. It may be pointed out, too, that Manu (IV. 204) uses the same root when he calls his wise man Budha.</p>
+<p>Moreover, the doctrines which grew out of his own special knowledge Gautama still called Dharma (Dhamma), ‘law,’ using the very same term employed by the Brahmans—a term expressive of law in its most comprehensive sense, as comprising under it the physical laws of the Universe, as well as moral and social duties.</p>
+<p>In what, then, did the Buddha’s Dharma differ from that of the Brahmans? One distinction was that it contained no esoteric (rahasya) metaphysical doctrinesin regard to the difference between matter and spiritreserved for the privileged few; yet some of its root-ideas were after all mere modifications of the Sankhya, Yoga, and Vedanta systems of philosophy. His way of knowledge, though it developed into many paths, had<sup id="fnref:p139-1"><a class="footnote-ref" href="#fn:p139-1">3</a></sup> the same point of departure. It was a knowledge of the truth, that all life was merely one link in a series of successive existences, and inseparably bound up with misery. Moreover as there were two causes of that misery—lust and ignorance—so there were two cures.</p>
+<p>The first cure was the suppression of lust and desire, especially of all desire for continuity of existence.</p>
+<p>The second cure was the removal of ignorance. Indeed Ignorance was, according to Gautama, the first factor in the misery of life, and stands first in his chain of causation (p. 102). Not, however, the Vedantist’s ignorance—not ignorance of the fact that man and the universe are identical with God, but ignorance of the four truths of Buddhism (p. 43):—ignorance that all life is misery, and that the misery of life is caused by indulging lusts, and will cease by suppressing them.</p>
+<p>It would be easy to show how all Indian philosophy was a mere scheme for getting rid of the bugbear of metempsychosis, and how common was the doctrine that everything is for the worst in the worst of all possible worlds, This was taught by the Brahmans five. centuries B.c., and continued to be a thoroughly Hinda idea long after the disappearance of Buddhism. Witness the following from the Maitrayani Upanishad :—</p>
+<p>Also the following, from Manu (VI. 77):— This body, like a house composed of the (five) elements, with bones for its rafters, tendons for its connecting links, flesh and blood for its mortar, skin for its covering; this house filled with impurities, infested by sorrow and old age, the seat of disease, full of pain and passion, and not lasting—a man ought certainly to abandon.</p>
+<p>Also Bhartri-hari (Vairagya-sataka ITT. 32. 50) :—</p>
+<p>Enjoyments are alloyed by fear of sickness,</p>
+<p>High rank may have a fall, abundant wealth</p>
+<p>Is subject to exactions, dignity</p>
+<p>Encounters risk of insult, strength is ever</p>
+<p>In danger of enfeeblement by foes,</p>
+<p>A handsome form is jeoparded by women,</p>
+<p>Scripture is open to assaults of critics,</p>
+<p>Merit incurs the spite of wicked men,</p>
+<p>The body lives in constant dread of death—</p>
+<p>One course alone is proof against alarm,</p>
+<p>Renounce the world, and safety may be won.</p>
+<p>‘One hundred years' is the appointed span</p>
+<p>Of human life, one half of this goes by</p>
+<p>In sleep and night; one half the other half</p>
+<p>In childhood and old age; the rest is passed</p>
+<p>In sickness, separation, pain, and service—</p>
+<p>How can a human being find delight</p>
+<p>In such a life, vain as a watery bubble?</p>
+<p>No doubt this kind of pessimism has always found advocates in all ages, and among all nations in Europe as well as in Asia. It was a favourite idea with the Stoics, and it has found favour with Schopenhauer, Von Hartmann, and other modern philosophers ; and Shakespeare makes Hamlet give expression to it.<sup id="fnref:p141-1"><a class="footnote-ref" href="#fn:p141-1">4</a></sup></p>
+<p>Happily the general tone of European philosophical thought is in another key, and the admirers of Aristotle, still constitute a majority in Europe. The great Stagirite described God as ‘Energy, and in dealing with Solon’s dictum that ‘no man can be called happy while he lives,’ gave expression to a different belief. A good man’s virtuous energies, he asserted, are in this present life a genuine source of happiness to him; misfortunes cannot shake his well-balanced character; he surmounts the worst sufferings by generous magnanimity?.</p>
+<p>Even in the East a greater than Aristotle and no less an Authority than the true ‘ Light of the world ’—bade men rejoice and leap for joy under the most trying circumstances of life, and prize His gift of Eternal Life as their highest good.</p>
+<p>In India, on the contrary, the Upanishads and systems of philosophy which followed on them, all harped on the same string. They all dwelt on the same minor key-note. Their real object was not to investigate truth, but to devise a scheme for removing the misery believed to result from repeated bodily existence and from all action, good or bad, in the present, previous, and future births.</p>
+<p>The Sankbya (I. 1) defines the chief aim of man to be deliverance from the pain incident to bodily life and energy ; or according to the Nyaya (I. 2), from the pain resulting from birth, actions, and false knowledge;<sup id="fnref:p142-1"><a class="footnote-ref" href="#fn:p142-1">5</a></sup> while the Vedanta considers that ignorance alone fetters the soul of man to a body, and the Yoga defines the divine Purusha (=the perfect man of Buddhism) as a being unaffected by pain (klega), acts, consequences of acts, and impressions derived from acts done in previous births (asaya = sanskara).</p>
+<p>Gautama’s sympathy with these ideas is shown by the twelve-linked chain of causation, put forth by him as an accompaniment to his four fundamental truths (p. 43), and thus expressed (Maha-vagga I. 1. 2):—</p>
+<p>From Ignorance comes the combination of formations or tendencies (instincts derived from former births?); from such formations comes consciousness (vijfiana); from consciousness, individual being (naéma-ripa, name and form); from individual being, the six organs of sense (including mind); from the six organs, contact (with objects of sense); from contact, sensation (vedana); from sensation, desire (lust, thirst, tanha = trishna); from desire, clinging to life (upadana) ; froni clinging to life, continuity of becoming (bhava); from continuity of becoming, birth ; from birth, decay and death; from decay and death, suffering. _ It is difficult to discover a strictly logical sequence in this curious twelve-linked chain. The first link is a<sup id="fnref:p143-1"><a class="footnote-ref" href="#fn:p143-1">6</a></sup> cause, the ten following are both causes and effects, while the last is an effect only. The second (samkhara) is presented to us afterwards as one of the Skandhas (p. 109), and we have the whole inverted in a kind of circular chain in the form of question and answer, thus :—</p>
+<p>What is the cause of misery and suffering? Answer —Old age and death. What is the cause of old age and death? Answer—Birth. Of birth? Answer—Continuity of becoming. Of continuity of becoming? Answer—Clinging to life. Of clinging to life? Answer —Desire. Of desire? Answer—Sensation or perception. Of sensation? Answer—Contact with the objects of sense. Of contact with objects? Answer—The organs of sense. Of the organs? Answer—Name and form, or individual being. Of individual being? &lt;Answer— Consciousness (vifihana=vijiiana). Of consciousness ? Answer—Combination of formations or tendencies (or those material and mental predispositions derived from previous births which tend to form character ; compare p. 109). Of such formations? Answer—Ignorance.</p>
+<p>In making Ignorance (Avidya) the first cause of the misery of life, Gautama agreed with the Vedanta (though he explained Ignorance differently, see p. 99), while in the remaining chain of causes (Nidina) we detect his sympathy with the Sankhya theory of a chain of producers and products.</p>
+<p>His own scheme of causation (often called Pati¢éasamuppado) occupies an important place in Buddhistic philosophy, as supplementary to, and complementary of, the four truths (p. 43). It was thought out before them (see p. 39) and is equally revered.</p>
+<p>[t is on this account that the following celebrated formula is constantly repeated like a short creed, and is found carved on numerous Buddhist monuments :—</p>
+<p>‘ Conditions (or laws) of existence which proceed from a cause, the cause of these hath the Buddha explained, as also the cessation (or destruction) of these. Of such truths is the Great Sramana the teacher’</p>
+<p>This was the formula repeated by Assaji to Sariputta and Moggallana (p. 47), when they wished to join the Buddha and asked for a summary of the spirit (artha), not the letter (vyafijana), of his doctrine (Maha-v’ I. 23. 5). Certainly the sorites-like form of statement in the scheme of causation had charms for Oriental thinkers.</p>
+<p>Moreover the Buddha’s method of clothing old truths in a new dress, or—to adopt another metaphor—his plan of putting new wine into old bottles, had in it something very attractive to all Indian minds.</p>
+<p>Of what kind, then, was the new dress in which Gautama clothed the great central doctrine of Indian philosophy—the doctrine of metempsychosis, involving the perpetuation of the misery of life ?</p>
+<p>The Buddha, like all Indians, was by nature a meta-<sup id="fnref:p145-1"><a class="footnote-ref" href="#fn:p145-1">7</a></sup> physician. He had at one time great sympathy with the philosophy of the Upanishads. How was it that he professed to know nothing of Spirit as distinct from bodily organism? A little consideration will make clear how he was brought to his own agnostic view.</p>
+<p>Probably before his so-called enlightenment and attainment of true knowledge, he was as firm a believer in the real existence of one Universal Spirit as the most orthodox Brahman. He had become imbued with Brahmanical philosophy while sitting at the feet of his two teachers Alara and Uddaka (p. 29). At that time there were no definite or formulated philosophical systems, separated from each other by sharp lines. But the Sankhya, Yoga, and Vedanta systems were assuming shape, and the doctrines they embodied had been foreshadowed in the Upanishads, and were orally current.</p>
+<p>In short, it had been repeatedly stated in the Upanishads, that nothing really existed but the one universally present impersonal Spirit, and that the whole visible world was really to be identified with that Spirit.</p>
+<p>Then it followed as an article of faith that man’s spirit, deluded into a temporary false idea of separate independent personal existence by the illusion of ignorance, was also identical with that One Spirit, and ultimately to be re-absorbed into it.</p>
+<p>Further, it followed that man’s spirit, while so deluded and so separated for a time from the One Spirit, was compelled to migrate through innumerable bodily forms, and that such migration entailed misery, from which there was no escape except by a process of disillusionment, that is, by dissipating the illusion of separate individuality, through the acquisition of perfect knowledge leading to re-union with the One Spirit, as the river blends with the ocean. And such knowledge was best gained by suppression of the passions, abandonment of all worldly connexions, and abstinence from all action. Finally, it was held, with apparent inconsistency, that the storing up of merit by good works assisted in effecting this object by raising a being not yet fit for union with the supreme Spirit, to forms of existence in which such union might be accomplished.</p>
+<p>Now it is obvious that to believe in the, ultimate merging of man’s personal spirit in One impersonal Spirit, is virtually to deny the ultimate existence of any human spirit at all. Nay more—it is virtually to deny the existence of a supreme universal Spirit also.</p>
+<p>For how can a merely abstract universal Spirit, which is unconscious of personality, be regarded as possessing any real existence worth being called true life ?</p>
+<p>To assert that such a Spirit is pure abstract Entity or (according to Vedanta phraseology) pure Existence (without anything to exist for), pure Thought or even pure Consciousness (without anything to think about, or be conscious about), pure Joy (without anything to rejoice about), is practically to reduce it to pure non-entity.</p>
+<p>All that Gautama did, therefore, was to purge Brahmanism of a metaphysical dogma which appeared to him to be a mere sham (Brahma jala I. 26).</p>
+<p>He simply eliminated as incapable of proof the doctrine of a purely abstract, incorporeal spirit or self, whether human or divine. The assertion that any soul or self or Ego really existed (Atta-vado) apart from the body was an error. It formed one of the constituents of Upadina (p. 109), and was the first of the ten fetters (Sakkaya-ditthi, p. 127). _And with the rejection of this dogma, as incapable of demonstration, he found himself compelled to reject also, as beyond the range of man’s cognizance, the doctrine of any Supreme Being higher than the perfectly enlightened man. Like Kapila in the Sankbya aphorisms (I. 92, V. 10) he felt bound to admit: ‘It is not proved that there is a God.’</p>
+<p>This, indeed, is the chief foundation on which rests the assertion that Buddhism is a mere system of atheistic negations. And there can be no doubt that from one point of view its statements are steeped in negations, or rather perhaps in evasions. Its morality has been described as more negative than positive ;; but this is scarcely correct, and it would be fairer to say that it delights in telling men to abstain from doing evil, rather than in urging them to active exertions for the good of others. It has many positive precepts.</p>
+<p>But if there was no probability of a soul existing separately from a body after death, how could there be any soul-transmigration? How could there be any agreement between the teaching of the Buddha and that of the Brahmans, in regard to this important central dogma? The real fact was that the divergence of the Buddhist doctrine from the Brahmanical, as stated in the Upanishads, wes not greater than was to be expected from the difference of belief between the two systems in regard to the existence of soul.</p>
+<p>Plato, we know, held that souls ‘found their prisons in the same natures’ at death, so that an effeminate man might be re-born as a woman, a tyrannical man as a wolf, and soon. In Manu’s Law-book is set forth a triple order of soul-transmigration through lower, middle, and higher planes of existence, resulting from good, middling, and bad acts, words, and thoughts. Thus—to instance only the lower—the soul of a man who spoke ill of his teacher was destined to pass into an ass or a dog (II. 201), the soul of a thief might occupy a mouse (XII. 62), the soul of one who neglected his caste-duties might pass into a demon (XII. 71, 72); and greater crimes might lead to the soul’s being condemned to occupy plants, stones, and minerals. Then there was also an intermediate condition of the soul. According to one idea it went to the moon ; according to another it became a hungry ghost which required food to be’ offered to it at the Sraddha ceremonies.</p>
+<p>This theory of transmigration, according to the Hindis, explained the origin of evil Evil must proceed from antecedent evil, and the resulting penalty must be borne by the evil-doer in succeeding existences. This was the terrible incubus which it was the great object of Indian philosophers to remove, It was equally Gautama’s object, but how could he accept soul-transmigration, denying as he did the existence of any soul, as distinct from material organization? Hence he (or his disciples) put forth the following doctrine :— Every being is composed of five constituent elements</p>
+<p>THE BUDDHIST SKANDHAS AND TRANSMIGRATION. i fele) called Skandhas (Pali Khandha), which have their source in Upadana (p. 103) and are continually combining, dissolving, and recombining, viz. 1. Form (ripa), i.e, the organized body. 2. Sensation (vedand) of pain or pleasure, or of neither, arising from contact of eye, ear, nose, tongue, skin, and mind with external objects. 3. Perception (sa#i#a=sanjna) of ideas through the same sixfold contact. 4. Aggregate of formations (samkhara = sanskdra, i.e. combination of properties or faculties or mental tendencies, fifty-two in number, forming individual character and derived from previous existences ; compare the similar samkhara pl. at p. 102). 5. Consciousness (vitiiava = vijzdna) or thought-faculty’. This fifth is the most important. It is the only soul recognized by Buddhists. Theoretically it perishes with the other Skandhas, but practically is continued, since its counterpart is reproduced in a new body.</p>
+<p>For although, when a man dies, all the five constituents of existence are dissolved, yet by the force resulting from his actions (karma), combined with Upadana, ‘clinging to existence’ (one form of the fetters at p- 127), a new set of five, of which consciousness is still the dominant faculty, starts into being. The process of the new creation is so instantaneous that it is equivalent to the continuance of the same personality, pervaded by the same consciousness ; though each personality is only really connected with the previous by the force of acts done and character<sup id="fnref:p150-1"><a class="footnote-ref" href="#fn:p150-1">8</a></sup> formed in each—such force operating through Upadana. In short, to speak of transmigration of souls in Buddhism gives a wrong idea, Metempsychosis with Buddhists resolves itself into continuous metamorphosis or Palingenesis. For no true Buddhist believes in the passing of a soul from one body to another, but rather in the passing on of what may be called act-force, or of the merit and demerit resulting from a man’s acts, so as to cause a continuous succession of transformationsa succession which may be compared to the rolling on of a wheel through different scenes and over every variety of ground; or to the burning on, through day and night, of a flame which suddenly dies out and then rekindles itself, so that it is not the same flame, and yet is not different. It is this act-force (Karma), combined with Upadana, ‘clinging to existence’ (= abhi-nivesa in the Yoga IT. 9), which is the connecting link between each man’s past, present, and future bodies.</p>
+<p>In its subtle and irresistible operation it may be compared to stored-up chemical or electric energy. It is a force which continually creates and re-creates the whole man, and perpetuates his personal identity through separate forms, whether it compels him to ascend or descend in the scale of being.</p>
+<p>Yet to say that personality is transmitted, when there is no consciousness of any continuity of identity, amounts, after all, to denial of continuous existence.</p>
+<p>Be it observed, too, that the scale of existence is ‘limited in Buddhism to six classes of beings—gods, men, demons, animals, ghosts, and dwellers in hell (p. 121). Transmigration is not extended, as in the Brahmanical system, to plants, stocks, and stones; though a man could be born as a tree-god (p. 112).</p>
+<p>Gautama Buddha himself was merely the last link in a long chain of corporeal forms, and he had been preceded by twenty-four Buddhas, who were to previous ages of the world what he was to the present. Every one of these Buddhas was gifted with the faculty of recollecting his previous personalities, and Gautama often gave an account of his own former existences. The stories of about five hundred and fifty of his births (Jatakas) are even now daily repeated to eager listeners in every Buddhist country, and are believed to convey important lessons, though sometimes full of puerilities.</p>
+<p>The interchange of ideas between Brahmanism and Buddhism is well exemplified not only by the twenty-five Buddhas, who correspond to the fourteen Manus, or representative men, in each world-period (Antara), but also by the birth-stories, many of which are mere modifications of old fables long current in India, while others have been imported from Buddhism into Sanskrit literature. They constantly remind one of similar stories in the Pafiéa-tantra, Hitopadesa, Ramayana, and Mahi-bbarata. The noteworthy point about the repeated births of Gautama Buddha is, that there appears to have been no Darwinian rise from lower to higher forms ; but a mere jumble of metamorphoses. Thus we find him born four times as Maha-brahmé, twenty times as Indra, once as a hare, eighty-three times as an ascetic, fifty-eight as a king, twenty-four as a Brahman, once as a gamester, eighteen times as a monkey, six as an elephant, eleven as a deer, once as a dog, four times as a serpent, six as 2 snipe, once as a frog, twice as a fish, forty-three times as a tree-god, twice as a pig, ten times as a lion, four as a cock, twice as a thief, once as a devil-dancer, and so on. He was never born as a woman, nor as an insect, nor as a Preta (p. 219), nor an inhabitant of hell (p. 119), and in all his births he was a Bodhi-sattva (pp. 98, 135). And in all he suffered and sacrificed himself for the good of the world.</p>
+<p>Here is the substance of an account of Gautama’s birth as a hare, given by himself (Cariya-Pitaka I. 10, translated by Dr. Oldenberg) :-—</p>
+<p>‘In one of my lives I was a hare living in a forest. I ate grass and did no one any harm. An ape, a jackal, and an otter dwelt with me. I used to teach them their duties and tell them to abstain from evil and give alms on the four fast-days in every month. They did as I told them, and gave beans, corn, and rice. Then I said to myself :—Suppose a worthy object of charity passes by, what can I give him? I live on grass only; I cannot offer a starving man grass ; I must give him myself. Thereupon the god Sakra, wishing to test my sincerity, came in a Brahman’s form and asked me for food. When I saw him I said joyfully:—“A noble gift will I give thee, O Brahman; thou observest the precepts; thou painest no creature; thou wilt not kill me for food. But go, collect wood, place it in a heap, and kindle a fire. Then I will roast myself, and thou may’st eat me.”</p>
+<p>‘He said :—“ So be it,” and went and gathered wood and kindled a fire. ‘When the wood began to send forth flame, I leaped into the midst of the blazing fire.</p>
+<p>«As water quenches heat, so the flame quelled all the sufferings of life. Cuticle and skin, flesh and sinews, bones, ligaments, and heart—my whole body with all its limbs—I gave to the Brahman.’</p>
+<p>Perhaps the best and most often recited Jataka is the last birth but one, in which he was born as prince Vessantara (Vaiéyantara). This is called the Maha-jataka, ‘great birth. It may be summarized thus :—</p>
+<p>‘ Vessantara (afterwards Buddha) was so liberal that he gave to every one who asked. Among his possessions was a white elephant, which had the power of bringing down rain whenever it was needed. At last he gave away this also to a neighbouring country suffering from drought. This so incensed his own people that they persuaded the king his father to banish him with his wife and two children to the forest. They set out ina chariot drawn by horses. First he gave away the horses and next the chariot to Brahmans who begged for them. Then when another Brahman asked for the children, Vessantara gave them up too, saying: “May I for this act become a Buddha!” In short his sufferings and theirs in banishment, and his generosity to every one, led to his recall with great rejoicings. When he died he was born again in the Tushita heaven, whence he descended as a white elephant into the womb of Maya, and was born as Gautama’ (p. 23).</p>
+<p>Another wise man of the East, who lived long before Gautama, spoke of ‘the path of the just shining more and more unto the perfect day.’ Of this kind of progressive advance towards higher planes of perfection, the Indian sage knew nothing. Nor to the Buddha, of course, would the Christian idea of ‘original sin,’ or of imputed Perfection have conveyed any meaning whatever. With Gautama, righteousness and unrighiteousness, holiness and sin, were the product of a man’s own acts. They were produced by no one but himself, and they were merely troublesome forces (p. 124) causing, in the one case, a man’s re-birth either in one of the heavens (p. 210) or in higher earthly corporeal forms, and, in the other, his re-birth in one of the hells or in lower corporeal forms. ‘Not in the heavens, says the Dhamma-pada (127), ‘not in the midst of the sea, not if thou hidest thyself in the clefts of the mountains, wilt thou find a place where thou canst escape the force resulting from thy evil actions.’</p>
+<p>Here also is the substance of a passage in the Devadita-sutta (translated by Dr. Oldenberg) :—</p>
+<p>‘Do not relatives and friends welcome a man who has been long travelling, when he returns safely to his home? Even so, a righteous man, when he passes from this world to another, is welcomed by his good works, as by friends.</p>
+<p>‘Through the six states of transmigration does the power of our actions lead us. A life in the heavens awaits the good. The wardens of hell drag the wicked before the king of hell, Yama, who says to them :— “Did you not, when on earth, see the five divine messengers sent to warn you—the child, the old man, the sick, the criminal suffering punishment, and the ~ dead corpse ?” ‘And the wicked man answers :—“I did see them.”</p>
+<p>‘And didst thou not think within thyself:—*I also am subject to birth, old age, death. Let me be careful to do good works ?”</p>
+<p>‘And the wicked man answers:—‘“I did not, sire; I neglected in my folly to think of these things.”</p>
+<p>‘Then king Yama pronounces his doom :—“ These thy evil deeds are not the work of thy mother, father, relations, friends, advisers. Thou alone hast done them all; thou alone must gather the fruit.” And the warders of hell drag him to the place of torment, rivet him to red-hot iron, plunge him in glowing seas of blood, torture him on burning coals; and he dies not, till the last residue of his guilt has been expiated.’</p>
+<p>‘Heredity’ in our sense has no place in Buddbism.</p>
+<p>And this Buddhist theory of every man’s destiny being dependent on his own acts is quite in keeping with Brahmanical ideas. ‘In that (new body) he is united with the knowledge gained in the former body, and then again goes on working for perfection; for even against his will he is forced on (from one body to another) by his former works’ (Bhagavad-gité VI. 43, 44). And again:—‘The act committed in a former birth (pirva-janma-kritam karma), that is called one's destiny ;’ and again, ‘As from a lump of clay a workman makes what he pleases, even so a man obtains whatever destiny he has wrought out for himself’ (Hitopadesa, Introduction). In Brahmanism the influence of Karma or ‘act’ in determining every being’s form at the time of his own re-birth is universal.</p>
+<p>Thus also the Nyaya of Gautama (III. 132) affirms that the new body (after death) is produced through the irresistible force of actions done in the previous body (pirva-krita-phalénubandhat tad-utpattih). The cosmogony of the same philosophy (Vaiseshika branch), taught that the concurrence of eternal atoms to form the world was the result of Adrishta or the ‘unseen force’ derived from the acts of a previous world.</p>
+<p>We are reminded, too, of our poet’s own sentiment: ‘Our deeds still travel with us from afar, And what we have been makes us what we are;’ and of Don Quixote’s saying, ‘Every man is the son of his own works ;’ and of Wordsworth’s, ‘The child is father of the man;’ and of Longfellow’s, ‘Lives of great men all remind us, we can make our lives sublime.’</p>
+<p>In short, we are the outcome of ourselves. Nor can ceremonies avail aught, nor can devotion to personal gods avail aught, nor can anything whatever possess the slightest efficacy to save a man from his own acts.</p>
+<p>It is said that Buddhism leaves the will unfettered; but surely fatalism is taught when the force of one’s own deeds in previous births is held to be irresistible.</p>
+<p>The only creator, then, recognized by true Buddhists is Act-force. ‘My action is the womb that bears me,’ says the Anguttara Nikaya. It is this Act-force that creates worlds, It is this Act-force, in conjunction with Upadana (p. 109), .that creates all beings in any of the six classes into which they are divided—gods, men, demons, animals, ghosts, and the dwellers in hell. We often talk of the force of a dead man’s acts—of his being dead and yet speaking. It is this force which in Buddhism resists death ; for no force can ever be lost.</p>
+<p>And what does the modern Positivist philosopher assert? He maintains that both body and mind are resolved into their elements at death. The only immortal part of us consists in the good deeds, words, thoughts, and influences we leave behind us, to be made use of by our descendants and improved on for the elevation of humanity. And the aggregate of these, combined with the force of will, constitute, according to the Buddhist, a power strong enough to re-create not only human beings but the whole material world.</p>
+<p>It was thus that the force of Gautama’s own acts had constantly re-created him through a long chain of successive personalities, terminating in the perfect Buddha, who has no further births to undergo.</p>
+<p>Turn we now to that division of the Buddhist system which concerns itself with the external universe, and seeks to explain its constitution, form, and the various divisions of which it consists.</p>
+<p>And here we must be careful to note the peculiar views of Buddhism, notwithstanding the large admixture of Brahmanical ideas.</p>
+<p>For Buddhism has no cosmogony like the Sankhya, Vedanta, and Vaiseshika. Nor does it explain the creation of the universe, in our sense. It only concerns itself with cosmology, and it dissents from Brahmanical cosmology in declining to admit the eternity of anything whatever, except change or revolution or a succession of revolutions. Buddhism has no Creator, no creation, no original germ of all things, no soul of the world, no personal, no impersonal, no supramundane, no antemundane principle.</p>
+<p>It might indeed have been supposed that since Gautama denied the eternal existence of either a personal God or of Spirit, he would at least have given eternal existence to matter.</p>
+<p>But no; the only eternal things are the Causality of Act-force and the succession of cause and effect—the eternity of ‘Becoming,’ not of ‘ Being.’</p>
+<p>The Universe around us, with all its visible phenomena, must be recognized as an existing entity, for we see before our eyes evidence of its actual existence. But it is an entity produced out of nonentity, and destined to lapse again into nonentity when its time is fulfilled.</p>
+<p>For out of nothingness it came, and into nothingness must it return—to re-appear again, it is true, but as a new Universe brought into being by the accumulated force of its predecessor's acts, and not evolved out of any eternally existing spiritual or material germ of any kind.</p>
+<p>It is thus that Universe after Universe is like a succession of countless bubbles for ever forming, expanding, drifting onwards, bursting and re-forming, each bubble owing its re-formation to the force generated by its vanished predecessor. The poet Shelley might have been called a Buddhist when he wrote</p>
+<p>Worlds on worlds are rolling ever</p>
+<p>From creation to decay;</p>
+<p>Like the bubbles on a river,</p>
+<p>Sparkling, bursting, borne away. (HExas.)</p>
+<p>Or like lotuses, for ever unfolding and then decaying, each decay containing the germ of a new plant; or like an interminable succession of wheels for ever coming into view, for ever rolling onwards, disappearing and reappearing; for ever passing from being to non-being, and again from non-being to being. It was this ceaseless rotation that led to the wheel being adopted as the favourite symbol in Buddhism (p. 122).</p>
+<p>Christianity recognizes in a very different way this ‘law of circularity’ in the physical world, as the Rev. Hugh Macmillan has ably pointed out. -</p>
+<p>As to the question from whom? or whence? or how? came the original force or impetus that started the first movement, the Buddha hazarded no opinion. He held this to be an inexplicable mystery—an insoluble riddle. He confessed himself to be a thorough Agnostic. He saw nothing but countless cycles of causes and effects, and never undertook to explain the first cause which set the first wheel in motion. It was not, then, without a deep significance that Gautama placed Ignorance first in his chain of Causation (p. 102. Note, however, the explanation given at p. 99).</p>
+<p>After all, these Buddhistic speculations amount to little else than Brahmanism stripped of some of its transcendental mysticism. We know, for example, that the true Vedanta philosophy makes the Universe proceed out of an eternal Illusion, or Ignorance associated with the impersonal Spirit Brahm%, into which it is again absorbed. _Can it be affirmed, then, a Buddhist might say, that either this pure impersonal Spirit or Ignorance is virtually very different from pure nothingness ? What says the author of Rig-veda X. 120 ?—</p>
+<p>In the beginning there was neither naught nor aught,</p>
+<p>Then there was neither sky nor atmosphere above.</p>
+<p>Then first came darkness hid in darkness, gloom in gloom;</p>
+<p>Next all was water, all a chaos indiscreet,</p>
+<p>In which the One lay void, shrouded in nothingness.</p>
+<p>Then as to the vast periods called Kalpas or ages, during which (as in Brahmanism) constant Universes are supposed to appear, disappear, and re-appear :—</p>
+<p>Let it be supposed, say Buddhist writers, that a solid rock forming a vast cube sixteen miles high, and the same in length and breadth, were lightly rubbed once in a hundred years with a piece of the finest cloth, and by this slight friction reduced in countless ages to the size of a mango-seed; that would still give you no idea of the immense duration of a Buddhist Kalpa.</p>
+<p>And what, in conclusion, is the existing Universe ? Buddhist writers make it consist of an infinite number of Cakkavalas (Cakra-valas) or vast circular planes, which for convenience may be called spheres. Each sphere has thirty-one Satta-lokas (Sattva-lokas) or dwelling-places of six classes of living beings, rising one above the other and distributed under three worldsystems, built up in successive tiers through infinite space, below, upon, and above Mount Meru (or Sumeru) —the ideal central point of the whole. This gigantic mythical mountain forms the mighty base or pivot of the sphere.</p>
+<p>First comes Hell with 136 divisions, to receive 136 varieties of offenders, all in tiers one above the other, and lying deep under the earth in the lower regions of the worst of all the six kinds of existence, reserved for the worst evil-doers, and although the punishment is not eternal, its shortest duration is for five hundred years of Hell, each day equalling fifty years of Earth. In Brahmanism there are twenty-one hells (Manu IV. 88-90). Buddhism originally had only eight. The most terrific (Avi¢i) is for revilers of Buddha and his Law.</p>
+<p>Above the subdivisions of Hell come the other sensuous worlds (Kama-lokas), thus :—(2) the world of animals; (3) that of Pretas or ghosts; (4) that of Asuras or demons; (5) the earth, or world of men, with concentric circles of seven seas.</p>
+<p>Having distributed all possible places of habitation for migrating beings under the three heads of Hell, four lower worlds, and twenty-six heavens (described at p- 206), Buddhism holds that there are only six forms or ways (gati) of existence through which living beings can pass, and under which every thing that has life must be classed, and of these the first two ways are good, the last four bad, thus:—1. Gods; 2. Men; 3. Asuras, or demons, inhabiting spaces under the earth; 4. Animals; 5. Pretas, or ghosts, recently inhabitants of earth, and ever consumed with hunger (see p- 219); 6. Beings undergoing torment in the hells.</p>
+<p>As to the gods, bear in mind that Buddhism recognized most of the deities of Hindiiism. See p. 206.</p>
+<p>Such gods existed in subtle corporeal forms, and, though not omnipotent, were capable of working benefit or harm. They were subject to the universal law of dissolution, and after death were succeeded by others, so that there was not one Brahma or one Sakra, but many successive deities so named, and many classes of deities’ under them. They had no power of effecting any person’s salvation. On the contrary, they had to see to their own, and were inferior to the perfected man.</p>
+<p>Moreover, to be born in the world of the gods seems not to have implied any vast accumulation of merit, for we read of a certain frog that from simply listening to the Buddha's voice, while reciting the Law, was born as a god in the Trayastringa heaven (Hardy, p. 392).</p>
+<p>In short, the constant revolving of the wheel of life: in one eternal circle, according to fixed and immutable laws, is perhaps after all the sum and substance of the philosophy of Buddhism (see vignette on title-page). And this eternal wheel may be regarded as having six spokes representing six forms of existence.</p>
+<p>When any one of the six classes of beings dies, he must be born again in some one of these same’ six classes, for there are no other possible ways (gati) of life, and he cannot pass into plants, stones, and inorganic matter, as in the Brahmanical system (see. p- 108). If he be born again in one of the hells he is not thereby debarred from seeking salvation, and even if he be born in heaven as a god, he must at some time or other leave it and seek after a higher state still—that of the perfect man who has gained Nirvana and is soon to achieve the one consummation worth living for, the one crown worth striving for—extinction of personal existence in Pari-nirvana (see pp. 138-142).</p>
+<p>LECTURE VI.</p>
+<p>The Morality of Buddhism and its chief aim—</p>
+<p>Arhatship or Nirvana.</p>
+<p>THE first questions suggested by the subject of this lecture will probably be :—</p>
+<p><em>Scan pages 134–163 of the <a href="https://www.indianculture.gov.in/rare-books/title=Buddhism,_in_its_Connexion_with_Brahmanism_and_.../nid=2308602">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p135-1">
+<p>See Tevijja-Sutta, S. B. E. [Skt.] 14, 15.&#160;<a class="footnote-backref" href="#fnref:p135-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p137-1">
+<p>The venerable Svami Sri SaéCidananda Sarasvati, in sending me a copy of the Bhagavad-gita with a metrical commentary, says, ‘It is the best of sll books on the Hinda religion, and contains the essence of all kinds of religious philosophy.’ I find in the Madras Times for October 29, 1886, the following: ‘Ata meeting of the “Society for the Propagation of True Religion,” at 6 p.m. to-day, the Bhagavad-gita will be read and explained.’ _&#160;<a class="footnote-backref" href="#fnref:p137-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p139-1">
+<p>XIV. 7.2.17. This was first pointed out by Professor A. Weber. In this weak body, ever liable To wrath, ambition, avarice, illusion, To fear, grief, envy, hatred, separation From those we hold most dear, association With those we hate; continually exposed To hunger, thirst, disease, decrepitude, Emaciation, growth, decline and death, What relish can there be for true enjoyment?&#160;<a class="footnote-backref" href="#fnref:p139-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p141-1">
+<p>Centenarians (Satéyus, Sata-varsha) seem to have been rather common in India in ancient times, if we may judge by the allusions to them in Manu and other works. See Manu III. 186; II. 135, 137-&#160;<a class="footnote-backref" href="#fnref:p141-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p142-1">
+<p>I here merely give the substance of what may be found fully stated in Aristotle's Ethics, I. 1 and IV. 3.&#160;<a class="footnote-backref" href="#fnref:p142-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p143-1">
+<p>That is, Samkhar&amp;= Sanskrit Sanskar&amp;h pl. (see p. 109), ‘ qualities forming character.’ In the Vaiseshika system Sansk&amp;ra is one of the twenty-four qualities, the self-reproductive quality. In the Yoga system Sanskara= Agaya, impressions derived from actions done in previous births.’ According to Childers, Samkéro is practically = Karma, ‘act.’ It may also stand for ‘matter,’ and for a quality, or mode of being ; e.g. not only for a plant but for its greenness.&#160;<a class="footnote-backref" href="#fnref:p143-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p145-1">
+<p>The Pali in Maha-y° L. 23. 5, is:—Ye dhamma hetuppabhava tesam hetum Tathagato aha tesam éa yo nirodho evamvadi Mahasamano. The form Tathigato is also common in Sanskrit versions. The metrical form of the sentence has become broken.</p>
+<p>Professor Cowell informs me that the Sanskrit given in an old MS. at Cambridge is:—‘Ye dharma hetu-prabhava hetum tesham Tathagatah Hy avadat teshim [Skt.] yo nirodha evam-vidi Maha- Sramanah.” Burnouf gives a slightly different version, thus:—Ye dharma hetu-prabhavas teshim hetum Tathagata uvééa teshim [Skt.] etc. Sometimes both avadat and uvaéa are omitted.&#160;<a class="footnote-backref" href="#fnref:p145-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-1">
+<p>Sometimes a human being is said to be made up of the five elements—ether, air, fire, water, earth—with a sixth called. Vijifina..&#160;<a class="footnote-backref" href="#fnref:p150-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="lecture-iv.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. LECTURE IV">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. LECTURE IV
+</div>
+</div>
+</a>
+<a href="lecture-vi.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. LECTURE VI">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. LECTURE VI
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
