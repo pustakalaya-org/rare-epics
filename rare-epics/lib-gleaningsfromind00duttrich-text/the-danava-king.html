@@ -1,0 +1,526 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-gleaningsfromind00duttrich-text/the-danava-king.html">
+<link rel="prev" href="bishaya.html">
+<link rel="next" href="appendix.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a1322a3bfc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>17. THE DANAVA KING - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#171-the-danava-king" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+17. THE DANAVA KING
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Gleanings from Indian classics (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gleanings-from-indian-classics.html" class="md-nav__link">
+<span class="md-ellipsis">
+GLEANINGS FROM INDIAN CLASSICS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tales-of-ind-battle-of-gods-and-demons.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. TALES OF IND. / BATTLE OF GODS AND DEMONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="shiva-and-sati.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SHIVA AND SATI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="srikrishna.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SRIKRISHNA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-monkey-war.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE MONKEY WAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-battle-of-kurukshetra.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE BATTLE OF KURUKSHETRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nala-and-damayanti.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. NALA AND DAMAYANTI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sribatsa-and-chinta.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. SRIBATSA AND CHINTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prahlada.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. PRAHLADA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-lost-ring.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE LOST RING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-boy-devotee.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE BOY DEVOTEE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sabitri-and-satyavan.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. SABITRI AND SATYAVAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="debjani.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. DEBJANI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bilwamangala.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. BILWAMANGALA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="harishchandra.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. HARISHCHANDRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="parasurama.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. PARASURAMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bishaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. BISHAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+17. THE DANAVA KING
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-danava-king.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+17. THE DANAVA KING
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#171-the-danava-king" class="md-nav__link">
+<span class="md-ellipsis">
+17.1 THE DANAVA KING
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#171-the-danava-king" class="md-nav__link">
+<span class="md-ellipsis">
+17.1 THE DANAVA KING
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-17-the-danava-king">Chapter 17: THE DANAVA KING<a class="headerlink" href="#chapter-17-the-danava-king" title="Permanent link">&para;</a></h1>
+<h2 id="171-the-danava-king">17.1 THE DANAVA KING<a class="headerlink" href="#171-the-danava-king" title="Permanent link">&para;</a></h2>
+<p>the heaven and earth by their might, but king Bal conquered them by his goodness, by his exemplary character, by his great charity, generosity and nobleness.* Azshzs were respected and honoured,—<sup id="fnref:p229-1"><a class="footnote-ref" href="#fn:p229-1">1</a></sup> learning was encouraged by endowments and grants, Brahmins were enriched and the poor were supplied with all their wants. His brother kings, his mighty predecessors,his great ancestors, conquered the lands, the cities, the kingdoms of the world and the blissful and happy sovereignty of heaven, but king Ba/z won the heart of both man and god.</p>
+<p>Gods and Goddesses lost all hold over the heart of humanity ;—men and women began to worship king Bal instead of gods and goddesses. The sovereignty of heaven over the earth was gone. Well, it went further. The goodness of Bali rose over that of the celestial kingdom ;—gods and goddesses began to leave their happy homes and to emigrate to the blissful and loving kingdom of the Danava king.</p>
+<p>Indra, the king of the gods, lost his sovereignty over the earth and found it difficult to retain his hold over his own kingdom of heaven. ‘He was never in such a crisis. In olden days when the Déanavas tried to conquer his kingdom and empire, he defended himself with arms, he gave them battle, he fought with them for years and kept them at bay at the gate of heaven,—he struggled to retain his possesions,—but here in the case of king Balz he could do nothing; he was thoroughly helpless. When he fought with the Dénavas his gods stood by him as men ; there was not a single dissentient voice, there was none who went over to the enemy’s camp,—but now not one, but hundreds went over to the good and generous king Balz.</p>
+<p>Indra repaired to Batkuntha* and prayed to the great Preserver to save his Empire or to allow him to retire, so that Balz might be placed on the throne of heaven. ‘My son,” said the great God, “A Dauava cannot be made the Ruler of heaven and earth. I shall soon go down to the world and do the needful to put you at rest.”</p>
+<p>Vishnu left his heavenly throne and took birth in the womb of Adztz, the wife of the great Rishz Kashyapa. He incarnated himself to save the sovereignty of gods over the heaven and the earth.</p>
+<p>THE boy that was born to great Rish? Kashyapa was a dwarf,t—very small in stature but very intelligent in look. He appeared to be a prodigy, for he mastered the Vedas before he went through the ceremony of the holy-thread.{ He was the<sup id="fnref:p231-1"><a class="footnote-ref" href="#fn:p231-1">2</a></sup><sup id="fnref:p231-2"><a class="footnote-ref" href="#fn:p231-2">3</a></sup> beloved of all the Rzshzs and the favourite of all the ladies.*</p>
+<p>He grew up and the time for his Braamacharya came. isht Kashyapa solemnised the ceremony in due form and as the boy would have to maintain himself by begging alms, he was sent out to make a beginning at the palace of the most kind, generous and charitable king Ba/z.</p>
+<p>The little man went and appeared at the court of the great Ddanava king. None came there and went back disappointed; riches were showered over the needy in the court of king Balz. When the boy appeared, the king received him in great honour and asked him what he could do for him. “Oh, generous king,” said the boy, “Do you promise to grant me what I shall ask from you?” “My good sir,” replied the king, “I have made a vow not to refuse any body. I have never broken through the vow ; therefore, you can safely ask me what you want. Know for certain that it shall be granted.” “Then, Oh king,” said the boy, “Give me land that<sup id="fnref:p232-1"><a class="footnote-ref" href="#fn:p232-1">4</a></sup> would be covered by my three feet.’ The king and the court smiled at the boy’s demand; they thought him mad; they took him for an idiot. “My good boy,” said the king, “Ask riches, ask kingdom, sovereignty or whatever you will, but the small piece of land that you demand will do you no good.” ‘No, king,” replied the boy, “I want nothing else. Tell me whether you agree to give it to me or not.”</p>
+<p>The king smiled and was at the point of replying in the affirmative, when Széra, the great Preceptor of the Dazavas, rose and said, “King, do not argee to grant the land asked for by this Brahmin boy. It will be your ruin and with you the ruin of the Ddanavas. Know then, he is no other than great Vishnu himself. He has come in this shape to delude you and to take out of your hands the great sovereignty you have been able to acquire.”</p>
+<p>The king could not believe what was told to him. Who could believe that the little man before him was the great God himself! Although it was said by his great Preceptor, still he thought that the great Rishi could by no means be correct, at least in his this surmise.</p>
+<p>“GREAT Preceptor,” said king Bali, “If this boy be really Vishnu and has come to delude me and to take away my possessions, still I cannot but grant him what he asks, for it is the solemn vow of my life.’ Then he turned towards the boy and said, ‘My gentle sir, I agree to grant you the land you ask from me.” “Oh king,” replied the boy, “I thank you for your generosity. Come, bestow it on me in due form.’* But where was the great Preceptor who was required to perform the ceremony of bestowal? Rzshz Sukra had great love for king Bali and the Danava race. He saw ruin staring the king in his face ; he determined to make a last effort to save king Bal and the Danavas. He entered into the water-pot and stopped its mouth, so that the holy-water might not fall from the pot; for it was absolutely necessary for the ceremony of bestowal.</p>
+<p>When the Preceptor was not found, the boy told the king that he would himself perform it and officiate for his absent Preceptor. The king sat on a holy seat and tried to get water from the pot, but without avail. “Oh king,” said the boy, “take one of these<sup id="fnref:p234-1"><a class="footnote-ref" href="#fn:p234-1">5</a></sup> Kusha grasses and clean the mouth of the pot.” The king did as he was ordered ;—he sent a Kusha grass through the mouth of the pot and it struck one of the eyes of the great Rzshz, who was there to prevent the water from coming out. He was made blind and in pain and sorrow he fled from the place.</p>
+<p>The ceremony was performed. “Oh king,” said the boy, “Show me the land that you would give me.” ‘My good boy,” replied the king, “Make your own choice. I am the lord of both heaven and earth ; you can select the place that you want.”</p>
+<p>At once the boy transformed himself into the mighty, unknowable, and undescribable God which he was. He covered heaven with one foot and the earth with the other. ‘‘Balz,” said he, “I have taken earth and heaven ; what else you would give me for my third foot”.</p>
+<p>The good and great Sali stood firm; he was unmoved ; he was unchanged. ‘Great and mighty God,” said he, “Where is your third foot that you demand land for it?’ ‘Well,’ said the great Preserver, “Here it is.’ And a mighty leg issued from the centre of his body. ‘“‘Balz,’’ said Vishnu, “show me the land for it.” ‘Here it is,” said the king and took it on his own head. There were acclamations all over the universe and loud and continual cheerings for the great deed done by the Danava king.</p>
+<p>Well, he had given to the great God his sovereignty of heaven and earth; well, he had given up himself too to hold his third foot,—where should he now go,—what could he now do without the command of his great Master ? He was sent to the infernal regions, there to live on refuse of men and Gods.*</p>
+<p>It is said that Vishnu gave Bali a chance to live in heaven. He was told that if he agreed to be accompanied by one hundred fools, he could go and live in heaven. But king Bali preferred living in the infernal regions to going to heaven with one hundred fools.</p>
+<p><em>Scan pages 229–236 of the <a href="https://archive.org/details/gleaningsfromind00duttrich">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p229-1">
+<p>Téaraka, Betra, Shambhu, (see Battle of Gods and demons), Ravana, (see the Monkey War), Hiranyakashipu, (see Prahlad) all these Daénava kings were powerful and great in their wickedness but here is a contrast.&#160;<a class="footnote-backref" href="#fnref:p229-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p231-1">
+<p>Baikuntha is the seat of Vishnu.&#160;<a class="footnote-backref" href="#fnref:p231-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p231-2">
+<p>Dwarf was the fifth incarnation of Vishnu. See the note in Prahlida. [Skt.] The ceremony of holy-thread is a sort of Baptismal. It is aceremony in which the boy begins to wear a thread round his neck, and which, being the emblem of a Brahmin, is considered to be very holy, and enters upon his student-life. From the day of this cereomny which is called Brahmacharya, i.e. the life for preparation to be a Brahmin, he is to observe strict celebacy, to cultivate all moral virtues and to practise rigid studious habits.&#160;<a class="footnote-backref" href="#fnref:p231-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p232-1">
+<p>Celebacy was not the strict rule for a Rishi. There were many Rishis who were married.&#160;<a class="footnote-backref" href="#fnref:p232-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p234-1">
+<p>Inthis ceremony the bestower takes up holy water in the palm of his hands and utter some verses dictated by the Preceptor in honour of the great God.&#160;<a class="footnote-backref" href="#fnref:p234-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="bishaya.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 16. BISHAYA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+16. BISHAYA
+</div>
+</div>
+</a>
+<a href="appendix.html" class="md-footer__link md-footer__link--next" aria-label="Next: APPENDIX">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+APPENDIX
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

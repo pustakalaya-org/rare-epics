@@ -1,0 +1,623 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-gleaningsfromind00duttrich-text/srikrishna.html">
+<link rel="prev" href="shiva-and-sati.html">
+<link rel="next" href="the-monkey-war.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a1322a3bfc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. SRIKRISHNA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-srikrishna" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. SRIKRISHNA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Gleanings from Indian classics (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gleanings-from-indian-classics.html" class="md-nav__link">
+<span class="md-ellipsis">
+GLEANINGS FROM INDIAN CLASSICS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tales-of-ind-battle-of-gods-and-demons.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. TALES OF IND. / BATTLE OF GODS AND DEMONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="shiva-and-sati.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SHIVA AND SATI
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. SRIKRISHNA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="srikrishna.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. SRIKRISHNA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-srikrishna" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 SRIKRISHNA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-monkey-war.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE MONKEY WAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-battle-of-kurukshetra.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE BATTLE OF KURUKSHETRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nala-and-damayanti.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. NALA AND DAMAYANTI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sribatsa-and-chinta.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. SRIBATSA AND CHINTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prahlada.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. PRAHLADA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-lost-ring.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE LOST RING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-boy-devotee.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE BOY DEVOTEE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sabitri-and-satyavan.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. SABITRI AND SATYAVAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="debjani.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. DEBJANI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bilwamangala.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. BILWAMANGALA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="harishchandra.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. HARISHCHANDRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="parasurama.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. PARASURAMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bishaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. BISHAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-danava-king.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE DANAVA KING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-srikrishna" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 SRIKRISHNA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-srikrishna">Chapter 3: SRIKRISHNA<a class="headerlink" href="#chapter-3-srikrishna" title="Permanent link">&para;</a></h1>
+<h2 id="31-srikrishna">3.1 SRIKRISHNA<a class="headerlink" href="#31-srikrishna" title="Permanent link">&para;</a></h2>
+<p>3 UTTRA is one of the most important cities in Me the North Western Provinces. It was the capital of the kingdom of the celebrated Yadu Dynasty at the time when the Aurws and the Pandus were reigning in Hastindpur* It is situated on the bank of the beautiful river Yamuna which rolls down by its side, giving beauty and health, plenty and prosperity all through the kingdom. A few miles up the river there was a splendid Zama/a forest, where beautiful deer roamed in green pastures and rainbow-<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">1</a></sup> coloured peacocks danced under the shade of flowery trees. It was the pleasant haunt of the people of Muttra ; it was the place for holding picnics for the young and the Pujdhs and Yagmas for the old. It was the place where the beautiful Yadu maids came to dance and play ; it was the place where the A7uttra matrons came to while away their spare moments. In fact, this beautiful Brzxddbana, situated as it was on the bank of the rippling Yamund, gardened by Tamdla, Bakul and Kadamoda trees, and interpersed with green pastures and shady streamlets, was the pleasure ground of the rich and the poor of the great city of Muttra.</p>
+<p>On the opposite side of the river a few miles down the city there stood a very prosperous village, called Gakula. It was inhabited by milkmen,—a class of people always famous for their physical strength and worldly wealth. They possessed innumerable cows, bullocks and buffaloes, and lands covering many miles on the bank of the Yamuna were in their possession and were used as pasture-grounds for their cattle. The Gaku/a milkmen were simple, virtuous and honest; none of them was poor, but none was very rich. They had their own society, in which they lived independent and happy. Their women were beautiful and lovely, honest and simple, but bold and forward in demeanour. Health, plenty and beauty reigned in Gaku/a ; surely it was a place where gods might fancy to come and live.</p>
+<p>At the time of which we are speaking, Vanda was the head of this Dairy clan. None was so good and none was so fit to be the patriarch of this wild but simple people as he ; and he was truly matched in all his good qualities by his wife Yasoda. They were loved and respected, nay feared and obeyed, by all the people of Gakula. And his influence was so great that he commanded respect even from the members of the royal family, who ruled in AM/uttra. King Kansa was then the reigning sovereign, a ruler hated of his subjects and feared by his enemies. He was a base and heartless tyrant; he was a monster of iniquity and demon of cruelty. The people groaned under his tyranny and oppression ; but he was very powerful, and none there was in the kingdom who dared breathe a word against him.</p>
+<p>AS in the case of every tyrant, king Kansa was always afraid and suspicious of all the people amongst whom he had to live and move. He always feared, lest he might be killed by his enemies; he took special care to know from every possible quarter whether he had any fear from any man and if so, whom to fear; so that he might take previous precaution to ward them off. He was told by astrologers that his sister Dedak:’s eighth son would kill him; and he had none else to fear.* As soon as he learnt it, he imprisoned his sister and her husband, Sasudeva, intending to kill them,so that no son might be born to them. But they fell at his feet and craved for mercy; they promised on solemn oath that they would deliver to him all the children born to them, and they would not complain, if he would kill them as soon as they were born. The cruel king was moved and he agreed to the stipulation,t but kept them prisoners in his own palace, well guarded, so that they might not secretly remove their children.</p>
+<p>One after another seven children were born and duly delivered to the cruel tyrant, who to make his safety doubly sure killed them all. But the poor parents determined to save the eighth; whatever be the consequence they determined to make an effort<sup id="fnref:p53-1"><a class="footnote-ref" href="#fn:p53-1">2</a></sup><sup id="fnref:p53-2"><a class="footnote-ref" href="#fn:p53-2">3</a></sup> to save at least one of their beloved children from the wrath of their cruel relative and king. When at the dead of night their eighth child, which was a very beautiful boy, was born, Vasudeva wrapped it up in clothes, took it under his arms and stealthily came out of the prison-house.* It was an awful night ;— the blue sky was full of black clouds; the lightning was flashing and the thunder was roaring; the rain was falling like torrents, and the wind was blowing in mad fury. It was the eighth day of the full moon in the month of Bhadra,t the very middle of the rainy season. The Yamuna had risen, and she had almost flooded her banks. In this fearful night when Nature was dancing in her wild fury, Vasudeva with his child under his arms hastened towards the village of Gakula, and came to the bank of the rushing, roaring and foaming river.{ Somehow he managed<sup id="fnref:p54-1"><a class="footnote-ref" href="#fn:p54-1">4</a></sup><sup id="fnref:p54-2"><a class="footnote-ref" href="#fn:p54-2">5</a></sup><sup id="fnref:p54-3"><a class="footnote-ref" href="#fn:p54-3">6</a></sup> to cross it ; he ran towards the house of Manda, whose wife Yashoda had given birth to a daughter that very night. None was astir,—none could possibly be astir in that dreadful night ; Yashkoda&amp; was in deep sleep in her lying-in room, her new-born child lying by her side. Vasudeva stealthily entered into that room and placed his own boy by her side; he took up the daughter of the milkman and hastened back home.* None knew what was done at the dead of night. The child that would kill the cruel king was thus saved. Kansa found in the morning that a daughter was born to his sister. He brought it out and ordered it to be killed.t</p>
+<p>THE son of Vasudeva and Devaki was tenderly nursed by Yashoda&amp; and carefully brought up by Nanda. The prince of the royal house of Yadu grew up as one of the milkman’s boys of Gakula.{ He<sup id="fnref:p55-1"><a class="footnote-ref" href="#fn:p55-1">7</a></sup><sup id="fnref:p55-2"><a class="footnote-ref" href="#fn:p55-2">8</a></sup> was the joy ofall the village ; and the milkmen and the milkmaids gave him various names, of which we shall mention only two. He was called Kanai by his mother and he was known by the name of A7vzshza all through his clan.</p>
+<p>What possible education the son of a milkman could reasonably get ? Learning was not in their line ; their children had no idea of entering into the deep labyrinths of Science, Philosophy, or Literature. Krishna was sent out to take care of the cattle in the pasture, as soon as he grew up to the age of doing it; and he daily went out with all the other boys of the village. But although he learnt nothing, he learnt at least one thing ; it was to play on the flute ;—the flute that maddened the maids of Gaku/a and which in after-life turning into a conch* sent inspiration into the hearts of heroes on bloody fields of battle.</p>
+<p>Well, the beautiful Yamuna flowed by Gakula giving it health and plenty ; but with the birth of Krishna a streamlet of Love flowed through the milkmen’s village giving it untold pleasure and<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">9</a></sup> eternal bliss. The baby Avrishna was the darling of his mother and the joy of all the villagers. The child Kvréshna was the caressing idol of all the women and the boy Arishna was the most beloved companion and play-mate of all the boys. The men and women of Gakula knew not why they began to love Krishna in a way the reason of which they could not account for. They loved their own children, but their love towards Krishna was something more than usual,—nay it was more than what could be found in Nature. And how naughty he was! He was not a good boy ; neither he was gentle, nor mild. He would enter into his neighbours’ houses, make havock on the eatables,— specially on milk and butter,—break household utensils and do a thousand other mischiefs. So great was their love towards him that they suffered in silence, never complaining for his misdeeds or any of his wicked pranks.* But his pranks amongst his neighbours soon ceased. Though<sup id="fnref:p57-1"><a class="footnote-ref" href="#fn:p57-1">10</a></sup> Yashoda was not at all willing,—yet Krishna was forced to go out into the field to look after his father’s cattle. How unwillingly and with how much reluctance she sent him out ! How many times she imploringly asked him not to go very far, not to go near the dangerous water of the Yamuna, not to go across the river,—for she was afraid of king Kansa,— not to roam under the hot sun and not to do a thousand other things! She gave him eatables, those that she knew her darling Ar¢shna was fond of ; how many times she tenderly requested him to eat them when he would feel hungry! She would stand at the gate and look at him,—as only a loving mother looks at her departing boy,—as he sped along with his play-mates, driving the cattle before him.</p>
+<p>The boys grew mad for him ; they would not go to the pasture without their beloved Kanaz; no play could be played without him, no game was managed without his presence. He was their leader, he was their friend,—nay he was their all. He led them to many plays, he invented many games ; he enchanted them with his love, he amused them with his sweet flute.*<sup id="fnref:p58-1"><a class="footnote-ref" href="#fn:p58-1">11</a></sup></p>
+<p>Ie sa</p>
+<p>Tuus Krishna slowly and gradually spread around him a halo of love and created a new world of bliss. Thus when he entered into his teens, he drew all the maids of Gakula towards him. His beauty, his grace, his amiability and love, over and above all this, his sweet and enchanting music on his magic flute, made them unconsciously love him.</p>
+<p>They met him on their way to the river,—in the morning when they went to bathe and in the evening when they went to fetch water in their pitchers. They began to converse with him, they began to loiter with him,—nay they sometimes passed some hours with him in merry-making. One after another they all fell in love with him, and Krishna loved them all. vrishna and the lovely maids of Gakula were slowly carried away into the blissful whirlpool of love.* many demons, specially the demonaic snake Kélia who used to live under the water in a certain place in the Yamund. Many of the cattle of Gakula died by drinking the poisonous water of this place. Krishna one day jumped into this poisonous pool, dived down and killed the fearful snake-demon.<sup id="fnref:p59-1"><a class="footnote-ref" href="#fn:p59-1">12</a></sup> In the day Avishna was surrounded by his play-mates, and the maids had also their household duties to perform. They could only see him on their way to the Yamuna and pass a few minutes with him, which did not satisfy their cravings for his sweet company. They began to meet him at night, and specially at moon-lit night, in the surrounding gardens and orchards,—and sometimes on the green pasture. There they played and amused themselves with their lover in various ways. His flute was the signal for a general rush towards the beautiful groves, where there was nothing but love and pleasure. Avishna organised plays, games and picnics in the gardens and groves for the amusements of the maids, as he did for the boys on the pasture grounds. Of these various games and merry-makings, only two we shall mention. In the rainy season he organised a grand swing-play, and in the spring a great red powder contest, in both of which all the boys and maids of Gakula heartily<sup id="fnref:p60-1"><a class="footnote-ref" href="#fn:p60-1">13</a></sup></p>
+<p>His plays and games, his sweet music, his universal love, drew round him hundreds of maids, not only of Gakula, not only of his own clan, but from far and wide. From the villages on both the banks of the river, nay from the A/uttra city itself, boys and girls came flocking to him,—to love him,to adore him, to enjoy the heavenly bliss which he was freely distributing to all.</p>
+<p>Then he organised a grand moon-light ball,* not in the orchards and gardens of Gakula, but in the magnificent parks of Brinddbana itself, the place of recreation and amusements,—the pleasure gardens,— of the great city. The day fixed was the full moon of autumn,t when the moon shines in all her glory ;—the time the moon-lit night,—the place the Brindébana, watered by the silvery Yamuna, and beautified by flowery plants and many-coloured folliage. In this ever charming place the grand Rashat was held; all the lovely maidens of the neighbourhood, in their best attire and bedecked with all the flowers and<sup id="fnref:p61-1"><a class="footnote-ref" href="#fn:p61-1">14</a></sup><sup id="fnref:p61-2"><a class="footnote-ref" href="#fn:p61-2">15</a></sup> perfumes, came and joined in this grand dance. Great Poets have failed adequately to describe this magnificent affair,—it is better for us not to attempt a thing, left undone by greater personages.*</p>
+<p>KRISHNA’S kingdom of love did not consist of only boys and girls, child and woman. All the milkmen of his own clan,—nay the people of all castes and creeds,—sacrificed themselves at the altar of his great love. In fact they made an unconditional surrender to him in all matters;—love rose above the ties of relation, above the rules of social etiquette, and above every other worldly consideration. The old and the young, nay even the venerable Patriarchs, bowed at his feet ; they honoured and respected him as thier leader and chief. It would suffice if we<sup id="fnref:p62-1"><a class="footnote-ref" href="#fn:p62-1">16</a></sup> mention only one event ; it will prove the extent of his influence over the people amongst whom he lived.</p>
+<p>He preached thoroughly a new religion,—a religion thoroughly novel and thoroughly subversive of all their cherished beliefs and faiths. He preached against the time-honoured ancient religion and advocated Nature-worship. But so great was their love for him,that they submitted to him,though a mere boy, even for the future welfare of their souls;—they trampled down their old religion and followed him to do things, novel and new. They accompanied him to the hill Godardhana, there to worship Nature.*</p>
+<p>We need not say that such doings do not remain hidden. The name of Krishna passed from house to house ; his great deeds became the general topics of conversation; his fame spread all over the kingdom of Muttra. Wing Kansa was alarmed; though he attempted to kill Kvzshna more than once, and sent emissaries for the purpose yet he did not take him to be a very dangerous personage. But now he grew<sup id="fnref:p63-1"><a class="footnote-ref" href="#fn:p63-1">17</a></sup> really alarmed; and his alarm was hundred-fold increased when he heard that Krishna was not the son of Vanda, but that of Vasudeva,—the very boy to kill whom he had killed innumerable children. His anger knew no bounds; but he controlled himself, for he knew that Kr7shna had become an idol of worship to all the people of Muttra. An open attempt to kill him now meant a general revolt of all his subjects. He also feared that his soldiers would not fight with Krishna, but would go over to his side. So he determined to kill him treacherously. Any how this great enemy he thought of removing.</p>
+<p>There was a man named Agrur in Muttra who loved Krishna and whom Krishna loved. King Kansa called him to his court; he received him with all honour and bestowed upon him many presents. “Good and virtuous Akrur,” said he, “T have been informed that Krishna is the son of my sister. I should no longer allow him to remain as a milkman’s boy. He should at once come and live in Muttra, as a prince of my great house should live. I am told that Krishna loves you much; and therefore ] have resolved to send you to him to bring him with all honour to my royal court, so that he might henceforth assume his own exalted position.”</p>
+<p>Akrur went to Gakula with the royal message; there was joy and lamentation all over the beautiful village,—joy for Krishna’s elevation and lamentation for his departure. But he consoled them all, gave them hopes that he would soon return and went to Muttra in Akrur’s chariot.*</p>
+<p>The king received him most graciously ; he welcomed him in all pomp and grandeur ; he made arrangements for various amusements for his reception. One of these was a pugilistic fight, in which Krishna was asked to join. The king privately gave instruction to kill him on the spot, but Krishna soon learnt his nefarious intention,—the assembled people also understood the king’s evil intention and rose in a body.</p>
+<p>Krishna easily killed the murderous pugilists and then he attacked the wicked king and killed him on the spot. There were great uproars and confusions; and amidst the general acclamation he was placed on the throne of /u¢tra with the unanimous consent of the people.</p>
+<p>We now come to the second period of his life.f He has forgotten all his early boyish pranks and has turned a grave statesman ; he has become a powerful<sup id="fnref:p65-1"><a class="footnote-ref" href="#fn:p65-1">18</a></sup><sup id="fnref:p65-2"><a class="footnote-ref" href="#fn:p65-2">19</a></sup> and able ruler. He has forgotten his loving play-mates, his lovely maidens, his obedient adorers, nay even his mother Yashoda and father Nanda. When they all came to his royal palace to take him back to his old haunts, he told them as prince Harry told his boon companions.</p>
+<p>‘* Presume not that I am the thing I was,</p>
+<p>—I have turned away my former-self.””</p>
+<p>The days of love-making were gone; the days of playing, merry-making and amusing were over; Krishna had much to do in the field of politics. The whole of India had been torn by internal dissensions ; tyrants had become all powerful and merciful rulers had disappeared. The people had fled into the deepest forest to save themselvs from the oppressions of wicked men. When Krishna found himself on the throne of Muttra he saw all this in a glance; he thought he could do much to protect the oppressed and bestow peace and happiness all over India. He had become a ruler of a province,—why, he could be the ruler of all India too ! He could bring under his standard all the contending factions ; he could chastise the tyrants and help the good. Indeed he found he had enough works to do, if he wanted to extend and spread a kingdom of love and happiness all over the country. The vast continent of India was not a Gakula ; to do in this vast empire what he did in his own country village, required unknowable state-craft, and unsurpassing intelligence ; in short he required a great head and a broad heart.</p>
+<p>Both those things he possessed. His change of character was so sudden that all the people were taken aback. When his play-mates came to his royal court, he told them gravely that his life at Gaku/a had ended, that he was no longer their loving play-mate and leader, but their king and sovereign. He asked them to go back and try to amuse the Gakuda maidens by doing what he used to do. When weeping the broken-hearted maidens came to his door, he most seriously told them to go back; he requested them to forget him and try to be happy without him. When his bereaved mother Yashodaé with Nanda and his clan appeared at his court, he asked them to consider him no longer their son, but as a prince of the great Yadu dynasty and as their present king, sovereign and chief.</p>
+<p>There were lamentations all over Gakula,—but there was joy all over the kingdom of Muttra. Both the lamentation and the joy arose out of the great love that the people bore for him. The people of Gakula could not bear his absence ; would they be able to live without seeing him often! The people of Muttra rejoiced, because their beloved Krishna had at last become their ruler and king. The cruel and hard-hearted tyrant Kansa was killed and the great and the good Krishna had become their sovereign ;—what could be there in the wide world more welcome than this !</p>
+<p>We now find him consolidating his kingdom. In order to secure powerful allies, he had married more than one royal princess. First he married Ku674, then Rukmini, then Shatyabhama and others,—all born of royal parents. He had increased his army and raised up a great and most powerful contingent out of the strong and brave milkmen of Gakula. He had made his subjects happy, without which no ruler could be invincible and secure. In order to make himself more qualified to interfere and meddle with foreign politics, in order to extend his power and influence beyond the limit of his own kingdom, without being anxious for its own safety and security, he removed his capital to Dwaraké, a city in Gujrat, situated on the shore of the blue ocean.</p>
+<p>A FEW years after we find his figure towering above the heads of all. We need not mention how he managed to raise himself up to this lofty height. We find him at this period a man, whose friendship was to be desired, whose favours were to be prayed for; whose smiles were to be looked after and whose frowns were to be feared. Great potentates and powerful chiefs vied with one another to do him honour. Unquestionably he had become the first man of India. Why should we speak of other chiefs and potentates ? Even the great Kurus and Pandus, who were the most powerful, nay the de facto Imperial Dynasty of India, had fully submitted to his leadership. They considered themselves honoured to get his friendship and favour. Bhdshma, the Patriarch of this great dynasty, the acknowledged first warrior and statesman of the period, had acknowledged him to be an incarnation of God and adored and worshipped him as such.* From the hoary A7malaya to the island city ;t from Dwdérakéd to Kamakshat he had become the Ruler of all rulers. He held in his hand both the keys of Indian politics and religion. His great intelligence was admired and submitted to; his great love was adored and worshipped.</p>
+<p>The internal dissensions, that were rending the country from one corner to the other, had been all settled up by him ; the tyrants had been chastised and forced to be merciful; peace and prosperity had appeared where there were bloodshed and misery<sup id="fnref:p69-1"><a class="footnote-ref" href="#fn:p69-1">20</a></sup><sup id="fnref:p69-2"><a class="footnote-ref" href="#fn:p69-2">21</a></sup><sup id="fnref:p69-3"><a class="footnote-ref" href="#fn:p69-3">22</a></sup> And all this he did,—not by any physical force,— not by issuing forth with arms and ammunitions, with infantry and cavalry, with horses and elephants, but by simple statesmanship. Hardly ever he himself fought a battle; he managed all this through his great intelligence and magnificent state-craft.</p>
+<p>The people of India had become very wicked and vicious ; they had been spoiled without any hope of redemption or reformation. The virtuous and the good had retired into the jungle or had been living in misery and woe. Krishna resolved to exterminate these men from the face of the earth and thus to save India from future miseries and oppressions.</p>
+<p>Amongst these, there were two, equal to whom there was none so bad or wicked. These were the kings Farasandha and Shishupala. He himself killed the latter and the former was killed by the Pandu Princes. Thus one after another all wicked tyrants with their bad followers and subjects were exterminated from the face of the earth. But still the works of Krzshnva had not been finished. There were two most wicked and vicious clans still left to be exterminated. But both of them were very dear and near to him. One was the great Kuru Dynasty with its most powerful and extensive retinue, and the other was his own Yadu dynasty with his own children and grand children.</p>
+<p>The powerful Kurus were exterminated in the great battle of Kurukshetra.* If Krishna were not present with his great state-craft, in the battle to help the poor Pandus, it would have been impossible for them to gain the victory. He not only made his friend Arjuna victorious by helping him with his advice and making him do things which he would never have done, but he preached to him a religion in support of those most unscrupulous advices, based on very peculiar morals.t In fact Kréshua asked the Péndus to trample down every sort of moral virtues; he asked them to kill parents, preceptors, brahmins brothers, cousins, males, females and children. To do this he advised them to adopt every sort of treachery and to take recourse to every sort of subterfuges and falsehood. His life, from the day he ascended the throne of Muttra, was a moral mystery. It was evident that his sole aim and only aim was to exterminate from the earth all the vicious and the wicked. It<sup id="fnref:p71-1"><a class="footnote-ref" href="#fn:p71-1">23</a></sup><sup id="fnref:p71-2"><a class="footnote-ref" href="#fn:p71-2">24</a></sup> was clearly apparent from every work of his life that his sole aim was to create a new world,—a world of love, happiness and bliss. But he himself appeared to be a man without a heart and without any feelings ;—a man who was an incarnation of wor/d/zness ;—a man who, to serve his purpose, could do any and every sort of diabolical thing. He was a contradiction of moral faculties;—nay, he was a great mystery.</p>
+<p>If he had disappeared from the world without explaining his religion and morals, he would have been taken for one of the worst men ever born. But in the field of the great battle of Kurukshetra, when his friend Avjuna absolutely declined to follow his peculiar morals, he was forced to explain and support his novel doctrines with arguments. And they were so convincing, they were so true and grand, that thenceforth he was universally adored and worshipped as the great incarnation of the Supreme Being.* His<sup id="fnref:p72-1"><a class="footnote-ref" href="#fn:p72-1">25</a></sup></p>
+<p>IN the range of history or fiction we have never come across such a grand and great character. He was a lover, a thorough worldly man, a great politician and statesman, a philosopher and a prophet. Being a milkman’s boy he rose to be the greatest man of India,—he became the Ruler of all rulers, the Prophet of all prophets and the Philosopher of all philosophers. But if he became all this for self-agrandisement, if these were the results of his supernatural ambition,—then of course he would have commanded very little respect from good and sensible men.</p>
+<p>But, no,—self was not in him; there was not the least selfishness in his actions. As we have said, his sole aim was to create a new world of love peace, happiness and bliss. ‘To accomplish this he had to do many things and had to assume many characters—to create a world of happiness and bliss meant the extermination of the wicked and the vicious. If he spared his relatives,—his own children and grand-children, we would have questioned his honesty of purpose. But, no,—he did spare none,—not even himself. He exterminated the Kurus, his very near relatives and friends ; he then exterminated his own great clan with his own dear sons and grandsons.</p>
+<p>He took them all to the great pilgrimage of Pravadsha. There was great joy and mirth in Dwdraka. The Pravasha was a place most holy, most beautiful and most enjoyable. Every one of the clan, every son and grand-son of Krishna, every prince of the royal Yadu house, made himself ready to go to the Pravasha. Many eatables were taken, innumerable casks of liquor followed ;—nothing was there wanting to make the pilgrimage most enjoyable and pleasant.</p>
+<p>They all came and encamped in the holy place; they performed the religious ceremonies, they distributed alms and fed the Brahmins. Then they began to percipitate in merry-making ;—they ate, they drank, they played, they danced. They got themselves so very drunk that soon they quarrelled amongst themselves. One abused another, the other retorted ; they fought and one was killed. His friends rose in a body and attacked the murderer,—his friends rushed to his rescue. There were great confusions,—there was bloodshed all around; the Yadu princes fell on all sides as so many leaves of trees. Krishna was appealed to,—he was asked to stop the family fued and the bloody carnage. But he too joined in the fray and began to kill his own sons and grandsons. Soon the whole clan was exterminated ; there was none left alive except Krishna. When there was none to kill, Krishna, coolly took a view of the bloody field and moved away.*</p>
+<p>Then he asked his charioteer to go to flastindpura and inform his friend Arjuna what had happened. “Tell him,” said he, “that all the Yadus are dead. Ask him in my name to hasten to Dwaraka, where the widowed Yadu princesses are left unprotected. Tell him to take them _ to Hastinapura and give them protection.”</p>
+<p>It was evident that he had no mind to return to his capital. Perhaps he thought his occupation was gone ; perhaps he thought his work was done. He slowly moved away and left the place where all<sup id="fnref:p75-1"><a class="footnote-ref" href="#fn:p75-1">26</a></sup><sup id="fnref:p75-2"><a class="footnote-ref" href="#fn:p75-2">27</a></sup></p>
+<p>He came to a tree, sat under it and fell asleep ;*—soon there appeared a hunter, who saw his reclining figure from a distance through the thick leaves of the tree. He mistook him for a game, took aim and shot.</p>
+<p>There in the deep forest under the green leaves of the tree the greatest man of the age was mortally wounded ; there he breathed his last unknown and uncared for. The man, whose smile was sun-shine to all the good and whose frowns were the deathsignal for all the wicked, not of Dwéraka, not of Mathuréd, not of Hastinapura, but of all India from one corner to the other,—died in the same obscurity from which he rose.<sup id="fnref:p76-1"><a class="footnote-ref" href="#fn:p76-1">28</a></sup> ‘N the modern province of Oudh there was in oy ancient time a powerful kingdom, called Ayodhya. It was beautiful and fertile, watered by many rivers and rivulets; its people were happy and rich, ruled by the benign Solar Princes.</p>
+<p>Of all the kings of the great Solar Dynasty, Raja</p>
+<p><em>Scan pages 50–76 of the <a href="https://archive.org/details/gleaningsfromind00duttrich">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p50-1">
+<p>See the Battle of Kurukshetra.&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-1">
+<p>There are some other versions of this foretelling ;—but from whatever scurce it might be, king Kansa came to know his fate many years before it did occur.&#160;<a class="footnote-backref" href="#fnref:p53-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-2">
+<p>Theeighth son of Basudeva and Debaki is Srikrishna,a personage worshipped and adored by the Hindus as an incarnation of God. We need not say that there are various versions of his birth and life. We need not also tell our readers that there are more than one miracle mentioned all through the narrative of his life. We shall avoid mentioning for obvious reasons the miracles in the body of this tale, but would mention them in short notes.&#160;<a class="footnote-backref" href="#fnref:p53-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-1">
+<p>Itis said that both Vasudeva and Debaki heard the voice of God who asked them to save the child and told them how to do it. It is further said that He made the guards fall into a deep sleep and opened the door Himself. There are some more miracles narrated in connection with this birth, which we need not mention.&#160;<a class="footnote-backref" href="#fnref:p54-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-2">
+<p>Corresponding to August.&#160;<a class="footnote-backref" href="#fnref:p54-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-3">
+<p>It is said that when Vasudeva was meditating how to cross the river he saw a jackal walking across it. He followed the animal’s example and found to his joy that the water of the river was very shallow. It was also said that a big snake walked all the way'with him protecting the child from rain by its big fangs,&#160;<a class="footnote-backref" href="#fnref:p54-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-1">
+<p>It is mentioned that God made Yashodé and all the people of Gakula fall into a deep sleep. We need not say that it is also told that Vasudeva was previously directed by the voice of God to make this exchange of children.&#160;<a class="footnote-backref" href="#fnref:p55-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-2">
+<p>It is said that when the people dashed the childon a piece of stone to kill it, it flew from their hands and rose up into the sky.</p>
+<p>[Skt.] We must here remind our readers that the character of Krishna is an ideal life placed before humanity. We shall refer them to our notes in the tale, named Shiva and Sati. As they have found in that tale an ideal character of asceticism: in perfection, they will find in this a quite opposite character, namely an ideal character of worldliness in perfection. There they have found first asceticism and then in that great asceticism great love; here they will find first great love and then in that great love great worldliness.&#160;<a class="footnote-backref" href="#fnref:p55-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-1">
+<p>Conch served the purpose of a bugle in ancient warfare.&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-1">
+<p>We must here narrate at least two of the miracles that took place in his childhood. Once a sorceress, named Putand, was sent by Kansa to kill him by allowing him to suck her poisonous breasts, but the child killed her. On another occasion Yashodé wanted to tie his hands with a rope, so that he might not do any mischief in the neighbours’ houses ; but all the ropes of the house were brought, (and a milkman’s supply of rope must be considerable) but was found not enough to bind up his two hands,&#160;<a class="footnote-backref" href="#fnref:p57-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-1">
+<p>There are many anecdotes told regarding this period of his life. Some of them are possible facts, but many of them are miracles. He showed at this early period of his life superhuman physical strength and sometimes mysterious powers. He killed&#160;<a class="footnote-backref" href="#fnref:p58-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-1">
+<p>This love affair has been variously described, sometimes with questionable taste and purity ; but readers should know that Srimat Bhagabata, one of the best Sanskrit Works, is the chief authority on the life of Srikrishna, We find nothing objectionable,— in fact there was not the least trace of carnality—in this grand love as described in this book,—a love in which not one but all the joined.* women living on both the banks of the Yamund percipitated. In fact Svikrishna was almost a boy at the time when this love affair is said to have taken place.&#160;<a class="footnote-backref" href="#fnref:p59-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-1">
+<p>Both of these two occasions are observed by the Hindus as great religious festivals; one is called Fhulana and the other Hort or Dola.&#160;<a class="footnote-backref" href="#fnref:p60-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-1">
+<p>This occasion is also observed as a great religious festival every year. Brinddbana is held to be a celebrated place of pilgrimage on account of Krishna’s holding his celebrated dance at this place.&#160;<a class="footnote-backref" href="#fnref:p61-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-2">
+<p>Itis the full moon day of Agrahkéun and generally falls in the month of October.</p>
+<p>[Skt.] Rédsha leterally means a dance.&#160;<a class="footnote-backref" href="#fnref:p61-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-1">
+<p>We must mention here that in many Puranas, except Bhdgabata, it is mentioned that out of all the maidens one named Radhé loved him most and Krishna too loved her the best. But in Bhéagabata no mention of Rédhé is made; in fact there we find Krishna's love spreading to all equally and impartially, he having not the least preference for any special girl or woman. It is said that Rédhé was his maternal aunt and the wife of one Aydna. There are many anecdotes in connection with Rddhd’s love for Krishna. At the present time Krishna is worshipped along with Radha, and she is to be found by his side in every temple.&#160;<a class="footnote-backref" href="#fnref:p62-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-1">
+<p>Itis said that when Krishna with his clan and his followers both male and female went to worship Gébardhana, God Indra took offence; for the Gakula people openly gave up the worship of gods and godesses. He ordered raining, and it rained in torrents for seven nights and seven days. Krishna saved his people from this deluge by raising up the hill which he kept on his little finger. All the people rested under it and were thus saved, Hill Gobardhana stands about 3o miles from Muttra.&#160;<a class="footnote-backref" href="#fnref:p63-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-1">
+<p>This occasion is also observed as a religious festival.&#160;<a class="footnote-backref" href="#fnref:p65-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-2">
+<p>The first period of Krishna’s life is full of love, the second full of worldliness.&#160;<a class="footnote-backref" href="#fnref:p65-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-1">
+<p>Read the Battle of Kurukshetra.&#160;<a class="footnote-backref" href="#fnref:p69-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-2">
+<p>Itrefers to Lankd, the ancient capital of Ceylon. Read Monkey War.&#160;<a class="footnote-backref" href="#fnref:p69-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-3">
+<p>This city still exists ; it is near Gowhatti in Assam.&#160;<a class="footnote-backref" href="#fnref:p69-3" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-1">
+<p>As we have written the history of this battle in another tale, we shall not repeat it here. We refer our readers for the particulars to that tale.&#160;<a class="footnote-backref" href="#fnref:p71-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-2">
+<p>We should ask our readersto read Gité. When Arjuna seeing the battle field, declined to fight—as he thought he would ‘have to kill his uncle, who was more than a father to him, his preceptor, who was a Brahmin and his dear and near relative and friend Xrishna gave him some instructions and preached to him some moral doctrines. The Gitd contains these instructions, religion became the religion of the humanity.&#160;<a class="footnote-backref" href="#fnref:p71-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p72-1">
+<p>Krishna's philosophy and doctrines were, as we said, explained in the great book Gitdé, now translated into almost all European languages. Scholars and philosophers have unanimously said that it was the grandest book of the world. We should earnestly ask our readers to read this book. We can give only a brief summary of it in the Appendix.&#160;<a class="footnote-backref" href="#fnref:p72-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p75-1">
+<p>that was dear and near to him fell.&#160;<a class="footnote-backref" href="#fnref:p75-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p75-2">
+<p>There is an anecdote in connection with this extermination of Yadu Dynasty. The Yadus grew so very wicked and vicious, that once when they saw a great Rishi, they determined to cut jokes at him. One of them assumed the garb of a female; and the wicked Yadu boys took the disguised prince to the Rishi, They asked him to say what child the girl would give birth. The Rishi took offence for their irreligious behaviour and said, “Oh wicked boys, there will be born out of this one an iron rod, which would be the death of your vicious clan." The Yadus were alarmed, they went to Krishna and asked his advice. He told them to take the iron rod to Pravdsha, rub it on a stone and thus gradually annihilate it. They did as they were asked to do. But out of the broken pieces of this rod grew long grasses in Pravdsha. When the Yadus were fighting amongst themselves,— Krishna suggested to them to use this grass as weapons. They became thunder in their hands and destroyed the whole clan.&#160;<a class="footnote-backref" href="#fnref:p75-2" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p76-1">
+<p>Itis said that this sleep of Krishna was Yoga-sleep—a state in which a man, or rather his soul, joins and mixes with the Great Soul. It is impossible for a man to fall asleep just after the total annihilation of all his sons and grandsons ; but Krishza is said to have fallen asleep. Every part of his wonderful life isa mystery.&#160;<a class="footnote-backref" href="#fnref:p76-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="shiva-and-sati.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. SHIVA AND SATI">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. SHIVA AND SATI
+</div>
+</div>
+</a>
+<a href="the-monkey-war.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. THE MONKEY WAR">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. THE MONKEY WAR
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
