@@ -1,0 +1,593 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-bhagavadgtoradi00whargoog-text/part-v-the-philosophy-of-the-bhagavad-gita.html">
+<link rel="prev" href="part-iv-the-yoga-of-patanjali.html">
+<link rel="next" href="remarks-on-the-bhagavad-gita.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a1322a3bfc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>PART V. THE PHILOSOPHY OF THE BHAGAVAD-GITA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#part-v-the-philosophy-of-the-bhagavad-gita_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+PART V. THE PHILOSOPHY OF THE BHAGAVAD-GITA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Bhagavad-Gítá, Or, A Discourse Between Kṛiṣhṇa and Arjuna on Divine Matters (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bhagavad-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+BHAGAVAD-GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-ii-on-the-schools-of-indian-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+PART II. ON THE SCHOOLS OF INDIAN PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-iii-the-sankhya-system.html" class="md-nav__link">
+<span class="md-ellipsis">
+PART III. THE SANKHYA SYSTEM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-iv-the-yoga-of-patanjali.html" class="md-nav__link">
+<span class="md-ellipsis">
+PART IV. THE YOGA, OF PATANJALI
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+PART V. THE PHILOSOPHY OF THE BHAGAVAD-GITA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="part-v-the-philosophy-of-the-bhagavad-gita.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+PART V. THE PHILOSOPHY OF THE BHAGAVAD-GITA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#part-v-the-philosophy-of-the-bhagavad-gita_1" class="md-nav__link">
+<span class="md-ellipsis">
+PART V. THE PHILOSOPHY OF THE BHAGAVAD-GITA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="remarks-on-the-bhagavad-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+REMARKS ON THE BHAGAVAD-GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-the-first.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER THE FIRST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-the-second.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER THE SECOND
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-the-third.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER THE THIRD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-the-fourth.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER THE FOURTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-the-fifth.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER THE FIFTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-the-sixth.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER THE SIXTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-the-seventh.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER THE SEVENTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-the-eighth.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER THE EIGHTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-the-ninth.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER THE NINTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-the-tenth.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER THE TENTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-the-eleventh.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER THE ELEVENTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-the-twelfth.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER THE TWELFTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-the-thirteenth.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER THE THIRTEENTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-the-fourteenth.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER THE FOURTEENTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-the-fifteenth.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER THE FIFTEENTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-the-sixteenth.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER THE SIXTEENTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-the-seventeenth.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CHAPTER THE SEVENTEENTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-the-eighteenth.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CHAPTER THE EIGHTEENTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-proper-names.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF PROPER NAMES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-reference-to-the-notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF REFERENCE TO THE NOTES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#part-v-the-philosophy-of-the-bhagavad-gita_1" class="md-nav__link">
+<span class="md-ellipsis">
+PART V. THE PHILOSOPHY OF THE BHAGAVAD-GITA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="part-v-the-philosophy-of-the-bhagavad-gita">PART V. THE PHILOSOPHY OF THE BHAGAVAD-GITA<a class="headerlink" href="#part-v-the-philosophy-of-the-bhagavad-gita" title="Permanent link">&para;</a></h1>
+<h2 id="part-v-the-philosophy-of-the-bhagavad-gita_1">PART V. THE PHILOSOPHY OF THE BHAGAVAD-GITA<a class="headerlink" href="#part-v-the-philosophy-of-the-bhagavad-gita_1" title="Permanent link">&para;</a></h2>
+<p>Or the many parts which this wonderful production plays, the principal is undoubtedly that of a didactic work; and we have already attempted to point out (see Part II.) the causes which necessitated its composition as such. But, though a Bréhman and a reformer of national evils, its author was no less a philosopher ; not only ethical, but to a certain degree metaphysical and speculative; and his theories are the more interesting, as embodying in full the theological ideas of the Theistic Sankhya, for which, indeed, we have no other direct authorities. The work itself contains eighteen chapters and seven hundred shlokas; and it has been suggested with much semblance of truth, that the distribution into chapters or readings (adhydya) was the work of the author himself, and not of a later arranger, as the subject in almost all cases terminates with the chapter which treats of it; and the original point of didactic doctrine, the necessity for Arjuna to fight, concludes each. And, indeed, if we reflect at what a thoroughly literary and civilized age its author must have existed, we shall not only be inclined to accept this suggestion; but even to believe that the original length and original form of the whole poem were such as we have received them without a single interpolation. Passages have, indeed, been pointed out, which bore marks of in-</p>
+<p>INTRODUCTION. evil congtuity in their tendency ;! but when we recall the conciliatory and Br&amp;hmanical character of the author, even these may be easily accounted for. But another division is made, which may or may not have been intended by the author, however useful to the reader. The whole work has been divided into three parts, each of six chapters. The first has been considered the purely practical portion, containing the principal doctrines for the practice of Yoga generally, and more particularly for its adoption in the routine of every-day life; and may be said to follow Patanjali’s, rather than any other school. The second portion is purely theological, and displays the theories of the Theistic SAnkhya school, which we presume to have pre-existed. The third is the speculative or metaphysical portion, and follows more closely in the footsteps of Kapila and the pure Sankhya. Thus the doctrines of the three preceding branches of the Sénkhya system are united in this the fourth; though each, of course, with the necessary modifications of a new school. As to the exactness of this division, it may be said that the Bhagavad-Gité is a poem; and that system is everywhere sacrificed to poetical effect. Thus the first and second chapters introduce the whole system in its principal points without any arrangement; and in the course of a conversation, or rather discussion, on the duty incumbent on Arjuna as a Kshatriya; while the eighteenth recapitulates most of the chief ethical dogmata expounded throughout the poem. In other respects the division is generally, though not strictly, observed. The author of this poem has done well to introduce the most prominent and important features of his doctrine early<sup id="fnref:p111-1"><a class="footnote-ref" href="#fn:p111-1">1</a></sup> in the work, and to preserve the less alluring and profounder ‘theories for the middle and end. But, in treating it as a philosophical treatise, we must preserve the order which we have already sought to impress on the mind of the reader, as that which chronology, together with the natural sequence, J six chapters, which treat of the speculative or pure emands. The order of the poem must be reversed, and the Sénkhya, be first examined. No very logical order is here observed. The thirteenth chapter takes a general view of the cosmogony of the Saénkhya in a very brief form, and proceeds to an analysis of matter and spirit, the connection between them, and the means of obtaining emancipation as put forward by Kapila, namely, knowledge. The fourteenth is confined to a treatise on the three qualities, and their influence on matter, directly, and on soul, indirectly. In the fifteenth, spirit is investigated, but on an entirely new system, following neither the Pure nor the Theistic Sankhya. The sixteenth treats of the dispositions allotted to the different kinds of souls. In the seventeenth, the influence of the three qualities on religious faith and worship generally is shown. The eighteenth offers a recapitulation of the Karma Yoga doctrines, and a confirmation of the worship of Krishna, as identified with the Supreme One. The thirteenth chapter opens with a brief announcement of the twenty-five categories of matter :—Nature (prakrité or avyakia), intelligence, consciousness (ahankéra), the eleven senses (which comprise the heart (manas), the five organs of perception and the five of action), the five grosser and the five subtile elements, to which are now added the seven passions or changes of the heart.! This constitutes the body. The soul is first declared to be a portion of the Supreme<sup id="fnref:p112-1"><a class="footnote-ref" href="#fn:p112-1">2</a></sup></p>
+<p>INTRODUCTION. cix Being (xiii. shl. 2). It alone is gifted with sensibility, while matter only is capable of action (shl. 20). The spirit is in itself incapable of affection by the three qualities, but when united to the body is indirectly affected by them (shl. 21). Nature and spirit are both eternal, and it is by the conjunction of these two essences, each of them portions of the Supreme Being, that all matter is caused to emanate from \: the material essence (shls. 19 and 27). Knowledge is the means by which emancipation is effected. But knowledge consists firstly in the investigation of spirit: Comprehension of matter is within the power of all to acquire by the use of senses; but, since spirit is invisible, it can only be understood by a certain method of comparison, inference, and revelation, which constitutes philosophy. v Spirit, therefore, is the chief object of philosophical enquiry; and this spirit must be understood to be that which, gifted with intelligence, is alone capable of comprehending matter. It is, speaking generally, and not of either individual spirit or of the Supreme Being separately, eternal and universal, gifted with all faculties, free from all external influence of matter, free from qualities; and both capable of independent existence, and of union with matter. It is this which, by ite intelligence, perceives, sustains, and regulates unintelligent matter (shls. 12-22). The acquirement of knowledge, as a system, consists chiefly in humility and purity of heart, in self-government and restraint of the senses, in general equanimity and stoicism, devotion to the Supreme Being, solitary contem-: plation and internal investigation (shls. 7-11). Such are the chief points of the Sénkhya as viewed through the Bhagavad-Gité. But a further investigation takes place into spirit, viewed generally. It is regarded as being of three kinds, all closely connected, and indeed more properly forming but one spirit regarded under three different aspects. The first is the Supreme Being himself,' who, though he contains within him the essence of all matter, is, in his personality, regarded as spirit. The third is individual soul,® which emanates from him. But the second? in rank is not so easy to understand, or account for. An universal spirit is supposed to exist throughout all matter, which is not that spiritual essence itself from which souls emanate, but itself an emanation from that essence; and apparently rather a spiritual, or perhaps vital, energy than actual spirit. It would seem to have been introduced by our poet, in his usual spirit of conciliation, as a modification of the doctrine in the Vedas of the universal spirit which was the soul in every body and the vital energy in all matter. This doctrine was a denial of the individuality and personality of souls, since all souls were thus supposed to be one and the same in different bodies, which Kapila and his followers distinctly denied; although he admitted that there was a connection between all souls which proved their common origin, and that this common origin was the spiritual essence. It is, therefore, in the endeavour to reconcile Kapila’s theory with the universality of soul, supposed to be expressed by the Vedas, that our author introduces this third kind of spirit.: He has already established the individuality and personality of souls agreeably to Kapila; he now adds an universal spirit, which is independent of individual souls, but pervades and enlivens all matter, and even exists in man as the vital energy which sets in motion the corporeal faculties, consciousness, and intelligence (ch. xv. shl. 15). This is added as a substitute for the universal spirit of the Vedas; and if such be the case, we can the more readily understand the words of ch. xv. shl. 15, which might then be rendered, ‘And I alone am to be known by all the Vedas.’ This<sup id="fnref:p114-1"><a class="footnote-ref" href="#fn:p114-1">3</a></sup></p>
+<p>INTRODUCTION. Cxi spiritual or vital energy is that which lends to each material object its peculiar preéminent quality; and to this aspect of the Supreme Being does the author probably allude in his description of the universality of that Being in ch. x. The individual soul is a portion of the Supreme Being which emanates from him and unites with the material body, thus immediately becoming connected with external matter, and receiving a mundane personality. It is imperceptible to the vulgar eye, but the philosophic and devoted can perceive it through the mind’s eye, since the material faculty of intelligence, when once connected with the soul, has the twofold power of perceiving matter and spirit. These two kinds of spirit (purusha), the universal and individual, are called the indivisible (akshara), and the divisible (kshara), and are said to exist in the world (ch. xv. shl. 16); that is, they emanate from the Supreme Being only to be connected with matter, and when matter is finally dissolved, they are re-absorbed into his bosom. But the highest kind of spirit, superior to both of these, as the whole is superior to the part, is the Supreme Being himself, who has no connection with matter, except as its creator, master, sustainer, and regulator. In speaking of these three kinds of spirit, it will be seen that Krishna speaks of individual soul in the third person, hile he identifies the universal spirit and the Supreme eing with himself, by using the first person. By this it is seen that no personality is allowed to the universal spirit, which is closely identified with the Supreme Being, and should therefore be considered rather as the Supreme Being himeelf in his character of pervader and enlivener of matter, than as an individual emanation from him.! So much for spirit generally. As regards the nature of<sup id="fnref:p115-1"><a class="footnote-ref" href="#fn:p115-1">4</a></sup> the Supreme Being as a deity and object of worship, we must not encroach on the second portion of the Bhagavad- Git&amp; at present; but we may say that, philosophically, he is considered to be twofold, comprising the essence of matter and the essence of spirit. The latter is, of course, the superior portion, spirit being in everything superior to matter, and is therefore considered as the male, while the material essence is considered the female; and the result of their connection at the will of spirit is the emanation of the universe from ‘the female. The will of the spirit is thus likened to the seed reposed within the womb of the material essence, which, impelled by it, gives birth to matter. In this case the deified material essence, being a portion of the Supreme Being, is itself called Brahma (neut.), the name generally given to the Supreme Being as a whole and in his personality, but here! confined to this portion of him. Thus the Supreme Being is both the material and efficient cause of creation. He cannot make anything out of nothing. The great principle of causality, established by Kapila, denies the possibility of something which exists being produced even by a Supreme, all-powerful, Being, out of nothing. As the pot is made of earth, and the earth again of certain subtile elements, which again are produced out of material consciousness, which is a product of nature; so must nature itself be either produced by something else, or be eternal, and have no beginning. The latter alternative is preferred. Nature is made eternal. But spirit is also eternal. If, then, nature and spirit were independent of one another, they would both be gods; but this is avoided by uniting them in one Supreme Being, and thus making nature, or the material essence, a portion of the great eternal Deity. In so doing, the Hindu philosophers of the Theistic S4nkhya school were guided by reason rather than con-<sup id="fnref:p116-1"><a class="footnote-ref" href="#fn:p116-1">5</a></sup></p>
+<p>INTRODUCTION. cxili science, and were quite unprovided with revelation. Conscience and revelation taught the antediluvian races, and Moses himself, who has handed it down to ourselves, that the law of causality is merely a law of matter, made by God himself for matter, but can go no farther. Matter itself, as we believe, has no material cause, and needs none. The Supreme Being whom we worship is really all-powerful, and is not subject to the laws which He himeelf has made for matter. He is able to create anything out of nothing; and His will causes to exist what did not exist in any form whatever. Such, alone, can be the true character of a Supreme Being; and, in the notion put forward by the Theistic Sénkhya philosophers, this character is denied to their Supreme One, and his supremacy therefore removed, since his power is not sufficient to rise above a law of nature. We now proceed with our author to consider the important question of the origin of good and evil, and their consequences to man. In speaking here of good, it must be understood to be imperfect. The goodness which belongs to the Supreme Being is a positive quality; it is perfection, and is therefore capable of no direct opposite. The goodness which belongs to matter, and is consequently within the reach of man, is a comparative quality only: it is imperfect, and only good according to our notions of superiority and inferiority ; but, when regarded with spiritual eyes, must be considered as really bad, since perfection alone is really good, and all imperfection more or less bad. Perfection is, therefore, the object of the devotee; and, when he attains it, he is emancipated from the flesh, because he is fit for re-absorption in the Supreme Being, who alone is perfect. But the three qualities of goodness, badness, and indifference must all alike be avoided, for they all alike hinder perfection. They spring from, belong to, and effect nature, the material essence. But it would seem that their production is only coeval with the emanation of matter from nature, and that, though nature is eternal, these qualities do not eternally effect it, since in that case imperfection would be the attribute of nature, and since the latter is a portion of the Supreme Being, that Being would be capable of imperfection, and therefore could not be perfect. These three qualities (guna) working on the heart are the real cause of all actions both internal and external, mental and physical. For, as has already been explained in speaking of the Sénkhya system (Part III.), their effect is always united, never single, but varying according to the predominance of each of the three. Thus, when goodness predominates, although it is in itself inactive, it receives the appearance of being active from its union with badness, which is active. It then prompts good—that is, upright, legally, morally and religiously good—actions. Its influence on the soul is to enlighten it, and convey pleasure to it, and thus when a mortal dies under the predominant effect of this quality, his soul migrates to the upper regions, the worlds of the deities. The quality of badness predominating, prompts bad actions; the only impulse and object of which are selfishness, self-interest, and mundane desires. The soul is thus blindly attached to the world; and, consequently, when a mortal dies in this state, he is immediately born again in a body which has the same kind of disposition. The quality of indifference prompts actions which are neither upright, nor have a selfish object; but are totally without sense or reason, and its effect on a being is to induce sloth, unwillingness to act at all from sheer laziness, and a species of ignorant folly, which is considered the lowest possible condition of man. When, therefore, he dies under the influence of these qualities, he suffers torment in Naraka, and is afterwards born again in the body of some animal.) The effect of the three qualities on man is further ex-</p>
+<p>§ For the details, see ch. xiv. shis. 5-20.</p>
+<p>INTRODUCTION. cxv ‘emplified in his religion. This consists generally of three parts, which constitute both the spirit and the practice of religion,—worship or sacrifice, self-government or mortification, and charity both in heart and deed. In other words, religion consists of one’s duty to God, one’s duty to one’s self, and one’s duty to one’s neighbour. The inward and spiritual duty to God is devotion or mental worship, which is outwardly manifested in sacrifice. The duty to self is to accomplish one’s own salvation, which is aided by self-government, outwardly manifested in mortification of the flesh, whether of word, thought or deed. The duty to one’s neighbour is goodwill, charity, love and kindness; and this is outwardly manifested in liberality and almsgiving. Such constitutes good religion. But the mere practice of these duties is often employed with interested motives, and they then become bad. Thus sacrifice or religious ceremonies may be hypocritically performed with a false show of piety; mortification may be severely carried out for the sake of the support and hospitality accorded to Tapaswins, or self-torturers; while alms may be given in the hope of being amply rewarded at some future time. When, again, these religious offices are performed carelessly, irregularly, senselessly, and without any internal feeling corresponding to them, they are then said to be under the influence of the quality of indifference.' Again, the good worship the deities; the bad worship evil demons, who willingly pander to their evil desires; and the indifferent, actuated by low superstitious fear, worship ghosts and shades (ch. xvii. shl. 4). The effect of the three qualities on man is further exemplified in the disposition or character attached at birth to the body, or according to the pure Sénkhya ideas to the migratory body (Linga-sharira), which accompanies the soul from its first conjunction with matter till the moment of its</p>
+<p>V See ch. xvii. 11-22. final emancipation. In either case these dispositions affect souls through the medium of the flesh. They are considered to be of two kinds, good and bad; the former tending towards the gods, and thence called divine, the latter called infernal, as tending towards the demons. With one or other of these dispositions every man is born, and it then becomes his duty to combat the bad, or to cherish and improve the good. But if he neglect to do so, a good disposition becomes bad, or a bad one still worse; occasioning his punishment in Naraka, and regeneration in the body of an animal ; whence he sinks lower and lower in the scale of bodies, and is at last united with inorganic matter till the final dissolution. If, on the other hand, he combats a bad disposition successfully, he may be transported at death to the regions of the just, or the worlds of the deities; while, if born with a good disposition, he cherishes and improves it, the working out of his emancipation becomes easier to him. Thus we see in this theory the same divine will, or, as some are pleased to call it, divine injustice, which the ancients of the West attributed, to the power of the Fates; and we ourselves find, in the ‘circumstance’ of life, which places one man in some distant race of savages, to whom the gospel-light has never penetrated, and who has never received the blessing of baptism, and another in our own happy island, where every facility enlightenment can offer is afforded him to work out his salvation. But while we refer the question to the indisputable wisdom of Providence, and seek its solution in His unlimited mercy, warned as we are by the Parable of the Talents, which our Master has left us, there would seem to be nothing in the Hindd theory to remove the injustice of this destiny ; and if we praise the schools of philosophy for their liberality in allowing to all castes the chance of emancipation, which Braéhmanism refused to some, we cannot but blame so severe a doctrine, which has nothing to palliate it.'<sup id="fnref:p120-1"><a class="footnote-ref" href="#fn:p120-1">6</a></sup></p>
+<p>INTRODUCTION. exvii We have now explained the physiological and speculative doctrines of our philosopher, contained in the last six chapters of his poem. We have seen that with some modification he follows the theories of the pure Sankhya school very closely. Thus he accepts the system of the twenty-five categories, admits the eternity, activity, and unintelligence of nature, and the eternity, inactivity, and intelligence of the soul; though when he comes to speak of spirit, having the idea of the Supreme Being before him, he cannot deny its activity, at least according to our acceptation of the word. But our poem is a didactic work, our philosopher a teacher of ethics, and he does not permit himself to indulge at greater length in the consideration of physiological theories, and is therefore silent on the subject of the Linga-shartra, and of the system of intellectual creation brought forward by Kapila. On the other hand, he enlarges with more freedom on the theory of the three qualities, which materially affect his ethical doctrines, and here proceeds much farther than his predecessors. We must now turn to the theological portion of our work, consisting in the second aggregate of six chapters, and following more particularly the peculiar dogmata of the Theistic Sankhya. Of these six chapters the last cannot properly be said to treat of the deity, while the others ‘mingle with their theology various practical injunctions, and expositions of the future states of men. The great point of the Theistic Sankhya in forming a Being to supply the deficiencies in Kapila’s theories, was his universality. It was found expedient, when once that deity was admitted to exist, to attribute and refer everything to him. The first thing was to unite the material essence or nature (prakriti), to which Kapila had granted volition in creation, with a spiritual essence, from which individual souls emanated. This essence was superior to the material. To it volition was granted and refused to nature, and the Oxviii BHAGAVAD-GIiTA. two together formed one Supreme Being, creator, sustainer and destroyer of the universe. Thus the deity contained the essences of all that existed, whether spirit or matter. The individual soul, which emanated from the essence of spirit, and the developed material objects, which emanated in like manner from the essence of matter, could not properly be considered as identical with the Supreme Being; but were justly regarded as distinct individuate portions of him, which, for the period of their individual existence, had a separate and independent personality. But the author of the Bhagavad-Gité seems to have gone farther. In order to conciliate the Vedic school, he constantly mentions individual soul as the Supreme Being himself actually existing in the body of man in the personification only of an individual soul, and early in the seventh chapter he identifies nature or the material essence with the Supreme Being; but at the same time includes under this head of nature, not only the material essence, but developed matter generally included under the broad categories of external and internal matter, the latter being the material machinery for intelligence, consciousness and sensibility (ch. vii. shls. 4-11). Thus the universality of the deity comprehends all things which exist, whether spirit or matter, either in their essences or in their individual development. But this deity is also regarded under two different aspects. We have already said that, of the three kinds of spirit supposed to exist, two were identified, and must be looked upon as different aspects only of the same spirit. These two were the Supreme Being and the universal spirit or energy, the difference between them being the personality of the former, and the impersonality of the latter; and, in other words, they may be called the Supreme Being in his independence, and the Supreme Being in his relation to matter. This latter aspect requires some explanation. We have already seen that, in order to create</p>
+<p>INTRODUCTION. cxix a Supreme Being, the Theistic Sankhya had united the spiritual and material essences, and to this combination granted a personality. The Bhagavad-Git4, with the desire of conciliating the Vedic school, adopted by the side of this deity, which it admitted, an universal being to which this personality was refused. Thus, while the Supreme Being united in himself the essences of spirit and matter, from which souls and developed matter had respectively emanated and now left independent, the universal energy in like manner united these essences, which, however, were still connected with matter. Thus the material essence in its independence was nature, the material cause of the universe :—in its relation to matter it is only vital energy, the life which revolves throughout all matter. Again, the spiritual essence in its independence was the spiritual cause of individual souls, that from which they emanated, and into which they were again finally absorbed ;—in its relation to matter, it was the universal spiritual energy supposed to exist throughout all matter, and in it to represent the deity.! Thus this universal energy, which is an aspect of the Supreme Being, consists in the vital energy which gives life and motion to all matter in greater or less proportion, and the spiritual energy which seems to be the representative of the Supreme Being in every material body. This universal spirit exists in bodies besides the individual soul, and thus every body contains the Supreme Being himself independent of its own individual soul, a distinct portion of that Being. This gives to each body a certain divinity, by<sup id="fnref:p123-1"><a class="footnote-ref" href="#fn:p123-1">7</a></sup> means of which Polytheism, Hero-worship and even animal worship is defended by the Bhagavad-Gité. For, since each body contains the Supreme Being, in worshipping any material body properly and not blindly, we worship the Supreme Being within it. We are then inclined to remark that, if every material body contains the Supreme Being under his universal impersonal aspect, each man might as well worship the Being within himself, and thus become his own God. To this our philosopher gives no answer; but, while introducing this universal deification—which neither Kapila nor the Theistic SA4nkhya had dreamed of—for the sake merely of conciliating the Vedic school, he places the worship of it on a far inferior footing to that of the Supreme Being in his personal independence (ch. xii. shls. 2-7). At the same time, the worship of the universal energy is far more easy than that of the Supreme Being in his personality, for the former is manifested in different developed bodies, and is thus more open to contemplation. This worship, however, must be distinguished from the mere Braéhmanical worship of the deities, etc., since the latter adores those. things in their own individual material character, while the former discovers and adores in each of them the Supreme Being, towards which his worship is really directed (comp. ch. ix. shl. 23), The different aspects and characters of the Supreme Being are, then, thus classed (ch. viii. shls. 3, 4). 1. Adhidatvata, the Supreme Being in his personality, considered as a deity, and therefore the Supreme Being in his relation to the gods. This includes the two parts, the essence of spirit and matter, called 2. Adhydtmd, the essence of spirit, the origin of souls, and therefore the Supreme Being in his relation to man or individual soul, and 3. Adhibhita, the material essence, or the Supreme Being in his relation to matter.</p>
+<p>INTRODUCTION. oxxi 4. The One Indivisible (akshara): that is, the universal energy called indivisible, as contrasted with individual souls (kehara).} 5. Adhiyqjna, the Supreme Being as Vishnu or Krishna, a manifest object of worship, and therefore the Supreme</p>
+<p>Being in his relation to religion. We have thus seen that the universality of the Supreme Being was vigorously asserted by the Bhagavad-Gité ; and, in order to do so without annulling his supreme individual and personal character, its author regards him in two aspects, really identical, but differing in the personality of the one, and the want of it in the other. This universality is very prominent in several passages where the Supreme Being is declared to be everything that exists, such as ch. x. shl. 39, where Krishna says, ‘There exists no one thing, moveable or immoveable (that is, animate or inanimate), which is without me,’ or ch. xi. shls. 36-40, where Arjuna concludes his burst of enthusiasm with the exclamation, ‘Thou All!’ The attributes of this Supreme Being are those which we ‘ might expect to find in such a deity. His powers are unlimited, no Jess than his existence and extent. He is creator, preserver, and sustainer; destroyer and reproducer of the universe; omniscient, omnipresent, minuter than an atom, and greater than the greatest idea which we can form of infinity: and he, and he alone, is perfect. These attributes are brought forward throughout our poem, but particularly in chs. viii. shl. 9, ix. shls. 9, 18, and xi. shls. 37-39; while descriptions of his universality are given in chs. vii. shls. 7-11, x. shls. 20-89, and xi. shls. 9-31; the last passage being a description of his universal omnipresence in an imaginary visible form. But though his relations to the world are such as we might expect, his relative position to man is very different from that of our ideas of a supreme<sup id="fnref:p125-1"><a class="footnote-ref" href="#fn:p125-1">8</a></sup> Oxxtli BHAGAVAD-GiTA. deity. In the Supreme Being of Hindé Philosophy, there is no paternal character, no fatherly affection and interest in men, his offspring. Certain laws are made for nature, and, with the superintendence of the deity, these laws keep matter constantly revolving ; and it does not depend on a separate decree of the Creator, at what exact moment each body dies and another springs up, but on these laws and destiny—an arrangement which supersedes divine will, or Providence. In the same manner the ‘chances and changes of this mortal life’ are not, as we should suppose them to be, dependent on a separate act of volition for each from the sustainer and preserver, Man is gifted at birth with a certain disposition, and certain laws regulate the influences of good and evil on matter, and he is then left to take care of himself, the worship of the deity not consisting in prayers for his aid, or for strength to combat evil, but in a species of devotion which we shall soon have to explain. That affection for all that he has created, which could mark when even a sparrow falls to the ground, that omniscience which could number and preserve every hair upon our heads, is unknown to the Being adored by the Hindis, and hence the absence of love in their worship, and the identification of the Supreme Being at one period with Shiva, the god of destruction, and the horrors purposely introduced in the description of his identification with Vishnu even, in the eleventh chapter of our poem. We now come to speak of the practical, the ethical, and didactic portion of the Bhagavad-Gité, generally contained in the first six chapters and in chapters xii. and xviii. For his original ideas, the philosopher is undoubtedly considerably indebted to Patanjali, and traces may be found in his work of the rules of his predecessor’s system; but the character now given to them is so new, and the whole theory is so changed, and, in some respects, even contrary to that school, that we may at once call the practical doctrines of the Bhagavad-Git&amp; the exclusive property of its author.</p>
+<p>INTRODUCTION. CXXxili In order, however, to comprehend their tendency, we must recal to mind the causes which obliged the establishment of this new school of Yoga. The system of Patanjali had, as we have seen, been found far too seductive to so contemplative and splenetic a race as the Hindu, who preferred its hard injunctions, since they insured emancipation, to the vicissitudes of a hated existence, which was certain to be resumed hereafter with nothing but a change, perhaps for the worse, of body. It was found that it destroyed the institution of caste by alluring all classes alike from their prescribed duties to follow an ascetic life, hitherto open only to Bréhmans; arid, since on the institution of caste hung the vitality of Braéhmanism, it was necessary to counteract this evil influence. The author of the Bhagavad-Git4, whoever he may have been, was a Bréhman, a philosopher, and more —a man of much more common sense than usually fell to the lot of either one or other of these characters. He stepped forward and accepted the charge. The plan of violent opposition had long since been abandoned as useless, and even dangerous by the priesthood; that of conciliation was now preferred. Two principal points were to be established, the necessity of preserving the institution of caste, ‘and the application of the very doctrines which were to be opposed to every-day life, and the consequent reconciliation of Yoga and Bréhmanism. At the same time our author was himself a follower of Patanjali, and while he upholds the institution of caste, and seeks to recal men from asceticism to the world, he does not deny the efficacy and excellence of asceticism as taught by Patanjali; but prudently asserts that his own application of it to every-day life is still more excellent, yet more efficacious. The arguments as to the institution of caste are negative rather than positive, and are skilfully brought in by our poet. They are mainly directed against the Kshatriyas; and Arjuna, a prince of that caste, is represented with one of those rare characters which unite the courage of the one with the tender compassion of the other sex. At the very moment when he is called upon to draw his bow upon his enemies, when the battle is already commencing, he is struck powerless by the horrible idea of the slaughter about to take place, and refuses to fight. His arguments are favoured by the circumstance that the enemies who opposed him were all more or less related to him by blood, and that war therefore became literal fratricide, and could not be undertaken without crime. To these and many other specious arguments, the only reply is the stern necessity of the duty of one’s caste. The duty of the warrior-caste was to combat the foes of one’s country, and if this were abandoned even from the best feelings of human nature, the whole organization of the State would be undermined. The reproach of effeminate weakness is then added, and, on the other hand, glory is depicted in glowing colours. From this it would seem that the civilization of the period at which our author wrote had gone far to mollify the natural savage and warlike character of the Kshatriya, while enlightenment and art had induced a general feeling of sympathy for others’ sufferings, which little accorded with the Bréhmanical views of the nature of a warrior’s duty. In this respect the arguments of our philosopher are often contradictory. He constantly urges throughout our poem the excellence of charity, brotherly love, and consideration for others; but, while admitting and approving these, he asserts that the duties of caste rise above all such considerations, and his arguments are so nicely introduced that the contradiction is not striking. The necessity of performing the duties of one’s caste is then the didactic burden of the whole poem, At the end of nearly every chapter Arjuna is exhorted to arise and fight, and the great dogma seems to be that, however bad or obnoxious one’s own duty may be, it is better than that of another (ch. iii. 35, xviii. 47).,</p>
+<p>INTRODUCTION. CxXxV In attempting to adapt the doctrines of Patanjali’s school —#o directly opposed to them, and inculcating a monastic retirement from this Jife’s duties—to those which have just been explained, our author divides the general system of Yoga, of which he is a follower, into two classes,—Patanjali’s and his own. The former he calls Jndnayoga, or devotional worship of the deity by means of spiritual knowledge (jndna); and the latter Karmayoga, or the like worship by means of the actions (karma) of every-day life. He describes the tendency and the rules pertaining to each. Patanjali, as has been seen, acknowledged, in company with the Theistic S4nkhya and Kapila, that spiritual knowledge of the truth was the means of acquiring final emancipation; but he reduced the acquirement of this knowledge to a certain system, and made its employment the worship of a definite object. The chief instrument in its acquirement was contemplation or internal investigation, and since the practice of this required a renuntiation of the world and the common actions of this life, renuntiation of actions (sannydsa) was his principal dogma. The rules for this renuntiation and the acquirement of knowledge, which it preceded, are given by our poet as follows (ch. vi. shls. 10-82). The man who devotes himself to such a life, in the hope of working out his emancipation from the flesh, must begin by renouncing all his connection with the world. Abandoning his home, his friends, his possessions, and everything that is dear to him, he must retire into the jungle. Here he should choose a spot which is unpolluted in the eyes of the Bréhmans, It must be situated neither too high nor too low, and he must here make a couch of Kusha grass (Poa cynosuroides), on which to sit or lie. A woollen or cotton sheet, and the skin of some animal, should serve him for a covering. On this couch he should sit in contemplation. His posture should be easy, but erect, and as steady and motionless as possible; in order that his thoughts may not be disturbed by the movements of his body, nor sleep be induced by recumbence. His eyes should be fixed on the end of his nose, and he should never move his gaze, lest the worldly objects around should distract his attention; while, if he shut his eyes, he would be more liable to slumber. Lastly, his mind should be intently fixed on the one object of contemplation, the Supreme Being. This exercise should be repeated during increasing lengths of time, until the Yogin, or devotee, becomes capable of sustaining it with perfection for any period. Meanwhile he must preserve a just medium in his mode of life. He must be moderate in eating, sleeping, and recreation, but should not starve completely, nor entirely refrain from sleep; but, as he advances, he will find it more easy to dispense with both rest and food. His heart also should be cleared of all worldly aversions or desires, and should preserve an equanimity which will render him indifferent to all external influences, whether pleasant or unpleasant, good or bad; and make him feel alike towards all things and beings. In this state the light of the truth is gradually kindled within him, and he experiences a feeling of internal satisfaction and pleasure superior to any sensual enjoyment. This state is internal devotion, through knowledge, to the Supreme Being, and a steady continuance in it concludes with final emancipation. Its chief requirement is the renuntiation of the actions of every-day life, and abstinence even from every kind of action. Action, according to this school, was always followed with consequences more or less disagreeable; action was always imperfect, and, therefore, in the way of perfection ; action distracted the thoughts, and was therefore opposed to contemplation. Lastly, action was incited by the three qualities, which it was the object of the devotee to combat and subdue, and for these reasons action was to be avoided. In replying to theas arguments, our author admits the excellence of sannydsa, or renuntiation, but explains it in a</p>
+<p>INTRODUCTION. OXXVii very different manner. Action, he says, is only attended with consequences when the agent has any interest or motive whatsoever in what he does. Performed simply as a duty, or as a necessity in supporting life, it is attended with no consequences which can affect the soul or hinder its emancipation. It is true that action is incited by the three qualities, but the devotee should rather attack those qualities themselves in their influence on his heart, by walling his heart and senses against them, than seek to annul their power by restraining their results. Again, he admits the power of perfection in knowledge to obtain emancipation, but he would substitute for it a state of mind and heart so devoted to the Supreme Being that all actions of this life will be performed as so many sacrifices to that Being, he being their motive and always present in the mind of their agent. The Karmayoga, therefore, which he would teach, requires no actual retirement from the world, but, on the contrary, the full performance of that earthly calling to which we may chance to be born. He asserts that the two schools virtually teach the same dogma, viz. Renuntiation. This, however,. is understood by Patanjali as the actual physical retirement from the world, and abandonment of worldly actions and duties ; while our author would explain it as the moral ref tirement from the influences of this world and the abandonment of all worldly interests and anxieties. Actions must’ still be performed, but they are just as much renounced if performed as a duty and a sacrifice, without any self-interest or worldly motive, as they would be if altogether rejected. Again, this view of renuntiation is supported by the fallacy of the other, since the actual physical abstinence from action cannot be fully carried out in this life. However much wo may abstain from the performance of actions, the corporeal routine action of life musi still continue. The limbs must still be moved, the heart still beat and the blood circulate; we must still eat and drink, and however simple this food CXXViii BHAGAVAD-GiTA. may be—be it the mere leaves off the ground, which formed the dainties of some austere anchorets—we must still employ action to obtain it. Thus, as long as life continues, action, however slight, continues also, and the total abstinence from it is, therefore, an impossibility. Nor is the mere abstinence from action real renuntiation. If a man could even acquire complete inaction, he would not be a true renouncer if he did not also restrain the desires of his heart, and all worldly thoughts. The mere restraint of the senses is worth nothing, unless accompanied by a corresponding restraint of the heart; and if the latter be fully accomplished, the action of the ' senses will do but little harm, if any, since it will have no influence on the heart, and cannot therefore reach the soul (ch. v. shls. 4-9). The doctrines of the two schools may, therefore, be thus epitomised. The Jn4nayoga, or school of Patanjali, enjoins the avoidance of temptation. The Karmayoga, or school of the Bhagavad-Gité, enjoins the combating of temptation. Both teach that the world is evil, and that its influence, which tends to obstruct devotion, must be destroyed. The one says, ‘Avoid the world;’ the other more courageously bids us meet it with a well-armed faith and a well-fortified heart. The difference between them is the same as that between the monk and the priest of modern days, and our author has justly appreciated the superiority of the latter. The method of combating the influence of the world, put forward by the Bhagavad-Gité, in place of asceticism, is simple, if not easy. It consists in destroying all attachment to it. When this is done, our actions are no longer prompted by interested motives, but performed as a duty or a sacrifice, with the Supreme Being ever before our eyes. But this attachment to the world can only be conquered by subjection of the heart, which is, of course, its seat. The affections of the heart are, however, received from without. The heart naturally dislikes that which does not please it, and affects</p>
+<p>INTRODUCTION. exxix that which does please it; but the perception of such external objects as please or displease is acquired through the medium of the senses, which connect the internal man with external matter. Patanjali, therefore, would annul their influence on the heart by removing them from the objects which are likely to please or displease it most. Our author, on the other hand, would allow their influence to continue, but would subject the heart so completely, as to make it of no effect. This subjection is accomplished by devotion. Man must be resolute and firm. He must keep the one object of final emancipation ever before him, and while he restrains his thoughts from all worldly and external objects, meditating only on the Supreme Being, he must, by the power of the soul over the body, and by the strength of his own will, prevent his heart from experiencing either affection or aversion towards the objects of which it receives impressions through the senses. Passion of every kind is the gate of destruction, and must, therefore, be subdued. One object of desire alone is allowed to the heart, and this is final emancipation. One thing alone must be loved; one thing alone attentively thought upon, and this is the Supreme Being. Complete equanimity, complete indifference to pain or pleasure, love or hate, to all worldly matters, must be acquired before this devotion to the Supreme One can be steadily fixed in the heart. In every action of life, that Being alone must be uppermost in our thoughts. We must remember that the action performed is not done for our own sakes, with any interested motive, but as an offering of love and duty to the Supreme Being, in purity and equality of heart. In this, at least, there is no fanaticism, as there may be in the asceticism taught by Patanjali. This is, at least, a sensible and religious doctrine; and if we add to it faith and love, will be even a Christian doctrine. And would that in the present selfish age, and this northern active clime, it could be applied and successfully carried out by Christians, as we call ourselves! It is the teaching of our Saviour when he bids us hate father and mother, and take up the cross, and when he points to the lily of the field, which toils and spins not, but puts faith in its Creator to give it nourishment. We, too, should have our final emancipation, our salvation ever as our only desire, and our Supreme Beingso far superior, so far more loveable than the imperfect deity of the Hinddé philosopher—ever as our chief object of: love. We, too, should do our duty in this world without self-interest and attachment, and morally renounce the world in the rejection of all interest in it. The great outcry against this doctrine is, that it is unnatural. Nature bids us take an interest in the world. Nature fills us with emulation and ambition. It is natural to love advancement, prosperity, increase of wealth. It is natural to depend on ourselves alone, and not to put much faith in the promises of God, who will not help us, if we do not help ourselves. All this, it is true, is natural. But it is natural to sin, and very unnatural to act uprightly; and the want of nature is no ground for accusation of our doctrines. But we must not be carried away by enthusiasm at the apparent Christianity of the doctrines of our philosopher. We must not forget how much of the genuine Br&amp;hman lies beneath this upper coating, nor arrogate for him more than the praise due to a clever reformer and a wise ethical philosopher. Had our author had more courage, had his policy been less conciliatory, had he sought to establish the theories of which he dreamed, independent of the rank systems to which he conceded so much, the results of his teaching might have been different. We say might, for as- well strive to wash the Ethiopian white, as to convert the native of the north and centre of India from the belief which the climate, aided by the continual teaching of master minds through long ages, has planted deeply in his bosom. The Bhagavad-</p>
+<p>INTRODUCTION. Cxxxi Git&amp; obtained an exalted reputation in India, but its doctrines, like those of the Vedas, were applied as its students listed. The resignation, the indifference, the inertness, and the fatalism of the Hindi still remained, as it will remain for ages, and the banks of the Ganges will never be crowded by a Christian population till the doctrines taught be enslaved to the character of the audience. One thing may, however, be said for the strange nation among whom these doctrines are still disseminated. In no country, under no climate in the world, has religious feeling, in whatever shape, been so firm and constant in the hearts of all classes as in India. No nation, no people under the sun, has had the future after death so constantly before their minds, has been so little wedded to this life, and so intent on their emancipation from it. This would seem to be a fine groundwork for the eternal teaching of the Sacred Book; but the climate which has effected this, has also nourished and sustained the mysticism and the fatalism of Bréhmanism and its Darshanas; and the sward that looks eo green and tempting to the eye, covers a morass, in which the pure doctrines of the Gospel would sink to be swamped.</p>
+<p><em>Scan pages 110–135 of the <a href="https://archive.org/details/bhagavadgtoradi00whargoog">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p111-1">
+<p>Schlegel, for instance, has the introduction (shl. 1-5) to chapter xv. Hamboldt regards xvii. 23-28, in the same light. To myself xv. 15, seems to be irreconcileable with the context ; but it must be remembered, that in all these</p>
+<p>it is rather the sense than the language which is incongruous, as the fatter can nowhere be referred to a later or earlier date,&#160;<a class="footnote-backref" href="#fnref:p111-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-1">
+<p>Bhagavad-Git&amp;, chap. xiii. shis. 6, 6.&#160;<a class="footnote-backref" href="#fnref:p112-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p114-1">
+<p>Bhagavad-Gith, ch. xv. shls. 17-20. 2B vad-Gita, ch. xv. shls. 7-11. “ee * Bhagavad-Gitt, ch. xv. abls. 12-15, mu&#160;<a class="footnote-backref" href="#fnref:p114-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p115-1">
+<p>It may be useful to mention here, what the reader would soon discover for ‘himself in studying the poem, that wherever Krighna uses the first n, he ‘means to speak of the Supreme Being with whom he is identified. e excepitions to this rule are few, and will be noticed where they occur.&#160;<a class="footnote-backref" href="#fnref:p115-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p116-1">
+<p>Viz. oh. xiv, shl. 3.&#160;<a class="footnote-backref" href="#fnref:p116-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p120-1">
+<p>This theory is expounded in ch. xvi. of our poem.&#160;<a class="footnote-backref" href="#fnref:p120-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p123-1">
+<p>In speaking above of the three kinds of spirit, we were perhaps wrong to use that term as the translation of the pwruehs found in chap. xv. of our poem, where we have more correctly rendered it ‘person.’ It designates three kinds of deings, the Supreme Being, the universal energy, and the individual soul. From thi</p>
+<p>it may be seen how the two first contain both spirit and matter, at least in their essences, while the last depends on its connection with matter for its individuality. We may therefore consider the word purusha, ‘man or person,’ to signify ‘spirit combined with matter.’&#160;<a class="footnote-backref" href="#fnref:p123-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p125-1">
+<p>Compare chap. xv. shls. 7-16.&#160;<a class="footnote-backref" href="#fnref:p125-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="part-iv-the-yoga-of-patanjali.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: PART IV. THE YOGA, OF PATANJALI">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+PART IV. THE YOGA, OF PATANJALI
+</div>
+</div>
+</a>
+<a href="remarks-on-the-bhagavad-gita.html" class="md-footer__link md-footer__link--next" aria-label="Next: REMARKS ON THE BHAGAVAD-GITA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+REMARKS ON THE BHAGAVAD-GITA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

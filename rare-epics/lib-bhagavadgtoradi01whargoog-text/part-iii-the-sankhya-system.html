@@ -1,0 +1,649 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-epics/rare-epics/lib-bhagavadgtoradi01whargoog-text/part-iii-the-sankhya-system.html">
+<link rel="prev" href="part-ii-on-the-schools-of-indian-philosophy.html">
+<link rel="next" href="part-iv-the-yoga-of-patanjali.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a1322a3bfc"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>PART III. THE SANKHYA SYSTEM - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#part-iii-the-sankhya-system_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+PART III. THE SANKHYA SYSTEM
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Bhagavad-Gítá, Or, A Discourse Between Kṛiṣhṇa and Arjuna on Divine Matters (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bhagavad-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+BHAGAVAD-GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-on-the-philosophy-of-the-hindus.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION. ON THE PHILOSOPHY OF THE HINDUS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-ii-on-the-schools-of-indian-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+PART II. ON THE SCHOOLS OF INDIAN PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+PART III. THE SANKHYA SYSTEM
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="part-iii-the-sankhya-system.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+PART III. THE SANKHYA SYSTEM
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#part-iii-the-sankhya-system_1" class="md-nav__link">
+<span class="md-ellipsis">
+PART III. THE SANKHYA SYSTEM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="part-iv-the-yoga-of-patanjali.html" class="md-nav__link">
+<span class="md-ellipsis">
+PART IV. THE YOGA, OF PATANJALI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-the-first.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER THE FIRST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-the-second.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER THE SECOND
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-the-third.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER THE THIRD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-the-fourth.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER THE FOURTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-the-fifth.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER THE FIFTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-the-sixth.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER THE SIXTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-the-seventh.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER THE SEVENTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-the-eighth.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER THE EIGHTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-the-ninth.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER THE NINTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-the-tenth.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER THE TENTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-the-eleventh.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER THE ELEVENTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-the-twelfth.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER THE TWELFTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-the-thirteenth.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER THE THIRTEENTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-the-fourteenth.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER THE FOURTEENTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-the-fifteenth.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER THE FIFTEENTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-the-sixteenth.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER THE SIXTEENTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-the-seventeenth.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CHAPTER THE SEVENTEENTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-the-eighteenth.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CHAPTER THE EIGHTEENTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-proper-names.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF PROPER NAMES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-reference-to-the-notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF REFERENCE TO THE NOTES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#part-iii-the-sankhya-system_1" class="md-nav__link">
+<span class="md-ellipsis">
+PART III. THE SANKHYA SYSTEM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="part-iii-the-sankhya-system">PART III. THE SANKHYA SYSTEM<a class="headerlink" href="#part-iii-the-sankhya-system" title="Permanent link">&para;</a></h1>
+<h2 id="part-iii-the-sankhya-system_1">PART III. THE SANKHYA SYSTEM<a class="headerlink" href="#part-iii-the-sankhya-system_1" title="Permanent link">&para;</a></h2>
+<p>To a European of education a name is of trifling import. When once his reading or his experience has connected a certain idea, however vague, with a certain name, however inconsistent with it, that name will be as good as, and bettor than, any other to convey that idea. Not so to the literal and logical Hindu of some six or seven centuries before Christ, and accordingly the names of the schools of philosophy convey . the meaning of the most prominent doctrine which they put forward—Sankhya, Yoga, Nyéya, Vaisheshika, and oven Vedanta, are titles which indicate at onoo the school and its principal peculiarity, and from internal evidence these names would mostly seem to have been assumed by the earliest writers themselves on the doctrines they designate. The word Sdnkhya has been interpreted in two ways. It is an adjective derived from the substantive sankhyd, the first meaning of which is ‘number,’ and has hence been rendered ‘the numerical system’ by those who were misled by the distribution of ite principles into twenty-five categories. But besides this first meaning the word sankhyd has also that of ‘numoration, computation, calculation,’ and hence ‘ deliberation, reasoning,’ and ednkhya has with more reason been translated ‘the rational system.’ Kapila, like Descartes, refused to accept the authority of anything which had preceded him; he placed revelation in the lowest rank of the sources of ascertainment; he would accept only what his reason or his conviction would accept, and hence the origin of the title. The Sénkhya system was the first and only real system of philosophy to which the Indian mind gave birth. Though</p>
+<p>INTRODUCTION. lxvii six or even seven schools of philosophers may be admitted to have existed in the earlier ages of that nation, they were all more or less indebted to this school for their fundamental dogmata. Some of these, however, have followed more closely in its steps, and have been generally ranked under the same name. Of these we may distinguish four, viz. :— 1. The pure Sankhya (nirishwara), of which we have remains. 2. The Theistic Séukhya (seshwara), of which we have no remains, but which must have existed, and is undoubtedly meant by the allusions in the Bhagavad-</p>
+<p>Git4é; as, for instance, in Chapter III. shloka 3, etc. 3. The Yoga of Patanjali; see Section IV. 4. The Karma- Yoga of the Bhagavad-Gité. These doctrines extended however still further, and in the twelfth and thirteenth centuries of our era we find them somewhat changed, and frightfully disfigured by Bréhmanical mysticism in many of the Purénas. A Paurdnika-Sinkhya school is therefore generally enumerated among the branches of the general system ; but, as far as it is possible to judge of the philosophical tonots contained in those cightoon oxtraordinary works of the debased age of the Indian mind, they bear no title to be considered as a separate school of philosophy. It is with the first of these schools, the pure, the nirishwara, or atheistic Sénkhya, that we have now to do; and the first questions which enquiry prompts are, who and what were its founder and its earliest teachersP what the existing remains of it which we have received ? bas the first question we must answer, the Hindd Kapila: nbt necessarily that tnis great Rishi was the first philosopher of which India could boast, or even the first to discover the doctrines of this system, but that to him has its foundation always been referred ; while the Sutras attributed to him are the earliest which reduced these theories to a system. Kapila was in all probability a man, and not a myth, though his lxviii BHAGAVAD-GITA. Asiatic admirers have done all they could to make him one. Though he has been called an incarnation of Agni, the personification of fire, and of Vishnu himself, he was probably, like most early philosophers both in India and Greece, a A simple schoolmaster. He was a brihman, whose learning had acquired for him the privilege of instructing the young of his own caste, when they had finished the rudiments of their Vedical education; and he taught them, for want of text books and a printing press, in short, well-composed, well-defined, sentences, which his pupils committed to memory, and which, as they strung them together one with another, in the best way they could, were called Sutras, or ‘threads.’ The first disciple of Kapila of whom we have mention in the Sénkhya-kériké (shl. 70) is Asuri, of whom we know nothing more, sun delivered the doctrines he had received to Panchashikha, to whom Sutras are attributed, and who is named in the Mah4bhérata as teaching the Sénkhya to Janaka, the celebrated King of Mithil4. Panchashikha is said by Yshwara Krishna (Sénkh.-kér. shl. 70) to have made these doctrines generally known, and may therefore possibly have lived but a short time previous to the revolution of Buddha, one of the causes of which was undoubtedly the propagation of these philosophical theories. Perhaps some six or seven hundred years! later, at an age when literature was generally appreciated, and when all learning was greedily sought after, when the garb which enclosed it had become sufficiently attractive, [chwara Krishna, who had received these doctrines transmitted from bréhman to brdhman, sat down to arrange them in a new and more comprehensible form, and to invest them with the charms of an epic metre. %Yehwara Krishna was not, like Kapila, a schoolmaster. He<sup id="fnref:p69-1"><a class="footnote-ref" href="#fn:p69-1">1</a></sup></p>
+<p>INTRODUCTION. lxix did not detail his doctrines to studious ears; but, an author of no mean morit, ho oxperionced the difficulties of acquiring the Sénkhya from the existing Sutras; and being superior to the drudgory and dependence of a more scholiast, undertook to put them before a reading public in a clear and systematic form. The works from which we gather our knowledge of the Sénkhya system in its purity consist, firstly, of the Sutras. These are attributed to Kapila himself; but it is not on that account to be imagined that that philosopher ever descended to the transmission of his ideas to the page. The collections of his dogmata, as they have been handed down, were probably made by studious disciples, long after he had ceased to exist. They are entitled the ‘S4nkhya-pravachana, or Introduction to the Sankhya,’ a work of four hundred and ninety-nine Sutras, comprised in six Adhy4yas or readings. This work was printed at Serampore in 1821, and is now extremely rare. Another collection, an abbreviation of this, and also attributed to the great founder, is the Tattwa-samdsa, published at Mirzapore, by Doctor Ballantyne, in 1851. The first of these works is accompanied by a commentary by Vijndna Bhikshu, entitled Sankhya-pravachana-bhdshya. Our next source is the Sankhya-kériké of Yshwara Krishna, the text of which was published by Lassen at Bonn in 1832, to which was added o Latin translation. In 1833, M. Pauthier added to his translation of Colebrooke’s Essays, a text in Latin characters, and a French translation. Windischmann gave a German translation in his ‘Geschichte der Philosophie,’ vol. i. p. 1812, published at Bonn in 1834. In 1837, Professor Wilson published the translation made by Colebrooke, with the addition of the text, a translation of the Scholia of Gaudapada, and a short commentary of his own. Lastly, in 1852, M. Barthélemy St. Hilaire has given us an able French translation, with explanations and essays, which do great honour to his thorough insight into the philosophical ideas of India. These works, and the well-known treatise by Colebrooke, are the reliable sources from which a knowledge of the Sankhya system may bo dorivod. Indian commentators have distinguished the pure SAnkhya as nirishwara, which has been injudiciously translated by ‘atheistic.’ Ishwara, lit. ‘lord,’ is the title given by the Theistic S4nkhyu to the Supreme Being, whose existence is their chief doctrine. This branch has therefore been called seshwara (= 8a, ‘with,’ + tshwara), ‘ possessing,’ that is, ‘acknowledging such a Supremo Deity’; and to distinguish it, the other has been termed nirfshivara (= nir, ‘ without,’ + ishwara), ‘not possessing,’ that is, ‘omitting to acknowledge such a Being.’ But the word ‘atheist,’ as we are accustomed to use it, is a term of the greatest reproach, and signifies one who actually denies the existence of a Being superior both to matter and to man. Kapila has not done this. Zo docs not, it is true, mention the oxistonco of such a Being, but he leaves it doubtful whether he exists or not. He treats of philosophy rather in relation to matter and man than to spirit ; for, as has been already asserted, the earliest philosophers rather desired to satisfy the enquiry as to ‘what is man P and what is this world?’ than to push speculation beyond the limits of obvious proof; and it was left to a later school to onquire into the final cause, when once matter and spirit had been fully investigated and firmly established. Again, it is true that he grants volition to nature, and thus in some sort deifies it; but when, by the side of this, we find him, at the same time, asserting the superiority of spirit even to this deified nature, we cannot accuse him of complete materialism. Lastly, he admits the existence of a spiritual essence, from which individual souls have emanated, and into which they are eventually to be re-absorbed ; and though he confines himself to this simple admission, and does not investigate the real nature of this spiritual essence, the very fact that he makes it superior to nature is sufficient to show</p>
+<p>INTRODUCTION. xxi that, had he gone farther, he would, like his successors, have declared it to bo the Supreme Being. The pure Sdnkhya is therefore so far atheistic as it refers the creation of matter to a system of emanation, obedient to the will, not of a creator, but of Prakriti, ‘nature,’ the essence of matter; but not only does it not deny the existence of a Supreme Being, but even hints at it in referring the emanation of individual souls to a spiritual essence gifted with volition. What is Kapilo’s idea of philosophy? A cure for the evils of this life; and since the heavens, and deities to which we are supposed to go, are also material, and since we are subject to the necessity of transmigration, it is a cure for the evils, not only of this life, but of any material existence through which we may poss. It has already been said that the disgust to life was the cause of the rise of philosophy, and we have here the proof of it. That these evils exist no man will deny. But where is the remedy for them? The specific remedies which each man may practically apply to each particular evil are obviously faulty ; for the evils will return again, and oven the necessary means of cure cannot always be obtained. Again, the established religion of Bréhmanism is of no validity. It offers, as a reward to its followers, a material heaven, in which even the gods themeelves are liable to evils, and are not immortal. The only means of overcoming evil—which is of three kinds, internal or personal, external or that which is received from without; and, lastly, that which is beyond our power to oppose or check, the superhuman—is by liberating the soul from the shackles of matter, and this is performed by the perfection of knowledge. In granting so much power to knowledge, Kapila is undoubtedly on the right tack. Knowledge is power; knowledge is the highest perfection of man ; the superiority of one<sup id="fnref:p72-1"><a class="footnote-ref" href="#fn:p72-1">2</a></sup> man over another, of gods over man, and of the Supreme Being over gods, is according to the superiority of their knowledge; but we must not allow ourselves to bo beguiled by this siren-like dogma. Kapila has omitted by the side of knowledge what is undoubtedly superior to it, virtue; and in - #0 doing has incurred the censure of making it of no avail. This is a most dangerous principle, since morality is at once destroyed by it; and though Kapila himself, accepting as he does the established religion, the usefulness of sacrifice, and the excellence of doing one’s prescribed duty, is far from inoulcating it; the result of the mere omission was that the Theistic Sankhya, which succeeded him, in raising a deity above the gods of Bréhmanism, threw such contempt on the ordinances of that religion as threatened to subvert all morality, and necessitated the adoption of the devotional system contained in the Yoga of Patanjali, where the ordinances of Bréhmanism were suporsoded by a now system of practical morality. Thus the object of philosophy is final emancipation, and in the mean time that consolation for the evils of this world, which practical philosophy affords, The means proposed is knowledge. But what is this knowledge? It is the knowledge of the whole truth, which philosophy teaches, and which defines the reason of our existence here on earth, by drawing the line between matter and soul, nature and spirit; and showing the connection of these four to one another; the reason of their connection, and their final disconnection.' How then is this knowledge acquiredP What, in short, is the philosophical method adopted by Kapila? Perception, inference, and testimony. Perception is the use of our senses in grasping those objects which are within their reach, such as developed matter. Inference is the use of our reason, in proving the existence of what is beyond the reach of our senses from that which is<sup id="fnref:p73-1"><a class="footnote-ref" href="#fn:p73-1">3</a></sup></p>
+<p>INTRODUCTION. xxiii within their reach, and it is of three kinds, viz. that of effect from cause, that of cause from effect, and from comparison. Testimony is of two kinds, actual revelation and tradition. Ry inference the great doctrine of causality is established, and the existence of the imperceptible is proved, as that of nature, or the material essence, from that of developed matter. When both perception and inference fail, we must often accept revelation and tradition, and from this are received the doctrine of transmigration, and the existence of the gods.!' Kapila has often been accused of scepticism, from a misunderstanding of shl. 64 of the Sankhya-kérik&amp;; but for two reasons we should rather impute to him too great credulity. In the first place, he has accepted without a murmur two important doginata, transmigration and the existence of the gods, from Br&amp;éhmanism ; and in the second place, he has omitted, as quite unnecessary, the greatest means in the true philosophical method—conscience, or internal conviction. The excuse for the first is that transmigration was a theory which chimed in wonderfully with his own ideas, besides being long firmly implanted in the Indian mind, while the gods interfered not the slightest with his system; but at the same time he has made testimony the /ast resourco of investigation, and placed it on a far inferior footing to perception and inference. The excuse for the second is his distance from scepticism. He never doubted for a moment his own existence, he never dreamed of denying the truth of the impressions made on the senses, and by them conveyed to the mind and the soul. The questions ho proposed to answer were not “ Do I exist?” ‘“ Does matter exist P” but ‘‘ What am IP” “What is matterP” and tacitly receiving conscience as an axiom, he thought it needless to make it a means of proof, since what it could prove was already admitted. So far wo have followed the order of the S4nkhya-kériké,</p>
+<p>Sankh.-kar., shl. 4-8; Kap., ch. i. sGtras 99, 100, 6L—65, 107, 108. and, as far as possible, that of Kapila’s Sutras also. We have shown his idea of philosophy, and his method, and wo must now proceed to his doctrines and system. It is hero unnecessary, and would become tedious, to follow the order of the originals, and we shall therefore endeavour to put before the reader a general view of the system, under the most convenient arrangement. Wo have first to treat of the general system, and the psychological portion of it. The pure Sdnkhya itself, and all the schools which follow it, distinguish ovorything which exists (the latter of course excluding the Supremo Boing) into the following twenty-five categories.</p>
+<p>1, Nature: the material essence, which is Kapila’s plastic principle, by him gifted with volition. It is called by the following names, Prakriti, or Mulaprakriti; Pradhdna, or Milapradhéna; Avyakta (the undeveloped principle); May&amp; (the magic illusion); and in the Bhagavad-Gité, ch. xiv. shl. 3, Brahma (neuter). This principle has no cause,- no origin, is not produced by anything; but is eternal, universal, immutable, single, independent, free from qualities, simple and sovereign. . With these nine attributes it produces Matter, the developed principle, which emanates from it. This is called _ tyakta or jagat, and has nine attributes opposed to those of nature, viz. (a) it has a cause or origin (namely nature), (5) is not eternal, (c) not universal, (¢) mutable, (¢) multiple, (/) accidental, (g) attributivo or gifted with qualitica, (4) compound, (f) subordinate, which are thus accounted for :—</p>
+<p>(a) Because it emanates from nature.</p>
+<p>(6) It has been created, and must therefore perish ; it has emanated from nature, and will be re-absorbed into it.</p>
+<p>(c) It is this universe only, and must therefore be finite.</p>
+<p>(d¢) It varies in its various component parts, which it produces in order.</p>
+<p>INTRODUCTION. Ixxv (e) It is composed of twenty-three parts. (/) It depends on nature for its existence. _ (g) It has various attributes, (4) And componcuts. (2) It is subordinate to the will of nature, on which it depends. This general term comprises twenty-three components, 2. Intelligence (buddhi, mahal, dsurt, mati, kydtt, prajnd): the first and immediate production of nature. Although it is material, it is the link between the soul and matter, and in the same relation to the soul as the senses are to the body, it is the actual vehicle and material manifestation of the faculty given to the soul, of perceiving and employing matter. Without it the soul could never be connected with matter. This category produces, or rather from it emanates 3. Consciousness (ahankdra, abhimdna, bhitddi, taijasa, caikrita): the conviction inherent in us of our own individuality. It produces two classes of material components firstly 4—8. The five subtile cloments (¢anmdtra): the elomonts of the elements, which would seem to be essences containing the attributes of the five grosser elements. They are sound or noise, tangibleness, odour, visibleness, and taste, which each in turn produce 9—13. The five grosser elements (mahdbhita): which are ether (dkdsha), which is produced by the subtile element of sound, and is that subtilo fluid which fills all space, and exists everywhere and in everything :—air (rdyu); atmosphere and wind, which is produced by the subtile element of tangibleness, which is its peculiar attribute :—earth, produced by the subtile element of smell :—light, heat, or fire, produced by that of visibility:—and water, produced by that of sapidity. On the other hand, consciousness also produces 14—18. The five senses (indriya), faculties of perception, corresponding respectively with the elements, viz. hearing, touching, smelling, seeing, and tasting, and also 19—23. Tho five organs of action (Larmendriya), viz.: the voice, the hands, the foct, the anus and the penis. Tastly, consciousness produces 24. The heart (maaas), which is considered as an eleventh or internal organ. It is the general power of sensibility, it receives and arranges the impressions made on the senses by external objects, transmits them, thus arranged, to the consciousness, which transmits them to the intclligenco, which transmits them to the soul. It is also the seat of dcaires and passions. These twenty-three components, then, make up the Vyukta, the developed principle, perceptible matter. 25. Spirit (démd, purugha, pumdn, kghetrajaa), special and independent of both nature and matter. It is not produced by anything, nor can it produce anything; and while nature and matter are irrational, it is all reason. Nature and matter have thus each nine opposite attributes, but they have also six attributes common to both,' viz.: 1. Want and comprehension. 2. Objectiveness; being the objects of use to the soul. 3. Commonness; they are common to all alike, and objects of use to all. 4. Insensibility; for though the sensce thomeclvcs belong to matter, it is not really they which feel, and are impressed, but the soul; they being merely the material vehicles and instruments of sensibility. 5. Intelligence; for though intelligence is the firnt product of nature, and, in turn, produces all the categorics of matter, it is, like the senses, a mere material and physical machine, dead and useless without the soul, which scts it in motion, as the steam engine is only locomotive when united with the steam. 6. Productivences; nature produces matter,<sup id="fnref:p77-1"><a class="footnote-ref" href="#fn:p77-1">4</a></sup></p>
+<p>INTRODUCTION. Ixxvii ‘which produces its own components. Lastly, they are in common subject to the three qualities of good, bad, and indifferent, of which anon. Such is the outline of the system to which the S&amp;nokhya reduces all that exists. But before inquiring into the relationship of these parts, and the positions, independent and relative, which they hold, we must show some proofs of their existence. As scepticism has no place in the philosophy of Kapila, he docs not apply his method rigidly to developed matter. The means of proof of its existence is simply perception through the medium of the senses and the judicious employment of our mental faculties. The existence of nature and spirit are therefore to be demonstrated, and the means employed is inference. The existence of nature as the cause of matter is proved in five ways,' and the great doctrine of causality thus established :-—, 1. The finite individuality of different existing things proves that they must have an external cause. Were they themselves their own cause, they could have no limits, no beginning. 2. The likeness which exists between several individual objects, forming them into a class; and again, the broader features of resemblance discovered between such classes; proves a common origin. 3. The actual activity in everything that is formed for action, proves the oxistenco of an onlivoning principle, and the special destination of each agent. (N.B. This argument, which scarcely proves the existence of a material essence, would be an excellent proof for that of a Supreme Being,® director and destinator of everything; but, in his view of matter, Kapila is undoubtedly materialist ¢o a certain ezlent.)<sup id="fnref:p78-1"><a class="footnote-ref" href="#fn:p78-1">5</a></sup><sup id="fnref:p78-2"><a class="footnote-ref" href="#fn:p78-2">6</a></sup> lzxviii BHAGAVAD-GITA, 4. The complete difference between cause and effect, which is perceived in every common matter, proves that matter cannot be its own cause, and requires something distinct from matter as its cause, and this is nature. 5. The inseparablo unity of the whole univorso, no part of which can exist without and independent of the rest, shows the indivisible source from which all spring. Tn these arguments we perceive that the Sinkhya has not hesitated to grant volition to nature, and by this concession has made it at once the material and the officiont cause of creation, and hence the fallacy of its arguments. In the third reason, however, the philosopher contradicts himself. He has denied intelligence to nature, and yet asserts the destination of each material object. The great doctrine of causality, on which these arguments depend, is thus put forward: the proofs that every effect is produced by a cause which actually exists, are: that that which does not exist cannot be the cause of anything whatsoever; that not everything is capable of doing anything, but everything must be done by that which is fitted to do it, and also that the character of the cause exists to a certain oxtent in the effect.!. In other words, that which exists cannot have been produced by what does not and never did exist; but must have been produced by something gifted with existence, and must therefore have a cause. The existence of spirit, that is, of a rational being which can comprehend matter and nature, the existence of which is already proved, is likewise demonstrated in five ways:'— 1. The existence of matter, of the world, must have some object ; it cannot be merely useless and accidental; and that object cannot be itself, but some other, viz. the soul. 2. Everything which exists has a direct positive opposite.<sup id="fnref:p79-1"><a class="footnote-ref" href="#fn:p79-1">7</a></sup><sup id="fnref:p79-2"><a class="footnote-ref" href="#fn:p79-2">8</a></sup></p>
+<p>INTRODUCTION. Ixxix Nature and matter are both under the influence of the throo qualities, and thus viowed may bo considered as one. Something must therefore exist as their opposite, not under the influence of those qualities, and this something is spirit. 3. The body moves and fulfils its functions according to the laws of nature, but the variety of its actions in its relations to matter require that there should exist that which can direct and prompt them. 4. Matter has qualities and attributes which fit it for enjoyment; but since it is not the mere body which enjoys thom, there must exist something which does ao. 5. From the existence of a conviction in every being of his own possible existence distinct from the body, which is evinced in the desire ho feels to be sct free from material existence, and from mundano regonoration and transmigration, in which he learnt to believe, every one feels the misery of this life, and is aware of its finiteness and mutability, and desires to be quit of it. This proves the consciousness in man of the possibility of liberation; of the distinctness of the soul from matter; of the existence of another non-material, and consequently eternal life; and therefore of the eternity of the soul, since it is considered impossible for a man really to desire complete annihilation. These arguments are very poor, and we are therefore pleased to find in Kapila (ch. vi. sit. 1) another which is worth them all. He says, ‘Tho soul exists, because there is no means of proving that it does not exist.’ Tho system has now been put forward, and its component parts proved, at least to the satisfaction of the philosopher, to exist. Moreover, it has been shown that nature and matter are connected in the relative position of cause and effect, while spirit is completely distinct from both, having merely the character of a witness, an enjoyer and an employer of matter. We proceed to speak of spirit; and the first doctrine established is the plurality, individuality, and personality of souls, attempted to be proved in three ways:'— 1. The birth and death of each individual taking place at different times seems to preclude the possibility of all souls being one. 2. The difference in the actions of individuals proves a different impulse in each, which suggests a distinct existence; for if all souls were the same, they would be prompted to the same actions at the same moment. 3. The three qualities influence individuals in different degrees, some being born with a greater amount of goodness, some of badness, etc. Independent of the poverty of these arguments, the truth of each is doubtful. In the last, for instance, he has forgotten that elsewhere the influence of the three qualities is snid to be confined to matter, and that, thoroforo, the difference of disposition proves nothing more than the difference of bodies. The doctrine of the individuality of the soul is worthy of particular notice, as being peculiar to this school. In the Vedas, and the so-called philosophical works based upon them, one universal soul is supposed to pervade all material bodies, while in other schools, and even in the Bhagavad- G{t&amp; among them, this doctrine is not clearly marked, though often evidently admitted. Tho soul, thus shown to be individual, is also distinct from the body,* but it alone, and not the body, is really sensitive, and the body alone, and not the soul, is really active? From the union of the body with the soul, the body wrongly appears to be sensitive, and the soul active. In making the soul inactive, Kapila is undoubtedly in error according to our<sup id="fnref:p81-1"><a class="footnote-ref" href="#fn:p81-1">9</a></sup><sup id="fnref:p81-2"><a class="footnote-ref" href="#fn:p81-2">10</a></sup></p>
+<p>INTRODUCTION. Ixxxi extended notions of action, but it must be remembered that he considered action as essentially material in its nature. For every kind of action something besides the agent must exist. There must be tools, instruments and organs, and theee belong to matter only. Action in the Sankhya is not mere volition or impulse, but must be achieved either by the organs of action, the senses, or the heart, regarded as an internal sense. It is therefore quite in keeping with his theories to make the soul inactive, and in eo doing ho does not deny activity to spirit ; and this leads us to speak of the ideas of the pure Sénkhya as to spirit. Although no mention is made in the pure Sénkhya of a spiritual cesence, from which the soul emanates, and into which it roturns, thoro can bo no doubt that Kapila had an idea that such existed, from the fact of final emancipation being the loss of the soul’s identity, which it only preserves while connected with matter. This he has shown distinctly by making the consciousness of that individuality an attribute of matter. Moreover, in speaking of soul, sundry indications are given of the notion of their being all one and the same, which, when placed by the side of their plurality on which he insists, would be a most direct and bold contradiction, if wo do not understand that he alludes rather to an universal spirit from which the individual souls are emanated. One instance will suffice (Kapila, ch. i. sit. 142 and 143), where he compares the souls to the air in different vases, which are the bodies; and adds, ‘that the receptacles (the vases or bodies) are distinct, but not the air or spirit, although, in one vaso, the air may be hot or foul; in another, cold or pure, and 80 on.’ Lastly, when we perceive in the system already described that intelligence and consciousness are sct down as parts of matter, wo must not be led away to the conclusion that soul is on that account unintelligent or not personal. It must be remembered that intelligence and consciousness, as conceded lxxxii BHAGAVAD-GiTA. to matter, refer solely to matter itself; intelligence is then the faculty of perceiving, investigating, considering, and reflecting on matter; and it is true, though Kapila may not have discovered it, that however intelligent our souls may be, their intelligence during this life is undoubtedly limited to the experience they derive from matter, and is incapable of conceiving, imagining, or even comprehending those ideas for which our experience has afforded us no precedent, such as the existence of God as a pure spirit; or infinity, eternity, and others, Again, since the soul, when once liberated from matter, loses (according to Kapila’s theory) its personality and identity, it is clear that consciousness can only belong to it while united to matter; and though that consciousness may be considered as a faculty of the soul, he is quite right to make its vehicle and organ materiul. To re-capitulate, the soul is considered by the Sankhya as eternal, emanating from and re-entering a spiritual essence; it is sensitive, rational, free from the direct influence of the three qualities, distinct from nature and matter, its own cause, individual, personal, gifted with volition, but inactive. We have now seen the characters of the three principal divisions of the system—nature, matter, and soul, gonorally explained. A few observations must now be made on the nature of the details, that is, of the twonty-throo categorics which compose matter in its development. Intelligence (buddhi) has been already spoken of. It is the first product of nature, and is placed in the closest connection with the soul, and thus forms the link between it and the body. It is, howovor, material; but while it cannot be supposed to mean nothing but the actual brain, which is its seat, it must not be limited to its faculties only, such as perception, reflection, comparison, judgment, and imagination. These are the inherent powers of the physical brain, but they are only called into action when the soul is united to the body.</p>
+<p>INTRODUCTION. Ixxxiii Consciousness (ahankdra) has also been explained as belonging to matter rather than to soul. It is the first product of intelligence; and this is correct; since, though the consciousness of own individual existence may exist without any connection with external matter, and though neither perception, nor inference, nor even reflection, are requisite for its existence, it cannot, as a faculty of matter, be called into lifo unless thought has preceded it. Consciousness, the conviction of own existence, is strictly a thought, not a creation of thought, if such a thing exists; not, to speak more strictly, a mere kaleidoscopic arrangement of impressions already received from without; not an idea or notion, but an accompaniment to thought, and a portion of thought itself. It is this, too, which gives memory to the mind. Tho heart (manas) is sensibility, the power of feeling, the organs of which are the senses; while its changes, according to the influence of the three qualities of good, bad, and neutral, are its passions—love, hate, and indifference.! It is the product of consciousness, and it is evident that there can be no sensibility without personality. It is, at the same time, an organ of action and an organ of perception. In the former capacity, it is that which, prompted by desires, in turn directs the senses towards the objects in connection with each. In the latter, it simply collects the impressions made on the senses. These three, intolligonce, consciousness, and sensibility, form a triad, which is considered as the internal organ of perception. Its action is successive; the heart having received impressions from the external organs of seneation, transmits them to consciousness, which forwards thom to intelligence, which, being in immediate connection with the soul, transfers them to it.*<sup id="fnref:p84-1"><a class="footnote-ref" href="#fn:p84-1">11</a></sup><sup id="fnref:p84-2"><a class="footnote-ref" href="#fn:p84-2">12</a></sup> lxxxiv BHAGAVAD-GITA. The organ of sensation is the aggregate of the five senses, which receive their impressions of external things directly and spontaneously,' that is, by the connection of each sense with its associated object of sense; and though the soul is the only really sensitive thing, and the senses are merely organs, still their action is in itself wholly independent of the soul, and directed simply by the laws of nature; so that even when the soul is withdrawn from the body, if the vital function still remains to set them in action, the impressions of external objects are still received; and this is supposed to be the case in sleep. To this organ of sensation is added the aggregate of the five organs of action, and the ten are then regarded as one external organ. These are all the products of consciousness; for, as parts of sensibility and individual action, it is evident that they are dependent on personality. The other products of consciousness are the elements and subtile elements of matter, which will be treated of in the physiological portion of the system. By these organs of perception and action, both internal and external, the soul is connected with matter, that is, with the body itself and the external world.* But what is the object of this connection of soul and matter? Final emancipation, the liberation of the soul from matter. Is thon the soul merely united to matter in order to be liberated from it? If 80, why was it ever united P why did it not always remain an independent portion of the spiritual essence, rather than become individual, simply with the object of losing that individuality again after a longer or shorter period of misery in this lifoP Why are we born, if only to dic? To these three questions Kapila returns no answer; and it was left to the Theistic S4nkhya to point to one Supreme Being, and reply that—such was his will. But he does not the less<sup id="fnref:p85-1"><a class="footnote-ref" href="#fn:p85-1">13</a></sup><sup id="fnref:p85-2"><a class="footnote-ref" href="#fn:p85-2">14</a></sup></p>
+<p>INTRODUCTION. lxxxv insist on the necessity of final emancipation being the cause of the union of soul and matter, nor on the means that are employed to effect that object. A multitude of souls have been made to emanate from the spiritual essence; have, in short, been individualized; while, at the same time, the world, as we have seen it composed, has emanated from nature. In the ordinary course of things these souls have to retain their individuality as long as the world retains its development. At its creation, each soul has been, firstly, united with the lowest class of material body, which assumes any distinct and independent form, such as even a stone or a lump of earth. ‘When, in the natural course of things, this body has been dissolved into its elementary components, the soul migrates to ono of a higher class, as that of vegetable bodies, and asconds in this manner, through fishes, reptiles, quadrupeds, and so on, till it reaches n human body. Then, but not till then, is the power granted it of working out its own emancipation. Man is the turning-point in the scale of beings. From him the soul may either ascend further to gods and demigods, or again descend in the order in which it has ascended. But its transmigrations are now no longer obedient to the laws of nature alone, but depend on the good or bad path of lifo which man selects. At this point of its individual existence, the great object of the soul is to free itself from the necessity of either one course of transmigrations or the other, and this liberation can only bo effected by omancipating the soul entirely from matter, which is accomplished, says the Sankbya, by perfection of knowledge. This knowledge is acquired through the connection of the soul with matter, by means of the internal and external organs of perception. To this it may be replied that ovory man is gifted with these organs, and that the simple use of them would therefore effect every man’s emancipation ; while the same may be said of animals, and, to a certain degree, of all organic matter. Why, then, Ixxxvi BHAGAVAD-GITA. cannot every man and every beast work out its emancipation by the simple action of lifeP In order to answer this question, a theory is introduced, which we have as yet merely noticed casually, but which is one of the most important in the whole system. It is that of the three qualities (guna). This theory, in its original simplicity, belongs to the ago of observation, rather than to that of investigation, and cannot therefore be looked on as an invention of philosophy. It required but little porspicuity for man to poreoivo that some things in this world were good, excellent, useful, and pleasant to himeelf; others, bad, obnoxious, disagreeable; and others again, while they could not be considered as actually obnoxious and disagreeable, still useless, and cumbersome, and such is the theory in its primitive simplicity. Without, however, going into a minute investigation of the period at which the terms which wo find in philosophy applied to these three attributes of matter were first received, or the literal and original signification of those terms,' we may safely say that they belong to the age of philosophy, and that their meaning, from whatever source derived, is there very clear and precise. When the soul was clearly defined as distinct from the body, and as belonging to an universal spiritual essence, when it was felt that emancipation could bo effected by perfection, and that therefore the soul must be capable of<sup id="fnref:p87-1"><a class="footnote-ref" href="#fn:p87-1">15</a></sup></p>
+<p>INTRODUCTION. lxxxvii perfection, it was sct down that spirit could not be directly affected by these qualities; for it was ere long perceived that nothing which was affected even by the quality of goodness was entirely perfect, but that the qualities belonged all three to every existing thing, though the preponderance of any one of them might give it the appearance of standing alone without the other two. Perfection was impossible to matter,! though possible to spirit; and since the three attributes which belonged to matter were the reason of its incapability of attaining perfection, it was clear that they could not belong to spirit. But, if such were the case, how was it that the dispositions and actions of men were so clearly different, some being good, others bad, and others stupid or useless? Tho reply was, that those dispositions themselves belonged to the different bodies, and not to the different souls; and that those actions were prompted by the qualities themselves. In the earliest ages of philosophy, knowledge, with or without virtue, was considered the highest good ignorance, with or without virtue, the greatest evil: and action, whether well or ill meant, since it was always attended with consequences which could not be perfectly good, as nothing material was so, but always contained more or less of evil, was considered as bad. Sattwa, ‘ goodness,’ therefore became also enlightenment, knowledge, and was free from action ; rqjas, ‘ badness,’ was action itself and worldliness ; ‘amas, ‘ indifference,’ darkness, mental obscurity, ignorance, was also free from action. But this very freedom was bad in it, since it amounted to inertness, sloth, and indifference. As has been said, these attributes were never single, whether os forming the dispositions, or as influencing the actions of beings. They were always united in different<sup id="fnref:p88-1"><a class="footnote-ref" href="#fn:p88-1">16</a></sup> lxxxviii BHAGAVAD-GiTA. proportions. A good disposition or a good action would be influenced by a very large amount of goodness, with a small quantum of badness, and a still swaller one of indifference; a bad disposition or action, by a preponderance of badness, and 0 on. These dispositions, however, woro not the work of the beings to whom they belonged, but were inherent and innate in the different bodies, and according to their dispositions the bodies were then arranged in different grades. Those below man, such os animals, plants, oto., had all a loss amount of goodnoes than of the other two qualities. Thoy were therefore devoid of that enlightenment, which would enable them to discover the necessity of emancipation, and thus no beings below man had the power of accomplishing it. Again, in the beings above man, such as demigods and gods, the dispositions had a preponderance of goodness, and it was therefore possible for them to work out their perfection ; but as the life and death of man were beyond his own power, so were those of the deities; and destiny had allotted them a term of existence which they had no means, —and, since that existence was blessed, no desire,—to shorten. Though these deities and the beings inferior to man were ranged in divers classes according to their dispositions, Kapila was sufficiently republican to make one class only of all mankind. All men alike had the power of effecting their own emancipation, but all men had not equal facilities, nor the same inclination. Tho abject Shidra, the hated barbarian (milechchha), and ovon the despised weaker sex, to whom all advantages had been denied by the br4hman, received the right from the Sénkhya and its followers! of attaining eternity; but still their dispositions were indifferent and obecure, and it was not probable that they would<sup id="fnref:p89-1"><a class="footnote-ref" href="#fn:p89-1">17</a></sup></p>
+<p>INTRODUCTION. lxxxix accept and employ the privilege thus granted them. Thus not only knowledge, but a wish and effort were requisite to the attainment of emancipation, and the dispositions which had been allotted (Kapila and his followers are silent os to “by whom they were allotted ') to the different bodies in which the soul was born, had the power of suggesting the wish, and facilitating the accomplishment. But allowing the wish and the effort, if the perfection of knowledge was not attained, what was the fate of the being? In order to answer this question, we must explain the theory of transmigration, and in so doing we are led to an investigation of ‘Tux PuystotogicaL Portion of THE Pure SANKHYA. The cosmology of Kapila and his immediate followers is divided into two principal portions, the material creation (bhautika-sarga), and the intellectual creation (bhdva-sarga or pratyaya-sarga), the former including all external matter; the latter, the dispositions and minds of man. The material creation is said to comprise three worlds.* The first, or upper world, consists of the difforont regions of divine and superhuman beings; the second, or middle world, is that of man; and the third, or lower, is that of beings inferior to man, including the demons, etc. In the first, the quality of goodness predominates; in the second, that of badness ; in the third, that of blind indifference. The bodies which inhabit these worlds are of fourteen kinds, also distributed in three classes—the superhuman, the human, and the less than human.° Tho superhuman descends in the following eight divisions: —The bodies belonging to—1l. Brahma-loka, the<sup id="fnref:p90-1"><a class="footnote-ref" href="#fn:p90-1">18</a></sup><sup id="fnref:p90-2"><a class="footnote-ref" href="#fn:p90-2">19</a></sup> region of Brahm4, Vishnu, and Shiva, considered as the superior deities. 2, Pitri-loka, that of the Pitris or Manes, the Prajdpatis or progenitors of mankind, and the Rishis. 8. Soma-loka, the region of the moon, and other hoavonly bodies. 4. Indra-loka or Swarga, the region of Indra and the multitudes of secondary deities who own him as king. 5. Gandharba-loka, that of the heavenly minstrels and inhabitants of the air. 6. R&amp;kehasa-loka, that of one class of mythological demons. 7. Yaksha-loka, that of another. 8. Pish&amp;cha-loka, that of a third class of the same. The human is single, containing man alone, without distinction of rank. The leas than human contains five divisions in the following descending order—1. Domestic animals (pashu). 2. Wild animals (mriga). 3. Birds. 4. Reptiles, fishes, and insects. 5. Vegetable and inorganic matter. All these bodies are material, all liable to more or less of pain, disease, etc., from which not even the deities are entirely free, and into such bodies as these can the soul pass. Man, as we see, stands between the two other classes, and to him accordingly is granted the power of ascending or descending, or liborating himself entirely from life. If he rigidly and piously performs the duties of his religion, and leads an upright moral lifo; or if, abandoning the strict letter of the law, he strives, though without success, to work out his emancipation from the flesh;' his reward is to inhabit one of the regions included between Brahma-loka and Gandharba-loka, according to the superiority or inferiority of his merits. After a sojourn in these regions proportionato to his dues, he is born again on earth, in a body superior to his last, in which circumstances render emancipation more easy of attainment, such as that of a member of some pious<sup id="fnref:p91-1"><a class="footnote-ref" href="#fn:p91-1">20</a></sup></p>
+<p>INTRODUCTION, xci bréhman family, and so on. If he does not, however, now accomplish his liberation, ho is carried after death to o superior world, and born again in due season on earth ; and this process is repeated as long as the being does not commit great sins on earth, till he has effected his emancipation ; or, failing that, till the dissolution of the world. In the next case, that of a man whose life is neither good enough for heaven nor bad enough for hell, the soul is immediately born again on earth, in a better or worse body, according to his deserts. Lastly, when a man’s life has been irreligious and immoral, his soul is condemned after death to a sojourn of length proportionate to his crimes in one of the regions of punishment called Naraka; after which it is again enclosed in an earthly body, either that of a low caste of human beings, or, if his crimes wore very great, that of some animal ; and the revolving process continues till the dissolution of the world. Such is the law of transmigration as defined by the schools, and received by the established religion. Kapila admits this law, but he does not see that in so doing he considerably disturbs his own system. Some intelligent Being must exist to allot the punishment, and to decide more accurately than human justice what is worthy of heaven, what of earth, what of hell. If the arrangement and dispensation of these judgments be referred to the action of nature, then nature must not only be intelligent, which ‘Kapila will not allow; but must also be superior to spirit, which is distinctly denied. In the Theistic Sankhya the Supreme Boing accordingly supplied the vacant place. In the established mythology these increased powers were added to those of Yama, the Lord of Judgment, who already figured as destroyer and judge in the Epic triad. But another difficulty in this system of transmigration must be obvious to every reader. If these regions to which - the soul migrates are material, and consequently finite, how xcii BUAGAVAD-GITA. is it that in quitting this body at death, and passing on to another body in another region, the soul is not emancipated, since there is evidently no matter to detain it? or, again, how can the soul, which is inactive, migrato at all from ono material region to another? This difficulty also presontod itself to the mind of Kapila, and, perhaps, even to still earlier philosophers ; and a theory was introduced, which is merely one of convenience, and cannot but be regarded with severity. To accept, with but little inquiry, a false theory, like that of transmigration, from a system of religion which he dospised, and then to support this with another fulso invention, is unworthy of a philosopher; and in this, more than in any part of his faulty physiological system, must Kapila be blamed. From the moment of its emanating from the spiritual essence and its union with matter, the soul was supposed to be invested with a subtilo body, which it novor quits till the moment of final emancipation, or till the entire dissolution of all matter takes place. This body,' called the Linga, or linga-sharira® (lit. ‘the sign,’ i.e. the reflection or shadow of the more substantial body), is the vehicle in which the soul is borne from one region to another; thus solving the difficulty. It is material, although imporcoptible ; it is cooval with the soul, born with it, and coasin g to exist at ita emancipation; but never quitting it for a moment as long as it is subject to material existence, no matter in what sort of substantial body the soul may be placed. Yet it docs not chango ita form in transmigration: in an animal, fish, fowl, beast, or man, and in superhuman beings the /inga is still the same; being, as it were, a spiritual body. It is composed of the<sup id="fnref:p93-1"><a class="footnote-ref" href="#fn:p93-1">21</a></sup></p>
+<p>INTRODUCTION. xcili following categories of developed matter, the five grosser cloments being alone oxcluded, viz. Buddhi, Ahankéra, and Manas, the five subtile elements, the five senses, and the five organs of action, so that it is capable both of action and sensation. Perhaps the best idea which can be given of it is to compare it with our own childish notions of ghosts, with the phantoms or images of bodies in Greek superstition, and with the mystic non-material body with which some of the carly Christians attomptod, though cvidontly with error, to explain the Resurrection. It cannot be called non-material, since it was composed of the subtile elements, but it is incapable of direct affection from matter. Thus when the substantial body is killed, the /inga which exists within it remains unhurt as the coating of the soul. The intellectual creation (pratyaya, or bhdva-sarga) is described os follows. Tho mind of man is subject to throo kinds of error, viz.:</p>
+<p>1. Confounding the material essence with spirit, not defining the limit between them.</p>
+<p>2. Mistaking ono of nature’s productions, such as intolligenco, for the soul itself.</p>
+<p>3. Supposing that emancipation can be attained by religious practices. When the three qualities affect the mind, they cause it to range iteelf in the following fifty dispositions :'— Five kinds of Obstructions, viz.</p>
+<p>1. Obscurity, or error, is of eight kinds, according as the mortal mistakes nature, intelligence, consciousness, or one of the five subtile elements, for the soul.</p>
+<p>2. Bewilderment, or illusion (mohana), is of eight kinds, caused in attempting the eight kinds of supernatural powers (cibhuti).<sup id="fnref:p94-1"><a class="footnote-ref" href="#fn:p94-1">22</a></sup></p>
+<p>3. Great bewilderment, or extreme illusion, is of ten kinds, caused by indulging each of the ten senses.</p>
+<p>4. Gloom (¢amas) is of eighteen kinds, resulting from the two last, with the addition of malice.</p>
+<p>5. Utter darkness is of eighteen kinds, being the same with the addition of fear. Twenty-eight kinds of Disabilities, deficiency in the eleven organs, such as blindness, deafness, etc., and the inability of attaining the nine kinds of quietudes, and eight kinds of perfections, which follow : Nine kinds of Quietudes, or contentments, consist of four internal and five external. The former are:</p>
+<p>1. Calm expectation that nature itself will work ont our emancipation, and that it is needless for us therefore to trouble ourselves.</p>
+<p>2. The same feelings with regard to ascetic exercises.</p>
+<p>3. The same with regard to time.</p>
+<p>4. The same with regard to luck or accident. The five external are abstinonce from indulgence of the senses from the following temporal motives.</p>
+<p>1. Because the trouble is too great.</p>
+<p>2. Because, when acquired, the difficulty of keeping is too great.</p>
+<p>3. Reluctance to logo when once acquired.</p>
+<p>4. On account of the bad consequences resulting from fruition.</p>
+<p>5. From fear of hurting the objects of enjoyment. Eight kinds of Perfections are—</p>
+<p>1—3. Direct prevention of the three kinds of evil, viz.</p>
+<p>internal or personal, external or accidental, and superhuman.</p>
+<p>4—8. Reasoning, oral instruction, study, conversation with friends on topics of philosophy and liberality</p>
+<p>(or as Vdchaspati Mishra has it, ‘purity,’ from a root, dai, the word being ddxa).</p>
+<p>INTRODUCTION. xCV The divisions of mental modes or dispositions are systematized with the evident object of explaining the action of the three qualities on the intellect, and the consequent difficulties in the way of attaining final emancipation. ‘Thus the Obstructions would seem to imply chiefly the influence of the rqjoguna, or quality of badness; the Disabilities and Quietudes that of ‘the éamo-guna, or quality of indifference; and the Perfections that of the satéwa-guna, or quality of goodness. Here the physiological portion and the whole of our arrangement of the Sankhya system concludes; and as our object in placing it before the reader is rather to aid in the comprehension of the philosophy of our poem, and to exemplify the character of early speculative Indian philosophy, we leave it to him to make his own criticisms on its imperfections and shortsightedness, and again refer him to our authorities, more especially to the Mémoire of M. Barthélemy St, ILilaire. Tho physiological portion of his system undoubtedly re-dounds little to the praise of Kapila’s clearsightedness. Too much has been tacitly received from the superstitions of his ago, and too little attempt has been made to supply the place of science. But when wo call to mind that this ancient thinker thought and taught aé¢ /eas¢t seven or eight centuries before Christ, amid superstition and ignorance of the darkest nature, we must not lose sight of two points in his system, which raise him far above the earlier speculators both of Greece and modern Europe. The one is the establishment of a fifth element, the other the mistaken theory of the subtile cloments. Up to a recent period the existence of a void was still a matter of discussion between the speculative and the scientific, Among the former, Descartes and Leibnitz had denied it. Among the latter, Newton had proved it by astronomical calculations. Tho barometer and the sirpump scomed indisputablo confirmations of the truth of Newton’s apparent proofs. Leibnitz had however suggested that imponderable fluids, resembling those of light and electricity, existing in the atmosphere, filled the space left by the retirement of the air in these cases. Observations made on the diminution of Euler’s comet have recently proved the nocossity of the existence of such fluids; and Ierschel himeelf, in admitting this fact, believes that Newton was mistaken, in spite of the apparent exactness of his calculations, which arose from the extreme rarity of the fluid in which the heavenly bodies move. But what Descartes and Leibnitz could assort in the sixteenth century after Christ—what Newton with the minutcst calculations has fuiled to disprove—a simple Brahman some seven or eight centuries before Christ could assert in the clearest manner, amid the profoundest ignorance of science. The dkdsha, the impondorable subtile fluid of Kapila, which fills all space, and also forms an ingredient of all matter, is undoubtedly a discovery worthy of acknowledgment. Again, when the earlier thinkers of Greece could discover no finer elements of matter than the four obvious components, earth, air, water and fire, Kapila had ulready gone further. His five components of matter are not elements, the mahdbhiténi woro merely gross material aggrogates, and the elements of which these were composed were of a subtilo and imperceptible character. The groescr elements were merely the five apparently distinct forms under which matter commonly meets the view. The finer elements (tanmdtrdéni) were the essences of these which really connected them with the senses. Tho greatest cause of wonder in the Sdnkhya system is that these elements should bo actually produced by material consciousness (ahankdra); but to investigate this mystery would be to enter into a discussion on the real character of consciousness, and the vague ideas of illusive creation (mdyd), which would here be both useless and tedious, even if I were, which I confess I am not, prepared to explain Kapila’s ideas, if indeed he ever had any, on that subject.</p>
+<p>PART IV.</p>
+<p>THE YOGA, OF PATANJALI. WE have already stated our belief, that the imperfections in Kapila’s system had given rise to the formation of a Theistic Sénkhya school; and we have further (vide Part II.) attempted to explain the causes which led to the moulding of that system into the Yoga, of Patanjali. Philosophy was</p>
+<p><em>Scan pages 67–97 of the <a href="https://archive.org/details/bhagavadgtoradi01whargoog">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p69-1">
+<p>Barthélemy 8t. Hilaire suggests that Tshwara Krighya may have been ono of the many learned mon gathorod round the throne of the patron of sciences, Vikrambditya, who flourished 66 2.0, Weber would plece him in the sixth century of our ers.&#160;<a class="footnote-backref" href="#fnref:p69-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p72-1">
+<p>Kapila, Tunkhye-Pravachann, ch. i. edtras 1-4; and Vehwara Krighpa, Sankhya-kGrikG, shi. 1.&#160;<a class="footnote-backref" href="#fnref:p72-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-1">
+<p>Kapila, ch. i. sdtras 6, 16, 18, 19, and 81; Sankh-k&amp;r., shi. 1 and 2.&#160;<a class="footnote-backref" href="#fnref:p73-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-1">
+<p>Somb -Lbr., oh. 11. Kapila, ch. i sétre 121.&#160;<a class="footnote-backref" href="#fnref:p77-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-1">
+<p>Sank.-kfr., shloka 15. .;&#160;<a class="footnote-backref" href="#fnref:p78-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-2">
+<p>It is, in other words, the old argument: ‘The world exhibits works of design, and must therefore have had an intelligent maker.’&#160;<a class="footnote-backref" href="#fnref:p78-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-1">
+<p>Senk.-kor., shl. 9. Kapila, ch. i. st 38, 77, 110, 116, and 128.&#160;<a class="footnote-backref" href="#fnref:p79-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-2">
+<p>Sank.-kar,, shl. 17. Kapila, ch. i. sat, 66, 132—136.&#160;<a class="footnote-backref" href="#fnref:p79-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p81-1">
+<p>Senk.-kér., shl. 18. Kapila, ch. i. olt. 141—146,&#160;<a class="footnote-backref" href="#fnref:p81-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p81-2">
+<p>Kapila, ch. vi. sat. 2. &gt; Saok.-kar., shl, 20.&#160;<a class="footnote-backref" href="#fnref:p81-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-1">
+<p>Sank.-kir., shl. 27. Kapila, ch. ii. sAtrns 27, 39, 40, and 41.&#160;<a class="footnote-backref" href="#fnref:p84-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-2">
+<p>Sank.-kar., clils. 29 and 30. Kapila, ch. ii. sdtras 29—31.&#160;<a class="footnote-backref" href="#fnref:p84-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p85-1">
+<p>Bank.-kér., shi. 31.&#160;<a class="footnote-backref" href="#fnref:p85-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p85-2">
+<p>Bank.-bor., abla 31—36. Kapila, ch. ii. sdtras 37 —46.&#160;<a class="footnote-backref" href="#fnref:p85-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p87-1">
+<p>They are sattwa, ‘goodness,’ rajas, ‘badness,’ and temas, ‘indifference,’ Sattwa is the abstract substantivo from sat, pres. part. of as, ‘to be,’ and meaning thervfore ‘ being, existing,’ thence ‘real,’ as contrasted with what only appears to exist, and is fulse,—and hence ‘good.’ Saftioa therefore means ‘reality, = nose.’ Rajas is a concrete subst., derived either from ranj, with the meaning of ‘colour,’ or from the same root with the meaning of ‘adhere to.’ In the first place it would mean ‘colour’ as contrasted with goodness, which was regarded as ‘light’; in the second it would be that which attaches man to the world. Tastly, tames means simply ‘darkness, obscurity,’ whether as contrasted with light or colour ; and taken metaphorically to mean the darkness of ignorance and delusion. In the Bhagnvad-Gits, ch. xiv. shi. 22, the throo torms prakdsha, ‘light, clearness,’ pracritti, ‘activity,’ and moha, ‘delusion,’ arc substituted for the more common ones,&#160;<a class="footnote-backref" href="#fnref:p87-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p88-1">
+<p>Since the very nature of perfection precludes cither qualification or variety, which are attributes of matter.&#160;<a class="footnote-backref" href="#fnref:p88-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-1">
+<p>Bee Bhagavad-Gits, ch. ix. shi. 32, note.&#160;<a class="footnote-backref" href="#fnref:p89-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-1">
+<p>Though it is generally understood that ho ascribed their distribution and arrangement to Naturo; which, however, would concedo, that which ho doniod to it, intelligence. It is another point which d ds the exist of a Supremo Being, which the Theistic Sankhya, Patanjali, and the Bhagavad-Gith have supplicd.</p>
+<p>Sank.-kfr., shi. 63. Kapila, ch. iii. ait. 42.&#160;<a class="footnote-backref" href="#fnref:p90-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-2">
+<p>Sank.-kar., shls. 64, 65, Kapila, ch. iii. suits. 43, 44.&#160;<a class="footnote-backref" href="#fnref:p90-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-1">
+<p>Bhagavad: Gite, ch. vi. shls. 37-47. Shnk.-kar., shl. 44. Kapila, ch. iii. edts. 21-23,&#160;<a class="footnote-backref" href="#fnref:p91-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-1">
+<p>Bankhb.-kar., shls. 10-43, Kap., ch. iii. sGtras 1-16. 3A refinement, into which it is ncedlvss to enter, distinguishes those two terms. The linge is that which we have here described it, but is in itself incapablo of sensation. It is called atiodhiku. The linya-shertra, called anughtdna, is the grosser vehicle of the latter, though more subtilo than the actual corporeal body.&#160;<a class="footnote-backref" href="#fnref:p93-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-1">
+<p>Sankh.-kar., shis. 46-51. Kap., ch. iii. silras 35-40.&#160;<a class="footnote-backref" href="#fnref:p94-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="part-ii-on-the-schools-of-indian-philosophy.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: PART II. ON THE SCHOOLS OF INDIAN PHILOSOPHY">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+PART II. ON THE SCHOOLS OF INDIAN PHILOSOPHY
+</div>
+</div>
+</a>
+<a href="part-iv-the-yoga-of-patanjali.html" class="md-footer__link md-footer__link--next" aria-label="Next: PART IV. THE YOGA, OF PATANJALI">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+PART IV. THE YOGA, OF PATANJALI
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
